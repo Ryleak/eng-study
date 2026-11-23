@@ -61,3 +61,9 @@ Proje skill'leri:
 - Her yeni sohbet `/kaldigim-yerden` ile başlar. Her oturum DURUM.md'yi güncelleyip commit'leyerek biter.
 - Faz geçişi, metodun ilkeleri ve takvim değişikliği kullanıcı onayı ister. Önce seçenekler ve öneri sunulur.
 - Araştırma ajanlarının raporu kontrol edilmeden "doğrulandı" denmez.
+
+## 7. Öğrenciye giden materyal (kullanıcı kuralı, 2026-11-24)
+
+- **Her şey bulutta.** Öğrencinin okuyacağı ya da kullanacağı her şey (program, paket, kaynaklar, prompt'lar, tarama formu, yönergeler) Google Drive'daki `eng-study` klasörüne Google Doc olarak konur. Telefon ya da bilgisayar ayrımı yapılmaz. Repo asıl kopyadır, Drive öğrencinin çalıştığı yerdir. Öğrenciden repodaki bir `.md` dosyasını açması istenmez.
+- **Açıklayıcı ve adım adım.** Öğrenci bir şeyi önceden biliyor varsayılmaz. Her terim (NGSL, EF SET, Anki, shadowing, 4/3/2, can-do, blok vb.) ilk geçtiği yerde bir cümleyle açıklanır. Her görev "ne, neden, nerede, nasıl, kaç dakika, bitince ne yapacaksın" sırasıyla, numaralı adımlarla yazılır. Hangi program ya da site açılacak, nereye tıklanacak, sonuç nereye yazılacak açıkça söylenir.
+- Öğrenci "ne demek bu" diye sormak zorunda kalmamalı. Kalırsa eksik materyaldedir; o belge düzeltilir.
