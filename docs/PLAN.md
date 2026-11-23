@@ -6,7 +6,7 @@ Bir faz bitmeden ve kullanıcı onay vermeden sonrakine geçilmez. Güncel konum
 
 ---
 
-## Faz 0 — Araştırma ve analiz  ◀ şu an
+## Faz 0 — Araştırma ve analiz  ✔ tamam (2026-11-23)
 
 Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 
@@ -20,11 +20,11 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 
 Çıktı: Sentez raporu ve metodun ilk ilkeleri.
 
-## Faz 1 — Metot ve müfredat tasarımı
+## Faz 1 — Metot ve müfredat tasarımı  ◀ şu an
 
 Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e müfredatı çıkarmak.
 
-- [ ] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
+- [x] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
 - [ ] Günlük 60 dk oturum şablonu ve haftalık ritim (dört kol dengesi) → `metot/01-oturum-ve-hafta.md`
 - [ ] A1–C1 müfredatı: seviye → modül → hafta; gramer sırası, cümle bağlama dizisi, kelime hedefi → `metot/02-mufredat.md`
 - [ ] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR) → `metot/03-kelime.md`
