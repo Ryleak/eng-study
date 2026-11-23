@@ -10,6 +10,10 @@
 - 2026-11-23 (Faz 2'ye geçiş):
   - Kullanıcı Faz 1'i onayladı. Faz 1 kapandı; Faz 2 açıldı.
   - Açık kalan: metodun adı (Faz 1 hedefindeydi, ertelendi; PLAN açık sorularda).
+  - Kararlar onaylandı: pilot 2026-11-30 Pazartesi başlar; bu hafta hafta 0: Sal EF SET, Çar–Per NGSL taraması, Cum çekirdek anlatı (yazı + konuşma), Cmt Anki kurulumu, Paz kapanış ve 1. hafta paketi.
+  - `veri/NGSL_12_stats.csv` (resmî siteden, CC BY-SA 4.0) ve `veri/ngsl-tr-tarama.tsv` (1.200 kelimenin Türkçe anlamı, bizim üretimimiz) eklendi.
+  - `ogrenci/kelime-tarama.md` (1–1.000 tam + 1.001–2.000 örneklem 10×20, tohum 20261123; ilk harf ipucu tasarım önerisi), `ogrenci/takvim.md`, `ogrenci/olcum/hafta-00.md` yazıldı.
+  - PLAN'daki başlangıç yazısı 150–200 kelimeden 120–150'ye çekildi (05-olcme §1.1 ile uyum).
 
 - 2026-11-23 (Faz 1, oturum 11) — paket hazırlığı:
   - Kullanıcı `06-takvim-telafi.md`'yi onayladı.
@@ -87,10 +91,10 @@
 
 ## Sıradaki adım
 
-1. Faz 2 başlangıç kararları: pilot başlangıç tarihi, ölçüm sırası (EF SET, NGSL taraması, yazı ve konuşma örneği), dizi seçimi.
-2. NGSL 1.2 veri dosyasını `veri/`ye lisans atfıyla koymak (tarama buna dayanır).
+1. Öğrenci: Sal EF SET, Çar–Per tarama, Cum çekirdek anlatı (Claude o gün konu verir).
+2. Claude: dizi seçimi (kullanıcının tür tercihi bekleniyor) ve 12 haftalık kaynak havuzu (`ogrenci/kaynaklar.md`); EF SET sürümü ve Write & Improve ücretsiz katmanı denetimi (05 §10).
+3. Paz 29 Kas: puanlama, hata defteri, 1. hafta paketi.
 
 ## Bekleyen kararlar
 
 - AnkiWeb'in FSRS'i telefonda uygulayıp uygulamadığı (pilotun 1. haftasında denetlenecek)
-- Pilot başlangıç tarihi (Faz 2)
