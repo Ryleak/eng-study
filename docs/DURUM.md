@@ -7,6 +7,10 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 2, dizi seçimi):
+  - Öğrencinin izleme listesine göre öneri sunuldu; kullanıcı The Good Place'i onayladı (yedek: Parks and Recreation).
+  - `ogrenci/kaynaklar.md` açıldı: dizi bölümü (Netflix TR erişimi denetlendi, haftada 2 bölüm, 12 haftada S01E01–S02E11, sıra bölüme bağlı). Model video ve shadowing bölümleri boş.
+
 - 2026-11-23 (Faz 2'ye geçiş):
   - Kullanıcı Faz 1'i onayladı. Faz 1 kapandı; Faz 2 açıldı.
   - Açık kalan: metodun adı (Faz 1 hedefindeydi, ertelendi; PLAN açık sorularda).
@@ -92,7 +96,7 @@
 ## Sıradaki adım
 
 1. Öğrenci: Sal EF SET, Çar–Per tarama, Cum çekirdek anlatı (Claude o gün konu verir).
-2. Claude: dizi seçimi (kullanıcının tür tercihi bekleniyor) ve 12 haftalık kaynak havuzu (`ogrenci/kaynaklar.md`); EF SET sürümü ve Write & Improve ücretsiz katmanı denetimi (05 §10).
+2. Claude: kaynak havuzunun kalanı (`ogrenci/kaynaklar.md` §2 model videolar, §3 shadowing sesleri); EF SET sürümü ve Write & Improve ücretsiz katmanı denetimi (05 §10).
 3. Paz 29 Kas: puanlama, hata defteri, 1. hafta paketi.
 
 ## Bekleyen kararlar
