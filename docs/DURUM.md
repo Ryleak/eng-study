@@ -7,6 +7,10 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 10) — telafi kararları hazırlığı:
+  - Kullanıcı `05-olcme.md`'yi onayladı.
+  - `06-takvim-telafi.md` için 5 karar (K1–K5) seçenek ve öneriyle sunuldu, onay bekleniyor: Anki birikmesi, üst üste taban kaçırma, kötü hafta eşiği, uzun ara ve yeniden giriş, ölçüm görevinin kaçırılması.
+
 - 2026-11-23 (Faz 1, oturum 9) — ölçme sistemi:
   - Kullanıcı `04-uretim.md`'yi onayladı.
   - 6 ölçme kararı onaylandı, ADR-0012'ye yazıldı: CEFR CV 2020'den kendi analitik rubriğimiz (yazı 4, konuşma 5 ölçüt; A2 altı–B1+ bantları); Claude + Gemini kör puan, yazıda Write & Improve dış puan, uzlaşmada alttaki bant; EF SET 50 dk 0/6/12; haftalık değerlendirmede rubrik puanı yok, sayaçlar + can-do öz değerlendirmesi (1–4); 4. ve 8. hafta ~10 dk hafif kontrol; 12. hafta başarı: her CD'de görev başarısı ≥ B1, diğer ölçütler ≥ A2+.
@@ -70,9 +74,8 @@
 
 ## Sıradaki adım
 
-1. `metot/05-olcme.md` taslağının kullanıcı onayı.
-2. `metot/06-takvim-telafi.md`: telafi ve FSRS birikme parametreleri (ADR).
-3. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
+1. K1–K5 onayı, sonra ADR-0013 ve `metot/06-takvim-telafi.md`.
+2. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
 
 ## Bekleyen kararlar
 

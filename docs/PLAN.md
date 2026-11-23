@@ -29,7 +29,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Pilot müfredatı ve ana plan (12 hafta tam, 13–24. hafta aylık taslak; ADR-0008): yapı sırası, bağlama dizisi, can-do CD1–CD4, kelime ekseni → `metot/02-mufredat.md` (onaylı; B2–C1 Faz 4 sonrası)
 - [x] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR-0010) → `metot/03-kelime.md`
 - [x] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları (ADR-0011) → `metot/04-uretim.md` (onaylı)
-- [x] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, 4. ve 8. hafta hafif kontrol (ADR-0012) → `metot/05-olcme.md` (taslak, onay bekliyor)
+- [x] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, 4. ve 8. hafta hafif kontrol (ADR-0012) → `metot/05-olcme.md` (onaylı)
 - [ ] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı) → `metot/06-takvim-telafi.md`
 - [ ] Gemini prompt şablonları (paket, kart CSV'si, yazı ve konuşma düzeltmesi; ADR-0007) → `metot/promptlar/`
 - [ ] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007)
