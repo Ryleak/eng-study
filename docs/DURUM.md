@@ -10,6 +10,9 @@
 - 2026-11-24 (Faz 2, Drive kopyası):
   - Öğrenci materyali telefondan okumak istedi. Google Drive'da `eng-study` klasörü açıldı. İçinde üç Google Doc var: `1 · Haftalık program` (hafta 0, gün gün plan, kurallar, kapanış formu, 12 haftalık takvim), `2 · Kaynaklar` (dizi, model ders ve shadowing bağlantıları) ve `3 · Gemini promptları` (hata kodları yerleştirilmiş). Asıl kopya repoda kalır; Drive salt okuma kopyasıdır.
   - `/haftalik-paket` §9'a Drive adımı eklendi: her Pazar paket `Hafta NN paketi` olarak yüklenir.
+  - Ek: Öğrenci "NGSL taraması, blok 1–5" maddesini anlamadı. Kullanıcı kuralı CLAUDE.md §7'ye yazıldı: öğrenci materyali hep Drive'da, terimler açıklanmış, adım adım. Drive'a üç belge daha eklendi: `0 · Önce bunu oku` (araçlar ve terim sözlüğü), `Hafta 00 · Bu hafta adım adım` (gün gün tıklama düzeyinde yönerge, Anki kurulumu ve şablonları dahil, sonuçlar için "Buraya yaz" kutuları) ve `Hafta 00 · Kelime taraması` (bloklar, "Bilemediklerim" satırı, blok sonunda cevaplar). Öğrenci sonuçlarını bu belgelere yazar; Pazar kapanışında Claude Drive'dan okuyup `ogrenci/olcum/hafta-00.md` ve `kelime-tarama.md`'ye işler. Drive belgelerinin HTML kaynağı `ogrenci/drive/`.
+  - Sınır: Drive bağlayıcısı var olan belgeyi düzenleyemiyor. Var olan bir belgeyi aynı bağlantıyla güncellemek için Google Docs bağlayıcısı gerekir; yoksa yeni belge açılır. `1 · Haftalık program`daki hafta 0 bölümü kısa özet olarak kaldı.
+  - Doğrulanmadı: Anki menü adları (İngilizce arayüz, sürüme göre değişebilir), EF SET'in hesap isteyip istemediği, Sesli Notlar'ın İngilizce dökümü.
   - `gemini.md` "kullanıma hazır" olarak işaretlendi. `01` §3'te gün planı tablosunun ortasına düşen paragraf tablonun altına alındı.
 
 - 2026-11-24 (Faz 2, kaynak havuzu ve ölçüm araçları):
