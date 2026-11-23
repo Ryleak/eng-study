@@ -17,6 +17,7 @@ Bu aşamada sistem yok, yalnız dokümanlar ve kişisel çalışma kayıtları v
 | Tehdit | Önlem | Faz | Durum |
 |---|---|---|---|
 | Kişisel veri (ad, e-posta, ses) repoya girer | Takma ad kullanmak; ses dosyası tutmamak (`.gitignore`); yalnız metne dökümü tutmak | 0 | var (.gitignore) |
+| Pilotta öğrencinin yazıları ve ses kayıtları Google Drive'da durur (kullanıcı kararı, 2026-11-24) | Klasör özel kalır, paylaşım bağlantısı açılmaz; ses repoya kopyalanmaz; repoya yalnız takma adlı döküm ve puan geçer. Drive klasör kimlikleri repoya yazılmaz | 2 | var |
 | Uzak depo herkese açık olur | Uzak depo yalnız özel (private) açılır | 0 | planlı |
 | Uydurma ya da yanlış künye metoda girer | Örneklem denetimi ve "doğrulanmadı" etiketi (ADR-0004) | 0–1 | planlı |
 | Web içeriğindeki talimatlar ajanı yönlendirir | Ajan çıktısı veri sayılır, kontrol edilmeden metoda girmez | 0 | var (çalışma kuralı) |
