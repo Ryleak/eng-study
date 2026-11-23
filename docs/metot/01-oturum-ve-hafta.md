@@ -30,13 +30,13 @@ Süreler tahminidir; bir görev bir oturumda ya da ikiye bölünerek yapılabili
 
 | # | Görev | Kol | ~dk | Sıra |
 |---|---|---|---|---|
-| 1 | **Haftanın yapısı**: 2–3 dk Türkçe karşılaştırmalı açıklama, kontrollü alıştırma, cümle birleştirme, yapıyla 3 kendi cümlen | D | 15 | **İlk iş** |
+| 1 | **Haftanın yapısı**: 2–3 dk Türkçe karşılaştırmalı açıklama, kontrollü alıştırma, cümle birleştirme, yapıyla 3 kendi cümlen, cümleleri sesli de söyle | D | 15 | **İlk iş** |
 | 2 | **Okuma**: paketteki metin ve soruları | G | 25 | — |
 | 3 | **Yazı görevi**: haftanın türü, yapı ve bağlaçla, iskeletten | Ç | 30 | 1'den sonra |
 | 4 | **Gemini geri bildirimi ve yeniden yazma**: sabit prompt, 1–3 hata türü | D | 10 | 3'ün hemen ardından ya da ertesi gün |
 | 5 | **Dizi bölümü 1 + özet**: İngilizce ses ve altyazı; 3–5 cümle özet yaz, 3–5 kalıp seç | G + Ç | 25 + 10 | — |
-| 6 | **4/3/2**: görev 5'in özetini sesli 4, 3, 2 dakikada | A | 15 | 5'ten sonra, ayrı gün iyi |
-| 7 | **Senaryolu sesli konuşma**: plan 5, iOS Claude'da sesli senaryo 20, metni haftalık dosyaya yapıştır ve hatalarını işaretle 10 | Ç | 35 | 1'den sonra, tercihen 3'ten sonra |
+| 6 | **4/3/2**: görev 11'in özetini sesli 4, 3, 2 dakikada | A | 15 | 11'in ardından |
+| 7 | **Senaryolu sesli konuşma**: paketteki model videoyu izle ve plan 5, iOS Claude'da sesli senaryo 20, metni haftalık dosyaya yapıştır ve hatalarını işaretle 10 | Ç | 35 | 1'den sonra, tercihen 3'ten sonra |
 | 8 | **Konuşma tekrarı**: aynı senaryo, en az bir gün sonra, planı bakmadan (aralıklı görev tekrarı, İ8) | Ç | 20 | 7'den en az 1 gün sonra |
 | 9 | **Hızlı okuma**: görev 2'nin metnini yüksek sesle, akıcı | A | 15 | 2'den en az 1 gün sonra |
 | 10 | **Shadowing**: paketteki ses | A | 10 | — |
@@ -51,19 +51,21 @@ Her görevin bir günü vardır. Plan her hafta aynıdır; öğrenci "bugün ne 
 
 | Gün | Görevler | Çekirdek ~dk (+ Anki 10) |
 |---|---|---|
-| Pzt | 1 Yapı · 2 Okuma | 40 |
+| Pzt | 1 Yapı (sesli) · 2 Okuma · 12 Serbest yazma | 50 |
 | Sal | 3 Yazı · 4 Geri bildirim ve yeniden yazma · 10 Shadowing | 50 |
-| Çar | 5 Dizi 1 + özet · 9 Hızlı okuma | 50 |
-| Per | 7 Senaryolu konuşma · 6 4/3/2 | 50 |
-| Cum | 11 Dizi 2 + özet · 12 Serbest yazma | 50 |
+| Çar | 5 Dizi 1 + özet · 9 Hızlı okuma (sesli) | 50 |
+| Per | 7 Senaryolu konuşma | 35 |
+| Cum | 11 Dizi 2 + özet · 6 4/3/2 | 55 |
+
+Beceri dağılımı: konuşma 5 güne (Sal shadowing, Çar sesli okuma, Per senaryo, Cum 4/3/2, Cmt tekrar), yazma 4 güne (Pzt, Sal, Çar, Cum), dinleme 4 güne, okuma 2 güne ve her gün Anki'ye yayılır. Her günün bir ana bloğu vardır; diğer becerilere aynı içerik üzerinden kısa dokunulur (dağıtık pratik, Kim & Webb 2022; karmaşık görev bölünmez, Donovan & Radosevich 1999).
 | Cmt | 8 Konuşma tekrarı · **yetişme günü** (geride kalan varsa) | 20 |
 | Paz | Kapanış (§4) | ~20 |
 
 Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** Anki ve kısa görevler sabah, uzun üretim (3, 7) akşam.
 
 ### Kaçırılan gün: birleştirme kuralı
-- **Bir gün geride kaldıysan:** o günün satırını bugünkünün **önüne** ekle, ikisini bugün yap. Örnek: Pazartesi geçti → Salı: 1, 2, sonra 3, 4, 10 (~90 dk).
-- **Bir günde en çok 2 günlük iş** (~90 dk çekirdek). Bu yığmama sınırıdır (İ11).
+- **Bir gün geride kaldıysan:** o günün satırını bugünkünün **önüne** ekle, ikisini bugün yap. Örnek: Pazartesi geçti → Salı: 1, 2, 12, sonra 3, 4, 10 (~100 dk).
+- **Bir günde en çok 2 günlük iş** (~100 dk çekirdek). Bu yığmama sınırıdır (İ11).
 - **İki ya da daha çok gün geride kaldıysan:** en eski gün bugüne birleşir; kalan geride iş Cumartesi yetişme gününe gider. Cumartesi de dolarsa Pazar kapanışındaki telafiye (≤ 60 dk), o da yetmezse affedilir.
 - Sıra bozulmaz: görev 1 her zaman ilk iştir; 8, 7'den en az bir gün sonra; 9, 2'den en az bir gün sonra. Birleştirme bu yüzden "geride kalanı öne al" biçimindedir, "bugünü atla" değil.
 - Şevkli günde ertesi günün satırını öne almak serbesttir; yeni kart ve sonraki haftanın yapısı yasaktır (§5).
@@ -77,13 +79,13 @@ Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** 
    - En çok zorlandığın yer
    - Gelecek hafta bilinen engel (yoksa "yok")
 3. **Haftalık düzeltme** (Claude ile, ~20 dk, D): yazı ve konuşma metinleri, en çok 1–3 hata türü (İ7). Öğrenci yeniden yazar ya da söyler. Hata defteri güncellenir.
-4. **Yeni paket** (lojistik, kotaya sayılmaz): Claude ana plandan haftanın satırını alır, ayar düğmelerini ve gerekiyorsa kaymayı uygular (ADR-0008). Gemini prompt'larını verir; çıktı denetlenir, CSV Anki'ye aktarılır.
+4. **Yeni paket** (lojistik, kotaya sayılmaz): Claude ana plandan haftanın satırını alır, ayar düğmelerini ve gerekiyorsa kaymayı uygular (ADR-0008) ve paketi §9'a göre hazırlar.
 
 ## 5. Serbest menü (şevkli günler)
 
 Ek süre şunlardan birine gider:
 - Aynı diziden bir bölüm daha (İngilizce altyazı) — G
-- Seviyeli okuma: VOA Learning English, NGSL Graded Readers — G
+- Paketin "Ek" bölümündeki hazır bağlantılar: seviyeli okuma, ek video, ek dinleme — G
 - Eski bir senaryoyla Claude'la sesli konuşma ya da eski bir özetle 4/3/2 — A/Ç (aralıklı görev tekrarı)
 - Hata defterindeki bir yapıyla 5 cümle — D
 - Bu haftanın bir çekirdek görevini öne almak — serbest
@@ -121,3 +123,31 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 - Kaç gün varsayılan plana uyuldu, kaç birleştirme yapıldı, Cumartesi yetişme günü ne kadar doldu
 - Günlük Anki süresi ve kol dağılımı
 - Serbest menü dakikası (şevk göstergesi)
+
+## 9. Haftalık paket: sıfır arama kuralı
+
+**Öğrenci hiçbir kaynak aramaz.** Google açmaz, dizi ya da video seçmez, metin bulmaz. Her şey pakette hazırdır; öğrenci o günün bölümünü açar, bağlantıya tıklar ya da metni okur, görevi yapar. Gerekçe: seçim ve arama her gün karar yükü ve erteleme bahanesi üretir (ADR-0009 eki, tasarım önerisi).
+
+**Yer ve biçim:** `ogrenci/paket/hafta-NN.md`. Gün gün bölünmüştür (Pzt … Paz); her gün bölümü şu sırayla yazar: Anki → o günün görevleri sırasıyla → her görevin altında gerekli her şey.
+
+**Pakette her hafta hazır olanlar:**
+
+| Görev | Pakette ne hazır |
+|---|---|
+| 1 Yapı | Türkçe karşılaştırmalı kısa açıklama, alıştırmalar, cevap anahtarı |
+| 2 Okuma, 9 Hızlı okuma | Metnin tamamı pakette (seviyesinde, %2–5 bilinmeyen kelime), sorular ve cevap anahtarı; varsa sesli hali için doğrudan bağlantı |
+| 3 Yazı, 12 Serbest yazma | Görev metni, iskelet, kullanılacak yapı ve bağlaçlar; serbest yazma için 2 konu |
+| 4 Geri bildirim | Kopyala-yapıştır hazır geri bildirim prompt'u |
+| 5, 11 Dizi | Dizinin adı, platform, sezon/bölüm numarası, izlemeden önce 5–8 anahtar kelime; özet için soru başlıkları |
+| 6 4/3/2 | Konu ve 3 maddelik plan çerçevesi |
+| 7, 8 Konuşma | Haftanın senaryosuna uygun **model YouTube videosu** (doğrudan bağlantı, gerekirse başlangıç dakikası), kopyala-yapıştır hazır Claude sesli konuşma prompt'u, kullanılacak 5–8 kalıp |
+| 10 Shadowing | Doğrudan ses ya da video bağlantısı ve hangi dakika aralığı |
+| Anki | İçe aktarılacak hazır dosya ve tek adımlık talimat |
+| Ek (serbest menü) | 2–3 ek okuma/izleme bağlantısı |
+
+**Kaynak kuralları:**
+- **Her bağlantı paket yazılmadan önce açılıp denetlenir** (çalışıyor mu, içerik ve seviye uygun mu). Denetlenemeyen bağlantı pakete girmez; uydurma bağlantı yazılmaz (değişmez 1).
+- **Dizi** Claude tarafından seçilir ve pilot boyunca aynı dizi sürer (İ9: tekrar eden kelime ve kalıp). Seçim, öğrencinin erişebildiği platformlar bilindikten sonra bir kez yapılır.
+- **Okuma metinleri** pakete metin olarak konur: kendi üretimimiz ya da kamu malı (VOA Learning English). Telifli kaynaklar yalnız bağlantı olarak verilir, kopyalanmaz (ADR-0003).
+- **YouTube ve ses** yalnız bağlantı olarak verilir. Tercih sırası: öğretim kanalları (ör. BBC Learning English, VOA Learning English), sonra doğal içerik.
+- Bir bağlantı hafta içinde çalışmazsa öğrenci aramaz; görevi atlar, kapanış formuna yazar. Claude yedeğini sonraki pakete koyar.

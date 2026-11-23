@@ -51,3 +51,9 @@ Günlük çalışmayı Claude'un oturum içinde yürütmesi her gün token harca
   - Claude'un istemi yazıp yanıtı okuması yine token harcar.
   - API anahtarı sohbete ya da repoya girmemeli.
 - Haftada hiç düzeltme yapmamak: İ7 (odaklı geri bildirim ve yeniden yazma) döngüsü kopar.
+
+## Ek (2026-11-23): sıfır arama kuralı
+Proje sahibi "hiçbir kaynak aramayacağım, her şey programda hazır olsun, ben yalnız tıklayıp yapayım" dedi. Paket buna göre genişledi (`metot/01-oturum-ve-hafta.md` §9):
+- Dizi, bölüm, konuşma senaryosuna uygun YouTube videosu, shadowing sesi, okuma metninin tamamı, Anki dosyası ve hazır prompt'lar pakette gün gün yer alır.
+- Kaynak seçimi ve bağlantı denetimi Claude'un işidir. Denetlenmemiş bağlantı pakete girmez.
+- Sonuç: paket hazırlığı her hafta daha çok iş ve token ister (bağlantı denetimi). Bu kabul edildi.

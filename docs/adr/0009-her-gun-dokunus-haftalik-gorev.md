@@ -43,6 +43,6 @@ Kanıt durumu:
 ## Ek (2026-11-23): varsayılan gün planı
 Proje sahibi "içinden seçmeyeyim, bugün ne yapacağım net olsun" dedi. Madde 2 ve 3 şöyle daraltıldı:
 - Her çekirdek görevin varsayılan bir günü vardır (`metot/01-oturum-ve-hafta.md` §3). Esnek olan saat ve günün bölünmesidir, görevin günü değil.
-- Kaçırılan günün işi bugünün önüne eklenir; bir günde en çok 2 günlük iş (~90 dk çekirdek). Fazlası Cumartesi yetişme gününe, sonra kapanış telafisine gider, sonra affedilir.
+- Kaçırılan günün işi bugünün önüne eklenir; bir günde en çok 2 günlük iş (~100 dk çekirdek). Fazlası Cumartesi yetişme gününe, sonra kapanış telafisine gider, sonra affedilir.
 - "En az 4 güne yay" ve "Çarşamba kontrolü" kuralları kaldırıldı; gün planı ikisini kendiliğinden sağlar.
 - Dayanak: uygulama niyetleri ("ne zaman, ne") hedefe ulaşmayı artırır (Gollwitzer & Sheeran 2006, 04 §3.4 **[doğrulanmadı: künye bellekten]**). Her gün seçim yapmamak karar yükünü kaldırır (tasarım önerisi).
