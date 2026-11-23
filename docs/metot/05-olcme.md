@@ -175,8 +175,8 @@ Haftalık mini değerlendirme tablosu ayrı dosya açmaz; o haftanın dosyasınd
 
 ## 10. Doğrulanmamışlar ve açık kalanlar
 
-- Write & Improve'un ücretsiz katmanı ve CEFR bandı vermesi: **doğrulanmadı** (Faz 2'de denetlenir). Yoksa yazı iki puanlayıcıyla kalır.
-- EF SET 50 dk'nın sürümü ve eşleme aralıkları: 03 raporundaki aralıklar Faz 2'de siteden yeniden denetlenir.
-- EF SET aynı testi tekrar verirse 6. ve 12. haftada öğrenme etkisi olur; Faz 2'de soru havuzunun değişip değişmediğine bakılır. Değişmiyorsa 6. hafta EF SET yerine 15 dk'lık Quick Check yapılır.
+- ~~Write & Improve'un ücretsiz katmanı~~ **Doğrulandı (2026-11-24, writeandimprove.com):** Öğrenci için ücretsiz, kayıt gerekmiyor (profil yalnız kayıt saklamak için). Gönderilen yazıya CEFR'e bağlı sonuç veriyor. Ücretli olan yalnız IELTS ve B2 First "+Test Zone" aboneliği; bizim kullanımımızın dışında. Sonucun tam biçimi (ara bant var mı) ve kelime sınırı sitede yazmıyor; hafta 0 yazısında görülür.
+- **EF SET 50 dk denetlendi (2026-11-24, efset.org/cefr ve efset.org/ef-set-50):** Yalnız okuma ve dinleme, ücretsiz, uyarlamalı (adaptive). Her bölüm 0–100; toplam iki bölümün ortalaması. Eşleme: A1 1–30, A2 31–40, B1 41–50, B2 51–60, C1 61–70, C2 71–100. 03 raporundaki "A1 21–30" EF'in başka bir sayfasından; efset.org tablosu esas alınır, A1 altı (pre-A1) ayrımı yok sayılır.
+- EF SET aynı testi tekrar verirse 6. ve 12. haftada öğrenme etkisi olur. Test uyarlamalı olduğu için soruların tekrarı azalır, ama tekrar politikası sitede yazmıyor: **doğrulanmadı**. 6. haftada öğrenci tanıdık soru gördüyse hafta 6 ölçüm dosyasına yazar; çoğu tanıdıksa 12. hafta EF SET yerine 15 dk'lık Quick Check yapılır.
 - Bant sınırları, uzlaşma kuralı, uyarı eşikleri, kelime testi puanlaması: **tasarım önerisi**. Faz 4'te puanlayıcı uyumu ve eşiklerin kaç kez tetiklendiğine bakılarak yeniden değerlendirilir.
 - Gemini Prompt 5'in rubriği tutarlı uygulayıp uygulamadığı: başlangıç ölçümünde aynı metin iki kez puanlatılarak denetlenir (kendi içinde tutarlılık).

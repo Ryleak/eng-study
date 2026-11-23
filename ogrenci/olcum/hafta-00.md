@@ -6,7 +6,7 @@
 ## Öğrenci için yönerge
 
 **Salı 24 Kas: EF SET (50 dk)**
-- efset.org üzerinde 50 dakikalık testi seç. Tek oturumda, kulaklıkla, ara vermeden yap. Sözlük ve çeviri kapalı.
+- <https://efset.org/ef-set-50> adresinden 50 dakikalık testi (okuma + dinleme, ücretsiz) başlat. Tek oturumda, kulaklıkla, ara vermeden yap. Sözlük ve çeviri kapalı.
 - Bitince §5'e şunları yaz: toplam puan, okuma puanı, dinleme puanı ve sitenin verdiği CEFR seviyesi. Hesap e-postanı yazma.
 
 **Cuma 27 Kas: çekirdek anlatı**

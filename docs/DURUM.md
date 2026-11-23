@@ -2,10 +2,16 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-11-23
+**Son güncelleme:** 2026-11-24
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-11-24 (Faz 2, kaynak havuzu ve ölçüm araçları):
+  - `ogrenci/kaynaklar.md` §2 ve §3 yazıldı. Kaynak VOA Learning English (*Let's Learn English* L1/L2, *Everyday Grammar*); VOA'nın ürettiği içerik kamu malı, atıf istenir. 10 senaryo haftasına model ders ve yedeği atandı; 6. ve 12. haftada model verilmez (ölçüm). Her sayfa açılıp denetlendi: video ya da ses ve tam metin var. Video süreleri doğrulanmadı.
+  - Tasarım önerisi: shadowing (görev 10) o haftanın model dersinden 30–90 sn'lik parça; 6. ve 12. hafta ayrı ders. Model video YouTube yerine VOA ders sayfası.
+  - Eksik: 8. hafta dersinde karşılaştırma (more/-er) yok; kalıp listesinde paket tamamlar.
+  - EF SET denetlendi: 50 dk, okuma + dinleme, ücretsiz, uyarlamalı; A1 1–30, A2 31–40, B1 41–50, B2 51–60, C1 61–70, C2 71–100. Tekrar politikası doğrulanmadı; 6. hafta kuralı 05 §10'a yazıldı. Write & Improve doğrulandı: ücretsiz, kayıtsız, CEFR'e bağlı sonuç. `hafta-00.md`'ye EF SET bağlantısı eklendi.
 
 - 2026-11-23 (Faz 2, dizi seçimi):
   - Öğrencinin izleme listesine göre öneri sunuldu; kullanıcı The Good Place'i onayladı (yedek: Parks and Recreation).
@@ -95,9 +101,9 @@
 
 ## Sıradaki adım
 
-1. Öğrenci: Sal EF SET, Çar–Per tarama, Cum çekirdek anlatı (Claude o gün konu verir).
-2. Claude: kaynak havuzunun kalanı (`ogrenci/kaynaklar.md` §2 model videolar, §3 shadowing sesleri); EF SET sürümü ve Write & Improve ücretsiz katmanı denetimi (05 §10).
-3. Paz 29 Kas: puanlama, hata defteri, 1. hafta paketi.
+1. Öğrenci: Sal 24 Kas EF SET (<https://efset.org/ef-set-50>), Çar–Per NGSL taraması, Cum çekirdek anlatı (Claude o gün konu verir).
+2. Paz 29 Kas: puanlama (Claude, Gemini, Write & Improve), hata defteri, `/haftalik-paket` ile 1. hafta paketi (model ders: L1-16, shadowing parçası aynı dersten).
+3. Paket sırasında aksayan adımlar skill'de düzeltilir; Faz 2'nin kalan kutuları kapanır.
 
 ## Bekleyen kararlar
 
