@@ -28,7 +28,7 @@ Henüz yok. Bu aşamada çıktılar Markdown dokümanıdır. Uygulama yığını
 6. Ürüne girecek içerik (kelime listeleri, metinler, ses, modeller) açık lisanslı ya da kendi üretimimiz olur. Ücretli lisans gerektiren kaynak yalnız referans olarak anılır. Bu kuralın kapsamındaki kaynaklar: EVP, Oxford 3000/5000, AWL, AVL. → ADR-0003
 
 **Takvim**
-7. Pilot temposu: her gün taban (Anki + en az bir İngilizce temas), haftanın işi süreye değil görev listesine bağlı, haftada 1 kapanış (tampon) günü. Günlük süre serbesttir; çekirdek görevler en az 4 güne yayılır. Kaçırılan iş tek güne yığılmaz, sonraki günlere yayılır. Telafi algoritmasının ayrıntısı Faz 1'de ADR ile kesinleşir. → ADR-0005, ADR-0009
+7. Pilot temposu: her gün taban (Anki + en az bir İngilizce temas), haftanın işi süreye değil görev listesine bağlı, haftada 1 kapanış (tampon) günü. Her görevin varsayılan günü vardır; saat ve bölme serbesttir. Kaçırılan gün bugünün önüne eklenir, bir günde en çok 2 günlük iş. Kaçırılan iş tek güne yığılmaz, sonraki günlere yayılır. Telafi algoritmasının ayrıntısı Faz 1'de ADR ile kesinleşir. → ADR-0005, ADR-0009
 
 **Gizlilik**
 8. Repoya kişi adı, e-posta ya da ses kaydı girmez. Öğrenci kayıtları (yazılar, hata listesi) yalnız `ogrenci/` altında tutulur, takma adla. → [tehdit modeli](docs/tehdit-modeli.md)
