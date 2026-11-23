@@ -7,9 +7,11 @@
 
 ## Son yapılanlar
 
-- 2026-11-23 (Faz 1, oturum 10) — telafi kararları hazırlığı:
+- 2026-11-23 (Faz 1, oturum 10) — takvim ve telafi:
   - Kullanıcı `05-olcme.md`'yi onayladı.
-  - `06-takvim-telafi.md` için 5 karar (K1–K5) seçenek ve öneriyle sunuldu, onay bekleniyor: Anki birikmesi, üst üste taban kaçırma, kötü hafta eşiği, uzun ara ve yeniden giriş, ölçüm görevinin kaçırılması.
+  - K1–K5 onaylandı, ADR-0013'e yazıldı: Anki birikmesinde (vadesi gelen > 7 gün ortalamasının 1,5 katı) yeni kart 0, Anki en çok 20 dk, en çok unutulan önce, 0,85 kuralı kalktı; taban 2 gün üst üste yoksa birleştirme askıya + engel planı; kapanışta < 6/12 görev bittiyse iskelet kayar; 7+ gün plansız arada yeniden giriş haftası (eşik 2 haftadan 7 güne indi); ölçüm görevi affedilmez; esneklik jetonu yok.
+  - `metot/06-takvim-telafi.md` taslağı yazıldı (durum tablosu + kurallar). 01 kapanış formuna Anki ortalama tekrar satırı, 03 deste ayarlarına tekrar sırası eklendi; ADR-0005/0006/0008/0010, 00-ilkeler, 05 atıfları güncellendi.
+  - Doğrulanmadı: "Retrievability ascending" sırasının telefondaki AnkiWeb'de uygulanması.
 
 - 2026-11-23 (Faz 1, oturum 9) — ölçme sistemi:
   - Kullanıcı `04-uretim.md`'yi onayladı.
@@ -74,11 +76,10 @@
 
 ## Sıradaki adım
 
-1. K1–K5 onayı, sonra ADR-0013 ve `metot/06-takvim-telafi.md`.
+1. `metot/06-takvim-telafi.md` taslağının kullanıcı onayı.
 2. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
 
 ## Bekleyen kararlar
 
 - AnkiWeb'in FSRS'i telefonda uygulayıp uygulamadığı (pilotun 1. haftasında denetlenecek)
-- FSRS ile telafi parametreleri (Faz 1)
 - Pilot başlangıç tarihi (Faz 2)

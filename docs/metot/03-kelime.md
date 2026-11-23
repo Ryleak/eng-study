@@ -138,12 +138,13 @@ Betik çalışmazsa ön yüz hep 1. cümleyi gösterir; kart yine kullanılabili
 | Ayar | Değer | Not |
 |---|---|---|
 | FSRS | Açık | ADR-0006 |
-| Hedef hatırlama (desired retention) | 0,90 | Birikmede geçici 0,85, temizlenince 0,90 (ADR-0006) |
+| Hedef hatırlama (desired retention) | 0,90 | Birikmede de değişmez (ADR-0013) |
 | En uzun aralık | 180 gün | Tasarım önerisi; pilot 24 hafta |
 | Yeni kart/gün | `02` §4'e göre: 5 → 8 → 10 | Ayar aralığı 5–15. Şevkli günde artırılmaz (ADR-0009) |
 | En çok tekrar/gün | 9999 | Tekrar kısılmaz; yük, yeni kart sayısıyla ayarlanır |
 | Öğrenme adımları | 1m 10m | Anki varsayılanı |
 | Yeniden öğrenme adımı | 10m | Anki varsayılanı |
+| Tekrar sırası (review sort order) | Retrievability ascending | En çok unutulan önce gelir; birikmede önemli (`06` §5) |
 | Yeni kart sırası | Eklenme sırası | Claude'un verdiği sıra korunur |
 | Yeni/tekrar karışımı | Tekrarlarla karışık | Karışık sunum (İ4) |
 | Sızıntı (leech) eşiği | 6 Again, eylem: etiketle | Bkz. §6 |
@@ -159,7 +160,7 @@ Betik çalışmazsa ön yüz hep 1. cümleyi gösterir; kart yine kullanılabili
 | Her gün | Öğrenci | Anki: tekrarlar + yeni kartlar (~10 dk). |
 | Kapanış günü | Claude | Sızıntı etiketli kartlara bakar. Her biri için yeni cümle seti, daha kolay bir eşdizim ya da kartı ikiye bölmeyi önerir. |
 
-Birikme: Anki günlük 10 dk'yı 3 günden fazla aşarsa yeni kart sayısı bir basamak düşer (ADR-0008). Kaçırılan günlerin tekrarları sonraki 3–5 güne yayılır (İ11, ADR-0005). Ayrıntılı parametreler `06-takvim-telafi.md`'de yazılacak.
+Sürekli yük: Anki günlük 10 dk'yı 3 günden fazla aşarsa yeni kart sayısı bir basamak düşer (ADR-0008). Birikme (vadesi gelen tekrar eşiği aşarsa): yeni kart 0, Anki en çok 20 dk, çıkışta yeni kart kademeli döner. Ayrıntı `06-takvim-telafi.md` §5 (ADR-0013).
 
 ## 7. Ölçme (ayrıntısı `05-olcme.md`)
 

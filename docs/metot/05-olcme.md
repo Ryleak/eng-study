@@ -16,7 +16,7 @@ Bu dosya neyin, ne zaman, hangi koşulda ve nasıl puanlanacağını anlatır. A
 | 6 | Ara ölçüm | ~2 saat | EF SET · CD1, CD3, CD4 görevleri · 50 öğelik üretim testi · NGSL 1.001–2.000 örneklem taraması |
 | 12 | Pilot sonu | ~2,5 saat | EF SET · dört CD görevi · 50 öğelik üretim testi · NGSL örneklem taraması · başlangıçla karşılaştırma |
 
-Ölçüm haftasının görevleri o haftanın çekirdek görevlerinin yerine geçer: ölçüm yazısı görev 3'ün, ölçüm konuşması görev 7'nin yerini alır. Haftanın kotası artmaz.
+Ölçüm haftasının görevleri o haftanın çekirdek görevlerinin yerine geçer: ölçüm yazısı görev 3'ün, ölçüm konuşması görev 7'nin yerini alır. Haftanın kotası artmaz. Kaçırılan ölçüm görevi affedilmez (`06-takvim-telafi.md` §9).
 
 ### 1.1 Çekirdek karşılaştırma görevi
 Üç ölçümde de aynı türde bir görev vardır, böylece ilerleme aynı cetvelle okunur: **anlatı (CD1)**. 120–150 kelimelik yazılı anlatı ve 2 dakikalık sesli anlatı yapılır. Konular farklıdır ama zorlukları eşittir: kişisel, tanıdık, geçmiş zamanda bir olay. Konuyu Claude ölçüm günü verir, öğrenci önceden bilmez.

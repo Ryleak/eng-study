@@ -1,6 +1,6 @@
 # ADR-0005: Günde 60 dk ve tampon günlü telafi
 
-- Durum: Kabul edildi · 2026-11-23. Algoritmanın ayrıntısı Faz 1'de ek ADR ile kesinleşecek. **Tempo kısmı (5 × 60 dk, 1 gün boş) ADR-0009 ile değişti**; telafi ilkeleri geçerli.
+- Durum: Kabul edildi · 2026-11-23. Algoritmanın ayrıntısı Faz 1'de ek ADR ile kesinleşecek. **Tempo kısmı (5 × 60 dk, 1 gün boş) ADR-0009 ile değişti**; telafi ilkeleri geçerli. Parametreler ADR-0013'te kesinleşti.
 - İlgili değişmezler: CLAUDE.md §3 madde 7
 
 ## Bağlam
