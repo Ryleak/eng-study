@@ -41,10 +41,10 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 - [ ] Yerleştirme testi (EF SET ya da Cambridge, ücretsiz). Sonuç `ogrenci/profil.md`'ye yazılır.
 - [ ] NGSL başlangıç taraması: 1–1.000 tam, 1.001–2.000 örneklem → `ogrenci/kelime-tarama.md` (ADR-0010)
-- [ ] Başlangıç yazı örneği (150–200 kelime) ve 2 dk'lık konuşma örneği (metne dökülmüş)
+- [ ] Başlangıç ölçümü: EF SET, çekirdek anlatı yazısı (120–150 kelime, 05-olcme §1.1) ve 2 dk konuşma (metne dökülmüş) → `ogrenci/olcum/hafta-00.md`
 - [ ] Hata profili: Türkçeden gelen tipik hatalar → `ogrenci/hata-defteri.md`
-- [ ] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md`
-- [ ] NGSL 1.2 veri dosyası (kaynak ve lisans atfıyla) → `veri/` (ADR-0007 ek 2; taramada da kullanılır)
+- [x] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md` (başlangıç 2026-11-30)
+- [x] NGSL 1.2 veri dosyası (kaynak ve lisans atfıyla) → `veri/` (ADR-0007 ek 2; taramada da kullanılır)
 - [ ] Dizi seçimi ve 12 haftalık kaynak havuzu: dizi bölümleri, model videolar, shadowing sesleri, hepsi denetlenmiş → `ogrenci/kaynaklar.md`
 - [ ] 1. haftanın paketi `/haftalik-paket` ile üretilir; aksayan adımlar skill'de düzeltilir
 
@@ -78,5 +78,5 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 - ~~Telafi algoritmasının parametreleri~~ Kapandı: ADR-0013, `metot/06-takvim-telafi.md`.
 - ~~Konuşma pratiği hangi kanaldan yapılacak?~~ Kapandı: iOS Claude sesli senaryo + Gemini düzeltme (ADR-0011, `metot/04-uretim.md`).
-- Pilotun başlangıç tarihi.
+- ~~Pilotun başlangıç tarihi.~~ Kapandı: 2026-11-30 (`ogrenci/takvim.md`).
 - Metodun adı.
