@@ -69,7 +69,7 @@ Bağlantıların hepsi `https://learningenglish.voanews.com` ile başlar.
 
 ## 3. Shadowing sesleri
 
-**Kural (tasarım önerisi):** Görev 10 (Salı), o haftanın model dersinin konuşma metninden **30–90 sn'lik bir parça** kullanır. Paket parçayı metindeki ilk ve son satırla verir. Gerekçe: shadowing'de metin önceden anlaşılır olmalı (`04` §3.5), parça seviyede kalır, Perşembe senaryosunun kalıpları iki gün önceden ağza yerleşir ve öğrenci tek sayfayla çalışır. Kaynak sayısı azalır, sıfır arama kuralı (`01` §9) kolaylaşır.
+**Kural (tasarım önerisi; öğrenci onayladı, 2026-11-24):** Görev 10 (Salı), o haftanın model dersinin konuşma metninden **30–90 sn'lik bir parça** kullanır. Paket parçayı metindeki ilk ve son satırla verir. Gerekçe: shadowing'de metin önceden anlaşılır olmalı (`04` §3.5), parça seviyede kalır, Perşembe senaryosunun kalıpları iki gün önceden ağza yerleşir ve öğrenci tek sayfayla çalışır. Kaynak sayısı azalır, sıfır arama kuralı (`01` §9) kolaylaşır.
 
 | Hf | Shadowing kaynağı |
 |---|---|
