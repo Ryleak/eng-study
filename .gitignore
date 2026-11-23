@@ -1,0 +1,10 @@
+# Ses kayıtları repoya girmez (yalnız metne dökümleri tutulur)
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.webm
+ogrenci/ses/
+
+# Yerel Claude ayarları
+.claude/settings.local.json

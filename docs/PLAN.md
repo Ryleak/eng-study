@@ -1,0 +1,78 @@
+# Yol haritası
+
+Bir faz bitmeden ve kullanıcı onay vermeden sonrakine geçilmez. Güncel konum için bkz. [DURUM.md](DURUM.md).
+
+Öğrenci profili (pilot): günde 60 dk çalışıyor. Anlaması B1, üretimi (konuşma/yazma) A2. Şimdilik genel İngilizce çalışacak.
+
+---
+
+## Faz 0 — Araştırma ve analiz  ◀ şu an
+
+Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
+
+- [ ] 01 Literatür: dil öğrenme araştırmaları (SLA), meta-analizler, Türkçe konuşanların tipik hataları → `arastirma/01-literatur.md`
+- [x] 02 Pazar ve rakip analizi, sınav ön bilgisi → `arastirma/02-pazar-rakip.md`
+- [x] 03 CEFR müfredatı, gramer sırası, açık lisanslı kelime listeleri, gereken saatler → `arastirma/03-cefr-mufredat-kelime.md`
+- [x] 04 Tekrar algoritması (SRS), alışkanlık, motivasyon, telafi, haftalık şablon → `arastirma/04-takvim-motivasyon-telafi.md`
+- [ ] Rapor kaynaklarının örneklem denetimi: her rapordan 3 künye elle kontrol edilecek
+- [ ] Sentez ("toplantı") raporu: çelişkiler, ortak ilkeler, açık sorular → `arastirma/00-sentez.md`
+- [ ] Kullanıcı onayı
+
+Çıktı: Sentez raporu ve metodun ilk ilkeleri.
+
+## Faz 1 — Metot ve müfredat tasarımı
+
+Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e müfredatı çıkarmak.
+
+- [ ] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
+- [ ] Günlük 60 dk oturum şablonu ve haftalık ritim (dört kol dengesi) → `metot/01-oturum-ve-hafta.md`
+- [ ] A1–C1 müfredatı: seviye → modül → hafta; gramer sırası, cümle bağlama dizisi, kelime hedefi → `metot/02-mufredat.md`
+- [ ] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR) → `metot/03-kelime.md`
+- [ ] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları → `metot/04-uretim.md`
+- [ ] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, ayda bir seviye kontrolü → `metot/05-olcme.md`
+- [ ] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı) → `metot/06-takvim-telafi.md`
+- [ ] Günlük oturumu yürüten `/gunluk-oturum` skill'i
+- [ ] Kullanıcı onayı
+
+Çıktı: Onaylı metot dokümanı ve müfredat.
+
+## Faz 2 — Seviye tespiti ve başlangıç
+
+- [ ] Yerleştirme testi (EF SET ya da Cambridge, ücretsiz). Sonuç `ogrenci/profil.md`'ye yazılır.
+- [ ] Başlangıç yazı örneği (150–200 kelime) ve 2 dk'lık konuşma örneği (metne dökülmüş)
+- [ ] Hata profili: Türkçeden gelen tipik hatalar → `ogrenci/hata-defteri.md`
+- [ ] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md`
+
+## Faz 3 — Kişisel pilot 1 (12 hafta, üretimi A2'den B1'e taşımak)
+
+- [ ] Günlük oturumlar. Kayıt: `ogrenci/gunluk/YYYY-AA-GG.md`
+- [ ] Haftalık değerlendirme ve telafi muhasebesi
+- [ ] 6. hafta ara ölçüm
+- [ ] 12. hafta ölçüm: yazı, konuşma ve test
+
+## Faz 4 — Pilot değerlendirmesi ve metot revizyonu
+
+- [ ] Neyin işe yaradığını veriyle çıkarmak. Metotta değişiklik gerekiyorsa ADR yazılır.
+- [ ] Sonraki seviyeler için pilot takvimi: B1→B2→C1 (her biri ayrı faz)
+
+## Faz 5 — Sınav ve alan modülleri araştırması
+
+- [ ] YDS, YÖKDİL, TOEFL iBT (2026 formatı) ve IELTS: format, CEFR eşlemesi, strateji
+- [ ] Alana göre akademik kelime (açık lisanslı listeler)
+
+## Faz 6 — Ürün (iOS ve Android)
+
+- [ ] Gereksinim dokümanı: pilot verisinden yola çıkılacak
+- [ ] Teknoloji seçimi: seçenekler, öneri, ADR
+- [ ] Mimari, içerik modeli, tehdit modelinin güncellenmesi
+- [ ] Prototip
+
+---
+
+## Açık sorular
+
+- Tekrar algoritması: FSRS önerildi (04 raporu), henüz onaylanmadı. Karar Faz 1'de.
+- Telafi algoritmasının parametreleri (04 raporu §11). Karar Faz 1'de.
+- Konuşma pratiği hangi kanaldan yapılacak (yazılı sohbet, ses kaydı + metne dökme, uygulama)? Karar Faz 1'de.
+- Pilotun başlangıç tarihi.
+- Metodun adı.

@@ -1,0 +1,18 @@
+# Öğrenci profili (pilot)
+
+Takma ad: öğrenci-1. Repoya ad, e-posta ya da ses kaydı girmez.
+
+| Alan | Değer | Kaynak |
+|---|---|---|
+| Ana dil | Türkçe | beyan |
+| Günlük süre | 60 dk (hafta içi 5 gün, 1 tampon gün) | beyan, 2026-11-23 |
+| Anlama (okuma ve dinleme) | ~B1 | öz değerlendirme, test bekliyor (Faz 2) |
+| Üretim (yazma ve konuşma) | ~A2 | öz değerlendirme, test bekliyor (Faz 2) |
+| Hedef | Önce genel İngilizce (C1). Sınav ve alan modülü sonra | beyan |
+| Alan | Şimdilik genel | beyan |
+| Alışkanlık | İngilizce altyazılı dizi izliyor | beyan |
+| Zorluklar | Cümle kurma, uzun ve bağlı cümle, gramer temeli, kelime eksiği, yazma | beyan |
+
+## Ölçümler
+
+Faz 2'de doldurulacak: yerleştirme testi, ilk yazı örneği, ilk konuşma örneği.
