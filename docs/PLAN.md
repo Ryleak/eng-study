@@ -20,7 +20,7 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 
 Çıktı: Sentez raporu ve metodun ilk ilkeleri.
 
-## Faz 1 — Metot ve müfredat tasarımı  ◀ şu an
+## Faz 1 — Metot ve müfredat tasarımı  ✔ tamam (2026-11-23)
 
 Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e müfredatı çıkarmak.
 
@@ -33,11 +33,11 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı, ADR-0013) → `metot/06-takvim-telafi.md` (onaylı)
 - [x] Gemini prompt şablonları (kart CSV'si, yazı ve konuşma düzeltmesi, ölçüm; okuma yedek; ADR-0007 ek 2) → `metot/promptlar/`
 - [x] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007 ek 2; akış ve denetim listesi, Faz 2'de denenecek)
-- [ ] Kullanıcı onayı
+- [x] Kullanıcı onayı (2026-11-23)
 
 Çıktı: Onaylı metot dokümanı ve müfredat.
 
-## Faz 2 — Seviye tespiti ve başlangıç
+## Faz 2 — Seviye tespiti ve başlangıç  ◀ şu an
 
 - [ ] Yerleştirme testi (EF SET ya da Cambridge, ücretsiz). Sonuç `ogrenci/profil.md`'ye yazılır.
 - [ ] NGSL başlangıç taraması: 1–1.000 tam, 1.001–2.000 örneklem → `ogrenci/kelime-tarama.md` (ADR-0010)

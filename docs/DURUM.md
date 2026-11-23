@@ -3,9 +3,13 @@
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
 **Son güncelleme:** 2026-11-23
-**Aktif faz:** Faz 1 — Metot ve müfredat tasarımı
+**Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-11-23 (Faz 2'ye geçiş):
+  - Kullanıcı Faz 1'i onayladı. Faz 1 kapandı; Faz 2 açıldı.
+  - Açık kalan: metodun adı (Faz 1 hedefindeydi, ertelendi; PLAN açık sorularda).
 
 - 2026-11-23 (Faz 1, oturum 11) — paket hazırlığı:
   - Kullanıcı `06-takvim-telafi.md`'yi onayladı.
@@ -83,8 +87,8 @@
 
 ## Sıradaki adım
 
-1. Faz 1 kapanış onayı ("faz bitti" tanımı: kutular işaretli, çıktılar var, DURUM güncel).
-2. Faz 2'ye geçiş: pilot başlangıç tarihi, EF SET, NGSL dosyası ve tarama, dizi seçimi ve kaynak havuzu.
+1. Faz 2 başlangıç kararları: pilot başlangıç tarihi, ölçüm sırası (EF SET, NGSL taraması, yazı ve konuşma örneği), dizi seçimi.
+2. NGSL 1.2 veri dosyasını `veri/`ye lisans atfıyla koymak (tarama buna dayanır).
 
 ## Bekleyen kararlar
 
