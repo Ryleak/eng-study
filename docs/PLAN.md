@@ -25,8 +25,8 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e müfredatı çıkarmak.
 
 - [x] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
-- [ ] Günlük 60 dk oturum şablonu ve haftalık ritim (dört kol dengesi) → `metot/01-oturum-ve-hafta.md`
-- [ ] A1–C1 müfredatı: seviye → modül → hafta; gramer sırası, cümle bağlama dizisi, kelime hedefi → `metot/02-mufredat.md`
+- [x] Günlük 60 dk oturum şablonu ve haftalık ritim (dört kol dengesi) → `metot/01-oturum-ve-hafta.md` (taslak, onay bekliyor; ADR-0008)
+- [ ] A1–C1 müfredatı ve ana plan (pilotun 12 haftası tam, 13–24. hafta aylık taslak; ADR-0008): seviye → modül → hafta; gramer sırası, cümle bağlama dizisi, kelime hedefi → `metot/02-mufredat.md`
 - [ ] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR) → `metot/03-kelime.md`
 - [ ] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları → `metot/04-uretim.md`
 - [ ] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, ayda bir seviye kontrolü → `metot/05-olcme.md`
@@ -63,7 +63,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 ## Faz 6 — Ürün (iOS ve Android)
 
-- [ ] Gereksinim dokümanı: pilot verisinden yola çıkılacak
+- [ ] Gereksinim dokümanı: pilot verisinden yola çıkılacak. Uyarlama modeli adayı: tek iskelet + ayar düğmeleri (ADR-0008)
 - [ ] Teknoloji seçimi: seçenekler, öneri, ADR
 - [ ] Mimari, içerik modeli, tehdit modelinin güncellenmesi
 - [ ] Prototip
