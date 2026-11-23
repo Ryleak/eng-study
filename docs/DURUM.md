@@ -3,10 +3,13 @@
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
 **Son güncelleme:** 2026-11-23
-**Aktif faz:** Faz 0 — Araştırma ve analiz
+**Aktif faz:** Faz 1 — Metot ve müfredat tasarımı
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1):
+  - Kullanıcı Faz 1'e geçişi onayladı. Faz 0 kapandı.
+  - `docs/metot/00-ilkeler.md` yazıldı: İ1–İ13 her biri kural, gerekçe, kanıt gücü, kaynak ve pilotta ölçülecek şeyle. Kol sınıflandırma kuralı tabloya döküldü. Doğrulanmamış künyeler (Lally 2010, Gollwitzer & Sheeran 2006, Scherer 2025, Kırkgöz, Koban) işaretli.
 - 2026-11-23:
   - Proje iskeleti kuruldu: CLAUDE.md, PLAN, ADR 0001–0005, tehdit modeli, proje skill'leri.
   - Araştırma raporlarından 02, 03 ve 04 tamamlandı.
@@ -19,13 +22,13 @@
 
 ## Sıradaki adım
 
-1. Faz 1'e geçiş onayı alınsın.
-2. Faz 1'in ilk adımı: `metot/00-ilkeler.md`. ADR-0006'daki İ1–İ13 ilkeleri kaynakları ve kanıt gücüyle buraya taşınır.
-3. Ardından `metot/01-oturum-ve-hafta.md`: 5+1+1'lik şablon ve kol dağılımı Ç30, G25, D25, A20.
+1. Kullanıcı `metot/00-ilkeler.md`'yi gözden geçirsin (özellikle kol sınıflandırma tablosu ve İ11'deki telafi kuralları).
+2. `metot/01-oturum-ve-hafta.md`: 5+1+1 haftalık şablon, günlük 60 dk oturumun bölümleri, kol dakikaları (Ç30, G25, D25, A20 → haftada 90/75/75/60 dk).
+3. Ardından `metot/02-mufredat.md`; pilot için seçilecek 3–4 B1 can-do'su burada belirlenir.
 
 ## Bekleyen kararlar
 
-- Faz 1'e geçiş onayı
+- `00-ilkeler.md` onayı
 - FSRS ile telafi parametreleri (Faz 1)
 - Konuşma pratiği kanalı (Faz 1)
 - Pilot başlangıç tarihi (Faz 2)
