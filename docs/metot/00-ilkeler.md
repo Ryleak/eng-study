@@ -1,6 +1,6 @@
 # 00 — Metodun ilkeleri
 
-- Durum: Taslak · 2026-11-23 · kullanıcı onayı bekliyor
+- Durum: Onaylı · 2026-11-23 (kullanıcı onayı)
 - Dayanak: [ADR-0006](../adr/0006-metot-ilkeleri.md), [00-sentez §3](../arastirma/00-sentez.md), [01 literatür](../arastirma/01-literatur.md), [04 takvim](../arastirma/04-takvim-motivasyon-telafi.md)
 - Bu dosya ADR-0006'daki İ1–İ13'ü kaynakları, kanıt gücü ve uygulama kuralıyla birlikte tutar. Bir ilkeyi değiştirmek ya da çıkarmak yeni ADR ister. Ayrıntı (dakika, sıra, araç) sonraki metot dosyalarındadır; burada yalnız "ne" ve "neden" vardır.
 
