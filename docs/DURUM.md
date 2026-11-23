@@ -9,7 +9,7 @@
 
 - 2026-11-24 (Faz 2, kaynak havuzu ve ölçüm araçları):
   - `ogrenci/kaynaklar.md` §2 ve §3 yazıldı. Kaynak VOA Learning English (*Let's Learn English* L1/L2, *Everyday Grammar*); VOA'nın ürettiği içerik kamu malı, atıf istenir. 10 senaryo haftasına model ders ve yedeği atandı; 6. ve 12. haftada model verilmez (ölçüm). Her sayfa açılıp denetlendi: video ya da ses ve tam metin var. Video süreleri doğrulanmadı.
-  - Tasarım önerisi: shadowing (görev 10) o haftanın model dersinden 30–90 sn'lik parça; 6. ve 12. hafta ayrı ders. Model video YouTube yerine VOA ders sayfası.
+  - Tasarım önerisi: shadowing (görev 10) o haftanın model dersinden 30–90 sn'lik parça; 6. ve 12. hafta ayrı ders. Kullanıcı onayladı. Model video YouTube yerine VOA ders sayfası.
   - Eksik: 8. hafta dersinde karşılaştırma (more/-er) yok; kalıp listesinde paket tamamlar.
   - EF SET denetlendi: 50 dk, okuma + dinleme, ücretsiz, uyarlamalı; A1 1–30, A2 31–40, B1 41–50, B2 51–60, C1 61–70, C2 71–100. Tekrar politikası doğrulanmadı; 6. hafta kuralı 05 §10'a yazıldı. Write & Improve doğrulandı: ücretsiz, kayıtsız, CEFR'e bağlı sonuç. `hafta-00.md`'ye EF SET bağlantısı eklendi.
 
