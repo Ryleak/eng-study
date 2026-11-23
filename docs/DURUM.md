@@ -7,6 +7,12 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 4) — ADR-0007 yazıldı:
+  - Haftalık paket döngüsü kuruldu: hafta başı paket, hafta içi tek başına çalışma, tampon günde toplu düzeltme ve yeni paket.
+  - SRS aracı Anki masaüstü + AnkiWeb oldu.
+  - Kart biçimi B değişti: her kelimeye 4–5 hazır cümle, kart her tekrarda birini rastgele gösterir.
+  - Toplu üretim kullanıcının Gemini aboneliğinde, elle yapılacak. Gemini API kullanılmayacak.
+  - GitHub uzak deposu henüz yok; en sonda kurulacak.
 - 2026-11-23 (Faz 1, oturum 3) — kelime tekrarı kararları (kullanıcı onayladı, `03-kelime.md` yazılınca oraya işlenecek):
   - Kart biçimi B: FSRS takvimi kalır, tekrarın yüzü değişir. Yeni öğe kısa tanıtımla gelir; tekrarlarda Claude her seferinde yeni bir bağlam cümlesi üretir (boşluk doldurma, cümle içinde TR→EN, "bu kelimeyle cümle kur"). Hafızadan çağırma şart; sadece okuyup tanımak tekrar sayılmaz. İlgi alanı kişiselleştirmesi şimdilik yok.
   - Eş/zıt anlam: Yeni kelimeler anlam kümesiyle (eş/zıt anlamlı çiftler) birlikte verilmez, ayrı günlere dağıtılır; tematik kümeler serbest. İlişki, ilk kelime oturduktan sonra ona dayanarak kurulur. B1–B2 sonrası eş anlam, yazıda başka sözcükle ifade etme ve nüans için kullanılır. Künyeler (Tinkham 1993, Waring 1997, Nation 2000) doğrulanmadı.
@@ -30,13 +36,14 @@
 
 ## Sıradaki adım
 
-1. Araç kararları: SRS aracı (FSRS'li Anki ya da alternatifi), konuşma kanalı, çalışma saati.
-2. `metot/01-oturum-ve-hafta.md`: 5+1+1 haftalık şablon, günlük 60 dk oturumun bölümleri, kol dakikaları (Ç30, G25, D25, A20 → haftada 90/75/75/60 dk).
-3. Ardından `metot/02-mufredat.md`; pilot için seçilecek 3–4 B1 can-do'su burada belirlenir.
+1. Çalışma saati ve yeri kullanıcıdan alınacak.
+2. `metot/01-oturum-ve-hafta.md`, ADR-0007'deki haftalık paket döngüsüne göre yazılacak. İçeriği: 5+1+1 haftalık şablon, günlük 60 dk'nın bölümleri, kol dakikaları (Ç30, G25, D25, A20 → haftada 90/75/75/60 dk), tampon gün akışı.
+3. Ardından `metot/02-mufredat.md`. Pilot için 3–4 B1 can-do'su burada seçilecek.
+4. Gemini prompt şablonları, 02 ve 03 dosyalarından sonra yazılacak.
 
 ## Bekleyen kararlar
 
-- SRS aracı (iOS; AnkiMobile ücretli olduğu için dışarıda)
+- AnkiWeb'in FSRS'i telefonda uygulayıp uygulamadığı (pilotun 1. haftasında denetlenecek)
 - FSRS ile telafi parametreleri (Faz 1)
 - Günlük çalışma saati ve yeri
 - Pilot başlangıç tarihi (Faz 2)

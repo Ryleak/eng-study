@@ -10,3 +10,4 @@ Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da d
 | [0004](0004-kanita-dayali-metot.md) | Metot kanıta ve CEFR'e dayanır | Kabul |
 | [0005](0005-tempo-ve-telafi.md) | Günde 60 dk ve tampon günlü telafi | Kabul (ayrıntısı Faz 1'de) |
 | [0006](0006-metot-ilkeleri.md) | Metodun ilk ilkeleri, haftalık denge, FSRS, NGSL | Kabul |
+| [0007](0007-haftalik-dongu-ve-araclar.md) | Haftalık paket döngüsü, Anki, Claude/Gemini iş bölümü | Kabul |
