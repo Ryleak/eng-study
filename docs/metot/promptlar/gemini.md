@@ -1,6 +1,6 @@
 # Gemini prompt'ları
 
-> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) sonra gözden geçirilecek. Prompt 5 yalnız ölçüm haftalarında (05-olcme). Claude sesli konuşma prompt'u: `claude-konusma.md`.
+> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) yedektir: okuma metinlerini normalde Claude yazar (ADR-0007 ek 2). Prompt 5 yalnız ölçüm haftalarında (05-olcme). Claude sesli konuşma prompt'u: `claude-konusma.md`.
 > Bunu okumak zorunda değilsin. Her hafta pakette bu prompt'ların **doldurulmuş hali** olacak. Sen kopyalar, Gemini'ye yapıştırırsın. Bu dosya şablonların kaynağıdır.
 
 ## Ne zaman ne yapacaksın
@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | Salı | 4 Geri bildirim | 1, 1b | Yazdığın metni prompt'un altına yapıştır | İpuçlarını oku, metni **kendin** baştan yeniden yaz, 1b ile kontrol ettir. 1b'nin HATA DEFTERİ bloğunu haftalık dosyana yapıştır |
 | Perşembe | 7 Konuşma | 2, 2b | Claude sesli konuşmasının metnini yapıştır | İşaretli cümlelerden 3'ünü kendin düzelt, 2b ile kontrol ettir. 2b'nin HATA DEFTERİ bloğunu haftalık dosyana yapıştır |
-| Pazar | Paket hazırlığı | 3 ve 4 | Claude'un verdiği doldurulmuş prompt'u yapıştır | Çıktının tamamını Claude'a yapıştır. Claude denetler, pakete koyar |
+| Pazar | Paket hazırlığı | 3 | Claude'un verdiği doldurulmuş prompt'u yapıştır | Çıktının tamamını Claude'a yapıştır. Claude denetler, pakete koyar |
 
 Kurallar:
 - Her prompt için **yeni sohbet** aç. Eski sohbet önceki haftanın hatalarını karıştırabilir.
@@ -136,19 +136,45 @@ as soon as;kalıp;-er -mez;I'll call you {{c1::as soon as}} I arrive.;Varır var
 
 ---
 
-## Prompt 4: Okuma metni ve sorular (Pazar)
+## Prompt 4: Okuma metinleri ve sorular (yedek)
+
+> Normalde kullanılmaz: görev 2 ve 9'un metinlerini Claude paketi yazarken üretir (ADR-0007 ek 2). Claude'un token'ı daraldığı hafta Claude bu prompt'u doldurur, sen Gemini'ye verirsin, çıktıyı Claude'a yapıştırırsın. Claude seviye sayımını (NGSL, `ogrenci/kelime-tarama.md`) yine kendisi yapar; tutmayan metni geri çevirir.
 
 ```
-Yetişkin, ana dili Türkçe, A2–B1 seviyesindeki bir öğrenci için İngilizce okuma metni yaz.
-Konu: [KONU]
-Bu haftanın yapısı (metinde en az 5 kez doğal biçimde geçsin): [YAPI]
-Geçmesi gereken kelimeler: [KELİMELER]
+Yetişkin, ana dili Türkçe, A2–B1 seviyesindeki bir öğrenci için iki İngilizce okuma metni yaz.
+
+METİN A (yoğun okuma)
+Konu: [KONU A]
+Tür: [blog yazısı / e-posta / haber / hikâye]
+Bu haftanın yapısı, metinde en az 5 kez doğal biçimde geçsin: [YAPI]
+Şu öğelerin hepsi metinde geçsin: [KELİMELER]
 Kurallar:
-1. 250–350 kelime. Kelimelerin en az %95'i en sık 2000 İngilizce kelimeden olsun.
-2. Ders kitabı gibi değil, gerçek bir metin gibi olsun (blog yazısı, e-posta, haber, hikâye).
-3. Sonra 5 anlama sorusu yaz: 3'ü metinde doğrudan bulunan bilgi, 2'si çıkarım. Çoktan seçmeli değil, kısa cevaplı.
-4. En sona "CEVAP ANAHTARI" başlığıyla cevapları ver.
-5. Metinde kullandığın yapı örneklerini ayrıca listeleme.
+1. 250–350 kelime.
+2. Bu listede olmayan, en sık 2000 İngilizce kelimenin dışında kalan kelime en çok 8 tane olsun: [BİLİNEN EK KELİMELER varsa]
+3. Gerçek bir metin gibi olsun, ders kitabı gibi değil.
+4. Sonra 5 kısa cevaplı soru: 3'ü metinde doğrudan bulunan bilgi, 2'si çıkarım. Çoktan seçmeli olmasın.
+
+METİN B (hızlı okuma)
+Konu: [KONU B]
+Kurallar:
+1. 200–300 kelime.
+2. Yalnız en sık 1500 İngilizce kelimeyle yaz. Bu haftanın yapısını kullanma, bilinen yapılarla yaz: [BİLİNEN YAPILAR]
+3. Akıcı, hikâye ya da günlük yaşam anlatısı olsun.
+4. Sonra 3 kısa cevaplı genel anlama sorusu.
+
+Çıktı biçimi:
+## METİN A
+<metin>
+### Sorular
+<1–5>
+## METİN B
+<metin>
+### Sorular
+<1–3>
+## CEVAP ANAHTARI
+<A1–A5, B1–B3>
+
+Metinde kullandığın yapı örneklerini ayrıca listeleme, açıklama yazma.
 ```
 
 ---

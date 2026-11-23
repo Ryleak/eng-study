@@ -31,8 +31,8 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları (ADR-0011) → `metot/04-uretim.md` (onaylı)
 - [x] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, 4. ve 8. hafta hafif kontrol (ADR-0012) → `metot/05-olcme.md` (onaylı)
 - [x] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı, ADR-0013) → `metot/06-takvim-telafi.md` (onaylı)
-- [ ] Gemini prompt şablonları (paket, kart CSV'si, yazı ve konuşma düzeltmesi; ADR-0007) → `metot/promptlar/`
-- [ ] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007)
+- [x] Gemini prompt şablonları (kart CSV'si, yazı ve konuşma düzeltmesi, ölçüm; okuma yedek; ADR-0007 ek 2) → `metot/promptlar/`
+- [x] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007 ek 2; akış ve denetim listesi, Faz 2'de denenecek)
 - [ ] Kullanıcı onayı
 
 Çıktı: Onaylı metot dokümanı ve müfredat.
@@ -44,6 +44,9 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [ ] Başlangıç yazı örneği (150–200 kelime) ve 2 dk'lık konuşma örneği (metne dökülmüş)
 - [ ] Hata profili: Türkçeden gelen tipik hatalar → `ogrenci/hata-defteri.md`
 - [ ] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md`
+- [ ] NGSL 1.2 veri dosyası (kaynak ve lisans atfıyla) → `veri/` (ADR-0007 ek 2; taramada da kullanılır)
+- [ ] Dizi seçimi ve 12 haftalık kaynak havuzu: dizi bölümleri, model videolar, shadowing sesleri, hepsi denetlenmiş → `ogrenci/kaynaklar.md`
+- [ ] 1. haftanın paketi `/haftalik-paket` ile üretilir; aksayan adımlar skill'de düzeltilir
 
 ## Faz 3 — Kişisel pilot 1 (12 hafta: üretimde A2+ ve seçilmiş 3–4 B1 can-do'su; bkz. ADR-0006)
 
