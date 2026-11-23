@@ -8,7 +8,8 @@ Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da d
 | [0002](0002-genel-ingilizce-dort-beceri.md) | Önce genel İngilizce, dört beceri birlikte | Kabul |
 | [0003](0003-acik-lisansli-icerik.md) | Ürün içeriği yalnız açık lisanslı | Kabul |
 | [0004](0004-kanita-dayali-metot.md) | Metot kanıta ve CEFR'e dayanır | Kabul |
-| [0005](0005-tempo-ve-telafi.md) | Günde 60 dk ve tampon günlü telafi | Kabul (ayrıntısı Faz 1'de) |
+| [0005](0005-tempo-ve-telafi.md) | Günde 60 dk ve tampon günlü telafi | Tempo kısmı ADR-0009 ile değişti; telafi ilkeleri geçerli |
 | [0006](0006-metot-ilkeleri.md) | Metodun ilk ilkeleri, haftalık denge, FSRS, NGSL | Kabul |
 | [0007](0007-haftalik-dongu-ve-araclar.md) | Haftalık paket döngüsü, Anki, Claude/Gemini iş bölümü | Kabul |
 | [0008](0008-sabit-ana-plan-katmanli-uyarlama.md) | Sabit ana plan, katmanlı uyarlama (karma model) | Kabul |
+| [0009](0009-her-gun-dokunus-haftalik-gorev.md) | Her gün dokunuş, haftalık görev listesi, esnek süre | Kabul |
