@@ -7,6 +7,10 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 11) — paket hazırlığı:
+  - Kullanıcı `06-takvim-telafi.md`'yi onayladı.
+  - Prompt 4 düzeltmeleri (P1–P2) ve `/haftalik-paket` skill tasarımı (S1–S3) seçenek ve öneriyle sunuldu, onay bekleniyor.
+
 - 2026-11-23 (Faz 1, oturum 10) — takvim ve telafi:
   - Kullanıcı `05-olcme.md`'yi onayladı.
   - K1–K5 onaylandı, ADR-0013'e yazıldı: Anki birikmesinde (vadesi gelen > 7 gün ortalamasının 1,5 katı) yeni kart 0, Anki en çok 20 dk, en çok unutulan önce, 0,85 kuralı kalktı; taban 2 gün üst üste yoksa birleştirme askıya + engel planı; kapanışta < 6/12 görev bittiyse iskelet kayar; 7+ gün plansız arada yeniden giriş haftası (eşik 2 haftadan 7 güne indi); ölçüm görevi affedilmez; esneklik jetonu yok.
@@ -76,8 +80,8 @@
 
 ## Sıradaki adım
 
-1. `metot/06-takvim-telafi.md` taslağının kullanıcı onayı.
-2. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
+1. P1–P2 ve S1–S3 onayı; sonra Prompt 4 güncellemesi ve `/haftalik-paket` skill'i.
+2. Faz 1 kapanış onayı.
 
 ## Bekleyen kararlar
 

@@ -30,7 +30,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR-0010) → `metot/03-kelime.md`
 - [x] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları (ADR-0011) → `metot/04-uretim.md` (onaylı)
 - [x] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, 4. ve 8. hafta hafif kontrol (ADR-0012) → `metot/05-olcme.md` (onaylı)
-- [x] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı, ADR-0013) → `metot/06-takvim-telafi.md` (taslak, onay bekliyor)
+- [x] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı, ADR-0013) → `metot/06-takvim-telafi.md` (onaylı)
 - [ ] Gemini prompt şablonları (paket, kart CSV'si, yazı ve konuşma düzeltmesi; ADR-0007) → `metot/promptlar/`
 - [ ] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007)
 - [ ] Kullanıcı onayı
