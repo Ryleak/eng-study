@@ -117,3 +117,4 @@
 ## Bekleyen kararlar
 
 - AnkiWeb'in FSRS'i telefonda uygulayıp uygulamadığı (pilotun 1. haftasında denetlenecek)
+- Instagram içerik kanalı (2026-11-24, park edildi): pilotun yüzsüz ve şeffaf paylaşılması. Açık sorular: (1) hesap adı markasız mı olsun? Öneri markasız, çünkü "Claude" marka adı. (2) 6. ve 12. hafta ses karşılaştırması herkese açık paylaşılacak mı? (3) Bunun için kısa bir ADR yazılsın mı? İçinde zaman sınırı, gizlilik ve `/haftalik-paket` içine eklenecek "haftanın içerik notu" adımı olur. Önerilen tempo: Pazar kapanışında haftada 1 skor kartı ve 2 reel. İçerik repodan ayrı tutulur.
