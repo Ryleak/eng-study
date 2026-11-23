@@ -14,7 +14,7 @@ Faz 0'daki dört araştırma raporu sentezlendi ve künyelerden örneklem alın�
 
 **2. Haftalık kol dağılımı (K1).** Hedef dağılım: anlam odaklı çıktı (Ç) %30, anlam odaklı girdi (G) %25, dil odaklı öğrenme (D) %25, akıcılık (A) %20. D kolunun tavanı %30'dur. Bir etkinliğin hangi kola sayılacağı amacına bakılarak belirlenir. Biçimi hedefleyen etkinlik (çeviri, cümle dönüştürme, kart) D kolundadır. İletişim amacı taşıyan üretim (e-posta, anlatı, görüş) Ç kolundadır.
 
-**3. Haftalık şablon (K2).** 04 raporundaki şablon ADR-0005'e uyarlanır. Hafta içi 5 gün × 60 dk. Tampon günde 15 dk SRS yapılır, telafi kapasitesi en çok 60 dk'dır. Bir gün boş kalır. Haftalık kota 300 dk.
+**3. Haftalık şablon (K2).** *(ADR-0009 ile değişti: her gün taban + haftalık görev listesi.)* 04 raporundaki şablon ADR-0005'e uyarlanır. Hafta içi 5 gün × 60 dk. Tampon günde 15 dk SRS yapılır, telafi kapasitesi en çok 60 dk'dır. Bir gün boş kalır. Haftalık kota 300 dk.
 
 **4. Pilot hedefi (K3).** Faz 3'ün 12 haftalık hedefi: üretimde A2+ ve seçilmiş 3–4 B1 can-do'su. Bunlar deneyimi bağlı cümlelerle anlatmak, görüş ve gerekçe bildirmek, kısa e-posta yazmaktır. Hangi can-do'ların seçileceği Faz 1'de belirlenir. Ölçüm 6. ve 12. haftada yapılır. B1'in tamamı ikinci pilot dönemine kalır. Gerekçe: 12 hafta yaklaşık 60 saat ediyor, Cambridge GLH'ye göre bir seviye için yaklaşık 175 saat gerekiyor.
 

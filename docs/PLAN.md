@@ -2,7 +2,7 @@
 
 Bir faz bitmeden ve kullanıcı onay vermeden sonrakine geçilmez. Güncel konum için bkz. [DURUM.md](DURUM.md).
 
-Öğrenci profili (pilot): günde 60 dk çalışıyor. Anlaması B1, üretimi (konuşma/yazma) A2. Şimdilik genel İngilizce çalışacak.
+Öğrenci profili (pilot): her gün çalışıyor, süre güne göre değişiyor (haftalık görev listesi, ADR-0009). Anlaması B1, üretimi (konuşma/yazma) A2. Şimdilik genel İngilizce çalışacak.
 
 ---
 
@@ -25,8 +25,8 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e müfredatı çıkarmak.
 
 - [x] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
-- [x] Günlük 60 dk oturum şablonu ve haftalık ritim (dört kol dengesi) → `metot/01-oturum-ve-hafta.md` (taslak, onay bekliyor; ADR-0008)
-- [ ] A1–C1 müfredatı ve ana plan (pilotun 12 haftası tam, 13–24. hafta aylık taslak; ADR-0008): seviye → modül → hafta; gramer sırası, cümle bağlama dizisi, kelime hedefi → `metot/02-mufredat.md`
+- [x] Haftalık görev listesi ve her gün taban (dört kol dengesi) → `metot/01-oturum-ve-hafta.md` (ADR-0008, ADR-0009)
+- [x] Pilot müfredatı ve ana plan (12 hafta tam, 13–24. hafta aylık taslak; ADR-0008): yapı sırası, bağlama dizisi, can-do CD1–CD4, kelime ekseni → `metot/02-mufredat.md` (taslak, onay bekliyor; B2–C1 Faz 4 sonrası)
 - [ ] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR) → `metot/03-kelime.md`
 - [ ] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları → `metot/04-uretim.md`
 - [ ] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, ayda bir seviye kontrolü → `metot/05-olcme.md`

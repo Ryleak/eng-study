@@ -117,7 +117,7 @@ Karar sorusu: "Öğrenci şu an neyi düşünüyor?" Anlamı → G ya da Ç. Bi�
 - **Pilotta:** Hata türü başına haftalık sıklık eğrisi. Faz 4'te yeniden değerlendirilir.
 
 ### İ11 — Haftalık kota ve yaymalı telafi
-- **Kural:** Başarı ölçütü haftalık 300 dk ve kol dengesidir; günlük seri sayacı tutulmaz. Kaçırılan iş tek güne yığılmaz: SRS birikimi 3–5 güne, yeni içerik haftanın kalanına yayılır; bir günün yükü günlük hedefin ~%125–150'sini geçmez. Tampon gün en çok 60 dk telafi taşır. Borç sonraki haftaya devretmez, aşan kısım affedilir. Kötü günde 10 dakikalık minimum oturum (yalnız acil kartlar) günü kurtarır. Parametreler 06-takvim-telafi'de ADR ile kesinleşir.
+- **Kural:** Başarı ölçütü haftalık 300 dk ve kol dengesidir; günlük seri sayacı tutulmaz. Kaçırılan iş tek güne yığılmaz: SRS birikimi 3–5 güne, yeni içerik haftanın kalanına yayılır; bir günün yükü günlük hedefin ~%125–150'sini geçmez. Kapanış (tampon) günü en çok 60 dk telafi taşır (ADR-0009). Borç sonraki haftaya devretmez, aşan kısım affedilir. Kötü günde 10 dakikalık minimum oturum (yalnız acil kartlar) günü kurtarır. Parametreler 06-takvim-telafi'de ADR ile kesinleşir.
 - **Neden:** Aralıklı pratik toplu pratikten iyi; büyük, caydırıcı yük ve kırılan seri bırakmayı artırıyor. Tek bir kaçırma alışkanlık oluşumunu bozmuyor. "Eğer-ise" engel planları hedefe ulaşmayı artırıyor.
 - **Kanıt:** Zayıf (dolaylı) + tasarım önerisi. Telafi modelini doğrudan sınayan deney yok.
 - **Kaynak:** ADR-0005; Cepeda vd. 2006; Lally vd. 2010 **[doğrulanmadı: 04'te künye bellekten]**; Gollwitzer & Sheeran 2006 **[doğrulanmadı: 04'te künye bellekten]**; 04 §3–5; 02 §4.
