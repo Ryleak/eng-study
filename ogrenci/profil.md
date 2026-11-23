@@ -11,6 +11,7 @@ Takma ad: öğrenci-1. Repoya ad, e-posta ya da ses kaydı girmez.
 | Hedef | Önce genel İngilizce (C1). Sınav ve alan modülü sonra | beyan |
 | Alan | Şimdilik genel | beyan |
 | Alışkanlık | İngilizce altyazılı dizi izliyor | beyan |
+| Dizi platformları | Netflix, Disney+, Prime Video, HBO Max | beyan, 2026-11-23 |
 | Zorluklar | Cümle kurma, uzun ve bağlı cümle, gramer temeli, kelime eksiği, yazma | beyan |
 
 ## Ölçümler
