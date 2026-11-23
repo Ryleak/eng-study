@@ -10,6 +10,7 @@
 - 2026-11-23 (Faz 1, oturum 2):
   - Kullanıcı `00-ilkeler.md`'yi onayladı (İ1–İ13). Dosya "Onaylı" işaretlendi.
   - Kullanıcı günlük çalışmanın nasıl olacağını sordu. Kaynaklar 03 raporunda adlı ama oturuma bağlanmadı; araç kararları (SRS aracı, konuşma kanalı) açık. Bunlar 01-oturum-ve-hafta ile birlikte kapanacak.
+  - Karar: telefon iOS. Konuşma kanalı: iOS Claude uygulamasında sesli konuşma, metni oturuma yapıştırılıp düzeltme üzerinden yapılır (04-uretim'e işlenecek).
 - 2026-11-23 (Faz 1):
   - Kullanıcı Faz 1'e geçişi onayladı. Faz 0 kapandı.
   - `docs/metot/00-ilkeler.md` yazıldı: İ1–İ13 her biri kural, gerekçe, kanıt gücü, kaynak ve pilotta ölçülecek şeyle. Kol sınıflandırma kuralı tabloya döküldü. Doğrulanmamış künyeler (Lally 2010, Gollwitzer & Sheeran 2006, Scherer 2025, Kırkgöz, Koban) işaretli.
@@ -31,8 +32,7 @@
 
 ## Bekleyen kararlar
 
-- SRS aracı (telefon iOS mu Android mi? AnkiMobile ücretli)
+- SRS aracı (iOS; AnkiMobile ücretli olduğu için dışarıda)
 - FSRS ile telafi parametreleri (Faz 1)
-- Konuşma pratiği kanalı (Faz 1)
 - Günlük çalışma saati ve yeri
 - Pilot başlangıç tarihi (Faz 2)
