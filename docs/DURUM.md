@@ -7,6 +7,9 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 2):
+  - Kullanıcı `00-ilkeler.md`'yi onayladı (İ1–İ13). Dosya "Onaylı" işaretlendi.
+  - Kullanıcı günlük çalışmanın nasıl olacağını sordu. Kaynaklar 03 raporunda adlı ama oturuma bağlanmadı; araç kararları (SRS aracı, konuşma kanalı) açık. Bunlar 01-oturum-ve-hafta ile birlikte kapanacak.
 - 2026-11-23 (Faz 1):
   - Kullanıcı Faz 1'e geçişi onayladı. Faz 0 kapandı.
   - `docs/metot/00-ilkeler.md` yazıldı: İ1–İ13 her biri kural, gerekçe, kanıt gücü, kaynak ve pilotta ölçülecek şeyle. Kol sınıflandırma kuralı tabloya döküldü. Doğrulanmamış künyeler (Lally 2010, Gollwitzer & Sheeran 2006, Scherer 2025, Kırkgöz, Koban) işaretli.
@@ -22,13 +25,14 @@
 
 ## Sıradaki adım
 
-1. Kullanıcı `metot/00-ilkeler.md`'yi gözden geçirsin (özellikle kol sınıflandırma tablosu ve İ11'deki telafi kuralları).
+1. Araç kararları: SRS aracı (FSRS'li Anki ya da alternatifi), konuşma kanalı, çalışma saati.
 2. `metot/01-oturum-ve-hafta.md`: 5+1+1 haftalık şablon, günlük 60 dk oturumun bölümleri, kol dakikaları (Ç30, G25, D25, A20 → haftada 90/75/75/60 dk).
 3. Ardından `metot/02-mufredat.md`; pilot için seçilecek 3–4 B1 can-do'su burada belirlenir.
 
 ## Bekleyen kararlar
 
-- `00-ilkeler.md` onayı
+- SRS aracı (telefon iOS mu Android mi? AnkiMobile ücretli)
 - FSRS ile telafi parametreleri (Faz 1)
 - Konuşma pratiği kanalı (Faz 1)
+- Günlük çalışma saati ve yeri
 - Pilot başlangıç tarihi (Faz 2)
