@@ -1,6 +1,6 @@
 # 05 — Ölçme: rubrik, ölçüm haftaları, haftalık değerlendirme
 
-> Durum: **Taslak**, kullanıcı onayı bekleniyor · 2026-11-23
+> Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0006 (İ13, madde 7), ADR-0010 (gecikmeli üretim testi), ADR-0011 (iskeletsiz ölçüm yazıları), ADR-0012 (bu dosyanın kararları).
 > Ölçüm görevlerinin içeriği: `02-mufredat.md` §1 (CD1–CD4) ve §5. Hata kodları: `04-uretim.md` §5.1. Haftalık sayaçlar: `03-kelime.md` §7, `04-uretim.md` §7.
 
