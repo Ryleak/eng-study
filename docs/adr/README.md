@@ -1,0 +1,11 @@
+# Karar kayıtları (ADR)
+
+Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da değişirse; metodun bir ilkesi, takvim ve telafi kuralı, içerik lisansı ya da teknoloji seçimi kesinleşirse. Biçim: `NNNN-baslik.md`, durum, bağlam, karar, sonuçlar, reddedilen seçenekler.
+
+| No | Başlık | Durum |
+|---|---|---|
+| [0001](0001-once-kisisel-pilot.md) | Önce kişisel pilot, sonra uygulama | Kabul |
+| [0002](0002-genel-ingilizce-dort-beceri.md) | Önce genel İngilizce, dört beceri birlikte | Kabul |
+| [0003](0003-acik-lisansli-icerik.md) | Ürün içeriği yalnız açık lisanslı | Kabul |
+| [0004](0004-kanita-dayali-metot.md) | Metot kanıta ve CEFR'e dayanır | Kabul |
+| [0005](0005-tempo-ve-telafi.md) | Günde 60 dk ve tampon günlü telafi | Kabul (ayrıntısı Faz 1'de) |
