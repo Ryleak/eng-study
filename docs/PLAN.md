@@ -16,7 +16,7 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 - [x] 04 Tekrar algoritması (SRS), alışkanlık, motivasyon, telafi, haftalık şablon → `arastirma/04-takvim-motivasyon-telafi.md`
 - [x] Rapor kaynaklarının örneklem denetimi: her rapordan 3 künye elle kontrol edildi (sonuç: 00-sentez §0)
 - [x] Sentez ("toplantı") raporu: çelişkiler, ortak ilkeler, açık sorular → `arastirma/00-sentez.md`
-- [ ] Kullanıcı onayı
+- [x] Kullanıcı onayı (2026-11-23, sentez kararları K1–K5 → ADR-0006)
 
 Çıktı: Sentez raporu ve metodun ilk ilkeleri.
 
@@ -43,7 +43,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [ ] Hata profili: Türkçeden gelen tipik hatalar → `ogrenci/hata-defteri.md`
 - [ ] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md`
 
-## Faz 3 — Kişisel pilot 1 (12 hafta, üretimi A2'den B1'e taşımak)
+## Faz 3 — Kişisel pilot 1 (12 hafta: üretimde A2+ ve seçilmiş 3–4 B1 can-do'su; bkz. ADR-0006)
 
 - [ ] Günlük oturumlar. Kayıt: `ogrenci/gunluk/YYYY-AA-GG.md`
 - [ ] Haftalık değerlendirme ve telafi muhasebesi
@@ -71,7 +71,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 ## Açık sorular
 
-- Tekrar algoritması: FSRS önerildi (04 raporu), henüz onaylanmadı. Karar Faz 1'de.
+- Tekrar algoritması: FSRS çekirdek, SM-2 yedek (ADR-0006). Pilot aracı Faz 1'de seçilecek.
 - Telafi algoritmasının parametreleri (04 raporu §11). Karar Faz 1'de.
 - Konuşma pratiği hangi kanaldan yapılacak (yazılı sohbet, ses kaydı + metne dökme, uygulama)? Karar Faz 1'de.
 - Pilotun başlangıç tarihi.
