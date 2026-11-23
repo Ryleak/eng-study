@@ -13,7 +13,7 @@
   - `02-mufredat.md` taslağı yazıldı: CD1–CD4 (B1 can-do), 12 haftalık iskelet tablosu, kelime ekseni, ölçüm haftaları, 13–24. hafta aylık taslak.
   - Ek: kullanıcı gün gün net plan istedi. 01 §3 varsayılan gün planına çevrildi (Pzt 1-2, Sal 3-4-10, Çar 5-9, Per 7-6, Cum 11-12, Cmt 8 + yetişme, Paz kapanış). Kaçırılan gün bugünün önüne eklenir, günde en çok 2 günlük iş. ADR-0009'a ek yazıldı.
   - Ek 2: konuşma Perşembeden 5 güne yayıldı (4/3/2 Cumaya, serbest yazma Pazartesiye, Pazartesi yapı cümleleri sesli). Gün planı: Pzt 1-2-12, Sal 3-4-10, Çar 5-9, Per 7, Cum 11-6.
-  - Ek 3: sıfır arama kuralı (01 §9, ADR-0007 eki). Dizi, YouTube model videosu, ses, okuma metni, Anki dosyası pakette hazır; bağlantılar Claude tarafından denetlenir. Dizi platformları kapandı: Netflix, Disney+, Prime Video, HBO Max (profilde). Açık: Gemini adımının kimde kalacağı.
+  - Ek 3: sıfır arama kuralı (01 §9, ADR-0007 eki). Dizi, YouTube model videosu, ses, okuma metni, Anki dosyası pakette hazır; bağlantılar Claude tarafından denetlenir. Dizi platformları kapandı: Netflix, Disney+, Prime Video, HBO Max (profilde). Gemini adımı kullanıcıda (karar 2026-11-23). Prompt taslakları `metot/promptlar/gemini.md`: 1 yazı, 2 konuşma kullanıma hazır; 3 Anki taslak, 03-kelime bekliyor; 4 okuma.
   - Bilinen gerilim: Anki 7 gün olunca D payı ~%32 (tavan %30). Anki süresi düşünce iner; 4. haftadan sonra ölçülecek.
 
 - 2026-11-23 (Faz 1, oturum 5) — karma plan modeli:
@@ -51,7 +51,7 @@
 
 1. Kullanıcı `01-oturum-ve-hafta.md` (gün planı, birleştirme kuralı, Pazar kapanış) ve `02-mufredat.md` (CD1–CD4, 12 hafta) taslaklarını onaylayacak.
 2. `metot/03-kelime.md`: NGSL bantları, kart sayısı, kapsam hedefi.
-3. Gemini prompt şablonları, 02 ve 03 dosyalarından sonra yazılacak.
+3. Gemini prompt taslakları yazıldı (`metot/promptlar/gemini.md`). Prompt 3 (Anki CSV) 03-kelime ile kesinleşecek.
 
 ## Bekleyen kararlar
 
