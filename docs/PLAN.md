@@ -14,8 +14,8 @@ Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 - [x] 02 Pazar ve rakip analizi, sınav ön bilgisi → `arastirma/02-pazar-rakip.md`
 - [x] 03 CEFR müfredatı, gramer sırası, açık lisanslı kelime listeleri, gereken saatler → `arastirma/03-cefr-mufredat-kelime.md`
 - [x] 04 Tekrar algoritması (SRS), alışkanlık, motivasyon, telafi, haftalık şablon → `arastirma/04-takvim-motivasyon-telafi.md`
-- [ ] Rapor kaynaklarının örneklem denetimi: her rapordan 3 künye elle kontrol edilecek
-- [ ] Sentez ("toplantı") raporu: çelişkiler, ortak ilkeler, açık sorular → `arastirma/00-sentez.md`
+- [x] Rapor kaynaklarının örneklem denetimi: her rapordan 3 künye elle kontrol edildi (sonuç: 00-sentez §0)
+- [x] Sentez ("toplantı") raporu: çelişkiler, ortak ilkeler, açık sorular → `arastirma/00-sentez.md`
 - [ ] Kullanıcı onayı
 
 Çıktı: Sentez raporu ve metodun ilk ilkeleri.

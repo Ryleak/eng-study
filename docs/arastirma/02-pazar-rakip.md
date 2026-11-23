@@ -25,7 +25,7 @@ Durum: Ön araştırma. Karar içermez; teknoloji ve iş modeli kararları ayrı
 #### Duolingo
 - **Hedef:** Geniş kitle, alışkanlık; 40+ dil. 2026 Ç3: 64,9 M DAU (+%29), 13,1 M ücretli abone (+%14), abonelik gelirleri 278,4 M $.
   Kaynak: https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm
-- **Yöntem:** Kısa ders birimleri, aralıklı tekrar, oyunlaştırma (streak, lig, XP, bildirim). Büyümenin ana kaldıracı "CURR" (mevcut kullanıcı geri dönüş oranı); 2026 Ç2'de %84 rekor.
+- **Yöntem:** Kısa ders birimleri, aralıklı tekrar, oyunlaştırma (streak, lig, XP, bildirim). Büyümenin ana kaldıracı "CURR" (mevcut kullanıcı geri dönüş oranı); 2026 Ç2'de rekor ("%84" değeri **doğrulanmadı**).
   Kaynak: https://blog.duolingo.com/growth-model-duolingo/ · https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth · https://pulse2.com/duolingo-daily-active-users-reach-58-7-million-as-retention-hits-record-84-and-social-accounts-top-1-billion-organic-impressions/amp/
 - **Beceriler:** Okuma/dinleme güçlü; konuşma kısıtlı (tekrar + Video Call); yazma çoğunlukla cümle çevirisi düzeyinde, serbest yazma geri bildirimi yok.
 - **AI:** GPT tabanlı "Explain My Answer", "Roleplay", **Video Call** (Lily ile sesli görüşme). 2026 Ç3'te **Max katmanı kaldırılıyor**, Video Call tüm Super abonelerine açılıyor.
@@ -214,7 +214,7 @@ Okuma: "Telafi takvimi" sütununda hiçbir rakip tam ✓ almıyor. "Writing + AI
 ## 4. Oyunlaştırma, streak ve elde tutma
 
 **Veriler**
-- Duolingo CURR (dün de gelen kullanıcının bugün gelme oranı) 2026 Ç2'de %84 rekor; şirket, büyümenin ana kaldıracı olarak streak, lig ve bildirimleri gösteriyor. DAU'nun ~%90'ı "mevcut kullanıcı" durumunda.
+- Duolingo CURR (dün de gelen kullanıcının bugün gelme oranı) 2026 Ç2'de rekor (yıllık ~1 puan artış; "%84" değeri 2026-11-23 denetiminde **doğrulanmadı**); şirket, büyümenin ana kaldıracı olarak streak, lig ve bildirimleri gösteriyor. DAU'nun ~%90'ı "mevcut kullanıcı" durumunda.
   Kaynak: https://blog.duolingo.com/growth-model-duolingo/ · https://www.customerexperiencedive.com/news/duolingos-user-retention-hits-all-time-high-as-app-boosts-stickiness/827499/ · https://www.deconstructoroffun.com/blog/2025/4/14/duolingo-how-the-15b-app-uses-gaming-principles-to-supercharge-dau-growth
 - Genel mobil uygulama medyan elde tutma: G1 ~%25, G7 ~%8, **G30 ~%4** (UXCam 2026). AppsFlyer 2025: G14/G30 oranları 2024'e göre sabit.
   Kaynak: https://uxcam.com/blog/mobile-app-retention-benchmarks.md · https://appsflyer.com/?p=453529
