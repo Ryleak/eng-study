@@ -1,6 +1,6 @@
 # 06 — Takvim ve telafi
 
-> Durum: **Taslak**, kullanıcı onayı bekleniyor · 2026-11-23
+> Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0005 (yığmama, yayma, taze başlangıç), ADR-0008 madde 3 (kayma), ADR-0009 ve eki (gün planı, birleştirme), ADR-0013 (bu dosyanın kararları). İlke: İ11 (`00-ilkeler.md`).
 > Gün planı: `01-oturum-ve-hafta.md` §3. Anki ayarları: `03-kelime.md` §5.2. Ölçüm takvimi: `05-olcme.md` §1.
 
