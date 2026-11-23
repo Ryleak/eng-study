@@ -26,8 +26,8 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 - [x] Metodun ilkeleri. Her ilke kaynaklı olacak → `metot/00-ilkeler.md`
 - [x] Haftalık görev listesi ve her gün taban (dört kol dengesi) → `metot/01-oturum-ve-hafta.md` (ADR-0008, ADR-0009)
-- [x] Pilot müfredatı ve ana plan (12 hafta tam, 13–24. hafta aylık taslak; ADR-0008): yapı sırası, bağlama dizisi, can-do CD1–CD4, kelime ekseni → `metot/02-mufredat.md` (taslak, onay bekliyor; B2–C1 Faz 4 sonrası)
-- [ ] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR) → `metot/03-kelime.md`
+- [x] Pilot müfredatı ve ana plan (12 hafta tam, 13–24. hafta aylık taslak; ADR-0008): yapı sırası, bağlama dizisi, can-do CD1–CD4, kelime ekseni → `metot/02-mufredat.md` (onaylı; B2–C1 Faz 4 sonrası)
+- [x] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR-0010) → `metot/03-kelime.md`
 - [ ] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları → `metot/04-uretim.md`
 - [ ] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, ayda bir seviye kontrolü → `metot/05-olcme.md`
 - [ ] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı) → `metot/06-takvim-telafi.md`
@@ -40,6 +40,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 ## Faz 2 — Seviye tespiti ve başlangıç
 
 - [ ] Yerleştirme testi (EF SET ya da Cambridge, ücretsiz). Sonuç `ogrenci/profil.md`'ye yazılır.
+- [ ] NGSL başlangıç taraması: 1–1.000 tam, 1.001–2.000 örneklem → `ogrenci/kelime-tarama.md` (ADR-0010)
 - [ ] Başlangıç yazı örneği (150–200 kelime) ve 2 dk'lık konuşma örneği (metne dökülmüş)
 - [ ] Hata profili: Türkçeden gelen tipik hatalar → `ogrenci/hata-defteri.md`
 - [ ] Başlangıç tarihli takvim: ilk 12 hafta → `ogrenci/takvim.md`
@@ -72,7 +73,6 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 ## Açık sorular
 
-- Tekrar algoritması: FSRS çekirdek, SM-2 yedek (ADR-0006). Pilot aracı Faz 1'de seçilecek.
 - Telafi algoritmasının parametreleri (04 raporu §11). Karar Faz 1'de.
 - Konuşma pratiği hangi kanaldan yapılacak (yazılı sohbet, ses kaydı + metne dökme, uygulama)? Karar Faz 1'de.
 - Pilotun başlangıç tarihi.

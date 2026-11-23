@@ -7,6 +7,13 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 7) — kelime sistemi:
+  - Kullanıcı `01-oturum-ve-hafta.md` ve `02-mufredat.md`'yi onayladı.
+  - Kelime kararları onaylandı ve ADR-0010'a yazıldı: karma seçim (~%60 NGSL sırası, ~%40 haftanın içeriği); Faz 2'de NGSL 1–1.000 öz-tarama; kart türleri kelime %50, kalıp %30, hata %20; yalnız TR→EN üretim, Again/Good; FSRS 0,90 ve en uzun aralık 180 gün; "~4.000 kelime" = NGSL + NAWL, B2–C1 hedefi.
+  - `metot/03-kelime.md` yazıldı: Anki not türü, şablon (rastgele cümle betiği), deste ayarları, haftalık akış.
+  - Gemini Prompt 3 kesinleşti (Anki içe aktarma başlıklı CSV). Faz 2'ye tarama kutusu eklendi.
+  - Doğrulanmadı: şablon betiği AnkiWeb'de çalışıyor mu? Pilotun 1. haftasında denetlenecek.
+
 - 2026-11-23 (Faz 1, oturum 6) — esnek tempo ve müfredat:
   - Kullanıcı sabit 60 dk modelini değiştirdi: her gün temas, süre güne göre, haftanın işi görev listesi. ADR-0009 yazıldı; CLAUDE.md değişmez 7, ADR-0005/0006 notları, profil güncellendi.
   - `01-oturum-ve-hafta.md` yeniden yazıldı: her gün taban (Anki + temas), 12 çekirdek görev (~270 dk), en az 4 güne yayma, Çarşamba kontrolü, Pazar kapanış, şevkli gün için serbest menü (yeni kart ve sonraki hafta yasak).
@@ -49,9 +56,10 @@
 
 ## Sıradaki adım
 
-1. Kullanıcı `01-oturum-ve-hafta.md` (gün planı, birleştirme kuralı, Pazar kapanış) ve `02-mufredat.md` (CD1–CD4, 12 hafta) taslaklarını onaylayacak.
-2. `metot/03-kelime.md`: NGSL bantları, kart sayısı, kapsam hedefi.
-3. Gemini prompt taslakları yazıldı (`metot/promptlar/gemini.md`). Prompt 3 (Anki CSV) 03-kelime ile kesinleşecek.
+1. `metot/04-uretim.md`: yazma ve konuşma sistemi (cümle birleştirme, görev tekrarı, 4/3/2, shadowing, geri bildirim kuralları).
+2. `metot/05-olcme.md`: rubrikler, haftalık mini değerlendirme, 6. ve 12. hafta ölçümü (kelime üretim testi dahil).
+3. `metot/06-takvim-telafi.md`: telafi ve FSRS birikme parametreleri (ADR).
+4. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
 
 ## Bekleyen kararlar
 

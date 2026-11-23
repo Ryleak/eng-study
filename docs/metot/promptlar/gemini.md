@@ -1,6 +1,6 @@
 # Gemini prompt'ları
 
-> Durum: **taslak.** Prompt 1 ve 2 kullanılabilir. Prompt 3 (Anki) `03-kelime.md` yazılınca kesinleşecek.
+> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir. Prompt 4 (okuma) sonra gözden geçirilecek.
 > Bunu okumak zorunda değilsin. Her hafta pakette bu prompt'ların **doldurulmuş hali** olacak. Sen kopyalar, Gemini'ye yapıştırırsın. Bu dosya şablonların kaynağıdır.
 
 ## Ne zaman ne yapacaksın
@@ -71,24 +71,37 @@ Konuşma metni:
 
 ---
 
-## Prompt 3: Anki bağlam cümleleri (Pazar) — TASLAK
+## Prompt 3: Anki bağlam cümleleri (Pazar)
 
-> Sütunlar ve kart şablonu `03-kelime.md` ile kesinleşecek. Şimdilik kullanma.
+> Alanlar ve kart şablonu: `03-kelime.md` §5.1. Liste satırı biçimi: `tür | öğe | Türkçe anlam | (yalnız hata kartında) senin yanlış cümlen`.
 
 ```
-Aşağıdaki her İngilizce kelime ya da kalıp için Anki kartı verisi üret.
+Aşağıdaki her öğe için Anki kartı verisi üret.
 Öğrenci: yetişkin, ana dili Türkçe, seviye A2–B1.
+
 Kurallar:
-1. Her öğe için 4 farklı bağlam cümlesi yaz. Cümleler kısa (6–14 kelime), günlük hayattan, seviyeye uygun olsun. Cümlelerdeki diğer kelimeler öğeden daha kolay olsun.
-2. 4 cümle farklı durumlarda geçsin; aynı kalıbı tekrar etme.
-3. Her cümlenin doğal Türkçe çevirisini ver.
-4. Çıktı YALNIZCA CSV olsun, açıklama yazma. Ayraç noktalı virgül. Başlık satırı:
-ifade;tr_anlam;c1;c1_tr;c2;c2_tr;c3;c3_tr;c4;c4_tr
-5. Cümlelerde öğeyi {{c1::...}} içine al (Anki boşluk doldurma biçimi).
+1. Her öğe için 4 farklı İngilizce bağlam cümlesi yaz. Cümleler kısa (6–14 kelime), günlük hayattan, seviyeye uygun olsun. Cümledeki diğer kelimeler öğeden kolay olsun.
+2. 4 cümle 4 farklı durumda geçsin; aynı cümle iskeletini tekrar etme.
+3. Öğeyi her cümlede {{c1::...}} içine al. Tür "kelime" ise boşluğa yalnız o kelimeyi koy ama kelimeyi verilen eşdizimin içinde kullan. Tür "kalıp" ise kalıbın tamamını boşluğa koy. Tür "hata" ise öğrencinin yanlış yaptığı parçayı boşluğa koy.
+4. Her cümlenin doğal Türkçe çevirisini ver. Çeviri cevabı ele vermesin ama anlamı tam taşısın.
+5. Not alanı: Tür "hata" ise "Senin yazdığın: <yanlış cümle>" yaz. Diğerlerinde boş bırak.
+6. Hiçbir alanda noktalı virgül (;) kullanma.
+7. Çıktı YALNIZCA aşağıdaki biçimde olsun, açıklama yazma. İlk 5 satırı aynen yaz, sonra her öğe için bir satır:
+
+#separator:Semicolon
+#html:true
+#notetype:eng-study
+#deck:eng-study
+#columns:Ifade;Tur;TR;C1;C1_TR;C2;C2_TR;C3;C3_TR;C4;C4_TR;Not
+
+Örnek satır:
+as soon as;kalıp;-er -mez;I'll call you {{c1::as soon as}} I arrive.;Varır varmaz seni ararım.;{{c1::As soon as}} the film ended, we left.;Film biter bitmez çıktık.;Text me {{c1::as soon as}} you hear the news.;Haberi alır almaz bana yaz.;She started crying {{c1::as soon as}} she saw him.;Onu görür görmez ağlamaya başladı.;
 
 Öğeler:
 [CLAUDE'UN VERDİĞİ LİSTE]
 ```
+
+Çıktının tamamını Claude'a yapıştır. Claude biçimi ve cümleleri denetler, dosyayı `ogrenci/paket/hafta-NN-anki.txt` olarak pakete koyar. Sen Anki'de `Dosya → İçe aktar` ile o dosyayı seçersin.
 
 ---
 

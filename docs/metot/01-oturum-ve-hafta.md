@@ -1,6 +1,6 @@
 # 01 — Hafta: her gün taban ve haftalık görev listesi
 
-> Durum: **Taslak, onay bekliyor** · 2026-11-23
+> Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0005 (telafi ilkeleri), ADR-0006 (kol payları), ADR-0007 (haftalık paket), ADR-0008 (karma model), ADR-0009 (her gün dokunuş, görev listesi). İlkeler: İ1, İ2, İ3, İ8, İ9, İ11, İ12.
 
 Bu dosya ADR-0008'deki ikinci katmanı, yani haftanın sabit şablonunu tanımlar. Şablon artık gün gün dakika değil, **her hafta aynı kalan bir görev listesidir**. Değişen yalnız görevlerin içeriğidir: yapı, metin, yazı türü, senaryo. Hangi haftaya ne düştüğü ana plandadır (`02-mufredat.md`).

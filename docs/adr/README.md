@@ -13,3 +13,4 @@ Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da d
 | [0007](0007-haftalik-dongu-ve-araclar.md) | Haftalık paket döngüsü, Anki, Claude/Gemini iş bölümü | Kabul |
 | [0008](0008-sabit-ana-plan-katmanli-uyarlama.md) | Sabit ana plan, katmanlı uyarlama (karma model) | Kabul |
 | [0009](0009-her-gun-dokunus-haftalik-gorev.md) | Her gün dokunuş, haftalık görev listesi, esnek süre | Kabul |
+| [0010](0010-kelime-sistemi.md) | Kelime sistemi: seçim, tarama, kart türleri, üretim yönü, FSRS ayarları | Kabul |
