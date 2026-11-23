@@ -7,6 +7,11 @@
 
 ## Son yapılanlar
 
+- 2026-11-24 (Faz 2, Drive kopyası):
+  - Öğrenci materyali telefondan okumak istedi. Google Drive'da `eng-study` klasörü açıldı. İçinde üç Google Doc var: `1 · Haftalık program` (hafta 0, gün gün plan, kurallar, kapanış formu, 12 haftalık takvim), `2 · Kaynaklar` (dizi, model ders ve shadowing bağlantıları) ve `3 · Gemini promptları` (hata kodları yerleştirilmiş). Asıl kopya repoda kalır; Drive salt okuma kopyasıdır.
+  - `/haftalik-paket` §9'a Drive adımı eklendi: her Pazar paket `Hafta NN paketi` olarak yüklenir.
+  - `gemini.md` "kullanıma hazır" olarak işaretlendi. `01` §3'te gün planı tablosunun ortasına düşen paragraf tablonun altına alındı.
+
 - 2026-11-24 (Faz 2, kaynak havuzu ve ölçüm araçları):
   - `ogrenci/kaynaklar.md` §2 ve §3 yazıldı. Kaynak VOA Learning English (*Let's Learn English* L1/L2, *Everyday Grammar*); VOA'nın ürettiği içerik kamu malı, atıf istenir. 10 senaryo haftasına model ders ve yedeği atandı; 6. ve 12. haftada model verilmez (ölçüm). Her sayfa açılıp denetlendi: video ya da ses ve tam metin var. Video süreleri doğrulanmadı.
   - Tasarım önerisi: shadowing (görev 10) o haftanın model dersinden 30–90 sn'lik parça; 6. ve 12. hafta ayrı ders. Kullanıcı onayladı. Model video YouTube yerine VOA ders sayfası.

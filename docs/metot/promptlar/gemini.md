@@ -1,6 +1,6 @@
 # Gemini prompt'ları
 
-> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) yedektir: okuma metinlerini normalde Claude yazar (ADR-0007 ek 2). Prompt 5 yalnız ölçüm haftalarında (05-olcme). Claude sesli konuşma prompt'u: `claude-konusma.md`.
+> Durum: **Kullanıma hazır** · 2026-11-24. Telefonda okunacak kopyası Google Drive'da (`eng-study/Gemini promptları`); kaynak bu dosyadır, değişiklik önce burada yapılır. Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) yedektir: okuma metinlerini normalde Claude yazar (ADR-0007 ek 2). Prompt 5 yalnız ölçüm haftalarında (05-olcme). Claude sesli konuşma prompt'u: `claude-konusma.md`.
 > Bunu okumak zorunda değilsin. Her hafta pakette bu prompt'ların **doldurulmuş hali** olacak. Sen kopyalar, Gemini'ye yapıştırırsın. Bu dosya şablonların kaynağıdır.
 
 ## Ne zaman ne yapacaksın
