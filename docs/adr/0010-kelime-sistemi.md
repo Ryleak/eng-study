@@ -13,7 +13,7 @@ ADR-0006 omurgayı NGSL ile algoritmayı FSRS olarak belirledi, ADR-0007 de arac
 2. **Başlangıç taraması.** Faz 2'de NGSL 1–1.000 tam taranır (Türkçe anlam → "İngilizcesini söyleyebiliyor muyum?" E/H). 1.001–2.000 bandı örneklemle taranır. H işaretliler sıralı kart havuzu olur.
 3. **Kart türleri.** Kelime ~%50, kalıp/eşdizim ~%30, hata ~%20. Hepsi tek deste, tek kuyruk, karışık. Kelime hep bir eşdizim içinde sorulur.
 4. **Yalnız üretim yönü.** Kartta Türkçe cümle ve İngilizce cümlede boşluk vardır. Cevap yüksek sesle söylenir ya da yazılır. İngilizceden Türkçeye kart yok. Yalnız Again ve Good düğmeleri kullanılır. 4 cümleden biri şablon betiğiyle rastgele seçilir; betik çalışmazsa 1. cümle gelir.
-5. **FSRS ayarları ve kapsam.** Hedef hatırlama 0,90 (birikmede geçici 0,85), en uzun aralık 180 gün, günlük tekrar sınırı yok. Yük, yeni kart sayısıyla ayarlanır. Kapsam: pilotta ~800 üretken öğe; B1 sonunda alıcıda NGSL'nin tamamı, üretkende ilk ~2.000. NGSL + NAWL (~3.750, "en sık ~4.000") B2–C1 hedefidir.
+5. **FSRS ayarları ve kapsam.** Hedef hatırlama 0,90 (birikmede geçici 0,85 — *ADR-0013 ile kalktı, 0,90 sabit*), en uzun aralık 180 gün, günlük tekrar sınırı yok. Yük, yeni kart sayısıyla ayarlanır. Kapsam: pilotta ~800 üretken öğe; B1 sonunda alıcıda NGSL'nin tamamı, üretkende ilk ~2.000. NGSL + NAWL (~3.750, "en sık ~4.000") B2–C1 hedefidir.
 6. Eş ya da zıt anlamlı yeni kelimeler aynı haftada verilmez; tematik kümeler serbesttir (oturum 3 kararı).
 
 ## Kanıt durumu

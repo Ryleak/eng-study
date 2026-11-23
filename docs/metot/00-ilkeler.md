@@ -68,7 +68,7 @@ Karar sorusu: "Öğrenci şu an neyi düşünüyor?" Anlamı → G ya da Ç. Bi�
 - **Pilotta:** Yapının serbest üretimdeki doğruluk oranı (hata defteri).
 
 ### İ4 — Aralıklı, karışık ve uyarlanabilir tekrar
-- **Kural:** Kelime, kalıp ve hata kartları tek kuyrukta FSRS ile planlanır. Hedef hatırlama 0,90; yığılmada geçici 0,85. Kartlar karışık sunulur. Gramer konuları da aralıklı döner (örn. 1 → 7 → 21 gün). SM-2 yedektir.
+- **Kural:** Kelime, kalıp ve hata kartları tek kuyrukta FSRS ile planlanır. Hedef hatırlama 0,90 (birikmede de değişmez; birikme kuralı `06` §5, ADR-0013). Kartlar karışık sunulur. Gramer konuları da aralıklı döner (örn. 1 → 7 → 21 gün). SM-2 yedektir.
 - **Neden:** Aralıklı pratik toplu pratikten belirgin biçimde kalıcı. Karışık sunum uzun vadeli kalıcılığı artırıyor. FSRS hedef hatırlama oranını ayarlatıyor ve gecikmeyi modelde ele alıyor, bu da telafiyle uyumlu.
 - **Kanıt:** Güçlü (aralık etkisi); Orta (FSRS'nin SM-2'ye üstünlüğü, benchmark'ı geliştirici ekip yürütüyor).
 - **Kaynak:** Cepeda vd. 2006 (meta), 2008; Kim & Webb 2022 (meta); Nakata & Suzuki 2019; Su vd. 2023.

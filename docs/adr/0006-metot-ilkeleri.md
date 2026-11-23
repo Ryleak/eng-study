@@ -18,7 +18,7 @@ Faz 0'daki dört araştırma raporu sentezlendi ve künyelerden örneklem alın�
 
 **4. Pilot hedefi (K3).** Faz 3'ün 12 haftalık hedefi: üretimde A2+ ve seçilmiş 3–4 B1 can-do'su. Bunlar deneyimi bağlı cümlelerle anlatmak, görüş ve gerekçe bildirmek, kısa e-posta yazmaktır. Hangi can-do'ların seçileceği Faz 1'de belirlenir. Ölçüm 6. ve 12. haftada yapılır. B1'in tamamı ikinci pilot dönemine kalır. Gerekçe: 12 hafta yaklaşık 60 saat ediyor, Cambridge GLH'ye göre bir seviye için yaklaşık 175 saat gerekiyor.
 
-**5. Tekrar algoritması (K4).** Çekirdek algoritma FSRS, yedeği SM-2. Hedef hatırlama oranı 0,90'dır, yığılma durumunda geçici olarak 0,85'e iner. Pilotta hangi aracın kullanılacağı Faz 1'de seçilir ve ücretli lisans gerektirmez. Telafi parametreleri Faz 1'de ADR-0005'in ek ADR'siyle kesinleşir.
+**5. Tekrar algoritması (K4).** Çekirdek algoritma FSRS, yedeği SM-2. Hedef hatırlama oranı 0,90'dır, yığılma durumunda geçici olarak 0,85'e iner. *(ADR-0013 ile değişti: 0,90 sabit kalır, birikme süre tavanı ve yeni kart durdurmayla yönetilir.)* Pilotta hangi aracın kullanılacağı Faz 1'de seçilir ve ücretli lisans gerektirmez. Telafi parametreleri Faz 1'de ADR-0005'in ek ADR'siyle kesinleşir.
 
 **6. Kelime omurgası (K5).** NGSL 1.2 ve NGSL-Spoken (CC BY-SA 4.0). CEFR seviye etiketleri yalnız referans olarak elle eşlenir. Kelime hedefleri seviye başına sayı yerine NGSL kapsamı üzerinden ifade edilir.
 

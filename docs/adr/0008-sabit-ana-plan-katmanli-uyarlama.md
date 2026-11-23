@@ -34,7 +34,7 @@ Her senaryo için ayrı müfredat dalı açmak (öğrenci tipi × hız × aksama
   - Hafif hafta: günde 10 dk Anki, isteğe bağlı dizi. İskelet bir hafta kayar.
   - Normal hafta: engel yalnız 1–2 günü etkiliyorsa yayma uygulanır.
 - Plansız bir haftanın tamamı kaçırılırsa iskelet bir hafta kayar. İçerik sıkıştırılmaz, bitiş tarihi uzar.
-- İki hafta ya da daha uzun bir aradan sonra taze başlangıç yapılır (ADR-0005), iskelet de kayar.
+- İki hafta ya da daha uzun bir aradan sonra taze başlangıç yapılır (ADR-0005), iskelet de kayar. *(ADR-0013 ile eşik 7 güne indi; kötü hafta eşiği ve yeniden giriş haftası orada.)*
 - Ölçüm haftasında hedef erken tutmuşsa iskelet hızlanabilir. Tutmamışsa bir tekrar haftası eklenir. İkisi de kullanıcı onayı ister.
 
 **4. Ufuk.** Pilotun 12 haftası tam iskeletle önceden yazılır (`metot/02-mufredat.md`). Faz 2'de tarih verilerek `ogrenci/takvim.md`'ye geçirilir. 13–24. haftalar ay bazında taslak olarak görünür ve Faz 4'te pilot verisiyle kesinleşir.

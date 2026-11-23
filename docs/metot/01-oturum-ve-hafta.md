@@ -64,6 +64,8 @@ Beceri dağılımı: konuşma 5 güne (Sal shadowing, Çar sesli okuma, Per sena
 Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** Anki ve kısa görevler sabah, uzun üretim (3, 7) akşam.
 
 ### Kaçırılan gün: birleştirme kuralı
+Bütün telafi kuralları `06-takvim-telafi.md`'dedir; burada özeti var.
+
 - **Bir gün geride kaldıysan:** o günün satırını bugünkünün **önüne** ekle, ikisini bugün yap. Örnek: Pazartesi geçti → Salı: 1, 2, 12, sonra 3, 4, 10 (~100 dk).
 - **Bir günde en çok 2 günlük iş** (~100 dk çekirdek). Bu yığmama sınırıdır (İ11).
 - **İki ya da daha çok gün geride kaldıysan:** en eski gün bugüne birleşir; kalan geride iş Cumartesi yetişme gününe gider. Cumartesi de dolarsa Pazar kapanışındaki telafiye (≤ 60 dk), o da yetmezse affedilir.
@@ -72,13 +74,14 @@ Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** 
 
 ## 4. Kapanış günü
 
-1. **Telafi** (varsa, en çok 60 dk): önce Ç görevleri (3, 7), sonra G, sonra A. Bitmeyen kısım affedilir, sonraki haftaya devretmez (İ11). Anki birikimi sonraki 3–5 güne yayılır.
+1. **Telafi** (varsa, en çok 60 dk): önce Ç görevleri (3, 7), sonra G, sonra A. Bitmeyen kısım affedilir, sonraki haftaya devretmez (İ11). Anki birikimi `06` §5'e göre işlenir. Kapanışta çekirdek görevlerin yarısından azı bittiyse iskelet kayar (`06` §6).
 2. **Haftalık kontrol formu** (öğrenci, 3 dk). Claude'a verilir:
    - Gün gün yaklaşık süre ve yapılan görev numaraları
    - Yapılmayan görevler
    - En çok zorlandığın yer
    - Gelecek hafta bilinen engel (yoksa "yok")
    - Cuma 4/3/2'nin 2 dk turunun kelime sayısı (ADR-0011)
+   - Anki günlük ortalama tekrar sayısı (İstatistik ekranı, son 1 hafta; `06` §5)
    - Can-do öz değerlendirmesi: CD1–CD4 için birer rakam, 1–4 (ADR-0012, `05-olcme.md` §6)
 3. **Haftalık düzeltme** (Claude ile, ~20 dk, D): yazı ve konuşma metinleri, en çok 1–3 hata türü (İ7). Öğrenci yeniden yazar ya da söyler. Hata defteri güncellenir.
 4. **Yeni paket** (lojistik, kotaya sayılmaz): Claude ana plandan haftanın satırını alır, ayar düğmelerini ve gerekiyorsa kaymayı uygular (ADR-0008) ve paketi §9'a göre hazırlar.
@@ -116,7 +119,8 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 - **Kötü gün:** yalnız taban (Anki + 10 dk girdi). Gün yapıldı sayılır.
 - **1–2 gün yalnız tabanla geçerse:** birleştirme kuralı (§3) uygulanır, iskelet değişmez.
 - **Tatil ya da bilinen engel:** kapanış formunda yazılır. Hafif hafta (yalnız taban, iskelet bir hafta kayar) ya da engel kısaysa yayma (ADR-0008 madde 3).
-- **Plansız tam hafta ya da daha uzun ara:** iskelet kayar, içerik sıkıştırılmaz. İki hafta ya da daha uzun aradan sonra taze başlangıç (ADR-0005).
+- **Taban iki gün üst üste yapılmadıysa:** ertesi gün yalnız o günün satırı + engel planı (`06` §4).
+- **7 gün ya da daha uzun plansız ara:** yeniden giriş haftası, iskelet kayar, içerik sıkıştırılmaz (`06` §8, ADR-0013).
 
 ## 8. Pilotta ölçülecekler
 
