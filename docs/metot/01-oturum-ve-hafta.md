@@ -12,7 +12,7 @@ Motto: **düzen ve istikrar.** Süre esnek, sıra ve süreklilik değil.
 | Parça | Ne zaman | Süre |
 |---|---|---|
 | **Her gün taban** | 7 gün, kötü günde de | ~15–20 dk |
-| **Haftalık çekirdek görevler** | Hafta içinde, en az 4 güne yayılarak | Toplam ~4,5 saat |
+| **Haftalık çekirdek görevler** | Her görevin varsayılan günü var (§3) | Toplam ~4,5 saat |
 | **Kapanış günü** | Haftada 1 gün (varsayılan Pazar) | ~20 dk düzeltme + gerekirse ≤ 60 dk telafi |
 
 Fazla şevk olan günde ek süre **serbest menüden** gelir (§5).
@@ -45,25 +45,28 @@ Süreler tahminidir; bir görev bir oturumda ya da ikiye bölünerek yapılabili
 
 Toplam çekirdek: ~270 dk.
 
-### Kurallar (düzen)
-- **Görev 1 haftanın ilk işidir.** Pazartesi yapılması önerilir.
-- **En az 4 güne yay.** Bir günde bütün hafta bitirilmez (dağıtık pratik, 04 §2).
-- **Hafta ortası kontrolü:** Çarşamba akşamı 12 görevin yaklaşık yarısı bitmiş olmalı. Değilse kalan görevler Per–Cmt'ye eşit dağıtılır; tek güne yığılmaz.
-- **Bir günün çekirdek yükü** hafta ortası kontrolünden sonra ~90 dk'yı geçmez (yığmama, İ11). Şevkli günde ek süre serbest menüye gider.
-- Saat serbesttir. **Tasarım önerisi (04 §7.3):** Anki ve kısa görevler sabah, uzun üretim görevleri (3, 7) akşam.
+### Varsayılan gün planı
 
-### Örnek bir hafta (öneri, kural değil)
-Sabah ~30 dk, akşam ~30–50 dk düzenine göre:
+Her görevin bir günü vardır. Plan her hafta aynıdır; öğrenci "bugün ne yapacağım" diye seçim yapmaz, o günün satırını yapar. Saat ve bölme serbesttir (sabah/akşam).
 
-| Gün | Sabah | Akşam |
+| Gün | Görevler | Çekirdek ~dk (+ Anki 10) |
 |---|---|---|
-| Pzt | Anki · 1 | 2 |
-| Sal | Anki · 10 | 3 · 4 |
-| Çar | Anki · 9 | 5 |
-| Per | Anki · 6 | 7 |
-| Cum | Anki · 12 | 11 |
-| Cmt | Anki · 8 | serbest menü ya da yalnız taban |
-| Paz | Anki | Kapanış (§4) |
+| Pzt | 1 Yapı · 2 Okuma | 40 |
+| Sal | 3 Yazı · 4 Geri bildirim ve yeniden yazma · 10 Shadowing | 50 |
+| Çar | 5 Dizi 1 + özet · 9 Hızlı okuma | 50 |
+| Per | 7 Senaryolu konuşma · 6 4/3/2 | 50 |
+| Cum | 11 Dizi 2 + özet · 12 Serbest yazma | 50 |
+| Cmt | 8 Konuşma tekrarı · **yetişme günü** (geride kalan varsa) | 20 |
+| Paz | Kapanış (§4) | ~20 |
+
+Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** Anki ve kısa görevler sabah, uzun üretim (3, 7) akşam.
+
+### Kaçırılan gün: birleştirme kuralı
+- **Bir gün geride kaldıysan:** o günün satırını bugünkünün **önüne** ekle, ikisini bugün yap. Örnek: Pazartesi geçti → Salı: 1, 2, sonra 3, 4, 10 (~90 dk).
+- **Bir günde en çok 2 günlük iş** (~90 dk çekirdek). Bu yığmama sınırıdır (İ11).
+- **İki ya da daha çok gün geride kaldıysan:** en eski gün bugüne birleşir; kalan geride iş Cumartesi yetişme gününe gider. Cumartesi de dolarsa Pazar kapanışındaki telafiye (≤ 60 dk), o da yetmezse affedilir.
+- Sıra bozulmaz: görev 1 her zaman ilk iştir; 8, 7'den en az bir gün sonra; 9, 2'den en az bir gün sonra. Birleştirme bu yüzden "geride kalanı öne al" biçimindedir, "bugünü atla" değil.
+- Şevkli günde ertesi günün satırını öne almak serbesttir; yeni kart ve sonraki haftanın yapısı yasaktır (§5).
 
 ## 4. Kapanış günü
 
@@ -107,7 +110,7 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 ## 7. Kötü gün ve aksama
 
 - **Kötü gün:** yalnız taban (Anki + 10 dk girdi). Gün yapıldı sayılır.
-- **1–2 gün yalnız tabanla geçerse:** görevler kalan günlere yayılır, iskelet değişmez.
+- **1–2 gün yalnız tabanla geçerse:** birleştirme kuralı (§3) uygulanır, iskelet değişmez.
 - **Tatil ya da bilinen engel:** kapanış formunda yazılır. Hafif hafta (yalnız taban, iskelet bir hafta kayar) ya da engel kısaysa yayma (ADR-0008 madde 3).
 - **Plansız tam hafta ya da daha uzun ara:** iskelet kayar, içerik sıkıştırılmaz. İki hafta ya da daha uzun aradan sonra taze başlangıç (ADR-0005).
 
@@ -115,6 +118,6 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 
 - Gün gün yapılan görevler ve yaklaşık süre (kontrol formundan)
 - Kaç gün yalnız tabanla geçti; art arda yalnız taban (tükenme belirtisi)
-- Görevlerin günlere dağılımı: en az 4 gün kuralı tutuyor mu, hafta sonuna yığılma var mı
+- Kaç gün varsayılan plana uyuldu, kaç birleştirme yapıldı, Cumartesi yetişme günü ne kadar doldu
 - Günlük Anki süresi ve kol dağılımı
 - Serbest menü dakikası (şevk göstergesi)

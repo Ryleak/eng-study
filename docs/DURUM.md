@@ -11,6 +11,7 @@
   - Kullanıcı sabit 60 dk modelini değiştirdi: her gün temas, süre güne göre, haftanın işi görev listesi. ADR-0009 yazıldı; CLAUDE.md değişmez 7, ADR-0005/0006 notları, profil güncellendi.
   - `01-oturum-ve-hafta.md` yeniden yazıldı: her gün taban (Anki + temas), 12 çekirdek görev (~270 dk), en az 4 güne yayma, Çarşamba kontrolü, Pazar kapanış, şevkli gün için serbest menü (yeni kart ve sonraki hafta yasak).
   - `02-mufredat.md` taslağı yazıldı: CD1–CD4 (B1 can-do), 12 haftalık iskelet tablosu, kelime ekseni, ölçüm haftaları, 13–24. hafta aylık taslak.
+  - Ek: kullanıcı gün gün net plan istedi. 01 §3 varsayılan gün planına çevrildi (Pzt 1-2, Sal 3-4-10, Çar 5-9, Per 7-6, Cum 11-12, Cmt 8 + yetişme, Paz kapanış). Kaçırılan gün bugünün önüne eklenir, günde en çok 2 günlük iş. ADR-0009'a ek yazıldı.
   - Bilinen gerilim: Anki 7 gün olunca D payı ~%32 (tavan %30). Anki süresi düşünce iner; 4. haftadan sonra ölçülecek.
 
 - 2026-11-23 (Faz 1, oturum 5) — karma plan modeli:
@@ -46,7 +47,7 @@
 
 ## Sıradaki adım
 
-1. Kullanıcı `01-oturum-ve-hafta.md` (görev listesi, Pazar kapanış) ve `02-mufredat.md` (CD1–CD4, 12 hafta) taslaklarını onaylayacak.
+1. Kullanıcı `01-oturum-ve-hafta.md` (gün planı, birleştirme kuralı, Pazar kapanış) ve `02-mufredat.md` (CD1–CD4, 12 hafta) taslaklarını onaylayacak.
 2. `metot/03-kelime.md`: NGSL bantları, kart sayısı, kapsam hedefi.
 3. Gemini prompt şablonları, 02 ve 03 dosyalarından sonra yazılacak.
 
