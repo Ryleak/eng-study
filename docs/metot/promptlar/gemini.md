@@ -1,6 +1,6 @@
 # Gemini prompt'ları
 
-> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) sonra gözden geçirilecek. Claude sesli konuşma prompt'u: `claude-konusma.md`.
+> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) sonra gözden geçirilecek. Prompt 5 yalnız ölçüm haftalarında (05-olcme). Claude sesli konuşma prompt'u: `claude-konusma.md`.
 > Bunu okumak zorunda değilsin. Her hafta pakette bu prompt'ların **doldurulmuş hali** olacak. Sen kopyalar, Gemini'ye yapıştırırsın. Bu dosya şablonların kaynağıdır.
 
 ## Ne zaman ne yapacaksın
@@ -149,4 +149,37 @@ Kurallar:
 3. Sonra 5 anlama sorusu yaz: 3'ü metinde doğrudan bulunan bilgi, 2'si çıkarım. Çoktan seçmeli değil, kısa cevaplı.
 4. En sona "CEVAP ANAHTARI" başlığıyla cevapları ver.
 5. Metinde kullandığın yapı örneklerini ayrıca listeleme.
+```
+
+---
+
+## Prompt 5: Ölçüm puanlaması (yalnız 0., 6. ve 12. hafta)
+
+Kaynak: `05-olcme.md` §3–4, ADR-0012. Claude'un puanını Gemini'ye **gösterme**; ayrı sohbette, metni ilk haliyle yapıştır. Rubrik tablosunu Claude ölçüm günü pakete koyar (`05-olcme.md` §3.1 ve §3.2'den aynen).
+
+```
+Sen bir İngilizce yazma/konuşma puanlayıcısısın. Aşağıdaki metni verilen rubrikle puanla.
+Öğrenci: yetişkin, ana dili Türkçe. Metin yardımsız, süreli ve iskeletsiz yazıldı (ya da konuşmanın dökümüdür).
+Görev: [GÖREV METNİ]
+Tür: [YAZI / KONUŞMA DÖKÜMÜ]
+Rubrik:
+[RUBRİK TABLOSU]
+Kurallar:
+1. Her ölçüt için yalnız şu bantlardan birini ver: A2 altı, A2, A2+, B1, B1+. İki bant arasında kalırsan alttakini ver.
+2. Her bant için metinden tek bir kanıt cümlesini aynen alıntıla ve neden o bant olduğunu tek cümleyle yaz.
+3. Metni düzeltme, yeniden yazma, öneri verme. Yalnız puanla.
+4. Hataları say: her hata için aşağıdaki kodlardan birini kullan ve kod başına sayıyı ver.
+   [HATA KODLARI]
+5. Çıktıyı yalnız şu biçimde ver:
+PUAN
+Görev başarısı: [bant] | "[alıntı]" | [gerekçe]
+Düzen ve bağlılık: ...
+Dil aralığı: ...
+Doğruluk: ...
+Akıcılık (yalnız konuşma): ...
+HATA SAYISI
+[KOD]: [sayı]
+...
+Metin:
+[METİN]
 ```

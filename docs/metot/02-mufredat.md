@@ -64,10 +64,12 @@ Ayrıntı (seçim, tarama, kart türleri, Anki ayarları): `03-kelime.md`, ADR-0
 | Hafta | Ne | Ayrıntı |
 |---|---|---|
 | 0 (Faz 2) | Başlangıç | Yerleştirme testi, 150–200 kelimelik yazı, 2 dk konuşma (metne dökülmüş) |
+| 4 | Hafif kontrol | 20 öğelik kelime üretim testi, can-do öz değerlendirmesi (~10 dk) |
 | 6 | Ara ölçüm | CD1, CD3, CD4 görevleri; hata defterindeki türlerin sıklığı |
+| 8 | Hafif kontrol | 4. haftanın aynısı |
 | 12 | Pilot sonu | 4 can-do görevi; aynı test; başlangıçla karşılaştırma |
 
-Rubrik ve puanlama `05-olcme.md`'de yazılacak. Ölçüm haftasında iskelet hızlanabilir ya da bir tekrar haftası eklenebilir; ikisi de onay ister (ADR-0008).
+Rubrik, ölçüm koşulları ve puanlama: `05-olcme.md` (ADR-0012). Ölçüm haftasında iskelet hızlanabilir ya da bir tekrar haftası eklenebilir; ikisi de onay ister (ADR-0008).
 
 ## 6. 13–24. hafta: aylık taslak
 

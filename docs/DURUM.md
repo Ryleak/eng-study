@@ -7,6 +7,13 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 9) — ölçme sistemi:
+  - Kullanıcı `04-uretim.md`'yi onayladı.
+  - 6 ölçme kararı onaylandı, ADR-0012'ye yazıldı: CEFR CV 2020'den kendi analitik rubriğimiz (yazı 4, konuşma 5 ölçüt; A2 altı–B1+ bantları); Claude + Gemini kör puan, yazıda Write & Improve dış puan, uzlaşmada alttaki bant; EF SET 50 dk 0/6/12; haftalık değerlendirmede rubrik puanı yok, sayaçlar + can-do öz değerlendirmesi (1–4); 4. ve 8. hafta ~10 dk hafif kontrol; 12. hafta başarı: her CD'de görev başarısı ≥ B1, diğer ölçütler ≥ A2+.
+  - `metot/05-olcme.md` taslağı yazıldı: takvim, çekirdek anlatı görevi (0/6/12), ölçüm koşulları, rubrik tabloları, puanlama süreci, nicel ölçüler, kelime üretim testi puanlaması (2/1/0), uyarı kuralları, 6. hafta karar tetikleyicileri, `ogrenci/olcum/` kayıt biçimi.
+  - Gemini Prompt 5 (ölçüm puanlaması) eklendi. 01 kapanış formuna can-do satırı, 02 ölçüm takvimine 4. ve 8. hafta eklendi; PLAN'daki "ayda bir seviye kontrolü" değişti.
+  - Doğrulanmadı: Write & Improve ücretsiz katmanı, EF SET soru havuzunun tekrarda değişip değişmediği, CEFR tanımlayıcı metninin ürüne kopyalanma izni.
+
 - 2026-11-23 (Faz 1, oturum 8) — üretim sistemi:
   - Kullanıcı 4 kararı onayladı, ADR-0011'e yazıldı: sesli konuşmada recast (akış bölünmez, sonda 3 maddelik özet); sabit kodlu hata kataloğu (13 kod); haftada 1 akıcılık kaydı (Cuma 4/3/2'nin 2 dk turu, ses telefonda kalır); iskelet kademeli azalır (1–5 tam, 7–11 plan, ölçüm yazıları iskeletsiz).
   - İ7 ile uyum için Prompt 1 ve 2 iki turlu yapıldı: önce kod + yanlış cümle + Türkçe ipucu, öğrenci düzeltir, 1b/2b doğrusunu ve HATA DEFTERİ bloğunu verir.
@@ -63,10 +70,9 @@
 
 ## Sıradaki adım
 
-1. `metot/04-uretim.md` taslağının kullanıcı onayı.
-2. `metot/05-olcme.md`: rubrikler, haftalık mini değerlendirme, 6. ve 12. hafta ölçümü (kelime üretim testi dahil).
-3. `metot/06-takvim-telafi.md`: telafi ve FSRS birikme parametreleri (ADR).
-4. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
+1. `metot/05-olcme.md` taslağının kullanıcı onayı.
+2. `metot/06-takvim-telafi.md`: telafi ve FSRS birikme parametreleri (ADR).
+3. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.
 
 ## Bekleyen kararlar
 

@@ -79,6 +79,7 @@ Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** 
    - En çok zorlandığın yer
    - Gelecek hafta bilinen engel (yoksa "yok")
    - Cuma 4/3/2'nin 2 dk turunun kelime sayısı (ADR-0011)
+   - Can-do öz değerlendirmesi: CD1–CD4 için birer rakam, 1–4 (ADR-0012, `05-olcme.md` §6)
 3. **Haftalık düzeltme** (Claude ile, ~20 dk, D): yazı ve konuşma metinleri, en çok 1–3 hata türü (İ7). Öğrenci yeniden yazar ya da söyler. Hata defteri güncellenir.
 4. **Yeni paket** (lojistik, kotaya sayılmaz): Claude ana plandan haftanın satırını alır, ayar düğmelerini ve gerekiyorsa kaymayı uygular (ADR-0008) ve paketi §9'a göre hazırlar.
 
