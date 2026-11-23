@@ -7,6 +7,10 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 5) — karma plan modeli:
+  - ADR-0008 yazıldı. Sabit ana plan + sabit hafta şablonu + haftalık içerik + kayma kuralları. Plan dallanmaz, yalnız ayar düğmeleriyle uyarlanır.
+  - `metot/01-oturum-ve-hafta.md` taslağı yazıldı: Pzt–Cum 60 dk, Cmt tampon, Pazar boş. Kol dakikaları G75 Ç90 D90 A65 (320 dk). Haftalık kontrol formu var. Kullanıcı onayı bekleniyor.
+  - Çalışma saati serbest (kullanıcı gün içinde yapacak). Bu karar kapandı.
 - 2026-11-23 (Faz 1, oturum 4) — ADR-0007 yazıldı:
   - Haftalık paket döngüsü kuruldu: hafta başı paket, hafta içi tek başına çalışma, tampon günde toplu düzeltme ve yeni paket.
   - SRS aracı Anki masaüstü + AnkiWeb oldu.
@@ -36,14 +40,12 @@
 
 ## Sıradaki adım
 
-1. Çalışma saati ve yeri kullanıcıdan alınacak.
-2. `metot/01-oturum-ve-hafta.md`, ADR-0007'deki haftalık paket döngüsüne göre yazılacak. İçeriği: 5+1+1 haftalık şablon, günlük 60 dk'nın bölümleri, kol dakikaları (Ç30, G25, D25, A20 → haftada 90/75/75/60 dk), tampon gün akışı.
-3. Ardından `metot/02-mufredat.md`. Pilot için 3–4 B1 can-do'su burada seçilecek.
-4. Gemini prompt şablonları, 02 ve 03 dosyalarından sonra yazılacak.
+1. Kullanıcı `01-oturum-ve-hafta.md` taslağını onaylayacak (gün düzeni, Cumartesi tampon).
+2. `metot/02-mufredat.md` ve ana plan: pilotun 12 haftası satır satır (01 §6 biçimi), 13–24. hafta aylık taslak. Pilot için 3–4 B1 can-do'su burada seçilecek.
+3. Gemini prompt şablonları, 02 ve 03 dosyalarından sonra yazılacak.
 
 ## Bekleyen kararlar
 
 - AnkiWeb'in FSRS'i telefonda uygulayıp uygulamadığı (pilotun 1. haftasında denetlenecek)
 - FSRS ile telafi parametreleri (Faz 1)
-- Günlük çalışma saati ve yeri
 - Pilot başlangıç tarihi (Faz 2)
