@@ -40,7 +40,8 @@ Henüz yok. Bu aşamada çıktılar Markdown dokümanıdır. Uygulama yığını
   - `docs/arastirma/`: NN-konu.md
   - `docs/metot/`: Faz 1 çıktıları
   - `docs/adr/`
-  - `ogrenci/`: profil, günlük kayıt, hata defteri, yazılar
+  - `ogrenci/`: profil, günlük kayıt, hata defteri, yazılar, paketler
+  - `veri/`: açık lisanslı veri dosyaları (NGSL vb.), lisans atfıyla
   - `.claude/skills/`: proje skill'leri
 - Commit: `faz-N: kısa açıklama`.
 - Dış skill ya da plugin yüklenmez. Gerekirse önce gerekçesi sunulur, onay alınır. Proje skill'leri az ve işe yarar tutulur.
@@ -53,6 +54,7 @@ Henüz derleme ya da test komutu yok.
 Proje skill'leri:
 - `/kaldigim-yerden`: DURUM ve PLAN dosyalarını okur, sıradaki adımı önerir.
 - `/arastirma-toplantisi`: konuyu paralel araştırma ajanlarına böler, sonra sentez raporu yazar.
+- `/haftalik-paket`: Pazar kapanışı: telafi ve kayma kararı, düzeltme, hata defteri, sayaçlar, düğmeler ve gelecek haftanın paketi.
 
 ## 6. Çalışma kuralları
 

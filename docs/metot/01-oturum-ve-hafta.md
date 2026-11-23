@@ -141,7 +141,7 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 | Görev | Pakette ne hazır |
 |---|---|
 | 1 Yapı | Türkçe karşılaştırmalı kısa açıklama, alıştırmalar, cevap anahtarı |
-| 2 Okuma, 9 Hızlı okuma | Metnin tamamı pakette (seviyesinde, %2–5 bilinmeyen kelime), sorular ve cevap anahtarı; varsa sesli hali için doğrudan bağlantı |
+| 2 Okuma, 9 Hızlı okuma | İki metin de Claude tarafından yazılır, tamamı pakette: görev 2 seviyesinde (%2–5 bilinmeyen kelime, haftanın yeni öğelerinin en az yarısı geçer), görev 9 daha kolay (< %2). Sorular ve cevap anahtarı. Sayım NGSL ve kelime taramasıyla yapılır (ADR-0007 ek 2) |
 | 3 Yazı, 12 Serbest yazma | Görev metni, iskelet, kullanılacak yapı ve bağlaçlar; serbest yazma için 2 konu |
 | 4 Geri bildirim | Kopyala-yapıştır hazır geri bildirim prompt'u |
 | 5, 11 Dizi | Dizinin adı, platform, sezon/bölüm numarası, izlemeden önce 5–8 anahtar kelime; özet için soru başlıkları |
@@ -152,8 +152,9 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 | Ek (serbest menü) | 2–3 ek okuma/izleme bağlantısı |
 
 **Kaynak kuralları:**
-- **Her bağlantı paket yazılmadan önce açılıp denetlenir** (çalışıyor mu, içerik ve seviye uygun mu). Denetlenemeyen bağlantı pakete girmez; uydurma bağlantı yazılmaz (değişmez 1).
+- **Kaynak havuzu:** Dizi bölümleri, model videolar ve shadowing sesleri Faz 2'de bir kez seçilip denetlenir, `ogrenci/kaynaklar.md`'ye 12 hafta için yazılır (ADR-0007 ek 2).
+- **Her bağlantı paket yazılmadan önce yeniden açılır** (o haftanın 4–6 bağlantısı). Çalışmayanın yerine havuzdan yedek konur. Denetlenemeyen bağlantı pakete girmez; uydurma bağlantı yazılmaz (değişmez 1).
 - **Dizi** Claude tarafından seçilir ve pilot boyunca aynı dizi sürer (İ9: tekrar eden kelime ve kalıp). Seçim, öğrencinin erişebildiği platformlar bilindikten sonra bir kez yapılır.
-- **Okuma metinleri** pakete metin olarak konur: kendi üretimimiz ya da kamu malı (VOA Learning English). Telifli kaynaklar yalnız bağlantı olarak verilir, kopyalanmaz (ADR-0003).
+- **Okuma metinleri** pakete metin olarak konur: Claude'un ürettiği metin (Gemini yedek, Prompt 4) ya da kamu malı (VOA Learning English). Telifli kaynaklar yalnız bağlantı olarak verilir, kopyalanmaz (ADR-0003).
 - **YouTube ve ses** yalnız bağlantı olarak verilir. Tercih sırası: öğretim kanalları (ör. BBC Learning English, VOA Learning English), sonra doğal içerik.
 - Bir bağlantı hafta içinde çalışmazsa öğrenci aramaz; görevi atlar, kapanış formuna yazar. Claude yedeğini sonraki pakete koyar.

@@ -9,7 +9,10 @@
 
 - 2026-11-23 (Faz 1, oturum 11) — paket hazırlığı:
   - Kullanıcı `06-takvim-telafi.md`'yi onayladı.
-  - Prompt 4 düzeltmeleri (P1–P2) ve `/haftalik-paket` skill tasarımı (S1–S3) seçenek ve öneriyle sunuldu, onay bekleniyor.
+  - P1–P2, S1–S3 onaylandı, ADR-0007 ek 2'ye yazıldı: okuma metinlerini (görev 2 ve 9) Claude yazar, Gemini Prompt 4 yedek; seviye NGSL 1.2 ve kelime taramasıyla sayılır (görev 2 %2–5, görev 9 < %2); Faz 2'de dizi ve 12 haftalık kaynak havuzu (`ogrenci/kaynaklar.md`), haftalık yalnız o haftanın bağlantıları yeniden açılır.
+  - Prompt 4 yedek olarak yeniden yazıldı (iki metin). 01 §9 güncellendi.
+  - `/haftalik-paket` skill'i yazıldı (akış + denetim listesi). CLAUDE.md'ye skill ve `veri/` klasörü eklendi. Faz 2'ye 3 kutu eklendi: NGSL dosyası, dizi ve kaynak havuzu, 1. hafta paketiyle skill denemesi.
+  - Faz 1'in bütün iş kutuları işaretli; yalnız kullanıcı onayı kaldı.
 
 - 2026-11-23 (Faz 1, oturum 10) — takvim ve telafi:
   - Kullanıcı `05-olcme.md`'yi onayladı.
@@ -80,8 +83,8 @@
 
 ## Sıradaki adım
 
-1. P1–P2 ve S1–S3 onayı; sonra Prompt 4 güncellemesi ve `/haftalik-paket` skill'i.
-2. Faz 1 kapanış onayı.
+1. Faz 1 kapanış onayı ("faz bitti" tanımı: kutular işaretli, çıktılar var, DURUM güncel).
+2. Faz 2'ye geçiş: pilot başlangıç tarihi, EF SET, NGSL dosyası ve tarama, dizi seçimi ve kaynak havuzu.
 
 ## Bekleyen kararlar
 
