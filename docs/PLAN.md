@@ -10,7 +10,7 @@ Bir faz bitmeden ve kullanıcı onay vermeden sonrakine geçilmez. Güncel konum
 
 Hedef: Metodu dayandıracağımız kanıtı ve pazardaki durumu toplamak.
 
-- [ ] 01 Literatür: dil öğrenme araştırmaları (SLA), meta-analizler, Türkçe konuşanların tipik hataları → `arastirma/01-literatur.md`
+- [x] 01 Literatür: dil öğrenme araştırmaları (SLA), meta-analizler, Türkçe konuşanların tipik hataları → `arastirma/01-literatur.md`
 - [x] 02 Pazar ve rakip analizi, sınav ön bilgisi → `arastirma/02-pazar-rakip.md`
 - [x] 03 CEFR müfredatı, gramer sırası, açık lisanslı kelime listeleri, gereken saatler → `arastirma/03-cefr-mufredat-kelime.md`
 - [x] 04 Tekrar algoritması (SRS), alışkanlık, motivasyon, telafi, haftalık şablon → `arastirma/04-takvim-motivasyon-telafi.md`
