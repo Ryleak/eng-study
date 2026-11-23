@@ -103,4 +103,5 @@ Sonda: "Ek (serbest menü)" bağlantıları ve boş başlıklı "Kayıtlarım" b
 1. `ogrenci/takvim.md`'yi güncelle (kayma, ölçüm).
 2. `docs/DURUM.md`'ye tek satır: hafta NN kapandı, bitme oranı, düğme değişiklikleri, kayma.
 3. Commit: `faz-3: hafta NN kapanış ve paket` (Faz 2'deki deneme haftasında `faz-2: ...`).
-4. Öğrenciye kısa rapor: bu hafta ne oldu, gelecek hafta neyi farklı, Pazartesi ilk iş ne.
+4. **Drive kopyası** (öğrenci telefondan okur): paketi HTML'e çevir ve Google Drive'daki `eng-study` klasörüne (başlıkla ara) `Hafta NN paketi` adlı Google Doc olarak yükle. Drive `create_file`, `contentMimeType: text/html`. Asıl kopya repodadır; Drive salt okuma kopyasıdır. Bu hafta takvim, kaynak havuzu ya da Gemini prompt'ları değiştiyse ilgili Drive belgesini de güncelle (`1 · Haftalık program`, `2 · Kaynaklar`, `3 · Gemini promptları`). Yükledikten sonra `read_file_content` ile denetle, bağlantıyı öğrenciye ver.
+5. Öğrenciye kısa rapor: bu hafta ne oldu, gelecek hafta neyi farklı, Pazartesi ilk iş ne.

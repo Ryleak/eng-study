@@ -56,10 +56,10 @@ Her görevin bir günü vardır. Plan her hafta aynıdır; öğrenci "bugün ne 
 | Çar | 5 Dizi 1 + özet · 9 Hızlı okuma (sesli) | 50 |
 | Per | 7 Senaryolu konuşma | 35 |
 | Cum | 11 Dizi 2 + özet · 6 4/3/2 | 55 |
-
-Beceri dağılımı: konuşma 5 güne (Sal shadowing, Çar sesli okuma, Per senaryo, Cum 4/3/2, Cmt tekrar), yazma 4 güne (Pzt, Sal, Çar, Cum), dinleme 4 güne, okuma 2 güne ve her gün Anki'ye yayılır. Her günün bir ana bloğu vardır; diğer becerilere aynı içerik üzerinden kısa dokunulur (dağıtık pratik, Kim & Webb 2022; karmaşık görev bölünmez, Donovan & Radosevich 1999).
 | Cmt | 8 Konuşma tekrarı · **yetişme günü** (geride kalan varsa) | 20 |
 | Paz | Kapanış (§4) | ~20 |
+
+Beceri dağılımı: konuşma 5 güne (Sal shadowing, Çar sesli okuma, Per senaryo, Cum 4/3/2, Cmt tekrar), yazma 4 güne (Pzt, Sal, Çar, Cum), dinleme 4 güne, okuma 2 güne ve her gün Anki'ye yayılır. Her günün bir ana bloğu vardır; diğer becerilere aynı içerik üzerinden kısa dokunulur (dağıtık pratik, Kim & Webb 2022; karmaşık görev bölünmez, Donovan & Radosevich 1999).
 
 Gün içinde sıra: satırda yazdığı gibi. **Tasarım önerisi (04 §7.3):** Anki ve kısa görevler sabah, uzun üretim (3, 7) akşam.
 
