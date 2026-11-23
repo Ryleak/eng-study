@@ -1,6 +1,6 @@
 # 02 — Müfredat ve ana plan (pilot: 12 hafta + 13–24. hafta taslağı)
 
-> Durum: **Taslak, onay bekliyor** · 2026-11-23
+> Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0004 (CEFR'e bağlılık), ADR-0006 (pilot hedefi K3, NGSL), ADR-0008 (sabit ana plan), ADR-0009 (haftalık görev listesi). Kaynak: `arastirma/03` §1–3, §4.3, §9.
 
 Bu dosya ADR-0008'deki birinci katmandır: **iskelet**. Her hafta bir satırdır; satır, `01-oturum-ve-hafta.md`'deki 12 çekirdek görevin içeriğini belirler. İskelet yalnız ölçüm haftasında (6. ve 12.), kullanıcı onayıyla değişir.
@@ -51,6 +51,8 @@ Sütunlar `01-oturum-ve-hafta.md` görevlerine bağlanır: Yapı → görev 1; Y
 Not: Dizi bölümleri (görev 5, 11) iskelete bağlı değildir; pilot boyunca Claude'un seçtiği aynı diziye devam edilir (İ9). Konuşma senaryosunun model videosu ve bütün kaynaklar haftalık pakette hazır gelir (`01` §9).
 
 ## 4. Kelime ekseni
+
+Ayrıntı (seçim, tarama, kart türleri, Anki ayarları): `03-kelime.md`, ADR-0010.
 
 - **Kart kaynağı:** İlk 4 hafta NGSL ilk ~1.000 içinden **üretimde kullanamadığın** kelimeler ve haftanın kalıpları; 5. haftadan sonra NGSL ~1.000–2.000 ve NGSL-Spoken kalıpları. Gerekçe: profilde alıcı kelime üretkenden önde; üretken kelime alıcıya yetişmeli (`arastirma/03` §4.3). Bu sıralama bir **tasarım önerisidir**; Faz 2'deki kelime testi başlangıç bandını düzeltir.
 - **Kart biçimi:** ADR-0007 (her kelimeye 4–5 cümle, Türkçeden İngilizceye üretim).
