@@ -1,14 +1,14 @@
 # Gemini prompt'ları
 
-> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir. Prompt 4 (okuma) sonra gözden geçirilecek.
+> Durum: **taslak.** Prompt 1, 2 ve 3 kullanılabilir; 1 ve 2 iki turludur, önce ipucu sonra doğrusu (ADR-0011). Prompt 4 (okuma) sonra gözden geçirilecek. Claude sesli konuşma prompt'u: `claude-konusma.md`.
 > Bunu okumak zorunda değilsin. Her hafta pakette bu prompt'ların **doldurulmuş hali** olacak. Sen kopyalar, Gemini'ye yapıştırırsın. Bu dosya şablonların kaynağıdır.
 
 ## Ne zaman ne yapacaksın
 
 | Gün | Görev | Prompt | Ne yaparsın | Çıktıyı ne yaparsın |
 |---|---|---|---|---|
-| Salı | 4 Geri bildirim | 1 | Yazdığın metni prompt'un altına yapıştır | Hataları oku, metni **kendin** yeniden yaz, sonra prompt 1b ile kontrol ettir. HATA DEFTERİ satırlarını haftalık dosyana yapıştır |
-| Perşembe | 7 Konuşma | 2 | Claude sesli konuşmasının metnini yapıştır | HATA DEFTERİ satırlarını haftalık dosyana yapıştır |
+| Salı | 4 Geri bildirim | 1, 1b | Yazdığın metni prompt'un altına yapıştır | İpuçlarını oku, metni **kendin** baştan yeniden yaz, 1b ile kontrol ettir. 1b'nin HATA DEFTERİ bloğunu haftalık dosyana yapıştır |
+| Perşembe | 7 Konuşma | 2, 2b | Claude sesli konuşmasının metnini yapıştır | İşaretli cümlelerden 3'ünü kendin düzelt, 2b ile kontrol ettir. 2b'nin HATA DEFTERİ bloğunu haftalık dosyana yapıştır |
 | Pazar | Paket hazırlığı | 3 ve 4 | Claude'un verdiği doldurulmuş prompt'u yapıştır | Çıktının tamamını Claude'a yapıştır. Claude denetler, pakete koyar |
 
 Kurallar:
@@ -17,24 +17,35 @@ Kurallar:
 
 ---
 
+## Hata kodları (Prompt 1 ve 2 bunları kullanır)
+
+Kaynak: `04-uretim.md` §5.1, ADR-0011. Prompt'lara aynen kopyalanır:
+
+```
+ART artikel | S3 3. tekil -s ve özne-fiil uyumu | DO do/does/did ile soru ve olumsuz | SIRA söz dizimi, zarfın yeri | ILGI ilgi cümlesi | PP present perfect ↔ past simple | ZAMAN diğer zaman seçimi ve biçimi | EDAT edat | OZNE düşen özne, eksik it/there | COGUL tekil-çoğul, sayılabilirlik | BAG bağlaç ve cümle bağlama | KELIME kelime seçimi, eşdizim | DIGER katalogda olmayan
+```
+
+---
+
 ## Prompt 1: Yazı geri bildirimi (Salı, görev 4)
 
 ```
 Sen İngilizce öğretmenisin. Öğrencin yetişkin, ana dili Türkçe, seviyesi yaklaşık A2–B1.
 Bu haftanın yapısı: [HAFTANIN YAPISI]
+Bu haftanın odak hatası: [ODAK HATA]
+Hata kodları (yalnız bunları kullan):
+[HATA KODLARI]
+
 Aşağıdaki metni değerlendir. Kurallar:
-1. Metni baştan yazma. Düzeltilmiş tam metin verme.
-2. En sık ya da en önemli EN FAZLA 3 hata türünü seç. Diğer hataları görmezden gel.
-3. Önce bu haftanın yapısıyla ilgili hatalara bak, sonra Türkçeden gelen tipik hatalara (artikel a/an/the, 3. tekil -s, do/does/did, söz dizimi, ilgi cümlesi who/which/that, present perfect, edatlar, öznenin düşmesi).
+1. Metni baştan yazma. Düzeltilmiş tam metin verme. DOĞRU BİÇİMİ BU TURDA VERME.
+2. En sık ya da en önemli EN FAZLA 3 hata türü seç. Diğer hataları görmezden gel.
+3. Öncelik: önce bu haftanın yapısı, sonra odak hata, sonra anlamı bozan hatalar, sonra diğerleri.
 4. Her hata türü için şunu yaz:
-   - Tür adı (Türkçe)
-   - Metnimden 1–2 örnek: "yanlış cümle" → "doğru cümle"
-   - 1–2 cümlelik Türkçe açıklama (Türkçe ile karşılaştırarak)
+   - Kod ve Türkçe tür adı
+   - Metnimden 1–2 yanlış cümle (olduğu gibi)
+   - Türkçe bir ipucu: nereye bakmam gerektiğini söyle, cevabı söyleme (örn. "Fiilin zamanına bak: 'yesterday' ne zaman?")
 5. Sonunda bir iyi yanımı söyle (tek cümle).
-6. En sona tam olarak şu biçimde bir blok koy:
-HATA DEFTERİ
-tür | yanlış | doğru
-(her hata türü için bir satır)
+6. Sonra şunu yaz: "Metnini baştan yeniden yaz ve buraya yapıştır."
 
 Metnim:
 [METNİNİ BURAYA YAPIŞTIR]
@@ -43,7 +54,13 @@ Metnim:
 ### Prompt 1b: Yeniden yazdıktan sonra (aynı sohbette)
 
 ```
-Metni yeniden yazdım. Yalnız az önceki 3 hata türüne bak: düzelmiş mi? Her tür için "düzeldi" ya da "hâlâ var: örnek → doğrusu" yaz. Yeni hata türü ekleme.
+Metni yeniden yazdım. Yalnız az önceki 3 hata türüne bak. Yeni hata türü ekleme.
+Her tür için:
+- "düzeldi" ya da
+- "hâlâ var" + yanlış cümle → doğrusu + bir cümlelik Türkçe açıklama (Türkçe ile karşılaştırarak).
+En sona tam olarak şu biçimde bir blok koy. İlk metnimdeki her yanlış cümle için bir satır; "doğru" sütununa doğru biçimi yaz:
+HATA DEFTERİ
+kod | yanlış | doğru
 
 [YENİ METNİ YAPIŞTIR]
 ```
@@ -54,19 +71,33 @@ Metni yeniden yazdım. Yalnız az önceki 3 hata türüne bak: düzelmiş mi? He
 
 ```
 Sen İngilizce öğretmenisin. Öğrencin yetişkin, ana dili Türkçe, seviyesi yaklaşık A2–B1.
-Aşağıda bir konuşma pratiğinin yazıya dökülmüş hali var. "Ben:" satırları öğrencinin, diğerleri karşı tarafın. Yalnız öğrencinin satırlarına bak.
+Aşağıda sesli bir konuşma pratiğinin yazıya dökülmüş hali var. "Ben:" satırları ya da kullanıcı satırları öğrencinin, diğerleri karşı tarafın. Yalnız öğrencinin satırlarına bak.
 Bu haftanın senaryosu: [SENARYO]
+Bu haftanın yapısı: [HAFTANIN YAPISI]
+Bu haftanın odak hatası: [ODAK HATA]
+Hata kodları (yalnız bunları kullan):
+[HATA KODLARI]
+
 Kurallar:
 1. Noktalama, büyük harf ve ses tanıma hatalarını yok say. Konuşmada doğal olan yarım cümleleri hata sayma.
-2. EN FAZLA 3 hata türü seç (dilbilgisi ya da kelime seçimi). Anlamı bozan hatalar önce.
-3. Her tür için: Türkçe tür adı, 1–2 örnek "söylediğim" → "doğrusu", 1 cümle Türkçe açıklama.
-4. Sonra "Daha doğal söyleyiş" başlığıyla, söylediğim 2–3 cümlenin bir anadilin söyleyeceği halini ver.
-5. En sona tam olarak şu biçimde bir blok koy:
-HATA DEFTERİ
-tür | yanlış | doğru
+2. EN FAZLA 3 hata türü seç. Öncelik: haftanın yapısı, odak hata, anlamı bozan hata.
+3. Her tür için: kod ve Türkçe tür adı, söylediğim 1–2 yanlış cümle (olduğu gibi), Türkçe bir ipucu. DOĞRU BİÇİMİ BU TURDA VERME.
+4. Sonra şunu yaz: "İşaretli cümlelerden 3'ünün doğrusunu yaz ve buraya yapıştır."
 
 Konuşma metni:
 [METNİ BURAYA YAPIŞTIR]
+```
+
+### Prompt 2b: Düzelttikten sonra (aynı sohbette)
+
+```
+Düzelttiğim cümleler aşağıda. Her biri için "doğru" ya da "hâlâ yanlış: → doğrusu" yaz.
+Sonra "Daha doğal söyleyiş" başlığıyla, konuşmada söylediğim 2–3 cümlenin anadili İngilizce olan birinin söyleyeceği halini ver.
+En sona tam olarak şu biçimde bir blok koy. İşaretlediğin her yanlış cümle için bir satır:
+HATA DEFTERİ
+kod | yanlış | doğru
+
+[DÜZELTTİĞİN CÜMLELERİ YAPIŞTIR]
 ```
 
 ---
