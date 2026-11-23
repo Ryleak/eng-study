@@ -15,3 +15,4 @@ Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da d
 | [0009](0009-her-gun-dokunus-haftalik-gorev.md) | Her gün dokunuş, haftalık görev listesi, esnek süre | Kabul |
 | [0010](0010-kelime-sistemi.md) | Kelime sistemi: seçim, tarama, kart türleri, üretim yönü, FSRS ayarları | Kabul |
 | [0011](0011-uretim-sistemi.md) | Üretim sistemi: konuşmada recast, hata kataloğu, akıcılık kaydı, iskelet azaltma | Kabul |
+| [0012](0012-olcme-sistemi.md) | Ölçme sistemi: rubrik, puanlayıcılar, EF SET, 4./8. hafta kontrolü, başarı ölçütü | Kabul |

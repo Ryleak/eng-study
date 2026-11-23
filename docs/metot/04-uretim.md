@@ -1,6 +1,6 @@
 # 04 — Üretim: yazma, konuşma ve geri bildirim
 
-> Durum: **Taslak**, kullanıcı onayı bekleniyor · 2026-11-23
+> Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0006 (İ2, İ6, İ7, İ8, İ10, İ12), ADR-0007 (Claude/Gemini iş bölümü), ADR-0008 (odak hata düğmesi), ADR-0011 (bu dosyanın kararları).
 > Görevlerin günü ve süresi: `01-oturum-ve-hafta.md` §3. Haftanın yapısı, bağlacı, yazı türü ve senaryosu: `02-mufredat.md` §3. Prompt'lar: `promptlar/gemini.md`, `promptlar/claude-konusma.md`.
 
@@ -191,4 +191,4 @@ Ses dosyası, gerçek ad, e-posta bu dosyaya girmez (değişmez 8).
 
 - iPhone Sesli Notlar'da İngilizce döküm ve iOS Claude sesli modunun metin dökümü **doğrulanmadı**; pilotun 1. haftasında denenecek.
 - Görev 7'nin süresi (~35 dk) Prompt 2b ile birkaç dakika uzayabilir. Pilotun ilk 2 haftasında ölçülür; aşarsa 2b Cumartesiye (görev 8'in önüne) kayar.
-- Rubrik ve ölçüm görevleri `05-olcme.md`'de.
+- Rubrik ve ölçüm görevleri `05-olcme.md`'de (ADR-0012).
