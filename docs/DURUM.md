@@ -7,6 +7,13 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 8) — üretim sistemi:
+  - Kullanıcı 4 kararı onayladı, ADR-0011'e yazıldı: sesli konuşmada recast (akış bölünmez, sonda 3 maddelik özet); sabit kodlu hata kataloğu (13 kod); haftada 1 akıcılık kaydı (Cuma 4/3/2'nin 2 dk turu, ses telefonda kalır); iskelet kademeli azalır (1–5 tam, 7–11 plan, ölçüm yazıları iskeletsiz).
+  - İ7 ile uyum için Prompt 1 ve 2 iki turlu yapıldı: önce kod + yanlış cümle + Türkçe ipucu, öğrenci düzeltir, 1b/2b doğrusunu ve HATA DEFTERİ bloğunu verir.
+  - `metot/04-uretim.md` taslağı yazıldı: cümle birleştirme alıştırması, yazı akışı, iskelet takvimi, konuşma akışı, tekrar turu, 4/3/2, sesli okuma, shadowing adımları, geri bildirim kuralları, hata kataloğu, odak hata ve kapanma kuralı, haftalık dosya ("Kayıtlarım"), pilot ölçüleri.
+  - `promptlar/claude-konusma.md` yazıldı (senaryo şablonu + tekrar turu satırı). 01 §4 kapanış formuna kelime sayısı satırı eklendi.
+  - Doğrulanmadı: iPhone Sesli Notlar İngilizce dökümü, iOS Claude sesli modunun metin dökümü. Pilotun 1. haftasında denenecek.
+
 - 2026-11-23 (Faz 1, oturum 7) — kelime sistemi:
   - Kullanıcı `01-oturum-ve-hafta.md` ve `02-mufredat.md`'yi onayladı.
   - Kelime kararları onaylandı ve ADR-0010'a yazıldı: karma seçim (~%60 NGSL sırası, ~%40 haftanın içeriği); Faz 2'de NGSL 1–1.000 öz-tarama; kart türleri kelime %50, kalıp %30, hata %20; yalnız TR→EN üretim, Again/Good; FSRS 0,90 ve en uzun aralık 180 gün; "~4.000 kelime" = NGSL + NAWL, B2–C1 hedefi.
@@ -56,7 +63,7 @@
 
 ## Sıradaki adım
 
-1. `metot/04-uretim.md`: yazma ve konuşma sistemi (cümle birleştirme, görev tekrarı, 4/3/2, shadowing, geri bildirim kuralları).
+1. `metot/04-uretim.md` taslağının kullanıcı onayı.
 2. `metot/05-olcme.md`: rubrikler, haftalık mini değerlendirme, 6. ve 12. hafta ölçümü (kelime üretim testi dahil).
 3. `metot/06-takvim-telafi.md`: telafi ve FSRS birikme parametreleri (ADR).
 4. Gemini Prompt 4'ü gözden geçirmek, `/haftalik-paket` skill'ini yazmak.

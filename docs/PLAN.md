@@ -28,7 +28,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Haftalık görev listesi ve her gün taban (dört kol dengesi) → `metot/01-oturum-ve-hafta.md` (ADR-0008, ADR-0009)
 - [x] Pilot müfredatı ve ana plan (12 hafta tam, 13–24. hafta aylık taslak; ADR-0008): yapı sırası, bağlama dizisi, can-do CD1–CD4, kelime ekseni → `metot/02-mufredat.md` (onaylı; B2–C1 Faz 4 sonrası)
 - [x] Kelime sistemi: liste seçimi (NGSL ve diğerleri), kalıplaşmış ifadeler, tekrar algoritması seçimi (ADR-0010) → `metot/03-kelime.md`
-- [ ] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları → `metot/04-uretim.md`
+- [x] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları (ADR-0011) → `metot/04-uretim.md` (taslak, onay bekliyor)
 - [ ] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, ayda bir seviye kontrolü → `metot/05-olcme.md`
 - [ ] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı) → `metot/06-takvim-telafi.md`
 - [ ] Gemini prompt şablonları (paket, kart CSV'si, yazı ve konuşma düzeltmesi; ADR-0007) → `metot/promptlar/`
@@ -74,6 +74,6 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 ## Açık sorular
 
 - Telafi algoritmasının parametreleri (04 raporu §11). Karar Faz 1'de.
-- Konuşma pratiği hangi kanaldan yapılacak (yazılı sohbet, ses kaydı + metne dökme, uygulama)? Karar Faz 1'de.
+- ~~Konuşma pratiği hangi kanaldan yapılacak?~~ Kapandı: iOS Claude sesli senaryo + Gemini düzeltme (ADR-0011, `metot/04-uretim.md`).
 - Pilotun başlangıç tarihi.
 - Metodun adı.
