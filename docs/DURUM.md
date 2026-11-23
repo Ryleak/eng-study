@@ -7,6 +7,10 @@
 
 ## Son yapılanlar
 
+- 2026-11-23 (Faz 1, oturum 3) — kelime tekrarı kararları (kullanıcı onayladı, `03-kelime.md` yazılınca oraya işlenecek):
+  - Kart biçimi B: FSRS takvimi kalır, tekrarın yüzü değişir. Yeni öğe kısa tanıtımla gelir; tekrarlarda Claude her seferinde yeni bir bağlam cümlesi üretir (boşluk doldurma, cümle içinde TR→EN, "bu kelimeyle cümle kur"). Hafızadan çağırma şart; sadece okuyup tanımak tekrar sayılmaz. İlgi alanı kişiselleştirmesi şimdilik yok.
+  - Eş/zıt anlam: Yeni kelimeler anlam kümesiyle (eş/zıt anlamlı çiftler) birlikte verilmez, ayrı günlere dağıtılır; tematik kümeler serbest. İlişki, ilk kelime oturduktan sonra ona dayanarak kurulur. B1–B2 sonrası eş anlam, yazıda başka sözcükle ifade etme ve nüans için kullanılır. Künyeler (Tinkham 1993, Waring 1997, Nation 2000) doğrulanmadı.
+  - Kullanıcı "en sık ~4000 kelime" hedefini sordu: omurga zaten NGSL 1.2 (~2800) + NGSL-Spoken. Kapsam hedefi ve sonrası (alan kelimesi) 03-kelime'de netleşecek.
 - 2026-11-23 (Faz 1, oturum 2):
   - Kullanıcı `00-ilkeler.md`'yi onayladı (İ1–İ13). Dosya "Onaylı" işaretlendi.
   - Kullanıcı günlük çalışmanın nasıl olacağını sordu. Kaynaklar 03 raporunda adlı ama oturuma bağlanmadı; araç kararları (SRS aracı, konuşma kanalı) açık. Bunlar 01-oturum-ve-hafta ile birlikte kapanacak.
