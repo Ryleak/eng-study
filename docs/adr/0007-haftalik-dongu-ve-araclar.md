@@ -1,0 +1,53 @@
+# ADR-0007: Haftalık paket döngüsü, Anki ve iş bölümü (Claude / Gemini)
+
+- Durum: Kabul edildi · 2026-11-23
+- İlgili değişmezler: CLAUDE.md §3 madde 3, 7; ADR-0005, ADR-0006 (K4, madde 7)
+- Değiştirdiği karar: kart biçimi B (DURUM, Faz 1 oturum 3)
+
+## Bağlam
+Günlük çalışmayı Claude'un oturum içinde yürütmesi her gün token harcatıyor. Kullanıcı haftada bir paket alıp hafta boyunca tek başına çalışmayı ve toplu üretim işlerini kendi Gemini aboneliğinde yapmayı istiyor. Kart biçimi B'de Claude her tekrarda yeni bir bağlam cümlesi üretiyordu. Kullanıcı tek başına çalışırken bu mümkün değil.
+
+## Karar
+
+**1. Haftalık döngü.**
+- Hafta başı paket gelir: 5 günlük plan, Anki CSV'si, okuma ve dinleme kaynakları, yazı ve konuşma görevleri.
+- Hafta içinde kullanıcı tek başına çalışır. Yazıları ve sesli konuşma metinleri tek bir haftalık dosyada birikir.
+- Tampon günde önce telafi yapılır, ardından tek oturumda toplu düzeltme, hata defteri ve bir sonraki haftanın paketi.
+- Yazı geri bildirimi haftalık ve gecikmelidir.
+
+**2. SRS aracı.**
+- Windows'ta Anki masaüstü (ücretsiz, FSRS'li), telefonda Safari üzerinden AnkiWeb. İkisi eşitlenir.
+- AnkiWeb'in FSRS takvimini aynen uyguladığı doğrulanmadı. Pilotun ilk haftasında denetlenir.
+- AnkiMobile ücretli olduğu için dışarıda bırakıldı.
+
+**3. Kart biçimi B'nin yeni hali.**
+- Her kelime için hafta başında 4–5 bağlam cümlesi hazırlanır. Kart şablonu her tekrarda bunlardan birini rastgele gösterir.
+- Hafızadan çağırma şartı korunur: boşluk doldurma ve cümle içinde TR→EN.
+- Sonsuz yeni cümle yerine sınırlı bir havuz kullanılır. Bu, kart biçimi B'den bilinçli bir ödündür.
+
+**4. İş bölümü.**
+- **Gemini (kullanıcının aboneliği, elle kopyala-yapıştır):** toplu üretim.
+  - Bağlam cümleleri ve CSV
+  - Okuma metni ve sorular
+  - Günlük yazı düzeltmesi
+  - Konuşma metni düzeltmesi
+- **Claude (bu repo):**
+  - Metot ve müfredat
+  - Haftalık planın iskeleti
+  - Gemini prompt şablonları
+  - Haftalık değerlendirme: hata defteri, ilerleme, metot düzeltmesi
+- Prompt şablonları repoda sabit tutulur. Gemini'nin çıktısı sabit bir biçimde döner (CSV sütunları, hata listesi biçimi), böylece Claude'a dönüş kısa ve ucuz olur.
+- Claude her hafta Gemini çıktısından örneklem alıp denetler: seviye uygun mu, cümle doğal mı.
+
+## Sonuçlar
+- `/gunluk-oturum` skill'i yerine haftalık paket ve değerlendirme akışı kurulur.
+- Gemini prompt şablonları Faz 1'e kutu olarak eklendi. Şablonlar ancak müfredat ve kelime sistemi yazıldıktan sonra kesinleşir.
+- Tutarlılık riski var: aynı işi iki model yapıyor. Bunu sabit şablonlar ve haftalık örneklem denetimi azaltır.
+
+## Reddedilen seçenekler
+- Takvimi repoda dosya olarak tutup oturumu her gün Claude'a yürütmek (`py-fsrs`): her gün token harcatır, kullanıcı istemedi.
+- Claude'un Gemini API'sini çağırması:
+  - Abonelik API kredisi içermez, API ayrı faturalanır. Ücretsiz katmanın limitleri ve veri kullanım koşulları doğrulanmadı.
+  - Claude'un istemi yazıp yanıtı okuması yine token harcar.
+  - API anahtarı sohbete ya da repoya girmemeli.
+- Haftada hiç düzeltme yapmamak: İ7 (odaklı geri bildirim ve yeniden yazma) döngüsü kopar.
