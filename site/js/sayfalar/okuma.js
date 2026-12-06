@@ -388,7 +388,7 @@ function okuyucuCiz(kok, baglam, parca) {
         <button type="button" class="btn ince${dinlemeDurum === 'caliyor' ? ' birincil' : ''}" id="dinle-btn">${dinlemeDurum === 'caliyor' ? '⏸ Duraklat' : dinlemeDurum === 'duraklatildi' ? '▶ Devam et' : '🔊 Parçayı dinle'}</button>
         <button type="button" class="btn ince" id="dinle-dur-btn" style="${dinlemeDurum === 'bosta' ? 'display:none' : ''}">■ Durdur</button>
         <select id="dinle-hiz" aria-label="Okuma hızı">
-          ${[0.8, 0.9, 1, 1.15, 1.3].map((r) => `<option value="${r}"${dinlemeHiz === r ? ' selected' : ''}>${r}× hız</option>`).join('')}
+          ${[0.8, 0.9, 1, 1.15, 1.3, 1.5, 1.75, 2].map((r) => `<option value="${r}"${dinlemeHiz === r ? ' selected' : ''}>${r}× hız</option>`).join('')}
         </select>
         <span class="dinle-durum" id="dinle-durum">P1, P2… numarasına tıklayarak istediğin paragraftan dinleyebilirsin.</span>
       </div>` : ''}
