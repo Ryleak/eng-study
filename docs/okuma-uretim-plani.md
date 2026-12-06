@@ -1,6 +1,6 @@
 # Okuma Kütüphanesi Üretim Planı (Hedef: 150 Özgün Parça, A1–C1)
 
-> **Durum:** 35 / 150 parça hazır (Paket 03 tamam).
+> **Durum:** 45 / 150 parça hazır (Paket 04 tamam).
 > **Amaç:** Yeni bir sohbette (hafif/hızlı bir ajanla) az token harcayarak her seferinde **1 paket (10 parça)** üretip `site/veri/okuma.json` dosyasına eklemek, otomatik testten geçirmek ve yayına almak.
 
 ---
@@ -91,7 +91,7 @@ docs/okuma-uretim-plani.md dosyasını oku. Sıradaki ilk boş [ ] paketteki 10 
 | [x] | **Paket 01** | 15/15 | A1–C1 | Başlangıç seti + 5 derin vaka (*Mary Celeste*, *Rosetta Stone*, *Bystander Effect*, *Placebo*, *Ship of Theseus*) |
 | [x] | **Paket 02** | 10 | **A1** | Günlük Yaşam, Seyahat, Yemek, Aile (tren yolculuğu, yeni şehirde ilk gün, sokak yemekleri, kütüphane kartı, hava durumu, bisikletle işe gitmek, küçük bir kafe, evcil hayvan, hafta sonu pikniği, eski bir fotoğraf) |
 | [x] | **Paket 03** | 10 | **A1–A2** | Kültür, Spor, Teknoloji, Doğa (çay kültürü, maraton koşmak, akıllı saatler, arıların önemi, gece trenleri, dünya mutfakları, ikinci el kitapçılar, müzik ve yürüyüş, güneş enerjisi, şehir parkları) |
-| [ ] | **Paket 04** | 10 | **A2** | Tarih, Biyografi, Keşif (matbaanın icadı, ilk posta pulu, pusula, kağıdın yolculuğu, ilk sinema gösterimi, deniz fenerleri, tuz ticareti, olimpik oyunların kökeni, ilk bisikletler, saat kuleleri) |
+| [x] | **Paket 04** | 10 | **A2** | Tarih, Biyografi, Keşif (matbaanın icadı, ilk posta pulu, pusula, kağıdın yolculuğu, ilk sinema gösterimi, deniz fenerleri, tuz ticareti, olimpik oyunların kökeni, ilk bisikletler, saat kuleleri) |
 | [ ] | **Paket 05** | 10 | **A2–B1** | Sağlık & Beden (yürüyüşün beyne etkisi, su içme miti, mavi ışık ve uyku, kahkaha ve stres, el yıkamanın tarihi, müzik ve odaklanma, renklerin ruh haline etkisi, esnemenin bulaşıcılığı, tat ve koku ilişkisi, soğuk duş) |
 | [ ] | **Paket 06** | 10 | **B1** | Tarih & Gizem (Voynich El Yazması, D.B. Cooper vakası, Kayıp Roanoke Kolonisi, Tunguska olayı, Paskalya Adası heykelleri, Antikythera mekanizması, Nazca çizgileri, Pompeii’nin son günü, İpek Yolu kervanları, Terra Cotta ordusu) |
 | [ ] | **Paket 07** | 10 | **B1** | Doğa & Hayvanlar (ahtapot zekâsı, göçmen kuşların yön bulması, mantar ağları, kutup ayılarının kürkü, mercan resifleri, karınca kolonileri, balinaların şarkıları, çöl bitkileri, uyuyan yanardağlar, derin deniz canlıları) |

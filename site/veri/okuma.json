@@ -3344,6 +3344,1056 @@
           "aciklama": "2. paragrafta ailelerin hafta sonları basit bir öğle yemeği için çimlerin üzerine örtü serdiği yazıyor."
         }
       ]
+    },
+    {
+      "id": "a2-invention-of-printing",
+      "seviye": "A2",
+      "konu": "Tarih & İcat",
+      "baslik": "The Invention of the Printing Press",
+      "metin": [
+        "Before the fifteenth century, people copied every book by hand. Monks and scribes spent months writing a single volume on expensive parchment. Because this work was very slow, books were rare and only rich families or universities could buy them.",
+        "Around 1440, a German inventor named Johannes Gutenberg changed history in the city of Mainz. He created a printing press with movable metal letters. Workers arranged these small letters into words, covered them with ink, and pressed them onto paper. After printing a page, they could reuse the same metal letters for a new page.",
+        "This clever machine made books much faster and cheaper to produce. Within fifty years, printing shops opened across Europe and millions of books reached ordinary people. More citizens learned to read, and new ideas in science and education spread quickly from one country to another."
+      ],
+      "kelimeler": [
+        {
+          "en": "century",
+          "tr": "yüzyıl"
+        },
+        {
+          "en": "rare",
+          "tr": "nadir"
+        },
+        {
+          "en": "inventor",
+          "tr": "mucit"
+        },
+        {
+          "en": "reuse",
+          "tr": "yeniden kullanmak"
+        },
+        {
+          "en": "spread",
+          "tr": "yayılmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 1 ('buy them') refer to?",
+          "secenekler": [
+            "Monks and scribes",
+            "Books",
+            "Rich families",
+            "Universities"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta kitapların nadir olduğu ve sadece zengin ailelerin ya da üniversitelerin onları (books) alabildiği belirtiliyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"costing a lot of money\".",
+          "cevap": "expensive",
+          "aciklama": "1. paragrafta 'expensive' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"smart or well-designed\".",
+          "cevap": "clever",
+          "aciklama": "3. paragrafta 'clever' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Gutenberg used movable wooden letters in his first press.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta hareketli metal harfler (movable metal letters) kullandığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Gutenberg became the richest man in Mainz after 1440.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Gutenberg'in zengin olup olmadığı metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why could workers print new pages quickly with Gutenberg’s press?",
+          "secenekler": [
+            "They bought paper from universities",
+            "They could use the same metal letters again",
+            "Monks helped them copy books by hand",
+            "Each book had only one short page"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta işçilerin aynı metal harfleri yeni bir sayfa için yeniden kullanabildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What was a major result of the printing press in Europe?",
+          "secenekler": [
+            "Fewer people wanted to go to school",
+            "Books became more expensive than parchment",
+            "More ordinary people learned to read and shared ideas",
+            "Printing shops closed after fifty years"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta daha fazla vatandaşın okumayı öğrendiği ve yeni fikirlerin hızla yayıldığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-first-postage-stamp",
+      "seviye": "A2",
+      "konu": "Tarih & İletişim",
+      "baslik": "The First Postage Stamp",
+      "metin": [
+        "In the early nineteenth century, sending a letter in Britain was confusing and costly. The price depended on the distance and the number of sheets inside the envelope. Usually, the person who received the letter had to pay for the delivery, not the sender. Sometimes people refused to accept a letter because they did not have enough money.",
+        "A teacher and reformer named Rowland Hill proposed a simple solution in 1837. He suggested a small paper label with glue on the back that senders could buy in advance. In May 1840, Britain issued the world’s first adhesive postage stamp, known as the Penny Black.",
+        "The Penny Black showed a portrait of young Queen Victoria and cost just one penny. Soon, letters could travel anywhere in the country for the same low price. People wrote to friends and family much more often, and other countries quickly copied the British stamp system."
+      ],
+      "kelimeler": [
+        {
+          "en": "costly",
+          "tr": "masraflı"
+        },
+        {
+          "en": "delivery",
+          "tr": "teslimat"
+        },
+        {
+          "en": "refuse",
+          "tr": "reddetmek"
+        },
+        {
+          "en": "solution",
+          "tr": "çözüm"
+        },
+        {
+          "en": "portrait",
+          "tr": "portre"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('they did not have enough money') refer to?",
+          "secenekler": [
+            "Senders",
+            "People who received the letter",
+            "Postmen",
+            "Teachers"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta mektubu alan kişilerin (people) yeterli paraları olmadığı için teslimatı reddedebildiği yazıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"expensive\".",
+          "cevap": "costly",
+          "aciklama": "1. paragrafta 'costly' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"an answer to a problem\".",
+          "cevap": "solution",
+          "aciklama": "2. paragrafta 'solution' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Before 1840, the sender always paid for the letter in Britain.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta genellikle gönderenin değil, mektubu alan kişinin ödeme yaptığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Penny Black was printed in three different colors.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — pulun üç farklı renkte basıldığına dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Who suggested the idea of a prepaid paper stamp?",
+          "secenekler": [
+            "Queen Victoria",
+            "Rowland Hill",
+            "A British postman",
+            "A French artist"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta öğretmen ve reformcu Rowland Hill'in 1837'de bu çözümü önerdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did the Penny Black change communication in Britain?",
+          "secenekler": [
+            "It made letters travel slower",
+            "Only rich people could send mail",
+            "People wrote letters to each other much more often",
+            "Other countries banned British letters"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta insanların arkadaşlarına ve ailelerine çok daha sık mektup yazdığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-history-of-the-compass",
+      "seviye": "A2",
+      "konu": "Tarih & Keşif",
+      "baslik": "How the Compass Guided Sailors",
+      "metin": [
+        "Long before modern GPS devices, sailors had to watch the sun and stars to find their way at sea. On cloudy days or dark nights, however, the sky disappeared and ships easily got lost. Crossing an open ocean was a dangerous journey, and crews often stayed close to the coast.",
+        "More than two thousand years ago, people in ancient China discovered a special dark stone called lodestone. When they shaped it into a spoon or needle and let it float on water, it always pointed south or north. At first, they used this magnetic tool for fortune-telling and building design.",
+        "By the eleventh century, Chinese sailors began using the magnetic compass to navigate the ocean. Soon, Arab and European traders learned about the instrument too. With a reliable compass on board, captains could sail safely through fog and storm, opening new sea routes around the world."
+      ],
+      "kelimeler": [
+        {
+          "en": "sailor",
+          "tr": "denizci"
+        },
+        {
+          "en": "dangerous",
+          "tr": "tehlikeli"
+        },
+        {
+          "en": "float",
+          "tr": "yüzmek (su üstünde)"
+        },
+        {
+          "en": "navigate",
+          "tr": "yön bulmak"
+        },
+        {
+          "en": "reliable",
+          "tr": "güvenilir"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('it always pointed south or north') refer to?",
+          "secenekler": [
+            "The ocean",
+            "The shaped lodestone",
+            "A star",
+            "A ship"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta kaşık veya iğne şekli verilen mıknatıs taşının (lodestone) su üstünde yüzdüğünde her zaman kuzeyi veya güneyi gösterdiği anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not safe\".",
+          "cevap": "dangerous",
+          "aciklama": "1. paragrafta 'dangerous' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"able to be trusted\".",
+          "cevap": "reliable",
+          "aciklama": "3. paragrafta 'reliable' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In cloudy weather, ancient sailors could still see the stars clearly.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta bulutlu günlerde veya karanlık gecelerde gökyüzünün kaybolduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Lodestone was first used in China for sea travel.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta başlangıçta fal bakma ve bina tasarımında kullanıldığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "When did Chinese sailors start using the compass at sea?",
+          "secenekler": [
+            "Two thousand years ago",
+            "By the eleventh century",
+            "In the nineteenth century",
+            "After European captains invented it"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Çinli denizcilerin 11. yüzyılda pusulayı okyanusta yön bulmak için kullanmaya başladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happened after sailors started using the compass?",
+          "secenekler": [
+            "They stopped watching the weather",
+            "They could sail safely in fog and open new sea routes",
+            "They only traveled during sunny days",
+            "They stopped trading with Arab merchants"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta kaptanların siste ve fırtınada güvenle yol alabildiği ve yeni deniz rotaları açtığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-journey-of-paper",
+      "seviye": "A2",
+      "konu": "Tarih & Kültür",
+      "baslik": "The Long Journey of Paper",
+      "metin": [
+        "Today we use paper every day for notebooks, newspapers, and boxes, yet it took centuries to reach the whole world. Before paper existed, people wrote on clay tablets, animal skins, or heavy bamboo strips. Those materials were either too fragile or too heavy to carry far.",
+        "In 105 CE, a Chinese court official named Cai Lun improved the way paper was made. He mixed tree bark, old rags, and fishing nets in water, pressed the wet mixture flat, and dried it in the sun. The result was light, smooth, and strong, so writers could use ink cleanly on it.",
+        "For hundreds of years, paper-making remained a secret inside China. Gradually, travelers and merchants carried the skill west along the Silk Road to Central Asia and the Islamic world. By the twelfth century, paper mills appeared in Spain and Italy, changing writing forever."
+      ],
+      "kelimeler": [
+        {
+          "en": "fragile",
+          "tr": "kırılgan"
+        },
+        {
+          "en": "bark",
+          "tr": "ağaç kabuğu"
+        },
+        {
+          "en": "smooth",
+          "tr": "pürüzsüz"
+        },
+        {
+          "en": "secret",
+          "tr": "sır"
+        },
+        {
+          "en": "merchant",
+          "tr": "tüccar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('dried it in the sun') refer to?",
+          "secenekler": [
+            "A bamboo strip",
+            "The wet mixture",
+            "A fishing net",
+            "Tree bark"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ıslak karışımı (the wet mixture) düzleştirip güneşte kuruttuğu anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"easily broken\".",
+          "cevap": "fragile",
+          "aciklama": "1. paragrafta 'fragile' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"slowly over time\".",
+          "cevap": "gradually",
+          "aciklama": "3. paragrafta 'Gradually' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cai Lun made paper from clay tablets and animal skins.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta ağaç kabuğu, eski bez parçaları ve balık ağları kullandığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cai Lun traveled to Spain to open the first paper mill there.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Cai Lun'un İspanya'ya gittiği metinde geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why were older writing materials difficult to use?",
+          "secenekler": [
+            "They were too colorful",
+            "They were too fragile or too heavy to carry",
+            "They could not dry in the sun",
+            "Only merchants owned them"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta eski malzemelerin ya çok kırılgan ya da uzağa taşımak için çok ağır olduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did the skill of making paper reach Central Asia and Europe?",
+          "secenekler": [
+            "Through travelers and merchants along the Silk Road",
+            "By sea voyages from Italy to China",
+            "Through printed newspapers in Spain",
+            "By royal letters from Rome"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta gezginlerin ve tüccarların bu beceriyi İpek Yolu boyunca batıya taşıdığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-first-cinema-screening",
+      "seviye": "A2",
+      "konu": "Tarih & Sanat",
+      "baslik": "The Night Cinema Was Born",
+      "metin": [
+        "On the cold evening of December 28, 1895, a small crowd gathered in the basement of a café in Paris. They had paid one franc each to see a brand-new invention by two French brothers, Auguste and Louis Lumière. Nobody knew that this evening would start a global entertainment industry.",
+        "The brothers used a lightweight machine called the Cinématographe. It could record moving pictures and also project them onto a large white screen. Unlike earlier heavy cameras, it was easy to carry outside. That night, the audience watched ten short silent films, each lasting less than one minute.",
+        "The films showed simple scenes from everyday life, such as workers leaving a factory and a train arriving at a station. Some viewers were amazed to see real life moving on a wall. Within months, people in London, New York, and Tokyo wanted to see cinema too."
+      ],
+      "kelimeler": [
+        {
+          "en": "crowd",
+          "tr": "kalabalık"
+        },
+        {
+          "en": "basement",
+          "tr": "bodrum katı"
+        },
+        {
+          "en": "lightweight",
+          "tr": "hafif"
+        },
+        {
+          "en": "audience",
+          "tr": "seyirci"
+        },
+        {
+          "en": "amazed",
+          "tr": "şaşkın"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'It' in paragraph 2 ('It could record moving pictures') refer to?",
+          "secenekler": [
+            "The café basement",
+            "The Cinématographe",
+            "A train",
+            "A white screen"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'It' kelimesi Cinématographe adlı hafif makineyi ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a large group of people\".",
+          "cevap": "crowd",
+          "aciklama": "1. paragrafta 'crowd' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"without any sound\".",
+          "cevap": "silent",
+          "aciklama": "2. paragrafta 'silent' (sessiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The first public screening took place in a café basement in Paris.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta Paris'teki bir kafenin bodrum katında gerçekleştiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Each of the ten short films lasted about twenty minutes.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta her bir filmin bir dakikadan kısa sürdüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What did the Lumière brothers’ first films show?",
+          "secenekler": [
+            "Famous actors from London",
+            "Simple scenes from everyday life",
+            "Stories about space travel",
+            "Long concerts with loud music"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta filmlerin fabrikadan çıkan işçiler ve istasyona gelen tren gibi günlük yaşam sahneleri gösterdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did the world react to the new invention?",
+          "secenekler": [
+            "People refused to pay one franc",
+            "Only people in Paris liked it",
+            "Cities around the world quickly wanted to see cinema",
+            "The brothers stopped making films after 1895"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta aylar içinde Londra, New York ve Tokyo'daki insanların da sinemayı görmek istediği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-ancient-lighthouses",
+      "seviye": "A2",
+      "konu": "Tarih & Denizcilik",
+      "baslik": "Lighthouses Along the Coast",
+      "metin": [
+        "For thousands of years, rocky coasts and shallow waters have been dangerous for ships, especially at night. When storms hit, captains could not see where the land ended. To warn sailors, coastal towns built tall towers with bright fires on top. These towers were the earliest lighthouses.",
+        "The most famous ancient lighthouse stood on the island of Pharos near Alexandria, Egypt. Built around 280 BCE, it was more than one hundred meters tall. During the day, a large mirror reflected sunlight across the sea; at night, a wood fire burned at the top so ships could spot the harbor from far away.",
+        "Over the centuries, engineers replaced wood fires with oil lamps, and later with electric bulbs and rotating lenses. Today, satellites guide most ships, yet many historic lighthouses still stand along the coast as symbols of safety and maritime history."
+      ],
+      "kelimeler": [
+        {
+          "en": "shallow",
+          "tr": "sığ"
+        },
+        {
+          "en": "warn",
+          "tr": "uyarmak"
+        },
+        {
+          "en": "harbor",
+          "tr": "liman"
+        },
+        {
+          "en": "rotating",
+          "tr": "dönen"
+        },
+        {
+          "en": "symbol",
+          "tr": "sembol"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('it was more than one hundred meters tall') refer to?",
+          "secenekler": [
+            "Alexandria",
+            "The ancient lighthouse of Pharos",
+            "The mirror",
+            "A ship"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' kelimesi İskenderiye yakınlarındaki Pharos Adası'nda bulunan ünlü antik deniz fenerini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not deep\".",
+          "cevap": "shallow",
+          "aciklama": "1. paragrafta 'shallow' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"see or notice\".",
+          "cevap": "spot",
+          "aciklama": "2. paragrafta 'spot' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Pharos lighthouse used electric bulbs in 280 BCE.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta gündüz ayna, gece ise odun ateşi kullanıldığı yazıyor; elektrikli ampuller yüzyıllar sonra geldi."
+        },
+        {
+          "tur": "dy",
+          "soru": "An earthquake damaged the Pharos lighthouse in Egypt.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — fenerin depremle yıkıldığı veya hasar gördüğü metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did coastal towns build tall towers with fires?",
+          "secenekler": [
+            "To cook food for sailors",
+            "To warn ships about dangerous rocks and shallow waters",
+            "To measure the height of waves",
+            "To send secret messages to islands"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta kayalık kıyılar ve sığ sular konusunda denizcileri uyarmak için yapıldığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do many historic lighthouses still exist today?",
+          "secenekler": [
+            "Satellites cannot work near the coast",
+            "They remain symbols of safety and maritime history",
+            "Ships still need wood fires at night",
+            "People live inside all of them"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta tarihi fenerlerin güvenlik ve denizcilik tarihinin sembolleri olarak ayakta kaldığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-ancient-salt-trade",
+      "seviye": "A2",
+      "konu": "Tarih & Ekonomi",
+      "baslik": "When Salt Was Worth Gold",
+      "metin": [
+        "Today, a bag of salt costs very little at the supermarket, so it is hard to imagine its value in the past. Before refrigerators existed, people had no easy way to keep meat and fish fresh for long journeys or winter months. Salt solved this problem because it dried food and stopped it from spoiling.",
+        "Because salt was essential for survival, regions without sea water or salt mines depended on long-distance trade. Across the Sahara Desert, camel caravans carried huge blocks of salt for weeks. In some West African markets, traders exchanged salt for an equal weight of gold.",
+        "Salt even shaped the languages we speak today. In ancient Rome, soldiers sometimes received salt or money to buy salt as part of their pay. The English word \"salary\" comes from the Latin word for salt, reminding us how precious this simple mineral once was."
+      ],
+      "kelimeler": [
+        {
+          "en": "value",
+          "tr": "değer"
+        },
+        {
+          "en": "spoil",
+          "tr": "bozulmak (yiyecek)"
+        },
+        {
+          "en": "essential",
+          "tr": "temel, çok gerekli"
+        },
+        {
+          "en": "exchange",
+          "tr": "takas etmek"
+        },
+        {
+          "en": "precious",
+          "tr": "kıymetli"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this problem' in paragraph 1 ('Salt solved this problem') refer to?",
+          "secenekler": [
+            "Buying bags at the supermarket",
+            "Keeping meat and fish fresh without refrigerators",
+            "Crossing the Sahara Desert",
+            "Paying Roman soldiers"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta buzdolabı yokken et ve balığı taze tutmanın zorluğu 'this problem' olarak anılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"completely necessary\".",
+          "cevap": "essential",
+          "aciklama": "2. paragrafta 'essential' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"very valuable\".",
+          "cevap": "precious",
+          "aciklama": "3. paragrafta 'precious' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the past, salt helped people preserve meat and fish.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta tuzun yiyecekleri kurutup bozulmasını önlediği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Camel caravans carried salt across the Sahara in just two days.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta deve kervanlarının tuz bloklarını haftalarca taşıdığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How valuable was salt in some West African markets?",
+          "secenekler": [
+            "It was cheaper than water",
+            "Traders exchanged it for the same weight of gold",
+            "Only Roman soldiers could buy it",
+            "People threw it away after cooking"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta tüccarların tuzu eşit ağırlıkta altınla takas ettiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Where does the English word \"salary\" come from?",
+          "secenekler": [
+            "A desert in West Africa",
+            "A type of camel caravan",
+            "The Latin word for salt",
+            "An ancient supermarket"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta 'salary' kelimesinin Latince tuz anlamına gelen sözcükten türediği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-origin-of-olympics",
+      "seviye": "A2",
+      "konu": "Tarih & Spor",
+      "baslik": "The Ancient Olympic Games",
+      "metin": [
+        "Every four years, athletes from around the world compete in the Olympic Games. This tradition began nearly three thousand years ago in ancient Greece, in a sacred valley called Olympia. People from many towns traveled there to watch sports and honor their gods. The earliest recorded games took place in 776 BCE as a religious festival.",
+        "At first, the festival lasted only one day and included a single running race. Later, athletes competed in wrestling, boxing, chariot racing, and the long jump. Before the games began, Greek city-states agreed to stop all wars for a short time so travelers could reach Olympia safely.",
+        "Winners did not receive gold or silver medals. Instead, each champion wore a simple crown made of olive leaves and gained great respect in their home city. The ancient games continued for over a thousand years until a Roman emperor ended them in 393 CE."
+      ],
+      "kelimeler": [
+        {
+          "en": "athlete",
+          "tr": "sporcu"
+        },
+        {
+          "en": "sacred",
+          "tr": "kutsal"
+        },
+        {
+          "en": "chariot",
+          "tr": "savaş/yarış arabası"
+        },
+        {
+          "en": "crown",
+          "tr": "taç"
+        },
+        {
+          "en": "respect",
+          "tr": "saygı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('ended them in 393 CE') refer to?",
+          "secenekler": [
+            "Olive leaves",
+            "Roman emperors",
+            "The ancient games",
+            "Home cities"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta MS 393'te bir Roma imparatorunun sonlandırdığı şeyin antik oyunlar (the ancient games) olduğu yazıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"connected with religion or gods\".",
+          "cevap": "sacred",
+          "aciklama": "1. paragrafta 'sacred' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"the winner of a competition\".",
+          "cevap": "champion",
+          "aciklama": "3. paragrafta 'champion' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The first ancient Olympic Games lasted for two weeks.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta festivalin başlangıçta sadece bir gün sürdüğü belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Ancient Olympic champions received a crown of olive leaves.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta her şampiyonun zeytin yapraklarından yapılmış bir taç taktığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Greek city-states stop fighting before the games?",
+          "secenekler": [
+            "So travelers could reach Olympia safely",
+            "Because athletes refused to run in winter",
+            "Because a Roman emperor ordered peace",
+            "So cities could build bigger stadiums"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta yolcuların Olympia'ya güvenle ulaşabilmesi için savaşların kısa süreliğine durdurulduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What was true about the earliest recorded games in 776 BCE?",
+          "secenekler": [
+            "They included swimming and cycling",
+            "Winners received gold medals",
+            "They had only one running race",
+            "They took place in Rome"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta ilk oyunların yalnızca tek bir koşu yarışından oluştuğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-early-bicycles",
+      "seviye": "A2",
+      "konu": "Tarih & İcat",
+      "baslik": "The Story of Early Bicycles",
+      "metin": [
+        "In 1817, a German baron named Karl von Drais built a strange wooden machine with two wheels. It had no pedals and no chain. Riders sat on a narrow seat and pushed themselves forward with their feet along the ground, so people called it the \"running machine.\" It helped people travel faster than walking.",
+        "Fifty years later, inventors in France added pedals to the front wheel. Soon, another model appeared with a giant front wheel and a tiny back wheel. This bike could go faster, yet it was very tall and riders often fell forward onto the road.",
+        "Everything changed in the 1880s with the \"safety bicycle.\" It had two wheels of the same size, a chain connected to the back wheel, and air-filled rubber tires. Suddenly, riding became comfortable and safe, giving millions of men and women new freedom to travel."
+      ],
+      "kelimeler": [
+        {
+          "en": "narrow",
+          "tr": "dar"
+        },
+        {
+          "en": "giant",
+          "tr": "devasa"
+        },
+        {
+          "en": "tiny",
+          "tr": "minik"
+        },
+        {
+          "en": "comfortable",
+          "tr": "rahat"
+        },
+        {
+          "en": "freedom",
+          "tr": "özgürlük"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'It' in paragraph 1 ('It had no pedals') refer to?",
+          "secenekler": [
+            "A narrow seat",
+            "The wooden machine",
+            "The front wheel",
+            "A chain"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'It' kelimesi Karl von Drais'in yaptığı iki tekerlekli ahşap makineyi ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"very large\".",
+          "cevap": "giant",
+          "aciklama": "2. paragrafta 'giant' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"very small\".",
+          "cevap": "tiny",
+          "aciklama": "2. paragrafta 'tiny' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Karl von Drais built his running machine out of metal.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta makinenin ahşap (wooden) olduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Karl von Drais sold more than ten thousand machines in Germany.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — kaç adet satıldığına dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why was the bicycle with the giant front wheel dangerous?",
+          "secenekler": [
+            "It had no seat",
+            "It was too tall and riders often fell forward",
+            "Its rubber tires melted in summer",
+            "It could not move on roads"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta çok yüksek olduğu ve sürücülerin sık sık öne doğru yola düştüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What made the 1880s \"safety bicycle\" better than earlier models?",
+          "secenekler": [
+            "It had equal-sized wheels, a chain, and air-filled tires",
+            "It had three wooden wheels and no pedals",
+            "It used a small engine instead of pedals",
+            "It was made only for professional racers"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta aynı boyda iki tekerlek, arka tekerleğe bağlı zincir ve hava dolu kauçuk lastikler sayesinde güvenli ve rahat hale geldiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-historic-clock-towers",
+      "seviye": "A2",
+      "konu": "Tarih & Mimarlık",
+      "baslik": "Clock Towers in Old Towns",
+      "metin": [
+        "Before wristwatches and smartphones existed, most people did not own a personal clock. Instead, towns built tall clock towers in central squares so everyone could hear the time. Loud bells rang every hour, telling farmers, shopkeepers, and students when to start or finish work. Even people working in nearby fields could hear the clear sound.",
+        "Building a public clock tower was also a sign of pride for a city. Skilled craftspeople decorated the stone walls and painted the large clock faces with gold numbers. Some famous towers, like Elizabeth Tower in London—often called Big Ben—even had moving figures or special chimes.",
+        "In the nineteenth century, railways made accurate time even more important because trains needed strict schedules. Today, people check the time on their phones in seconds. Still, historic clock towers remain beloved landmarks where visitors meet and take photos."
+      ],
+      "kelimeler": [
+        {
+          "en": "square",
+          "tr": "meydan"
+        },
+        {
+          "en": "pride",
+          "tr": "gurur"
+        },
+        {
+          "en": "accurate",
+          "tr": "doğru, dakik"
+        },
+        {
+          "en": "schedule",
+          "tr": "tarife, program"
+        },
+        {
+          "en": "landmark",
+          "tr": "simge yapı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'their' in paragraph 3 ('on their phones') refer to?",
+          "secenekler": [
+            "Trains",
+            "People",
+            "Visitors",
+            "Clock towers"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta insanların (people) saati kendi telefonlarından (their phones) saniyeler içinde kontrol ettiği yazıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"exact and correct\".",
+          "cevap": "accurate",
+          "aciklama": "3. paragrafta 'accurate' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"a feeling of pleasure and satisfaction\".",
+          "cevap": "pride",
+          "aciklama": "2. paragrafta 'pride' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the past, almost every farmer owned a personal wristwatch.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta kol saatleri yokken çoğu insanın kişisel saati olmadığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Railways made accurate time more important in the nineteenth century.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta trenlerin kesin tarifelere ihtiyacı olduğu için demiryollarının dakik zamanı daha önemli kıldığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did towns place clock towers in central squares?",
+          "secenekler": [
+            "To hide bells from visitors",
+            "So everyone in town could hear the time",
+            "To keep trains away from shops",
+            "To replace stone walls with wood"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta herkesin saati duyabilmesi için merkez meydanlara saat kuleleri inşa edildiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What role do historic clock towers have today?",
+          "secenekler": [
+            "They are beloved landmarks where visitors meet and take photos",
+            "They are the only way people know the time",
+            "They are used as train stations",
+            "They ring only once a year"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta tarihi saat kulelerinin ziyaretçilerin buluşup fotoğraf çektiği sevilen simge yapılar olarak kaldığı belirtiliyor."
+        }
+      ]
     }
   ]
 }
