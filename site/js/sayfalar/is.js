@@ -7,6 +7,7 @@
 
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
+import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
 const ttsDestekli = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
@@ -68,7 +69,7 @@ function kartaEkle({ ifade, seviye = 'B1', tr, not = '', cumleEn = '', cumleTr =
       })
     );
   }, false);
-  bildir(`"${ifade}" kart destene eklendi`);
+  bildir(`"${ifade}" → Kelime Kartları (#kartlar) destene eklendi`);
 }
 
 function aiRolPromptOlustur(senaryo) {
@@ -136,11 +137,15 @@ export function isCiz(kok, baglam, seciliId) {
   let tonKat = 'hepsi';
   let tonTestModu = false;
   let acilanTonlar = new Set();
+  let tonSayfa = 1;
+  const TON_SAYFA_BOYUTU = 8;
 
   // Sözlük durumu
   let sozAra = '';
   let sozKat = 'hepsi';
   let sozSadeceEksik = false;
+  let sozSayfa = 1;
+  const SOZ_SAYFA_BOYUTU = 12;
 
   const kpi = document.createElement('section');
   kpi.className = 'kpi-izgara';
@@ -320,7 +325,7 @@ export function isCiz(kok, baglam, seciliId) {
                     <div class="satir-btn" style="gap:6px;flex-shrink:0">
                       <a class="hap" href="#is/${senaryo.id}" style="text-decoration:none">${senaryo.ikon} Senaryo</a>
                       ${ttsVar ? `<button type="button" class="ses-mini-btn" data-hs="${i}" title="Dinle" aria-label="Dinle">🔊</button>` : ''}
-                      ${destede ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-he="${i}">+ Kart</button>`}
+                      ${destede ? `<button type="button" class="btn ince srs-destede-btn" data-hk="${i}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>` : `<button type="button" class="btn ince" data-he="${i}">+ Kart</button>`}
                     </div>
                   </div>`;
                 })
@@ -338,6 +343,13 @@ export function isCiz(kok, baglam, seciliId) {
                 durumDegistir,
                 bildir
               );
+              listeyiCiz();
+            });
+          });
+          kutu.querySelectorAll('[data-hk]').forEach((b) => {
+            b.addEventListener('click', () => {
+              const item = ilk[Number(b.dataset.hk)];
+              srsKartKaldir(durumDegistir, item.kalip.en, bildir);
               listeyiCiz();
             });
           });
@@ -582,8 +594,10 @@ export function isCiz(kok, baglam, seciliId) {
     ustKart.className = 'kart';
     const listeKap = document.createElement('div');
     listeKap.className = 'sutun-yigin';
+    const sayfaKap = document.createElement('div');
     icerikKap.appendChild(ustKart);
     icerikKap.appendChild(listeKap);
+    icerikKap.appendChild(sayfaKap);
 
     function ustCiz() {
       ustKart.innerHTML = `
@@ -592,6 +606,7 @@ export function isCiz(kok, baglam, seciliId) {
             <h1 class="sayfa-baslik">Diplomatik Dil Dönüştürücü</h1>
             <p class="alt-yazi">Türkçeden doğrudan çevirince sert veya kaba duyulabilen cümleleri, küresel iş ortamında güven veren diplomatik İngilizceye çevir.</p>
           </div>
+          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">
@@ -615,6 +630,7 @@ export function isCiz(kok, baglam, seciliId) {
 
       ustKart.querySelector('#ton-ara').addEventListener('input', (e) => {
         tonAra = e.target.value;
+        tonSayfa = 1;
         listeyiCiz();
       });
       ustKart.querySelector('#ton-test-btn').addEventListener('click', () => {
@@ -626,6 +642,7 @@ export function isCiz(kok, baglam, seciliId) {
       ustKart.querySelectorAll('[data-kat]').forEach((b) => {
         b.addEventListener('click', () => {
           tonKat = b.dataset.kat;
+          tonSayfa = 1;
           ustCiz();
           listeyiCiz();
         });
@@ -646,13 +663,18 @@ export function isCiz(kok, baglam, seciliId) {
         return true;
       });
 
+      const toplamSayfa = Math.max(1, Math.ceil(suzulen.length / TON_SAYFA_BOYUTU));
+      if (tonSayfa > toplamSayfa) tonSayfa = toplamSayfa;
+      const goster = suzulen.slice((tonSayfa - 1) * TON_SAYFA_BOYUTU, tonSayfa * TON_SAYFA_BOYUTU);
+
       listeKap.innerHTML = '';
-      if (!suzulen.length) {
+      sayfaKap.innerHTML = '';
+      if (!goster.length) {
         listeKap.innerHTML = '<div class="kart"><div class="bos-durum">Eşleşen ifade bulunamadı.</div></div>';
         return;
       }
 
-      for (const t of suzulen) {
+      for (const t of goster) {
         const gizli = tonTestModu && !acilanTonlar.has(t.id);
         const destede = mevcutlar.has(t.diplomatik.toLowerCase());
         const kart = document.createElement('article');
@@ -663,7 +685,7 @@ export function isCiz(kok, baglam, seciliId) {
             <span class="hap">${kacir(t.kategori)}</span>
             <div class="satir-btn" style="gap:6px">
               ${ttsVar ? `<button type="button" class="ses-mini-btn" data-ses="1" title="Diplomatik ifadeyi dinle" aria-label="Dinle">🔊</button>` : ''}
-              ${destede ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>`}
+              ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>'}
             </div>
           </div>
           <div class="ton-karsilastirma">
@@ -705,8 +727,25 @@ export function isCiz(kok, baglam, seciliId) {
           );
           listeyiCiz();
         });
+        kart.querySelector('[data-kaldir]')?.addEventListener('click', () => {
+          srsKartKaldir(durumDegistir, t.diplomatik, bildir);
+          listeyiCiz();
+        });
         listeKap.appendChild(kart);
       }
+
+      const bar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: tonSayfa,
+        sayfaBoyutu: TON_SAYFA_BOYUTU,
+        etiket: 'dönüşüm',
+        hedefEl: ustKart,
+        degistir: (yeni) => {
+          tonSayfa = yeni;
+          listeyiCiz();
+        },
+      });
+      if (bar) sayfaKap.appendChild(bar);
     }
 
     ustCiz();
@@ -720,8 +759,10 @@ export function isCiz(kok, baglam, seciliId) {
     ustKart.className = 'kart';
     const iz = document.createElement('div');
     iz.className = 'pv-izgara';
+    const sayfaKap = document.createElement('div');
     icerikKap.appendChild(ustKart);
     icerikKap.appendChild(iz);
+    icerikKap.appendChild(sayfaKap);
 
     function ustCiz() {
       ustKart.innerHTML = `
@@ -730,6 +771,7 @@ export function isCiz(kok, baglam, seciliId) {
             <h1 class="sayfa-baslik">İş Terimleri, Deyimler &amp; Kısaltmalar</h1>
             <p class="alt-yazi">Uluslararası toplantılarda, Slack kanallarında ve kurumsal e-postalarda her gün karşına çıkacak 36 temel ifade.</p>
           </div>
+          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">
@@ -753,16 +795,19 @@ export function isCiz(kok, baglam, seciliId) {
 
       ustKart.querySelector('#soz-ara').addEventListener('input', (e) => {
         sozAra = e.target.value;
+        sozSayfa = 1;
         listeyiCiz();
       });
       ustKart.querySelector('#soz-eksik').addEventListener('click', () => {
         sozSadeceEksik = !sozSadeceEksik;
+        sozSayfa = 1;
         ustCiz();
         listeyiCiz();
       });
       ustKart.querySelectorAll('[data-kat]').forEach((b) => {
         b.addEventListener('click', () => {
           sozKat = b.dataset.kat;
+          sozSayfa = 1;
           ustCiz();
           listeyiCiz();
         });
@@ -784,13 +829,18 @@ export function isCiz(kok, baglam, seciliId) {
         return true;
       });
 
+      const toplamSayfa = Math.max(1, Math.ceil(suzulen.length / SOZ_SAYFA_BOYUTU));
+      if (sozSayfa > toplamSayfa) sozSayfa = toplamSayfa;
+      const goster = suzulen.slice((sozSayfa - 1) * SOZ_SAYFA_BOYUTU, sozSayfa * SOZ_SAYFA_BOYUTU);
+
       iz.innerHTML = '';
-      if (!suzulen.length) {
+      sayfaKap.innerHTML = '';
+      if (!goster.length) {
         iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen iş terimi bulunamadı.</div></div>';
         return;
       }
 
-      for (const s of suzulen) {
+      for (const s of goster) {
         const ogrendi = ogrenilenMi(s.id);
         const destede = mevcutlar.has(s.ifade.toLowerCase());
         const kart = document.createElement('article');
@@ -819,7 +869,7 @@ export function isCiz(kok, baglam, seciliId) {
             <button type="button" class="btn ince${ogrendi ? ' aktif-secim' : ''}" data-ogren="1">
               ${ogrendi ? '✓ Öğrendim' : 'Öğrendim işaretle'}
             </button>
-            ${destede ? '<span class="hap ok">✓ SRS Destede</span>' : `<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>`}
+            ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>'}
           </div>
         `;
 
@@ -844,8 +894,25 @@ export function isCiz(kok, baglam, seciliId) {
           );
           listeyiCiz();
         });
+        kart.querySelector('[data-kaldir]')?.addEventListener('click', () => {
+          srsKartKaldir(durumDegistir, s.ifade, bildir);
+          listeyiCiz();
+        });
         iz.appendChild(kart);
       }
+
+      const bar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: sozSayfa,
+        sayfaBoyutu: SOZ_SAYFA_BOYUTU,
+        etiket: 'terim',
+        hedefEl: ustKart,
+        degistir: (yeni) => {
+          sozSayfa = yeni;
+          listeyiCiz();
+        },
+      });
+      if (bar) sayfaKap.appendChild(bar);
     }
 
     ustCiz();
@@ -1080,8 +1147,9 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>İş Yerinde Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Tek tıkla dinle veya <strong>Kelime Kartları (SRS)</strong> destene gönder.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Tek tıkla dinle veya <strong>Kelime Kartları (SRS)</strong> destene ekle/çıkar.</p>
         </div>
+        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>
       <div class="gunluk-kalip-liste">
         ${senaryo.kaliplar
@@ -1095,7 +1163,7 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
               </div>
               <div class="satir-btn" style="gap:6px;flex-shrink:0">
                 ${ttsVar ? `<button type="button" class="ses-mini-btn" data-ks="${i}" title="Dinle" aria-label="Dinle">🔊</button>` : ''}
-                ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-ke="${i}">+ Kart</button>`}
+                ${varMi ? `<button type="button" class="btn ince srs-destede-btn" data-kk="${i}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>` : `<button type="button" class="btn ince" data-ke="${i}">+ Kart</button>`}
               </div>
             </div>`;
           })
@@ -1112,6 +1180,13 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       b.addEventListener('click', () => {
         const k = senaryo.kaliplar[Number(b.dataset.ke)];
         kartaEkle({ ifade: k.en, seviye: senaryo.seviye, tr: k.tr, not: k.not }, durumDegistir, bildir);
+        kaliplariCiz();
+      });
+    });
+    kalipKart.querySelectorAll('[data-kk]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const k = senaryo.kaliplar[Number(b.dataset.kk)];
+        srsKartKaldir(durumDegistir, k.en, bildir);
         kaliplariCiz();
       });
     });

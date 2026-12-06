@@ -54,6 +54,13 @@ export function kartlarCiz(kok, baglam) {
   let seciliCumleIdx = 0;
   let yazilanTahmin = '';
 
+  const ustBaslik = document.createElement('section');
+  ustBaslik.className = 'kart';
+  ustBaslik.style.padding = '16px 20px';
+  ustBaslik.innerHTML = `
+    <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları (SRS)</h1>
+    <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ SRS Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
+  `;
   const kpi = document.createElement('section');
   kpi.className = 'kpi-izgara';
   const sekmeBar = document.createElement('div');
@@ -61,6 +68,7 @@ export function kartlarCiz(kok, baglam) {
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
+  kok.appendChild(ustBaslik);
   kok.appendChild(kpi);
   kok.appendChild(sekmeBar);
   kok.appendChild(govde);

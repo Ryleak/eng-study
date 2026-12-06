@@ -6,6 +6,7 @@
 
 import { kacir } from '../lib/md.js';
 import { konum } from '../lib/takvim.js';
+import { sayfalamaOlustur } from '../lib/sayfalama.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -101,32 +102,49 @@ export function yazmaCiz(kok, baglam, seciliId) {
   const ekKonular = yazmaVeri?.ekKonular || [];
   const tumKonular = [...haftalik, ...ekKonular];
 
+  let baslangicSekme = 'konular';
+  let baslangicCbHafta = 'hepsi';
   if (seciliId) {
-    const konu = tumKonular.find((k) => k.id === seciliId);
-    if (konu) {
-      editorCiz(kok, baglam, konu);
-      return;
+    if (seciliId === 'birlestirme' || /^birlestirme-(\d+)$/.test(seciliId)) {
+      baslangicSekme = 'atolye';
+      const m = /^birlestirme-(\d+)$/.exec(seciliId);
+      if (m) baslangicCbHafta = Number(m[1]);
+    } else {
+      const konu = tumKonular.find((k) => k.id === seciliId);
+      if (konu) {
+        editorCiz(kok, baglam, konu);
+        return;
+      }
     }
   }
 
   const garantiYazma = () => {
     if (!durum.yazma || typeof durum.yazma !== 'object') {
-      durum.yazma = { taslaklar: {}, serbest: [] };
+      durum.yazma = { taslaklar: {}, serbest: [], birlestirme: {} };
     }
     if (!durum.yazma.taslaklar) durum.yazma.taslaklar = {};
     if (!Array.isArray(durum.yazma.serbest)) durum.yazma.serbest = [];
+    if (!durum.yazma.birlestirme) durum.yazma.birlestirme = {};
     return durum.yazma;
   };
 
-  let altSekme = 'konular'; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv'
+  let altSekme = baslangicSekme; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv'
   let kaynakFiltre = 'hepsi'; // 'hepsi' | 'haftalik' | 'essay' | 'ek'
   let seviyeFiltre = 'hepsi';
+  let konuSayfa = 1;
+  const KONU_SAYFA_BOYUTU = 12;
   let oneriIdx = -1;
 
-  // Bağlaç & Cümle Yükseltme yerel durumu
+  // Bağlaç, Cümle Birleştirme & Cümle Yükseltme yerel durumu
   let bgAra = '';
   let bgKat = 'hepsi';
+  let cbHafta = baslangicCbHafta;
+  let cbSayfa = 1;
+  const CB_SAYFA_BOYUTU = 6;
+  const cbAcikOrnek = new Set();
   let cgBeceri = 'hepsi';
+  let cgSayfa = 1;
+  const CG_SAYFA_BOYUTU = 8;
   let cgTestModu = false;
   let acilanCg = new Set();
   const kontrolTick = new Set();
@@ -223,8 +241,8 @@ export function yazmaCiz(kok, baglam, seciliId) {
 
     const sekmeler = [
       ['konular', `✍️ Konu Seç & Yaz (${tumKonular.length})`],
+      ['atolye', `🔗 Cümle Birleştirme & Bağlaçlar`],
       ['rehber', `📚 Yazma Rehberi & Essay (${(yazmaVeri?.rehber || []).length})`],
-      ['atolye', `🔗 Bağlaçlar & Cümle Yükseltme (${(yazmaVeri?.cumleGelistirme || []).length})`],
       ['serbest', '⏱️ 5 dk Serbest Yazma'],
       ['arsiv', `🗂️ Yazılarım (${kayitlar.length + (y.serbest || []).length})`],
     ];
@@ -267,10 +285,10 @@ export function yazmaCiz(kok, baglam, seciliId) {
       </div>
     `;
     filtreKart.querySelectorAll('[data-kf]').forEach((b) => {
-      b.addEventListener('click', () => { kaynakFiltre = b.dataset.kf; ciz(); });
+      b.addEventListener('click', () => { kaynakFiltre = b.dataset.kf; konuSayfa = 1; ciz(); });
     });
     filtreKart.querySelectorAll('[data-sf]').forEach((b) => {
-      b.addEventListener('click', () => { seviyeFiltre = b.dataset.sf; ciz(); });
+      b.addEventListener('click', () => { seviyeFiltre = b.dataset.sf; konuSayfa = 1; ciz(); });
     });
     govde.appendChild(filtreKart);
 
@@ -282,12 +300,16 @@ export function yazmaCiz(kok, baglam, seciliId) {
       return true;
     });
 
+    const toplamSayfa = Math.max(1, Math.ceil(liste.length / KONU_SAYFA_BOYUTU));
+    if (konuSayfa > toplamSayfa) konuSayfa = toplamSayfa;
+    const goster = liste.slice((konuSayfa - 1) * KONU_SAYFA_BOYUTU, konuSayfa * KONU_SAYFA_BOYUTU);
+
     const iz = document.createElement('div');
     iz.className = 'yol-izgara';
-    if (!liste.length) {
+    if (!goster.length) {
       iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen yazma konusu yok.</div></div>';
     } else {
-      for (const konu of liste) {
+      for (const konu of goster) {
         const kayit = y.taslaklar[konu.id];
         const ks = kayit ? kelimeSay(kayit.ikinciTur || kayit.ilkTur) : 0;
         const ikiTur = !!(kayit?.ikinciTur?.trim());
@@ -310,6 +332,19 @@ export function yazmaCiz(kok, baglam, seciliId) {
       }
     }
     govde.appendChild(iz);
+
+    const bar = sayfalamaOlustur({
+      toplamOge: liste.length,
+      sayfa: konuSayfa,
+      sayfaBoyutu: KONU_SAYFA_BOYUTU,
+      etiket: 'yazma konusu',
+      hedefEl: filtreKart,
+      degistir: (yeni) => {
+        konuSayfa = yeni;
+        ciz();
+      },
+    });
+    if (bar) govde.appendChild(bar);
   }
 
   function rehberSekmesi() {
@@ -401,6 +436,109 @@ export function yazmaCiz(kok, baglam, seciliId) {
   function atolyeSekmesi() {
     const baglacGruplari = yazmaVeri?.baglacBankasi || [];
     const cumleler = yazmaVeri?.cumleGelistirme || [];
+    const birlestirmeListe = yazmaVeri?.cumleBirlestirme || [];
+
+    // 0. Etkileşimli Cümle Birleştirme (Görev 1 / İ6 — Hafta 1–12)
+    const cbKart = document.createElement('section');
+    cbKart.className = 'kart';
+    govde.appendChild(cbKart);
+
+    const cbCiz = () => {
+      const y = garantiYazma();
+      const bitenSayi = birlestirmeListe.filter((x) => (y.birlestirme[x.id] || '').trim().length >= 8).length;
+      const suzulen = birlestirmeListe.filter((x) => cbHafta === 'hepsi' || x.hafta === cbHafta);
+
+      cbKart.innerHTML = `
+        <div class="kart-baslik">
+          <div>
+            <h2 style="margin:0">🔗 Etkileşimli Cümle Birleştirme (Görev 1 · Hafta 1–12)</h2>
+            <p class="alt-yazi" style="margin:4px 0 0">Aşağıdaki kısa cümleleri hedef bağlaçla tek bir akıcı cümlede birleştir. Sistem hedef bağlacı ve yaygın Türkçe hatalarını (<code>although+but</code> gibi) anında kontrol eder.</p>
+          </div>
+          <span class="hap ${bitenSayi === birlestirmeListe.length ? 'ok' : 'mavi'}">${bitenSayi} / ${birlestirmeListe.length} tamam</span>
+        </div>
+
+        <div class="hafta-secici" style="margin:12px 0">
+          <button type="button" class="hafta-hap${cbHafta === 'hepsi' ? ' aktif' : ''}" data-cbh="hepsi" style="cursor:pointer">Tümü (${birlestirmeListe.length})</button>
+          ${Array.from({ length: 12 }, (_, idx) => idx + 1)
+            .map((h) => `<button type="button" class="hafta-hap${cbHafta === h ? ' aktif' : ''}" data-cbh="${h}" style="cursor:pointer">H${String(h).padStart(2, '0')}</button>`)
+            .join('')}
+        </div>
+
+        <div class="sutun-yigin" id="cb-liste"></div>
+      `;
+
+      cbKart.querySelectorAll('[data-cbh]').forEach((b) => {
+        b.addEventListener('click', () => {
+          cbHafta = b.dataset.cbh === 'hepsi' ? 'hepsi' : Number(b.dataset.cbh);
+          cbSayfa = 1;
+          cbCiz();
+        });
+      });
+
+      const cbToplamSayfa = Math.max(1, Math.ceil(suzulen.length / CB_SAYFA_BOYUTU));
+      if (cbSayfa > cbToplamSayfa) cbSayfa = cbToplamSayfa;
+      const cbGoster = suzulen.slice((cbSayfa - 1) * CB_SAYFA_BOYUTU, cbSayfa * CB_SAYFA_BOYUTU);
+
+      const listeEl = cbKart.querySelector('#cb-liste');
+      for (const item of cbGoster) {
+        const mevcut = y.birlestirme[item.id] || '';
+        const hedefler = item.hedef.split('/').map((s) => s.trim()).filter(Boolean);
+        const hedefVar = mevcut.trim() && hedefler.some((h) => baglacVarMi(mevcut, h));
+        const ciftHata = /\balthough\b[\s\S]*\bbut\b/i.test(mevcut);
+        const ornekAcik = cbAcikOrnek.has(item.id);
+
+        const kutu = document.createElement('div');
+        kutu.className = 'soru-kutu';
+        kutu.innerHTML = `
+          <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
+            <div class="satir-btn" style="gap:6px">
+              <span class="hap">Hafta ${String(item.hafta).padStart(2, '0')}</span>
+              <span class="hap mavi">Hedef: ${kacir(item.hedef)}</span>
+              ${hedefVar && !ciftHata ? '<span class="hap ok">✓ Hedef bağlaç kullanıldı</span>' : ''}
+              ${ciftHata ? '<span class="hap err">⚠️ Although + but birlikte olmaz!</span>' : ''}
+            </div>
+            <button type="button" class="btn ince" data-cb-ornek="${item.id}">${ornekAcik ? 'Örneği gizle' : '👁 Örnek çözümü gör'}</button>
+          </div>
+          <div class="sutun-yigin" style="gap:4px;margin-bottom:8px">
+            ${item.cumleler.map((c, ci) => `<div style="font-size:14.5px"><strong>${ci + 1}.</strong> ${kacir(c)}</div>`).join('')}
+          </div>
+          <div class="alan" style="margin-bottom:6px">
+            <input type="text" data-cb-in="${item.id}" value="${kacir(mevcut)}" placeholder="Birleştirilmiş tek cümleni buraya yaz…">
+          </div>
+          <div class="kucuk-yazi">💡 ${kacir(item.not)}</div>
+          ${ornekAcik ? `<div class="uyari yesil" style="margin-top:8px"><strong>Örnek çözüm:</strong> ${kacir(item.ornek)}</div>` : ''}
+        `;
+
+        kutu.querySelector('[data-cb-in]').addEventListener('change', (e) => {
+          durumDegistir((d) => {
+            if (!d.yazma) d.yazma = { taslaklar: {}, serbest: [], birlestirme: {} };
+            if (!d.yazma.birlestirme) d.yazma.birlestirme = {};
+            d.yazma.birlestirme[item.id] = e.target.value;
+          }, false);
+          cbCiz();
+        });
+        kutu.querySelector('[data-cb-ornek]').addEventListener('click', () => {
+          if (cbAcikOrnek.has(item.id)) cbAcikOrnek.delete(item.id);
+          else cbAcikOrnek.add(item.id);
+          cbCiz();
+        });
+        listeEl.appendChild(kutu);
+      }
+
+      const cbBar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: cbSayfa,
+        sayfaBoyutu: CB_SAYFA_BOYUTU,
+        etiket: 'alıştırma',
+        hedefEl: cbKart,
+        degistir: (yeni) => {
+          cbSayfa = yeni;
+          cbCiz();
+        },
+      });
+      if (cbBar) listeEl.appendChild(cbBar);
+    };
+    cbCiz();
 
     // 1. Bağlaç & Essay Kalıp Bankası
     const bgKart = document.createElement('section');
@@ -527,12 +665,17 @@ export function yazmaCiz(kok, baglam, seciliId) {
       cgKart.querySelectorAll('[data-cgb]').forEach((b) => {
         b.addEventListener('click', () => {
           cgBeceri = b.dataset.cgb;
+          cgSayfa = 1;
           cgCiz();
         });
       });
 
+      const cgToplamSayfa = Math.max(1, Math.ceil(suzulen.length / CG_SAYFA_BOYUTU));
+      if (cgSayfa > cgToplamSayfa) cgSayfa = cgToplamSayfa;
+      const cgGoster = suzulen.slice((cgSayfa - 1) * CG_SAYFA_BOYUTU, cgSayfa * CG_SAYFA_BOYUTU);
+
       const listeEl = cgKart.querySelector('#cg-liste');
-      for (const c of suzulen) {
+      for (const c of cgGoster) {
         const gizli = cgTestModu && !acilanCg.has(c.id);
         const oge = document.createElement('div');
         oge.className = 'soru-kutu';
@@ -570,6 +713,19 @@ export function yazmaCiz(kok, baglam, seciliId) {
         });
         listeEl.appendChild(oge);
       }
+
+      const cgBar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: cgSayfa,
+        sayfaBoyutu: CG_SAYFA_BOYUTU,
+        etiket: 'cümle',
+        hedefEl: cgKart,
+        degistir: (yeni) => {
+          cgSayfa = yeni;
+          cgCiz();
+        },
+      });
+      if (cgBar) listeEl.appendChild(cgBar);
     };
     cgCiz();
   }
@@ -957,6 +1113,12 @@ function editorCiz(kok, baglam, konu) {
       const ok = n >= konu.kelimeMin && n <= konu.kelimeMax;
       ksEl.textContent = `${n} / ${konu.kelimeMin}–${konu.kelimeMax} kelime${ok ? ' ✓' : ''}`;
       ksEl.className = `hap ${ok ? 'ok' : n > konu.kelimeMax ? 'warn' : 'mavi'}`;
+      const aktifTurBtn = sol.querySelector(`[data-tur="${aktifTur}"]`);
+      if (aktifTurBtn) {
+        aktifTurBtn.textContent = aktifTur === 1
+          ? `1. Tur: İlk Taslak (${n} k.)`
+          : `2. Tur: Yeniden Yazım (${n} k.)`;
+      }
       sol.querySelectorAll('[data-bg]').forEach((el) => {
         const b = el.dataset.bg;
         const varMi = baglacVarMi(val, b);

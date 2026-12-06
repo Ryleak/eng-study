@@ -15,6 +15,7 @@ import { haftaDurumuAl } from '../lib/depo.js';
 import { bugunKuyrugu, son7GunIstatistik } from '../lib/srs.js';
 import { kacir } from '../lib/md.js';
 import { HAFTA_REHBERI, KOL_ACIKLAMA } from '../lib/haftaRehber.js';
+import { haftaDiziBilgisi } from '../lib/dizi.js';
 
 const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -24,7 +25,7 @@ export function tarihGoster(tarih) {
 }
 
 /** Görev için tıklanabilir dış bağlantı / kısayol üretir (sıfır arama kuralı). */
-export function gorevBaglantilari(g, haftaBilgi) {
+export function gorevBaglantilari(g, haftaBilgi, durum) {
   const baglar = [];
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
@@ -32,10 +33,13 @@ export function gorevBaglantilari(g, haftaBilgi) {
   if (!haftaBilgi) return baglar;
 
   const rehber = HAFTA_REHBERI[haftaBilgi.no];
-  if (g.id === 1 && rehber?.gramerIds?.length) {
-    for (const gr of rehber.gramerIds) {
-      baglar.push({ ad: `Gramer · ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+  if (g.id === 1) {
+    if (rehber?.gramerIds?.length) {
+      for (const gr of rehber.gramerIds) {
+        baglar.push({ ad: `Gramer · ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+      }
     }
+    baglar.push({ ad: `🔗 Cümle Birleştirme (H${String(haftaBilgi.no).padStart(2, '0')})`, url: `#yazma/birlestirme-${haftaBilgi.no}`, dis: false });
   }
   if (g.id === 2) {
     baglar.push({ ad: 'Okuma parçaları', url: '#okuma', dis: false });
@@ -50,8 +54,12 @@ export function gorevBaglantilari(g, haftaBilgi) {
     baglar.push({ ad: '⚡ 5 dk Serbest Yazma Stüdyosu', url: '#yazma', dis: false });
   }
   if ((g.id === 5 || g.id === 11) && haftaBilgi.dizi) {
-    const bolum = g.id === 5 ? haftaBilgi.dizi.gorev5 : haftaBilgi.dizi.gorev11;
-    baglar.push({ ad: `Netflix · The Good Place (${bolum})`, url: 'https://www.netflix.com/tr/title/80113701', dis: true });
+    const db = haftaDiziBilgisi(durum, haftaBilgi);
+    const bolum = g.id === 5 ? db.gorev5 : db.gorev11;
+    if (db.url) {
+      baglar.push({ ad: `${db.platform || 'İzle'} · ${db.diziAd} (${bolum})`, url: db.url, dis: true });
+    }
+    baglar.push({ ad: '🎬 Dizi / Bölüm Değiştir', url: '#kaynaklar', dis: false });
   }
   if ((g.id === 7 || g.id === 8) && haftaBilgi.model) {
     baglar.push({ ad: `Model ders · ${haftaBilgi.model.kod} ${haftaBilgi.model.baslik}`, url: haftaBilgi.model.url, dis: true });
@@ -68,15 +76,21 @@ export function gorevBaglantilari(g, haftaBilgi) {
 }
 
 /** Görev kartının içine o haftaya özel konu/odak satırı üretir. */
-function gorevHaftaBaglami(g, haftaBilgi) {
+function gorevHaftaBaglami(g, haftaBilgi, durum) {
   if (!haftaBilgi || typeof g.id !== 'number') return '';
   if (g.id === 1) {
     return `<strong>Bu haftanın yapısı:</strong> ${kacir(haftaBilgi.yapi)}${haftaBilgi.baglama && haftaBilgi.baglama !== '—' ? ` · <strong>Bağlaçlar:</strong> ${kacir(haftaBilgi.baglama)}` : ''} · <strong>Dikkat:</strong> ${kacir(haftaBilgi.aktarim)}`;
   }
   if (g.id === 2) return `<strong>Bu haftanın okuma konusu:</strong> ${kacir(haftaBilgi.okuma)}`;
   if (g.id === 3) return `<strong>Bu haftanın yazı konusu:</strong> ${kacir(haftaBilgi.yazi)}`;
-  if (g.id === 5 && haftaBilgi.dizi) return `<strong>İzlenecek bölüm:</strong> The Good Place — ${kacir(haftaBilgi.dizi.gorev5)}`;
-  if (g.id === 11 && haftaBilgi.dizi) return `<strong>İzlenecek bölüm:</strong> The Good Place — ${kacir(haftaBilgi.dizi.gorev11)}`;
+  if (g.id === 5 && haftaBilgi.dizi) {
+    const db = haftaDiziBilgisi(durum, haftaBilgi);
+    return `<strong>İzlenecek bölüm:</strong> ${kacir(db.diziAd)} — ${kacir(db.gorev5)}`;
+  }
+  if (g.id === 11 && haftaBilgi.dizi) {
+    const db = haftaDiziBilgisi(durum, haftaBilgi);
+    return `<strong>İzlenecek bölüm:</strong> ${kacir(db.diziAd)} — ${kacir(db.gorev11)}`;
+  }
   if (g.id === 7 || g.id === 8) {
     return `<strong>Konuşma senaryosu:</strong> ${kacir(haftaBilgi.senaryo)}${haftaBilgi.modelNeden && haftaBilgi.modelNeden !== '—' ? ` · <strong>Model odağı:</strong> ${kacir(haftaBilgi.modelNeden)}` : ''}`;
   }
@@ -90,8 +104,8 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   const bitti = !!hd.yapilan[g.id];
   const olcumOzel = plan.olcumGorevleri[String(planHaftasi)]?.[String(g.id)];
   const kayitAlanlari = (planHaftasi === 0 ? plan.hafta0.kayitlar : plan.kayitlar)[String(g.id)] || [];
-  const baglar = gorevBaglantilari(g, haftaBilgi);
-  const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi);
+  const baglar = gorevBaglantilari(g, haftaBilgi, durum);
+  const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum);
 
   const kart = document.createElement('article');
   kart.className = `gorev-kart${bitti ? ' bitti' : ''}`;

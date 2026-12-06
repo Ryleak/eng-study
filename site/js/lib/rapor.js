@@ -3,6 +3,7 @@
 
 import { haftaGunleri, haftaGorevleri, haftaGunu, bitmeDurumu, tabanYapildi } from './takvim.js';
 import { haftaDurumuAl } from './depo.js';
+import { haftaDiziBilgisi } from './dizi.js';
 
 /**
  * Kapanış raporunu düz Markdown olarak üretir.
@@ -116,6 +117,52 @@ export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvi
       }
       satirlar.push('');
     }
+  }
+
+  // Ek modül üretimleri ve izleme günlüğü (Yazma, Doğaçlama, Günlük/İş, Diziler)
+  const modulNotlar = [];
+  const haftaBas = gunler[0];
+  const haftaSon = gunler[6];
+  const aralikta = (t) => typeof t === 'string' && t >= haftaBas && t <= haftaSon;
+
+  const yaziTaslaklar = Object.entries(durum.yazma?.taslaklar || {}).filter(([, v]) => v && (v.ilkTur?.trim() || v.ikinciTur?.trim()) && aralikta(v.tarih));
+  if (yaziTaslaklar.length) {
+    modulNotlar.push(`- Yazma Stüdyosu (${yaziTaslaklar.length} konu): ${yaziTaslaklar.map(([id, v]) => `${id}${v.ikinciTur?.trim() ? ' (2 tur)' : ' (1. tur)'}`).join(', ')}`);
+  }
+  const serbestler = (durum.yazma?.serbest || []).filter((s) => aralikta(s.tarih));
+  if (serbestler.length) {
+    const topK = serbestler.reduce((a, s) => a + (s.kelime || 0), 0);
+    modulNotlar.push(`- 5 dk Serbest Yazma: ${serbestler.length} tur (toplam ${topK} kelime)`);
+  }
+  const birlestirmeSay = Object.values(durum.yazma?.birlestirme || {}).filter((v) => String(v || '').trim().length >= 8).length;
+  if (birlestirmeSay) {
+    modulNotlar.push(`- Etkileşimli Cümle Birleştirme: ${birlestirmeSay} alıştırma tamamlandı`);
+  }
+  const dogaclamalar = (durum.konular?.gecmis || []).filter((g) => aralikta(g.tarih));
+  if (dogaclamalar.length) {
+    modulNotlar.push(`- Rastgele Konu & Doğaçlama: ${dogaclamalar.length} tur (${dogaclamalar.map((g) => g.baslik).slice(0, 3).join('; ')})`);
+  }
+  const gunlukBiten = Object.entries(durum.gunluk || {}).filter(([, v]) => v?.tamam && aralikta(v.tarih));
+  if (gunlukBiten.length) {
+    modulNotlar.push(`- Günlük Konuşma senaryoları: ${gunlukBiten.map(([id]) => id).join(', ')}`);
+  }
+  const isBiten = Object.entries(durum.is?.senaryolar || {}).filter(([, v]) => v?.tamam && aralikta(v.tarih));
+  if (isBiten.length) {
+    modulNotlar.push(`- İş İngilizcesi senaryoları: ${isBiten.map(([id]) => id).join(', ')}`);
+  }
+  const haftaDizi = planHaftasi >= 1 ? haftaDiziBilgisi(durum, haftaBilgi) : null;
+  if (haftaDizi && (haftaDizi.ozelMi || haftaDizi.izlendi5 || haftaDizi.izlendi11)) {
+    modulNotlar.push(`- Dizi planı: ${haftaDizi.diziAd} (${haftaDizi.gorev5}${haftaDizi.izlendi5 ? ' ✓' : ''} / ${haftaDizi.gorev11}${haftaDizi.izlendi11 ? ' ✓' : ''})`);
+  }
+  const serbestDiziler = (durum.diziler?.izlenenler || []).filter((x) => aralikta(x.tarih));
+  if (serbestDiziler.length) {
+    modulNotlar.push(`- Serbest izlenen bölümler: ${serbestDiziler.map((x) => `${x.diziAd} ${x.bolum}`).join(', ')}`);
+  }
+
+  if (modulNotlar.length) {
+    satirlar.push('## Modül çalışmaları ve ek üretim');
+    satirlar.push(...modulNotlar);
+    satirlar.push('');
   }
 
   return satirlar.join('\n').trim() + '\n';

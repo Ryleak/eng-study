@@ -6,6 +6,7 @@ import { haftaDurumuAl, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/d
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
+import { tumDiziler, aktifDiziBul, haftaDiziBilgisi } from '../lib/dizi.js';
 
 export function dahaCiz(kok) {
   const bas = document.createElement('section');
@@ -403,18 +404,24 @@ export function promptlarCiz(kok, baglam) {
   ciz();
 }
 
-// ---- 3. Dizi ve Video Kaynakları (Sadeleştirilmiş) ----
+// ---- 3. Dizi Seçimi, Özel Dizi Ekleme ve Dış Kaynaklar ----
 export function kaynaklarCiz(kok, baglam) {
-  const { haftalarVeri } = baglam;
+  const { haftalarVeri, durum, durumDegistir, bildir } = baglam;
+  const bugunTarih = baglam.bugunTarih();
+
+  const garantiDizi = (d) => {
+    if (!d.diziler || typeof d.diziler !== 'object') {
+      d.diziler = { aktifDiziId: 'the-good-place', ozelDiziler: [], haftalikSecim: {}, izlenenler: [] };
+    }
+    if (!Array.isArray(d.diziler.ozelDiziler)) d.diziler.ozelDiziler = [];
+    if (!d.diziler.haftalikSecim || typeof d.diziler.haftalikSecim !== 'object') d.diziler.haftalikSecim = {};
+    if (!Array.isArray(d.diziler.izlenenler)) d.diziler.izlenenler = [];
+    return d.diziler;
+  };
+
+  let yeniDiziAcik = false;
 
   const disAraclar = [
-    {
-      ad: 'Netflix — The Good Place',
-      neZaman: 'Çarşamba ve Cuma · Haftada 2 bölüm',
-      aciklama: 'İngilizce ses + İngilizce altyazıyla izle. Bitince 3–5 cümle özet yaz ve hoşuna giden 3 kalıbı not al.',
-      url: 'https://www.netflix.com/tr/title/80113701',
-      btn: 'Diziyi Aç ↗',
-    },
     {
       ad: 'VOA Learning English (Ücretsiz)',
       neZaman: 'Salı (Shadowing) ve Perşembe (Model ders)',
@@ -445,12 +452,396 @@ export function kaynaklarCiz(kok, baglam) {
     },
   ];
 
+  const diziSecimKart = document.createElement('section');
+  diziSecimKart.className = 'kart';
+  const tabloKart = document.createElement('section');
+  tabloKart.className = 'kart';
+  const gunlukIzlemeKart = document.createElement('section');
+  gunlukIzlemeKart.className = 'kart';
   const ust = document.createElement('section');
   ust.className = 'kart';
+
+  kok.appendChild(diziSecimKart);
+  kok.appendChild(tabloKart);
+  kok.appendChild(gunlukIzlemeKart);
+  kok.appendChild(ust);
+
+  function diziSecimiCiz() {
+    const diziler = tumDiziler(durum);
+    const aktif = aktifDiziBul(durum);
+
+    diziSecimKart.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h1 class="sayfa-baslik">🎬 Dizi Seçimi &amp; Kendi Dizini Ekle</h1>
+          <p class="alt-yazi">Tek bir diziye bağlı kalmak zorunda değilsin! Aşağıdan sevdiğin diziyi seç, kendi izlediğin diziyi ekle ya da her haftaya farklı bir dizi &amp; bölüm ata. Seçimin <strong>Dashboard</strong> ve <strong>Haftalar</strong> sayfalarına otomatik yansır.</p>
+        </div>
+        <button type="button" class="btn ${yeniDiziAcik ? 'ince' : 'birincil'}" id="yeni-dizi-ac">
+          ${yeniDiziAcik ? 'Formu kapat' : '+ Yeni Dizi Ekle'}
+        </button>
+      </div>
+
+      <div class="uyari mavi" style="margin:12px 0">
+        <strong>Aktif ana dizin:</strong> ${kacir(aktif.ad)} (${kacir(aktif.seviye)} · ${kacir(aktif.aksan)} · ~${aktif.sureDk} dk${aktif.platform ? ` · ${kacir(aktif.platform)}` : ''})
+      </div>
+
+      ${
+        yeniDiziAcik
+          ? `<form id="yeni-dizi-form" class="soru-kutu" style="margin-bottom:14px">
+              <div style="font-weight:700;margin-bottom:10px">Kendi Dizini Ekle</div>
+              <div class="kayit-izgara">
+                <div class="alan">
+                  <label for="yd-ad">Dizi adı *</label>
+                  <input id="yd-ad" type="text" required placeholder="Örn: Suits, Seinfeld, Abbott Elementary…">
+                </div>
+                <div class="alan">
+                  <label for="yd-seviye">Seviye</label>
+                  <select id="yd-seviye">
+                    <option value="A1–A2">A1–A2 (Başlangıç)</option>
+                    <option value="A2–B1" selected>A2–B1 (Orta-altı)</option>
+                    <option value="B1">B1 (Orta)</option>
+                    <option value="B1–B2">B1–B2 (Orta-üstü)</option>
+                    <option value="B2–C1">B2–C1 (İleri)</option>
+                  </select>
+                </div>
+                <div class="alan">
+                  <label for="yd-aksan">Aksan / Bölge</label>
+                  <input id="yd-aksan" type="text" value="ABD" placeholder="ABD / Birleşik Krallık / Kanada">
+                </div>
+                <div class="alan">
+                  <label for="yd-sure">Bölüm süresi (dk)</label>
+                  <input id="yd-sure" type="number" min="5" max="120" value="25">
+                </div>
+                <div class="alan">
+                  <label for="yd-platform">Platform / Nerede izliyorsun?</label>
+                  <input id="yd-platform" type="text" placeholder="Netflix, Prime, Disney+, YouTube…">
+                </div>
+                <div class="alan">
+                  <label for="yd-url">İsteğe bağlı bağlantı (https://…)</label>
+                  <input id="yd-url" type="url" placeholder="https://…">
+                </div>
+              </div>
+              <div class="alan" style="margin-top:8px">
+                <label for="yd-not">Kısa not (neden bu dizi?)</label>
+                <input id="yd-not" type="text" placeholder="Örn: Günlük diyalogları çok doğal ve takip etmesi keyifli.">
+              </div>
+              <div class="satir-btn" style="margin-top:12px">
+                <button type="submit" class="btn birincil">Kaydet ve Aktif Dizi Yap</button>
+                <button type="button" class="btn ince" id="yd-iptal">İptal</button>
+              </div>
+            </form>`
+          : ''
+      }
+
+      <div class="dizi-izgara">
+        ${diziler
+          .map((d) => {
+            const secili = d.id === aktif.id;
+            const ozelMi = (durum.diziler?.ozelDiziler || []).some((x) => x.id === d.id);
+            return `<div class="dizi-kart${secili ? ' secili' : ''}">
+              <div class="satir-btn" style="justify-content:space-between;gap:6px;margin-bottom:6px">
+                <span class="hap mavi">${kacir(d.seviye)}</span>
+                <span class="kucuk-yazi">${kacir(d.aksan)} · ~${d.sureDk} dk</span>
+              </div>
+              <div class="dizi-ad">${secili ? '✅ ' : ''}${kacir(d.ad)}</div>
+              <div class="kucuk-yazi" style="margin:4px 0 10px;line-height:1.45">${kacir(d.aciklama || 'Kişisel eklenen dizi.')}</div>
+              <div class="satir-btn" style="margin-top:auto;justify-content:space-between;gap:6px">
+                ${
+                  secili
+                    ? '<span class="hap ok">✓ Aktif Dizi</span>'
+                    : `<button type="button" class="btn ince" data-dizi-sec="${kacir(d.id)}">Bu Diziyi Seç</button>`
+                }
+                <div class="satir-btn" style="gap:6px">
+                  ${d.url ? `<a class="btn ince" href="${kacir(d.url)}" target="_blank" rel="noopener noreferrer">Aç ↗</a>` : ''}
+                  ${ozelMi ? `<button type="button" class="btn ince" data-dizi-sil="${kacir(d.id)}" title="Bu özel diziyi sil">Sil</button>` : ''}
+                </div>
+              </div>
+            </div>`;
+          })
+          .join('')}
+      </div>
+    `;
+
+    diziSecimKart.querySelector('#yeni-dizi-ac').addEventListener('click', () => {
+      yeniDiziAcik = !yeniDiziAcik;
+      diziSecimiCiz();
+    });
+    diziSecimKart.querySelector('#yd-iptal')?.addEventListener('click', () => {
+      yeniDiziAcik = false;
+      diziSecimiCiz();
+    });
+    diziSecimKart.querySelector('#yeni-dizi-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ad = diziSecimKart.querySelector('#yd-ad').value.trim();
+      if (!ad) return;
+      const yeni = {
+        id: `ozel-${Date.now().toString(36)}`,
+        ad,
+        seviye: diziSecimKart.querySelector('#yd-seviye').value,
+        aksan: diziSecimKart.querySelector('#yd-aksan').value.trim() || 'ABD',
+        sureDk: Number(diziSecimKart.querySelector('#yd-sure').value) || 25,
+        platform: diziSecimKart.querySelector('#yd-platform').value.trim(),
+        url: diziSecimKart.querySelector('#yd-url').value.trim(),
+        aciklama: diziSecimKart.querySelector('#yd-not').value.trim() || 'Kendi eklediğim dizi.',
+      };
+      durumDegistir((d) => {
+        const dz = garantiDizi(d);
+        dz.ozelDiziler.push(yeni);
+        dz.aktifDiziId = yeni.id;
+      }, false);
+      yeniDiziAcik = false;
+      bildir(`"${ad}" eklendi ve aktif dizi yapıldı!`);
+      diziSecimiCiz();
+      tabloCiz();
+      gunlukIzlemeCiz();
+    });
+    diziSecimKart.querySelectorAll('[data-dizi-sec]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const id = b.dataset.diziSec;
+        durumDegistir((d) => {
+          garantiDizi(d).aktifDiziId = id;
+        }, false);
+        const secilen = aktifDiziBul(durum);
+        bildir(`Aktif dizi "${secilen.ad}" olarak güncellendi`);
+        diziSecimiCiz();
+        tabloCiz();
+        gunlukIzlemeCiz();
+      });
+    });
+    diziSecimKart.querySelectorAll('[data-dizi-sil]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const id = b.dataset.diziSil;
+        durumDegistir((d) => {
+          const dz = garantiDizi(d);
+          dz.ozelDiziler = dz.ozelDiziler.filter((x) => x.id !== id);
+          if (dz.aktifDiziId === id) dz.aktifDiziId = 'the-good-place';
+        }, false);
+        bildir('Özel dizi kaldırıldı');
+        diziSecimiCiz();
+        tabloCiz();
+        gunlukIzlemeCiz();
+      });
+    });
+  }
+
+  function tabloCiz() {
+    const aktif = aktifDiziBul(durum);
+    const ozelSayi = Object.keys(durum.diziler?.haftalikSecim || {}).length;
+
+    tabloKart.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h2>📅 12 Haftalık Dizi &amp; Ders Programı (Düzenlenebilir)</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">İstediğin haftaya farklı bir dizi ve istediğin bölüm numarasını (örn. <code>S02E05</code>) doğrudan yaz; değişiklik anında kaydedilir.</p>
+        </div>
+        <div class="satir-btn" style="gap:6px">
+          ${ozelSayi ? '<button type="button" class="btn ince" id="dizi-hepsi-sifirla">↺ Tümünü aktif diziye sıfırla</button>' : ''}
+        </div>
+      </div>
+
+      <div class="tablo-sar" style="margin-top:12px">
+        <table>
+          <thead>
+            <tr>
+              <th>Hafta</th>
+              <th>Dizi Adı</th>
+              <th>Çarşamba (Görev 5)</th>
+              <th>Cuma (Görev 11)</th>
+              <th>Model &amp; Shadowing</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${haftalarVeri.haftalar
+              .map((h) => {
+                const db = haftaDiziBilgisi(durum, h);
+                const haftaOzel = !!durum.diziler?.haftalikSecim?.[String(h.no)];
+                return `<tr>
+                  <td>
+                    <a href="#hafta/${h.no}"><strong>H${String(h.no).padStart(2, '0')}</strong></a>
+                    ${haftaOzel ? `<button type="button" class="btn ince" data-h-sifirla="${h.no}" style="padding:2px 6px;font-size:11px;margin-left:4px" title="Aktif diziye sıfırla">↺</button>` : ''}
+                  </td>
+                  <td>
+                    <input type="text" class="tablo-mini-in" data-h="${h.no}" data-alan="diziAd" value="${kacir(db.diziAd)}" aria-label="Hafta ${h.no} dizi adı" placeholder="${kacir(aktif.ad)}">
+                  </td>
+                  <td>
+                    <div class="satir-btn" style="gap:5px;flex-wrap:nowrap">
+                      <input type="text" class="tablo-mini-in kisa" data-h="${h.no}" data-alan="gorev5" value="${kacir(db.gorev5)}" aria-label="Hafta ${h.no} Çarşamba bölümü">
+                      <button type="button" class="btn ince${db.izlendi5 ? ' aktif-secim' : ''}" data-h-tik="${h.no}" data-alan="izlendi5" title="İzlendi işaretle" style="padding:4px 7px">${db.izlendi5 ? '✓' : '○'}</button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="satir-btn" style="gap:5px;flex-wrap:nowrap">
+                      <input type="text" class="tablo-mini-in kisa" data-h="${h.no}" data-alan="gorev11" value="${kacir(db.gorev11)}" aria-label="Hafta ${h.no} Cuma bölümü">
+                      <button type="button" class="btn ince${db.izlendi11 ? ' aktif-secim' : ''}" data-h-tik="${h.no}" data-alan="izlendi11" title="İzlendi işaretle" style="padding:4px 7px">${db.izlendi11 ? '✓' : '○'}</button>
+                    </div>
+                  </td>
+                  <td class="kucuk-yazi">
+                    ${h.model ? `<a href="${kacir(h.model.url)}" target="_blank" rel="noopener noreferrer">Model ↗</a>` : 'Ölçüm'}
+                    ${h.shadowing ? ` · <a href="${kacir(h.shadowing.url)}" target="_blank" rel="noopener noreferrer">Shadowing ↗</a>` : ''}
+                  </td>
+                </tr>`;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    tabloKart.querySelector('#dizi-hepsi-sifirla')?.addEventListener('click', () => {
+      durumDegistir((d) => {
+        garantiDizi(d).haftalikSecim = {};
+      }, false);
+      bildir(`Tüm 12 hafta "${aktif.ad}" varsayılan sırasına döndürüldü`);
+      tabloCiz();
+    });
+
+    tabloKart.querySelectorAll('[data-h-sifirla]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const no = b.dataset.hSifirla;
+        durumDegistir((d) => {
+          delete garantiDizi(d).haftalikSecim[no];
+        }, false);
+        tabloCiz();
+      });
+    });
+
+    tabloKart.querySelectorAll('[data-h]').forEach((inp) => {
+      inp.addEventListener('change', () => {
+        const no = inp.dataset.h;
+        const alan = inp.dataset.alan;
+        const hVeri = haftalarVeri.haftalar.find((x) => String(x.no) === no);
+        const mevcut = haftaDiziBilgisi(durum, hVeri);
+        durumDegistir((d) => {
+          const dz = garantiDizi(d);
+          dz.haftalikSecim[no] = {
+            diziAd: mevcut.diziAd,
+            gorev5: mevcut.gorev5,
+            gorev11: mevcut.gorev11,
+            izlendi5: mevcut.izlendi5,
+            izlendi11: mevcut.izlendi11,
+            ...(dz.haftalikSecim[no] || {}),
+            [alan]: inp.value.trim(),
+          };
+        }, false);
+        bildir(`Hafta ${String(no).padStart(2, '0')} dizi planı güncellendi`);
+        tabloCiz();
+      });
+    });
+
+    tabloKart.querySelectorAll('[data-h-tik]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const no = btn.dataset.hTik;
+        const alan = btn.dataset.alan;
+        const hVeri = haftalarVeri.haftalar.find((x) => String(x.no) === no);
+        const mevcut = haftaDiziBilgisi(durum, hVeri);
+        durumDegistir((d) => {
+          const dz = garantiDizi(d);
+          const eski = dz.haftalikSecim[no] || {
+            diziAd: mevcut.diziAd,
+            gorev5: mevcut.gorev5,
+            gorev11: mevcut.gorev11,
+            izlendi5: false,
+            izlendi11: false,
+          };
+          eski[alan] = !eski[alan];
+          dz.haftalikSecim[no] = eski;
+        }, false);
+        tabloCiz();
+      });
+    });
+  }
+
+  function gunlukIzlemeCiz() {
+    const diziler = tumDiziler(durum);
+    const aktif = aktifDiziBul(durum);
+    const izlenenler = durum.diziler?.izlenenler || [];
+
+    gunlukIzlemeKart.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h2>📺 Serbest İzleme Günlüğü (İstediğin Bölümü Kaydet)</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Haftalık plandan bağımsız izlediğin herhangi bir dizi bölümünü ve oradan kaptığın 1 ifadeyi buraya not et — Pazar kapanış raporuna otomatik girer.</p>
+        </div>
+        <span class="hap mavi">${izlenenler.length} bölüm</span>
+      </div>
+
+      <form id="serbest-izle-form" class="kayit-izgara" style="margin-top:12px">
+        <div class="alan">
+          <label for="si-dizi">Dizi adı</label>
+          <input id="si-dizi" type="text" list="dizi-oneri-list" value="${kacir(aktif.ad)}" placeholder="Dizi adı yaz veya seç…">
+          <datalist id="dizi-oneri-list">
+            ${diziler.map((d) => `<option value="${kacir(d.ad)}"></option>`).join('')}
+          </datalist>
+        </div>
+        <div class="alan">
+          <label for="si-bolum">Bölüm (örn. S02E04)</label>
+          <input id="si-bolum" type="text" placeholder="S01E03" required>
+        </div>
+        <div class="alan tam">
+          <label for="si-not">Kaptığın 1–2 kalıp veya kısa not (isteğe bağlı)</label>
+          <input id="si-not" type="text" placeholder="Örn: 'That makes total sense!' — İngilizce altyazısız %75 anladım.">
+        </div>
+        <div class="satir-btn">
+          <button type="submit" class="btn birincil ince">+ İzledim Olarak Kaydet</button>
+        </div>
+      </form>
+
+      ${
+        izlenenler.length
+          ? `<div class="gunluk-kalip-liste" style="margin-top:14px">
+              ${izlenenler
+                .slice(0, 10)
+                .map(
+                  (x) => `<div class="gunluk-kalip-satir">
+                    <div class="gunluk-kalip-metin">
+                      <div class="gunluk-kalip-en">🎬 ${kacir(x.diziAd)} · ${kacir(x.bolum)}</div>
+                      ${x.not ? `<div class="gunluk-kalip-tr">${kacir(x.not)}</div>` : ''}
+                      <div class="kucuk-yazi">${kacir(x.tarih || '')}</div>
+                    </div>
+                    <button type="button" class="btn ince" data-si-sil="${kacir(x.id)}">Sil</button>
+                  </div>`
+                )
+                .join('')}
+            </div>`
+          : ''
+      }
+    `;
+
+    gunlukIzlemeKart.querySelector('#serbest-izle-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const diziAd = gunlukIzlemeKart.querySelector('#si-dizi').value.trim();
+      const bolum = gunlukIzlemeKart.querySelector('#si-bolum').value.trim();
+      const not = gunlukIzlemeKart.querySelector('#si-not').value.trim();
+      if (!diziAd || !bolum) return;
+      durumDegistir((d) => {
+        garantiDizi(d).izlenenler.unshift({
+          id: `iz-${Date.now().toString(36)}`,
+          diziAd,
+          bolum,
+          not,
+          tarih: bugunTarih,
+        });
+      }, false);
+      bildir(`${diziAd} (${bolum}) izleme günlüğüne kaydedildi`);
+      gunlukIzlemeCiz();
+    });
+
+    gunlukIzlemeKart.querySelectorAll('[data-si-sil]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const id = b.dataset.siSil;
+        durumDegistir((d) => {
+          const dz = garantiDizi(d);
+          dz.izlenenler = dz.izlenenler.filter((x) => x.id !== id);
+        }, false);
+        gunlukIzlemeCiz();
+      });
+    });
+  }
+
   ust.innerHTML = `
-    <h1 class="sayfa-baslik">🎬 Dizi, Video ve Dış Kaynaklar</h1>
-    <p class="alt-yazi">İnternette "ne izlesem, nereden çalışsam" diye araman gerekmez. 12 hafta boyunca kullanacağın bütün dizi bölümleri, ücretsiz ders videoları ve yardımcı siteler burada tek yerde hazır.</p>
-    <div class="hafta-ozet-izgara" style="margin-top:14px">
+    <h2>🌐 Yardımcı Dış Kaynaklar</h2>
+    <p class="alt-yazi">Ücretsiz ders videoları, anlık yazı puanlama ve seviye testi bağlantıları:</p>
+    <div class="hafta-ozet-izgara" style="margin-top:12px">
       ${disAraclar.map((a) => `
         <div class="hafta-ozet-kutu">
           <div class="ho-etiket">${kacir(a.neZaman)}</div>
@@ -463,37 +854,10 @@ export function kaynaklarCiz(kok, baglam) {
       `).join('')}
     </div>
   `;
-  kok.appendChild(ust);
 
-  const tabloKart = document.createElement('section');
-  tabloKart.className = 'kart';
-  tabloKart.innerHTML = `
-    <h2>12 Haftalık Dizi ve Ders Programı</h2>
-    <p class="kucuk-yazi" style="margin:3px 0 12px">Dizi her zaman kaldığın bölümden sırayla gider (Yedek dizi: Parks and Recreation). Model dersler Perşembe konuşması öncesi ~5 dk izlemek içindir.</p>
-    <div class="tablo-sar">
-      <table>
-        <thead>
-          <tr>
-            <th>Hafta</th>
-            <th>Dizi Bölümleri (Çar / Cum)</th>
-            <th>Örnek Konuşma Dersi (Perşembe)</th>
-            <th>Telaffuz &amp; Taklit (Salı Shadowing)</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${haftalarVeri.haftalar.map((h) => `
-            <tr>
-              <td><a href="#hafta/${h.no}"><strong>Hafta ${String(h.no).padStart(2, '0')}</strong></a></td>
-              <td>${kacir(h.dizi.gorev5)} · ${kacir(h.dizi.gorev11)}</td>
-              <td>${h.model ? `<a href="${kacir(h.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.model.baslik)} ↗</a>` : '<span class="kucuk-yazi">Ölçüm haftası (serbest)</span>'}</td>
-              <td>${h.shadowing ? `<a href="${kacir(h.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.shadowing.baslik)} ↗</a>` : '—'}</td>
-            </tr>
-          `).join('')}
-        </tbody>
-      </table>
-    </div>
-  `;
-  kok.appendChild(tabloKart);
+  diziSecimiCiz();
+  tabloCiz();
+  gunlukIzlemeCiz();
 }
 
 // ---- 4. Nasıl Çalışılır? ve Terim Sözlüğü (Sadeleştirilmiş) ----
@@ -588,21 +952,27 @@ export function ilerlemeCiz(kok, baglam) {
     return taranan || hSay > 0 ? `${1000 - hSay}/1000` : '';
   })();
 
-  // Canlı çalışma istatistikleri
+  // Canlı çalışma istatistikleri (tüm modüller)
   const yaziSay = Object.values(durum.yazma?.taslaklar || {}).filter((t) => t?.ilkTur?.trim() || t?.ikinciTur?.trim()).length
     + (durum.yazma?.serbest?.length || 0);
+  const birlestirmeSay = Object.values(durum.yazma?.birlestirme || {}).filter((v) => String(v || '').trim().length >= 8).length;
   const konuSay = (durum.konular?.gecmis || []).length;
+  const gunlukSay = Object.values(durum.gunluk || {}).filter((x) => x?.tamam).length;
+  const isSay = Object.values(durum.is?.senaryolar || {}).filter((x) => x?.tamam).length;
+  const pvSay = Object.keys(durum.phrasal?.ogrenilen || {}).length + Object.keys(durum.is?.ogrenilen || {}).length;
   const okumaSay = Object.keys(durum.okuma || {}).length;
   const gramerSay = Object.values(durum.gramer || {}).filter((g) => g?.okundu || g?.toplam > 0).length;
   const kartSay = (durum.kartlar?.liste || []).length;
+  const izlenenDiziSay = (durum.diziler?.izlenenler || []).length
+    + Object.values(durum.diziler?.haftalikSecim || {}).reduce((a, x) => a + (x?.izlendi5 ? 1 : 0) + (x?.izlendi11 ? 1 : 0), 0);
 
   const canliKpi = document.createElement('section');
   canliKpi.className = 'kpi-izgara';
   canliKpi.innerHTML = `
-    <div class="kpi-kart"><div class="kpi-etiket">Yazma üretimi</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay}</div><div class="kpi-alt">Yazı &amp; serbest tur</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Doğaçlama konu</div><div class="kpi-deger" style="color:var(--ok)">${konuSay}</div><div class="kpi-alt">Konuşma &amp; hızlı yazı</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Okuma &amp; Gramer</div><div class="kpi-deger">${okumaSay} · ${gramerSay}</div><div class="kpi-alt">Çözülen parça · konu</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Kelime destesi</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">Kayıtlı SRS kartı</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Yazma &amp; Birleştirme</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay} · ${birlestirmeSay}</div><div class="kpi-alt">Yazı/serbest · Cümle birleştirme</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Konuşma &amp; Senaryolar</div><div class="kpi-deger" style="color:var(--ok)">${gunlukSay + isSay + konuSay}</div><div class="kpi-alt">Günlük ${gunlukSay} · İş ${isSay} · Doğaçlama ${konuSay}</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Okuma · Gramer · Dizi</div><div class="kpi-deger">${okumaSay} · ${gramerSay} · ${izlenenDiziSay}</div><div class="kpi-alt">Parça · Konu · İzlenen bölüm</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Kelime &amp; Kalıplar</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">SRS kartı · ${pvSay} öğrenilen kalıp/terim</div></div>
   `;
   kok.appendChild(canliKpi);
 
