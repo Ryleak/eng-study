@@ -274,7 +274,7 @@ async function baslat() {
     yanDurumEl.textContent = k.durum === 'aktif'
       ? `Hafta ${String(k.planHaftasi).padStart(2, '0')} · ${plan.gunAdlari[k.gun]}`
       : hapMetin;
-    ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'eng-study';
+    ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'Enng';
 
     document.querySelectorAll('[data-sekme]').forEach((el) => {
       const s = el.dataset.sekme;
