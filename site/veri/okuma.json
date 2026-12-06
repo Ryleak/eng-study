@@ -10718,6 +10718,1066 @@
           "aciklama": "4. paragrafta endüstriyel biyoreaktörlerin önemli miktarda elektrik tükettiği, bu nedenle çevresel avantajın tesislerin yenilenebilir enerjiyle çalıştırılmasına bağlı olduğu açıklanıyor."
         }
       ]
+    },
+    {
+      "id": "b2-turing-test",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Can Machines Think? Inside the Legacy of the Turing Test",
+      "metin": [
+        "In 1950, long before personal computers or smartphones existed, British mathematician Alan Turing posed a question that still defines artificial intelligence research today: can machines think? Rather than debating vague philosophical definitions of consciousness, Turing proposed a practical experiment originally called the imitation game. In this setup, a human evaluator exchanges written messages via a teletype terminal with two hidden participants—one a real person and the other a machine—and must decide which is which purely through conversation.",
+        "Turing reasoned that if a computer could consistently fool an attentive judge into believing it was human, it deserved to be treated as intelligent. Because communication occurred solely through text, the test stripped away physical appearance, voice tone, and speed of calculation, focusing instead on reasoning, humor, and common sense. Turing predicted that by the year 2000, machines with sufficient memory would regularly pass short versions of the challenge, though real technical progress turned out to be far more uneven and gradual than he expected.",
+        "Early programs such as ELIZA in the 1960s surprised users by mimicking a psychotherapist through simple pattern matching, yet they collapsed as soon as questions strayed outside predictable scripts. Critics also questioned whether linguistic fluency proves genuine understanding. Philosopher John Searle famously argued with his Chinese Room thought experiment that a system can manipulate symbols according to strict rules without grasping their meaning at all, much like someone inside a closed room translating unfamiliar characters using only a printed manual.",
+        "Today, modern large language models generate essays, software code, and jokes so smoothly that casual readers frequently mistake them for human authors. Yet many computer scientists argue that passing the Turing Test has become an inadequate benchmark for real intelligence. Modern systems can sound remarkably persuasive during everyday chats while still hallucinating basic facts or failing simple spatial logic. As a result, computer science researchers increasingly design broader evaluations that measure reasoning reliability, transparency, and real-world problem solving rather than mere conversational mimicry."
+      ],
+      "kelimeler": [
+        {
+          "en": "vague",
+          "tr": "belirsiz, muğlak"
+        },
+        {
+          "en": "evaluator",
+          "tr": "değerlendirici, hakem"
+        },
+        {
+          "en": "mimicking",
+          "tr": "taklit eden"
+        },
+        {
+          "en": "grasping",
+          "tr": "kavrama, anlama"
+        },
+        {
+          "en": "benchmark",
+          "tr": "ölçüt, kıstas"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('believing it was human') refer to?",
+          "secenekler": [
+            "An attentive human judge",
+            "A computer taking part in the test",
+            "A physical voice recording",
+            "The year 2000 prediction"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' zamiri, hakemi insan olduğuna ikna eden bilgisayarı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"regularly and reliably over time\".",
+          "cevap": "consistently",
+          "aciklama": "2. paragrafta 'consistently' (tutarlı ve düzenli biçimde) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"not good enough or insufficient for a purpose\".",
+          "cevap": "inadequate",
+          "aciklama": "4. paragrafta 'inadequate' (yetersiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Turing’s imitation game, judges relied on facial expressions and voice tone to spot the machine.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. ve 2. paragrafta iletişimin yalnızca yazılı mesajlar üzerinden yapıldığı, fiziksel görünüm ve ses tonunun devre dışı bırakıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Alan Turing personally tested the ELIZA program before his death.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Turing’in ELIZA programını bizzat test edip etmediğine dair bir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What was the main point of John Searle’s Chinese Room argument in paragraph 3?",
+          "secenekler": [
+            "Pattern-matching programs always require fast processors",
+            "Following symbol rules does not equal genuine comprehension",
+            "Psychotherapists are easily replaced by text-based software",
+            "Translating manuals is harder for humans than for machines"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Searle’ün, katı kurallarla sembolleri işlemenin gerçek anlamayı kanıtlamadığını savunduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are researchers moving beyond the Turing Test today according to paragraph 4?",
+          "secenekler": [
+            "Modern chatbots refuse to answer conversational questions",
+            "Language models can sound convincing while making basic factual or logical errors",
+            "Written text is no longer used on modern digital platforms",
+            "Evaluating human participants has become too expensive"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta modern modellerin ikna edici konuşurken temel gerçekleri uydurabildiği veya basit mantıkta hata yapabildiği için daha kapsamlı ölçütler geliştirildiği açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-recommendation-algorithms",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "The Invisible Curator: How Recommendation Algorithms Shape What We Watch and Buy",
+      "metin": [
+        "Every time you open a streaming platform, scroll through a short-video feed, or browse an online bookstore, an invisible curator goes to work behind the scenes. Recommendation algorithms analyze millions of tiny behavioral signals—what you click, how many seconds you hesitate before scrolling past a post, what time of night you log on, and which songs you replay—to predict what will capture your attention next. Rather than forcing users to search manually through vast digital catalogs, these systems bring tailored choices straight to the screen.",
+        "To make accurate predictions, platforms commonly rely on two complementary techniques working side by side. Content-based filtering examines the specific features of items you already enjoyed, such as film genre, director, publication year, or musical tempo, and searches for close matches. Collaborative filtering, by contrast, looks at overlapping patterns across millions of users: if thousands of people who liked the same documentary as you also watched a certain science series, the system infers you might enjoy it too, even without understanding the topic itself.",
+        "While personalized feeds save time and help independent creators find niche audiences worldwide, critics warn that unchecked optimization carries serious social costs. Because algorithms are frequently rewarded for maximizing engagement and total watch time, they tend to favor content that triggers strong emotions like outrage, fear, or intense curiosity. Over weeks and months, this feedback loop can narrow a person’s exposure to diverse viewpoints, trapping users inside echo chambers where existing beliefs are constantly reinforced.",
+        "In response to mounting public scrutiny, technology companies and regulators are experimenting with healthier design principles. Several major platforms now give users clearer controls to reset their recommendation history, switch back to chronological feeds, or inspect why a particular item appeared on their home page. Ultimately, recommendation engines are neither purely helpful discovery tools nor sinister psychological traps; their long-term impact depends on whether technology platforms prioritize genuine user well-being over short-term clicks and advertising revenue."
+      ],
+      "kelimeler": [
+        {
+          "en": "curator",
+          "tr": "küratör, seçici"
+        },
+        {
+          "en": "hesitate",
+          "tr": "tereddüt etmek, duraksamak"
+        },
+        {
+          "en": "complementary",
+          "tr": "tamamlayıcı"
+        },
+        {
+          "en": "outrage",
+          "tr": "öfke, infial"
+        },
+        {
+          "en": "scrutiny",
+          "tr": "inceleme, denetim"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('you might enjoy it too') refer to?",
+          "secenekler": [
+            "The same documentary you already watched",
+            "A certain science series watched by similar users",
+            "Content-based filtering software",
+            "An online bookstore catalog"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' zamiri, benzer izleyicilerin izlediği belirli bir bilim dizisini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"customized or adapted for a particular person\".",
+          "cevap": "tailored",
+          "aciklama": "1. paragrafta 'tailored' (kişiye özel uyarlanmış) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"concludes or guesses from evidence and reasoning\".",
+          "cevap": "infers",
+          "aciklama": "2. paragrafta 'infers' (çıkarım yapar) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Collaborative filtering requires the algorithm to understand the deeper meaning of a video before recommending it.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta işbirlikçi filtrelemenin konuyu hiç anlamadan bile kullanıcı örüntüleri üzerinden öneri yapabildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most European governments have already banned chronological social media feeds.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Avrupa hükümetlerinin kronolojik akışları yasakladığına dair bir bilgi yok; aksine bazı platformların bu seçeneği sunduğu söyleniyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do engagement-driven algorithms often promote emotionally intense posts in paragraph 3?",
+          "secenekler": [
+            "Because calm educational videos cannot be indexed by genre",
+            "Because posts that spark outrage or strong curiosity keep users watching longer",
+            "Because independent creators pay extra fees for emotional tags",
+            "Because users explicitly ask for frightening news stories"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta algoritmaların etkileşimi ve izlenme süresini artırmak için öfke, korku veya merak uyandıran içerikleri öne çıkardığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the author’s overall conclusion about recommendation engines in paragraph 4?",
+          "secenekler": [
+            "They should be completely removed from streaming services",
+            "Their effect depends on whether platform goals value user well-being or just clicks",
+            "They work accurately only when paired with paid advertising",
+            "Users have no practical way to influence what appears in their feeds"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta öneri motorlarının etkisinin, platformların kısa vadeli tıklamalar yerine uzun vadeli kullanıcı refahını önceliklendirip önceliklendirmemesine bağlı olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-deepfakes-and-trust",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Seeing Is No Longer Believing: Deepfakes and the Erosion of Trust",
+      "metin": [
+        "For over a century, photographs and video recordings served as powerful anchors of truth in journalism, courts of law, and everyday public life. Today, rapid advances in generative artificial intelligence have disrupted that assumption through the rise of deepfakes—highly realistic synthetic media in which a person’s face, voice, or gestures are digitally altered to make them appear to say or do things that never occurred. Using neural networks trained on hours of genuine footage, modern software can now clone a speaker’s vocal tone from just a few seconds of audio.",
+        "Although deepfakes are often associated with political disinformation, impersonation fraud, and online scams, the underlying technology is not inherently harmful. Filmmakers use facial synthesis to restore archival performances or dub foreign movies while matching actors’ lip movements naturally across languages. In medicine and education, synthetic avatars help patients practice speech therapy or bring historical figures to life inside interactive museum exhibits. The core challenge lies not in the software itself, but in how effortlessly convincing forgeries can be created and distributed.",
+        "Beyond direct deception, security experts worry about a subtler erosion of confidence known as the liar’s dividend. When citizens know that any video can be fabricated, dishonest public figures can easily dismiss genuine recordings of their own misconduct by claiming they were artificially generated. As skepticism spreads through online communities, authentic evidence loses its persuasive power, leaving societies divided over basic facts and making reliable verification far more exhausting for ordinary viewers.",
+        "To restore confidence in digital records, researchers and media organizations are building a layered defense. Detection algorithms scan video files for microscopic flaws in lighting, blinking patterns, or digital compression, though generators constantly improve to hide those subtle clues. In parallel, major camera manufacturers and global newsrooms are adopting cryptographic content credentials—tamper-evident digital signatures embedded automatically at the exact moment a real photo or video is captured—so online audiences can easily trace exactly where an image originally came from and whether it was altered."
+      ],
+      "kelimeler": [
+        {
+          "en": "synthetic",
+          "tr": "yapay, sentetik"
+        },
+        {
+          "en": "inherently",
+          "tr": "doğası gereği, özünde"
+        },
+        {
+          "en": "forgeries",
+          "tr": "sahte kayıtlar, sahtecilikler"
+        },
+        {
+          "en": "misconduct",
+          "tr": "usulsüzlük, kötü davranış"
+        },
+        {
+          "en": "cryptographic",
+          "tr": "şifreli, kriptografik"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that assumption' in paragraph 1 ('disrupted that assumption') refer to?",
+          "secenekler": [
+            "The belief that photos and videos are reliable proof of what happened",
+            "The idea that neural networks require hours of audio",
+            "The claim that journalism has disappeared online",
+            "The rule that synthetic media is illegal everywhere"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'that assumption' ifadesi, fotoğraf ve video kayıtlarının gerçeğin güvenilir dayanakları olduğu varsayımını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"naturally existing as a basic or permanent part of something\".",
+          "cevap": "inherently",
+          "aciklama": "2. paragrafta 'inherently' (doğası gereği, özünde) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"invented or created falsely to deceive people\".",
+          "cevap": "fabricated",
+          "aciklama": "3. paragrafta 'fabricated' (uydurulmuş, sahte olarak üretilmiş) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cloning a person’s voice with modern AI tools always requires several days of studio recordings.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta yazılımların yalnızca birkaç saniyelik sesten bile bir konuşmacının ses tonunu klonlayabildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cryptographic content credentials have already eliminated all deepfake scams on social networks.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde kamera üreticilerinin ve haber merkezlerinin bu imzaları benimsediği yazıyor ancak dolandırıcılıkları tamamen bitirdiğine dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does the \"liar’s dividend\" describe in paragraph 3?",
+          "secenekler": [
+            "Financial profits earned by companies selling detection tools",
+            "Powerful people denying real evidence by calling it fake",
+            "Viewers paying extra for verified news subscriptions",
+            "Journalists intentionally editing interviews for dramatic effect"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta bu kavramın, dürüst olmayan kamuya mal olmuş kişilerin gerçek kayıtları bile yapay zekâ üretimi diyerek reddedebilmesi anlamına geldiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are content credentials considered useful alongside detection algorithms in paragraph 4?",
+          "secenekler": [
+            "Because generators keep improving and hiding the visual flaws detectors look for",
+            "Because detection algorithms only work on black-and-white photographs",
+            "Because content credentials automatically delete altered videos from servers",
+            "Because camera makers no longer include lenses on digital devices"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta üretici modellerin tespit edilen hataları gizlemekte sürekli geliştiği, bu nedenle çekim anında eklenen kriptografik imzaların paralel bir savunma sunduğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-autonomous-vehicle-dilemmas",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Who Decides in a Split Second? The Moral Dilemmas of Self-Driving Cars",
+      "metin": [
+        "Self-driving cars promise a dramatic reduction in global traffic fatalities by eliminating common human errors such as fatigue, distraction, and drunk driving. Guided by radar, laser scanners, and deep-learning cameras, autonomous vehicles react in milliseconds and maintain constant awareness in every direction around the chassis. Yet even the sharpest sensors cannot abolish physical limits like icy asphalt or sudden mechanical failures, forcing automotive engineers to confront uncomfortable ethical questions about what a car should do when a collision becomes unavoidable.",
+        "Philosophers and ethicists often illustrate this problem through modern versions of the classic trolley dilemma. Suppose an autonomous car’s brakes fail unexpectedly on a narrow city street: continuing straight may strike a group of pedestrians crossing the road, whereas swerving sharply onto the sidewalk could endanger a single bystander or the passenger inside the vehicle. Unlike human drivers, who react instinctively in panic without moral calculation, automated systems execute software rules written months or years earlier by teams of programmers.",
+        "Large global surveys reveal that people themselves disagree sharply on what those rules should be. While respondents across many countries generally favor saving the greatest number of lives overall, cultural differences strongly influence priorities regarding pedestrians versus passengers, or elderly citizens versus young children. Moreover, a striking paradox emerges when consumers speak honestly: many buyers admire cars programmed to sacrifice the passenger for the greater good, yet confess they would prefer to purchase a vehicle that protects its own occupants first.",
+        "Because computer code cannot settle universal moral debates, automotive engineers and legal scholars emphasize shifting focus away from rare life-or-death choices toward everyday safety engineering. Designing vehicles that drive cautiously, anticipate blind corners, maintain safe following distances, and communicate directly with smart traffic signals makes extreme dilemmas far less likely to occur in real traffic. Clear legal liability rules—determining exactly when vehicle manufacturers, external software vendors, or licensed human supervisors bear responsibility—remain equally essential before driverless fleets earn widespread public confidence across busy cities."
+      ],
+      "kelimeler": [
+        {
+          "en": "fatalities",
+          "tr": "ölümler, can kayıpları"
+        },
+        {
+          "en": "unavoidable",
+          "tr": "kaçınılmaz"
+        },
+        {
+          "en": "instinctively",
+          "tr": "içgüdüsel olarak"
+        },
+        {
+          "en": "occupants",
+          "tr": "araç içindekiler, yolcular"
+        },
+        {
+          "en": "liability",
+          "tr": "hukuki sorumluluk, yükümlülük"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those rules' in paragraph 3 ('what those rules should be') refer to?",
+          "secenekler": [
+            "Speed limits set by local city councils",
+            "Software instructions governing how autonomous cars act in unavoidable crashes",
+            "Maintenance schedules for laser scanners and radar",
+            "Insurance discounts offered to safe human drivers"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'those rules' ifadesi, 2. paragrafta sözü edilen ve otonom araçların kaçınılmaz kazalarda nasıl davranacağını belirleyen yazılım kurallarını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"completely end or put a stop to something\".",
+          "cevap": "abolish",
+          "aciklama": "1. paragrafta 'abolish' (ortadan kaldırmak, tamamen son vermek) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"turning suddenly aside from a straight course\".",
+          "cevap": "swerving",
+          "aciklama": "2. paragrafta 'swerving' (aniden yön değiştirmek, direksiyon kırmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People in every country surveyed agreed identically on who a self-driving car should prioritize in an emergency.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta küresel anketlerin keskin görüş ayrılıkları ortaya koyduğu ve kültürel farkların öncelikleri güçlü biçimde etkilediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most taxi drivers support replacing traditional cabs with autonomous fleets within five years.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde taksi şoförlerinin otonom filolara yönelik görüşlerine dair hiçbir bilgi bulunmuyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What consumer paradox is highlighted in paragraph 3?",
+          "secenekler": [
+            "Buyers want faster cars even though radar sensors work better at low speeds",
+            "People praise self-sacrificing car algorithms in theory but want to buy cars that protect themselves",
+            "Drivers refuse to use seatbelts inside fully automated vehicles",
+            "Software engineers distrust the very navigation systems they build"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta birçok alıcının yolcuyu feda eden araçları ahlaken takdir etmesine rağmen kendi satın alacağı aracın öncelikle içindekileri korumasını tercih ettiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 4, how should the industry handle rare moral crash scenarios?",
+          "secenekler": [
+            "Let individual passengers choose crash targets on a dashboard menu",
+            "Focus on cautious driving design to prevent extreme scenarios and define legal responsibility",
+            "Ban autonomous cars from driving on wet roads altogether",
+            "Require human drivers to pass philosophy exams before buying a car"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta nadir ikilemlerden ziyade günlük güvenli sürüş mühendisliğine odaklanmanın ve net hukuki sorumluluk kuralları belirlemenin önemi vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-open-source-software",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Built in the Open: Why Modern Technology Runs on Open-Source Software",
+      "metin": [
+        "Most consumers imagine software as a closely guarded product locked inside corporate headquarters, sold strictly under restrictive commercial licenses. Yet much of the invisible digital infrastructure powering banks, hospitals, smartphones, and web servers relies on open-source software—programs whose underlying source code is publicly visible for anyone to inspect, modify, and share freely. From the Linux operating system running massive cloud data centers to everyday tools that render web pages, open collaboration quietly holds the modern internet together.",
+        "The open-source movement grew out of university laboratories and hacker communities in the 1980s and 1990s that viewed sharing code much like publishing peer-reviewed scientific research. When programmers reveal exactly how a tool works, thousands of independent developers around the world can spot subtle bugs, patch dangerous security flaws, and adapt the software for new hardware architectures. Instead of waiting for a single company to approve updates, distributed communities improve shared foundations collectively, often producing more reliable code than closed proprietary alternatives.",
+        "Paradoxically, radical openness does not prevent commercial success; major technology corporations actively fund open-source projects and hire their leading maintainers. Businesses generate substantial profit by offering managed cloud hosting, enterprise technical support, and specialized consulting built around free core software. At the same time, this collaborative ecosystem faces a fragile human bottleneck: critical software libraries used by millions of active websites are sometimes maintained solely by a handful of unpaid volunteers working late at night.",
+        "That vulnerability came into sharp focus in recent years when hidden flaws in tiny open-source utilities triggered worldwide security emergencies across both private technology firms and critical public agencies. In response, national governments and industry foundations have started investing directly in independent code audits, automated security testing, and financial stipends for key volunteer maintainers. Ensuring that foundational open-source software remains both publicly transparent and financially sustainable is now widely recognized not merely as an idealistic coding preference, but as a vital pillar of global digital cybersecurity."
+      ],
+      "kelimeler": [
+        {
+          "en": "restrictive",
+          "tr": "kısıtlayıcı"
+        },
+        {
+          "en": "patch",
+          "tr": "yamalamak, açığı kapatmak"
+        },
+        {
+          "en": "paradoxically",
+          "tr": "çelişkili bir biçimde"
+        },
+        {
+          "en": "fragile",
+          "tr": "kırılgan, hassas"
+        },
+        {
+          "en": "stipends",
+          "tr": "destek ödemeleri, ödenekler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'That vulnerability' in paragraph 4 ('That vulnerability came into sharp focus') refer to?",
+          "secenekler": [
+            "The high cost of buying enterprise support contracts",
+            "Critical software libraries depending on just a few unpaid volunteers",
+            "Corporations hiding their code inside private headquarters",
+            "Academic researchers refusing to publish scientific papers"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta 'That vulnerability' ifadesi, 3. paragrafın sonunda anlatılan ve milyonlarca sitenin kullandığı kritik kütüphanelerin az sayıda ücretsiz gönüllüye bağlı olması sorununu ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"examine something carefully to check its condition or quality\".",
+          "cevap": "inspect",
+          "aciklama": "1. paragrafta 'inspect' (incelemek, denetlemek) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"a narrow point or factor that slows down or limits an entire system\".",
+          "cevap": "bottleneck",
+          "aciklama": "3. paragrafta 'bottleneck' (darboğaz, tıkanma noktası) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Companies are completely forbidden from making money when they build services around open-source software.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta şirketlerin ücretsiz temel yazılımlar etrafında bulut barındırma, kurumsal destek ve danışmanlık satarak kazanç sağladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Linux was originally written by banking engineers in London.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Linux’un bulut veri merkezlerini çalıştırdığı geçiyor ancak Londra’daki banka mühendisleri tarafından yazıldığına dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why can open-source collaboration sometimes produce more dependable code than closed software in paragraph 2?",
+          "secenekler": [
+            "Because open-source programs are legally immune to computer viruses",
+            "Because many independent developers can inspect the code and fix flaws quickly",
+            "Because closed software never receives security updates",
+            "Because hackers are paid per bug by government courts"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta binlerce bağımsız geliştiricinin açık kodu görüp hataları ve güvenlik açıklarını hızla düzeltebilmesinin daha güvenilir yazılımlar ortaya çıkarabildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What new step are governments and foundations taking in paragraph 4?",
+          "secenekler": [
+            "Replacing all open-source tools with paid corporate programs",
+            "Funding security audits, testing, and stipends for volunteer maintainers",
+            "Requiring every website user to learn programming",
+            "Banning unpaid developers from publishing code online"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta hükümetlerin ve vakıfların kod denetimlerine, otomatik testlere ve bağımsız geliştiricilere yönelik mali ödeneklere yatırım yapmaya başladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-quantum-computers",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Beyond Ones and Zeros: What Quantum Computers Can—and Cannot—Do",
+      "metin": [
+        "Every smartphone, desktop laptop, and supercomputer in use today processes digital information using binary bits—microscopic electrical switches that represent either a zero or a one at any given moment. Quantum computers operate under entirely different physical rules borrowed from subatomic science. Instead of ordinary binary bits, they rely on quantum bits, or qubits, which exploit a phenomenon called superposition to exist in a complex mathematical combination of zero and one simultaneously until an observation is measured.",
+        "Equally important is entanglement, a deep quantum link that ties the physical fate of multiple qubits together so that changing or measuring one immediately affects its partners regardless of distance. Because of superposition and entanglement, adding just a few dozen well-controlled qubits expands the number of states a machine can explore at once exponentially. For specific classes of mathematical tasks, a quantum processor can evaluate vast numbers of possibilities in parallel rather than testing each path step by step.",
+        "This unique capability explains why scientists are excited about quantum applications in chemistry, materials science, and global logistics. Simulating how complex molecules interact to design cleaner battery electrolytes or life-saving medicines quickly overwhelms classical supercomputers, whereas quantum systems mirror molecular quantum behavior far more naturally. At the same time, quantum computers are not universal replacements for everyday personal laptops; routine tasks such as streaming high-definition video, editing text documents, or browsing websites gain no practical benefit from quantum hardware.",
+        "Major engineering obstacles still stand between delicate laboratory prototypes and widespread commercial deployment. Qubits are extraordinarily sensitive to tiny mechanical vibrations, stray electromagnetic noise, and slight temperature fluctuations, causing computational errors within fractions of a second—a rapid breakdown known as decoherence. Consequently, current quantum processors must be cooled near absolute zero inside chandelier-like dilution refrigerators and backed by heavy error-correction schemes. Most physicists and computer engineers therefore expect future high-performance computing to be hybrid, pairing reliable classical servers with specialized quantum accelerators designed specifically for the toughest scientific optimization puzzles."
+      ],
+      "kelimeler": [
+        {
+          "en": "simultaneously",
+          "tr": "aynı anda, eş zamanlı"
+        },
+        {
+          "en": "exponentially",
+          "tr": "üstel biçimde, katlanarak"
+        },
+        {
+          "en": "overwhelms",
+          "tr": "aşar, altından kalkılamaz hale getirir"
+        },
+        {
+          "en": "fluctuations",
+          "tr": "dalgalanmalar"
+        },
+        {
+          "en": "hybrid",
+          "tr": "melez, karma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'its partners' in paragraph 2 ('immediately affects its partners') refer to?",
+          "secenekler": [
+            "Ordinary binary switches inside laptops",
+            "Other qubits linked to it through entanglement",
+            "Supercomputers simulating battery chemistry",
+            "Dilution refrigerators cooling the processor"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'its partners' ifadesi, dolanıklık (entanglement) yoluyla birbirine bağlı diğer kübitleri ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"take full advantage of or make use of a principle\".",
+          "cevap": "exploit",
+          "aciklama": "1. paragrafta 'exploit' (yararlanmak, kullanmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"reflect or match the behavior of something closely\".",
+          "cevap": "mirror",
+          "aciklama": "3. paragrafta 'mirror' (yansıtmak, birebir benzetmek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Quantum computers will soon make classical laptops faster at basic tasks like streaming video and editing text.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta video izleme, belge düzenleme veya internette gezinme gibi günlük işlerin kuantum donanımdan hiçbir fayda görmediği açıkça belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Gold is the primary metal used inside every dilution refrigerator.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde avizeye benzeyen seyreltme soğutucularından söz ediliyor ancak yapımında altın kullanıldığına dair bir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do current quantum computers require extreme cooling near absolute zero in paragraph 4?",
+          "secenekler": [
+            "To increase the brightness of their laser screens",
+            "To protect fragile qubits from noise and temperature shifts that cause errors",
+            "To store more binary zeros and ones on magnetic hard drives",
+            "To prevent battery electrolytes from catching fire"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta kübitlerin titreşim, elektromanyetik gürültü ve ısı dalgalanmalarına aşırı duyarlı olduğu, bu nedenle mutlak sıfıra yakın soğutulmaları gerektiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What future computing setup do most experts predict in paragraph 4?",
+          "secenekler": [
+            "Quantum chips installed inside every smartphone",
+            "Classical servers working alongside specialized quantum processors for hard scientific problems",
+            "A complete return to mechanical switches without electricity",
+            "Removing error-correction software from laboratory prototypes"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta uzmanların, klasik sunucuları zorlu bilimsel problemler için uzmanlaşmış kuantum hızlandırıcılarla birleştiren melez bir yapı öngördüğü belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-digital-privacy",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "The Currency of Data: Understanding Digital Privacy in a Connected World",
+      "metin": [
+        "When users sign up for free messaging accounts, turn-by-turn navigation apps, or weather widgets, they rarely pay with money; instead, they often pay with personal data. Behind seemingly simple digital services operates a vast advertising and analytics industry that tracks location history, search queries, device identifiers, and purchasing patterns. Collected across dozens of mobile apps and websites, these scattered fragments combine into detailed behavioral profiles capable of predicting not only what a shopper might buy next, but also their health concerns, political leanings, and daily schedule.",
+        "Defenders of targeted advertising argue that automated data collection funds free online services and spares consumers from irrelevant commercials. Yet privacy advocates counter that ordinary people have little meaningful control over how their information travels once collected. Lengthy privacy policies written in dense legal jargon take hours to read carefully, leaving most busy users with no practical choice other than clicking \"Accept All.\" Worse still, commercial data brokers routinely buy and merge datasets behind the scenes without users ever knowing those companies exist.",
+        "Weak privacy protections create tangible real-world risks far beyond mildly annoying ads. Massive databases packed with sensitive personal records become tempting targets for cybercriminals, leading directly to identity theft and financial fraud whenever breaches occur. In addition, automated predictive scores generated from opaque algorithms can quietly influence bank loan rates, health insurance premiums, or job screening decisions, often without giving individuals a fair opportunity to inspect or correct inaccurate entries in their files.",
+        "Fortunately, both modern legislation and privacy-enhancing technologies are beginning to shift the balance back toward individuals. Comprehensive laws such as Europe’s General Data Protection Regulation require companies to justify data collection, disclose security breaches quickly, and grant citizens the right to inspect or erase their records. Meanwhile, modern browser tools that block cross-site tracking and end-to-end encrypted messaging apps help everyday users protect daily communication—clearly demonstrating that digital convenience and personal privacy do not have to be mutually exclusive."
+      ],
+      "kelimeler": [
+        {
+          "en": "fragments",
+          "tr": "parçalar, kırıntılar"
+        },
+        {
+          "en": "jargon",
+          "tr": "teknik veya mesleki dil"
+        },
+        {
+          "en": "tangible",
+          "tr": "somut, elle tutulur"
+        },
+        {
+          "en": "opaque",
+          "tr": "şeffaf olmayan, anlaşılması güç"
+        },
+        {
+          "en": "disclose",
+          "tr": "açıklamak, ifşa etmek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those companies' in paragraph 2 ('without users ever knowing those companies exist') refer to?",
+          "secenekler": [
+            "Free weather widget designers",
+            "Data brokers that buy and combine personal datasets",
+            "Government courts enforcing privacy laws",
+            "Encrypted messaging app developers"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'those companies' ifadesi, perde arkasında veri setlerini satın alıp birleştiren veri simsarlarını (data brokers) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"supporters or people who publicly speak in favor of a cause\".",
+          "cevap": "advocates",
+          "aciklama": "2. paragrafta 'advocates' (savunucular) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"incidents where secure data is illegally accessed or leaked\".",
+          "cevap": "breaches",
+          "aciklama": "3. paragrafta 'breaches' (veri ihlalleri) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most users carefully read every line of online privacy policies before clicking \"Accept All\".",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yoğun hukuk diliyle yazılmış uzun politikaları okumanın saatler sürdüğü ve çoğu kullanıcının pratikte başka seçeneği kalmayıp \"Tümünü Kabul Et\"e tıkladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Europe’s General Data Protection Regulation completely prohibits online advertising.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta GDPR’nin şirketlerden veri toplama gerekçesi sunmasını, ihlalleri bildirmesini ve kullanıcılara kayıtları görme/silme hakkı vermesini istediği belirtiliyor; reklamı tamamen yasakladığı söylenmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, why can hidden predictive profiles affect a person outside the internet?",
+          "secenekler": [
+            "They physically damage smartphone batteries over time",
+            "They can influence loan rates, insurance prices, or job hiring without letting people fix errors",
+            "They force browser companies to charge monthly subscription fees",
+            "They block users from opening free weather apps"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta şeffaf olmayan algoritmalarla üretilen tahmin puanlarının kredi faizlerini, sigorta primlerini veya iş başvurusu elemelerini sessizce etkileyebildiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What message does the final sentence of paragraph 4 convey?",
+          "secenekler": [
+            "People must give up all digital convenience to achieve any privacy",
+            "Modern tools and laws show that usability and privacy can coexist",
+            "Browser blockers are less effective than reading legal contracts",
+            "Encrypted messaging is useful only for European citizens"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafın son cümlesinde, izleme engelleyiciler ve uçtan uca şifreli uygulamaların kullanım kolaylığı ile gizliliğin birbirini dışlamak zorunda olmadığını gösterdiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-e-waste-crisis",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "The Hidden Mountain: Confronting the Global Electronic Waste Crisis",
+      "metin": [
+        "Every year, millions of consumers eagerly upgrade to slimmer smartphones, faster laptops, and smarter connected household appliances. Yet behind this rapid cycle of hardware innovation lies one of the world’s fastest-growing environmental burdens: electronic waste, or e-waste. According to United Nations monitoring reports, humanity generates tens of millions of metric tons of discarded electronics annually—a pile heavier than hundreds of thousands of commercial passenger jets—and less than a quarter of it is formally collected and safely recycled.",
+        "What makes e-waste especially troubling is the sharp contrast between its toxic environmental dangers and its hidden economic value. Discarded flat screens, circuit boards, and lithium batteries contain hazardous substances such as lead, mercury, and chemical flame retardants that steadily leak into soil and groundwater when dumped in open landfills. At the same time, those very same devices hold concentrated amounts of gold, copper, palladium, and rare earth metals that require far less energy to recover than mining fresh ore from the earth.",
+        "Part of the growing crisis stems directly from product design choices that shorten a device’s practical lifespan. Many modern gadgets feature tightly glued batteries, proprietary screws, and heavy software updates that eventually leave older hardware sluggish, discouraging repair even when a simple component fails. Furthermore, in many developing nations, informal recycling yards burn insulated cables in open air or wash circuit boards with harsh acids to extract valuable metals, exposing workers and nearby communities to severe long-term health hazards.",
+        "Turning this hidden mountain of scrap into a circular resource requires coordinated action across government policy, engineering, and everyday consumer habits. Right-to-repair laws passed in several regions now push manufacturers to sell spare parts directly, publish clear repair manuals, and design modular devices that technicians or owners can open easily. Meanwhile, certified take-back recycling programs and specialized urban mining startups are proving in practice that recovering precious metals from old consumer electronics is both cleaner for the planet and economically viable."
+      ],
+      "kelimeler": [
+        {
+          "en": "discarded",
+          "tr": "atılmış, elden çıkarılmış"
+        },
+        {
+          "en": "hazardous",
+          "tr": "tehlikeli, zararlı"
+        },
+        {
+          "en": "proprietary",
+          "tr": "özel tasarımlı, markaya özgü"
+        },
+        {
+          "en": "sluggish",
+          "tr": "yavaşlamış, hantal"
+        },
+        {
+          "en": "modular",
+          "tr": "modüler, parçaları değiştirilebilir"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('less than a quarter of it is formally collected') refer to?",
+          "secenekler": [
+            "A commercial passenger jet",
+            "The global annual amount of electronic waste",
+            "A United Nations monitoring report",
+            "Fresh ore mined from the earth"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' zamiri, dünya genelinde her yıl üretilen on milyonlarca tonluk elektronik atığı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"gathered closely together in a high ratio\".",
+          "cevap": "concentrated",
+          "aciklama": "2. paragrafta 'concentrated' (yoğunlaşmış) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"capable of working successfully and making financial sense\".",
+          "cevap": "viable",
+          "aciklama": "4. paragrafta 'viable' (uygulanabilir, sürdürülebilir) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Recovering metals from old circuit boards uses more energy than mining new ore from the ground.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta eski cihazlardan altın, bakır ve nadir metalleri geri kazanmanın topraktan yeni cevher çıkarmaktan çok daha az enerji gerektirdiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Switzerland recycles a higher percentage of smartphones than any other country in Europe.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde İsviçre’den veya Avrupa ülkeleri arasındaki geri dönüşüm sıralamasından hiç söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do modern design practices contribute to e-waste in paragraph 3?",
+          "secenekler": [
+            "By making devices too heavy to ship to recycling centers",
+            "By using glued parts and special screws that make simple repairs difficult",
+            "By coating every cable in pure palladium",
+            "By offering free spare batteries with every new phone"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yapıştırılmış pillerin, özel vidaların ve donanımı yavaşlatan yazılım güncellemelerinin basit onarımları bile zorlaştırdığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the goal of right-to-repair laws mentioned in paragraph 4?",
+          "secenekler": [
+            "To ban consumers from upgrading laptops more than once a decade",
+            "To encourage manufacturers to provide spare parts, manuals, and repairable designs",
+            "To replace certified recycling plants with informal outdoor yards",
+            "To force customers to extract gold from their own phones"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta onarım hakkı yasalarının üreticileri yedek parça satmaya, onarım kılavuzları yayımlamaya ve kolay açılabilen modüler cihazlar tasarlamaya yönlendirdiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-smart-cities",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Sensors on Every Streetlight: Promises and Pitfalls of Smart Cities",
+      "metin": [
+        "As urban populations continue to swell across the globe, city planners are increasingly turning to connected digital networks to manage limited water, electricity, and road space more efficiently. Known as smart cities, these modern urban environments weave together internet-connected sensors, real-time data dashboards, and automated controls across everyday public infrastructure. Instead of dispatching crews to inspect every streetlamp or trash bin on a fixed calendar schedule, municipal teams receive instant digital alerts only when a light fails or a public waste container nears full capacity.",
+        "Practical deployments have already delivered measurable operational savings in several major metropolitan areas. Adaptive traffic lights equipped with roadside cameras adjust signal timing dynamically whenever congestion builds, significantly cutting idle fuel waste and exhaust emissions at busy intersections. Beneath the pavement, acoustic water sensors detect subtle leaks in aging underground pipes long before a street floods, saving millions of liters of treated drinking water every year. Similarly, smart electrical grids automatically balance solar power from rooftops with sudden spikes in evening air-conditioning demand.",
+        "Yet turning public streets and plazas into continuous data-collecting networks also raises serious concerns about mass surveillance and social fairness. Civil liberties critics point out that smart streetlights fitted with high-definition cameras, automated license-plate readers, or street-level microphones can easily become tools for constant citizen tracking if strict legal limits are absent. Furthermore, expensive technology projects sometimes favor wealthy commercial business districts with shiny interactive kiosks and fast connectivity while neglecting basic sidewalks, neighborhood clinics, or reliable bus routes in lower-income districts.",
+        "Experienced urbanists therefore insist that emerging technology should serve clear civic goals rather than dictate them. Successful smart-city initiatives begin by asking local residents what everyday frustrations matter most—whether shorter morning commutes, cleaner neighborhood air, or early flood warnings—and choosing transparent, open-standard digital tools to solve them. When ordinary citizens retain genuine control over how public data is governed and shared, connected infrastructure strengthens urban life without sacrificing democratic accountability."
+      ],
+      "kelimeler": [
+        {
+          "en": "swell",
+          "tr": "artmak, kabarmak, büyümek"
+        },
+        {
+          "en": "municipal",
+          "tr": "belediyeye ait, kentsel"
+        },
+        {
+          "en": "congestion",
+          "tr": "trafik sıkışıklığı, yoğunluk"
+        },
+        {
+          "en": "surveillance",
+          "tr": "gözetim, izleme"
+        },
+        {
+          "en": "accountability",
+          "tr": "hesap verebilirlik, sorumluluk"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 4 ('serve clear civic goals rather than dictate them') refer to?",
+          "secenekler": [
+            "Wealthy business districts",
+            "Civic goals set by cities and residents",
+            "High-definition roadside cameras",
+            "Open-standard software contracts"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta 'them' zamiri, teknolojinin belirlemesi değil hizmet etmesi gereken kentsel ve toplumsal hedefleri (civic goals) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"slight or hard to notice at first\".",
+          "cevap": "subtle",
+          "aciklama": "2. paragrafta 'subtle' (hafif, zor fark edilen) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"failing to give proper care or attention to something\".",
+          "cevap": "neglecting",
+          "aciklama": "3. paragrafta 'neglecting' (ihmal eden) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Acoustic sensors underground can help cities spot pipe leaks before water floods the road.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta yol altındaki akustik su sensörlerinin sokaklar su altında kalmadan çok önce eski borulardaki sızıntıları tespit ettiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Smart cities have completely eliminated traffic jams in Singapore and Barcelona.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Singapur veya Barselona’dan ya da trafik sıkışıklığının tamamen bittiğinden söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What equity concern do critics raise about smart-city spending in paragraph 3?",
+          "secenekler": [
+            "Wealthy commercial areas may receive costly tech upgrades while poorer districts lack basic services",
+            "Bus drivers refuse to use digital traffic dashboards",
+            "Rooftop solar panels produce too much electricity during winter nights",
+            "Streetlamps equipped with sensors use double the energy of old bulbs"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta pahalı teknoloji projelerinin bazen varlıklı iş bölgelerini öne çıkarırken düşük gelirli mahallelerdeki temel kaldırım, klinik veya otobüs hatlarını ihmal edebildiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What makes a smart-city project successful according to urbanists in paragraph 4?",
+          "secenekler": [
+            "Installing as many microphones as possible without public debate",
+            "Starting from real resident needs and keeping public data governance transparent",
+            "Replacing city councils with automated software dashboards",
+            "Limiting sensor access exclusively to private real-estate developers"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta başarılı projelerin halkın günlük ihtiyaçlarını sorarak başladığı ve kamu verisinin yönetiminde şeffaflık ile demokratik hesap verebilirliği koruduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-virtual-reality-education",
+      "seviye": "B2",
+      "konu": "Teknoloji & Yapay Zekâ",
+      "baslik": "Stepping Inside the Lesson: Virtual Reality in Modern Education",
+      "metin": [
+        "For generations, traditional classrooms have relied largely on printed textbooks, flat diagrams, and spoken lectures to explain complex scientific and historical concepts. Virtual reality, or VR, changes that dynamic by placing a lightweight headset over the learner’s eyes and immersing them inside interactive three-dimensional simulations. Instead of merely reading descriptions of ancient Rome or human anatomy on a page, students can walk down a digitally reconstructed marble forum or step inside a beating heart, turning abstract ideas into memorable spatial experiences.",
+        "This hands-on illusion proves especially valuable in vocational, engineering, and medical training, where real-world mistakes carry steep financial costs or serious physical danger. Trainee surgeons practice delicate procedures on responsive digital patients repeatedly before ever entering a hospital operating room, while aviation mechanics inspect virtual jet engines without grounding an expensive commercial aircraft. Controlled laboratory studies consistently show that active physical interaction inside a 3D environment often improves procedural memory compared with passively watching standard instructional videos.",
+        "Despite its exciting educational potential, virtual reality still faces practical hurdles that prevent it from replacing conventional classrooms anytime soon. High-quality headsets remain expensive for strained public school budgets, require regular software maintenance, and demand dependable technical support staff. Moreover, prolonged continuous use can trigger eye strain, dizziness, or mild motion sickness in some learners, meaning VR lessons work best in short, carefully focused sessions rather than full-day curricula. Educators also warn that flashy graphics cannot compensate for weak pedagogy if lessons lack clear learning goals.",
+        "When thoughtfully integrated into lesson plans, however, virtual reality acts as a powerful complement to skilled classroom teachers rather than an automated substitute. Forward-looking schools increasingly share portable headset kits across academic departments, pairing brief immersive field trips with lively group discussion and written reflection afterward. As wearable hardware grows lighter and educational content libraries become more diverse, virtual simulations are poised to make rare laboratories, distant ecosystems, and vanished historical worlds accessible to students everywhere."
+      ],
+      "kelimeler": [
+        {
+          "en": "immersing",
+          "tr": "içine çeken, tamamen saran"
+        },
+        {
+          "en": "vocational",
+          "tr": "mesleki, uygulamalı"
+        },
+        {
+          "en": "prolonged",
+          "tr": "uzun süreli"
+        },
+        {
+          "en": "compensate",
+          "tr": "telafi etmek, açığını kapatmak"
+        },
+        {
+          "en": "complement",
+          "tr": "tamamlayıcı unsur"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that dynamic' in paragraph 1 ('changes that dynamic') refer to?",
+          "secenekler": [
+            "Classrooms relying mainly on textbooks, flat diagrams, and lectures",
+            "Students building real jet engines in science class",
+            "Headsets causing eye strain during long lessons",
+            "Schools sharing portable kits across departments"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'that dynamic' ifadesi, sınıfların nesillerdir ağırlıklı olarak ders kitaplarına, düz şemalara ve sözlü anlatıma dayanmasını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"existing as an idea or concept rather than a concrete physical object\".",
+          "cevap": "abstract",
+          "aciklama": "1. paragrafta 'abstract' (soyut) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"obstacles or difficulties that must be overcome\".",
+          "cevap": "hurdles",
+          "aciklama": "3. paragrafta 'hurdles' (engeller, zorluklar) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Using virtual reality headsets for several hours straight never causes physical discomfort.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta uzun süreli kullanımın bazı öğrencilerde göz yorgunluğu, baş dönmesi veya hareket bulantısı tetikleyebildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Virtual reality completely replaced printed medical textbooks in Canadian universities in 2024.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Kanada üniversitelerinden veya basılı tıp kitaplarının tamamen kaldırıldığından söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is VR particularly beneficial for surgical and aviation training in paragraph 2?",
+          "secenekler": [
+            "Because learners can repeat risky procedures safely without real-world damage or high expense",
+            "Because virtual tools eliminate the need for human instructors entirely",
+            "Because 3D simulations automatically award official medical licenses",
+            "Because aircraft mechanics prefer watching passive instructional videos"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta gerçek dünyada hataların ağır maliyet veya fiziksel tehlike taşıdığı tıp ve havacılık eğitimlerinde öğrencilerin risk almadan tekrar tekrar pratik yapabildiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do forward-looking schools use VR most effectively according to paragraph 4?",
+          "secenekler": [
+            "By replacing all teachers with automated 3D avatars",
+            "By combining short VR experiences with classroom discussion and reflection",
+            "By requiring students to wear headsets for the entire school day",
+            "By limiting virtual trips strictly to art and music classes"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta ileri görüşlü okulların kısa sanal saha gezilerini sonrasında grup tartışması ve yazılı değerlendirme ile birleştirdiği belirtiliyor."
+        }
+      ]
     }
   ]
 }
