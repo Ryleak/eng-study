@@ -12,34 +12,67 @@
         "She leaves home at seven forty-five and walks ten minutes to the metro station. On the train, she usually listens to a short English podcast for fifteen minutes. She arrives at her office at eight thirty and starts work with a clear mind."
       ],
       "kelimeler": [
-        { "en": "weekday", "tr": "hafta içi gün" },
-        { "en": "quiet", "tr": "sessiz" },
-        { "en": "heavy", "tr": "ağır" },
-        { "en": "arrive", "tr": "varmak" },
-        { "en": "clear mind", "tr": "berrak zihin" }
+        {
+          "en": "weekday",
+          "tr": "hafta içi gün"
+        },
+        {
+          "en": "quiet",
+          "tr": "sessiz"
+        },
+        {
+          "en": "heavy",
+          "tr": "ağır"
+        },
+        {
+          "en": "arrive",
+          "tr": "varmak"
+        },
+        {
+          "en": "clear mind",
+          "tr": "berrak zihin"
+        }
       ],
       "sorular": [
         {
           "soru": "What does Deniz do first after she wakes up?",
-          "secenekler": ["She checks her phone.", "She opens the window and drinks water.", "She makes Turkish tea.", "She walks to the metro."],
+          "secenekler": [
+            "She checks her phone.",
+            "She opens the window and drinks water.",
+            "She makes Turkish tea.",
+            "She walks to the metro."
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta önce pencereyi açıp bir bardak soğuk su içtiği yazıyor."
         },
         {
           "soru": "Why does Deniz not eat heavy food in the morning?",
-          "secenekler": ["She has no time.", "She does not like cheese.", "A big meal makes her feel sleepy.", "She eats at the office."],
+          "secenekler": [
+            "She has no time.",
+            "She does not like cheese.",
+            "A big meal makes her feel sleepy.",
+            "She eats at the office."
+          ],
           "dogru": 2,
           "aciklama": "İkinci paragrafta büyük bir öğünden sonra uykulu hissettiği belirtiliyor."
         },
         {
           "soru": "How does Deniz spend her time on the train?",
-          "secenekler": ["She reads emails.", "She sleeps for fifteen minutes.", "She listens to a short English podcast.", "She calls her friends."],
+          "secenekler": [
+            "She reads emails.",
+            "She sleeps for fifteen minutes.",
+            "She listens to a short English podcast.",
+            "She calls her friends."
+          ],
           "dogru": 2,
           "aciklama": "Son paragrafta trende 15 dakika kısa bir İngilizce podcast dinlediği geçiyor."
         },
         {
           "soru": "Deniz arrives at her office at eight thirty.",
-          "secenekler": ["True (Doğru)", "False (Yanlış)"],
+          "secenekler": [
+            "True (Doğru)",
+            "False (Yanlış)"
+          ],
           "dogru": 0,
           "aciklama": "Son cümlede saat 8:30'da ofise vardığı açıkça yazıyor."
         }
@@ -56,28 +89,58 @@
         "The prices are lower than in big supermarkets, and the food tastes better. After shopping, they sit at a small tea garden across the street, drink hot tea, and plan their dinner for the evening."
       ],
       "kelimeler": [
-        { "en": "neighborhood", "tr": "mahalle" },
-        { "en": "vendor", "tr": "satıcı, pazarcı" },
-        { "en": "cloth bag", "tr": "bez çanta" },
-        { "en": "homemade", "tr": "ev yapımı" },
-        { "en": "across the street", "tr": "karşı sokakta / caddenin karşısında" }
+        {
+          "en": "neighborhood",
+          "tr": "mahalle"
+        },
+        {
+          "en": "vendor",
+          "tr": "satıcı, pazarcı"
+        },
+        {
+          "en": "cloth bag",
+          "tr": "bez çanta"
+        },
+        {
+          "en": "homemade",
+          "tr": "ev yapımı"
+        },
+        {
+          "en": "across the street",
+          "tr": "karşı sokakta / caddenin karşısında"
+        }
       ],
       "sorular": [
         {
           "soru": "Why does Kerem bring cloth bags from home?",
-          "secenekler": ["They are cheaper.", "He does not want to use plastic bags.", "The market has no bags.", "His sister asks him to."],
+          "secenekler": [
+            "They are cheaper.",
+            "He does not want to use plastic bags.",
+            "The market has no bags.",
+            "His sister asks him to."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta plastik poşet kullanmak istemediği için bez çanta getirdiği yazıyor."
         },
         {
           "soru": "How are the prices at the market compared to big supermarkets?",
-          "secenekler": ["Higher", "The same", "Lower", "Not mentioned"],
+          "secenekler": [
+            "Higher",
+            "The same",
+            "Lower",
+            "Not mentioned"
+          ],
           "dogru": 2,
           "aciklama": "Üçüncü paragrafta fiyatların büyük süpermarketlerden daha düşük olduğu söyleniyor."
         },
         {
           "soru": "What do they do after shopping?",
-          "secenekler": ["They go straight home.", "They visit a supermarket.", "They drink tea and plan dinner.", "They cook at the market."],
+          "secenekler": [
+            "They go straight home.",
+            "They visit a supermarket.",
+            "They drink tea and plan dinner.",
+            "They cook at the market."
+          ],
           "dogru": 2,
           "aciklama": "Son cümlede çay bahçesinde çay içip akşam yemeğini planladıkları yazıyor."
         }
@@ -94,34 +157,67 @@
         "Later, European merchants brought coffee beans to Venice, London, and Paris. Today, coffee is grown in more than seventy countries, mostly near the equator. Whether it is a strong Turkish coffee or a cold iced latte, this simple bean continues to bring people together."
       ],
       "kelimeler": [
-        { "en": "journey", "tr": "yolculuk" },
-        { "en": "roast", "tr": "kavurmak" },
-        { "en": "brew", "tr": "demlemek" },
-        { "en": "lively", "tr": "canlı, hareketli" },
-        { "en": "merchant", "tr": "tüccar" }
+        {
+          "en": "journey",
+          "tr": "yolculuk"
+        },
+        {
+          "en": "roast",
+          "tr": "kavurmak"
+        },
+        {
+          "en": "brew",
+          "tr": "demlemek"
+        },
+        {
+          "en": "lively",
+          "tr": "canlı, hareketli"
+        },
+        {
+          "en": "merchant",
+          "tr": "tüccar"
+        }
       ],
       "sorular": [
         {
           "soru": "Where do historians believe coffee trees first grew?",
-          "secenekler": ["Yemen", "Ethiopia", "Turkey", "Italy"],
+          "secenekler": [
+            "Yemen",
+            "Ethiopia",
+            "Turkey",
+            "Italy"
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta kahve ağaçlarının ilk olarak Etiyopya'da yetiştiğine inanıldığı yazıyor."
         },
         {
           "soru": "What happened in Istanbul's early coffeehouses?",
-          "secenekler": ["People only bought beans to take home.", "People played chess, listened to music, and talked about news.", "Merchants grew coffee trees.", "Only travelers were allowed inside."],
+          "secenekler": [
+            "People only bought beans to take home.",
+            "People played chess, listened to music, and talked about news.",
+            "Merchants grew coffee trees.",
+            "Only travelers were allowed inside."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta satranç oynanan, müzik dinlenen ve günlük haberlerin konuşulduğu canlı mekânlar olduğu belirtiliyor."
         },
         {
           "soru": "Where is most coffee grown today?",
-          "secenekler": ["In cold northern countries", "Only in Yemen and Ethiopia", "In over seventy countries near the equator", "Mainly in Europe"],
+          "secenekler": [
+            "In cold northern countries",
+            "Only in Yemen and Ethiopia",
+            "In over seventy countries near the equator",
+            "Mainly in Europe"
+          ],
           "dogru": 2,
           "aciklama": "Son paragrafta ekvatora yakın 70'ten fazla ülkede yetiştirildiği yazıyor."
         },
         {
           "soru": "People in Yemen were the first to roast and brew coffee as a hot drink.",
-          "secenekler": ["True (Doğru)", "False (Yanlış)"],
+          "secenekler": [
+            "True (Doğru)",
+            "False (Yanlış)"
+          ],
           "dogru": 0,
           "aciklama": "İkinci paragrafta 15. yüzyılda Yemen'de çekirdeklerin kavrulup sıcak içecek olarak demlenmeye başlandığı yazıyor."
         }
@@ -138,28 +234,58 @@
         "The best time for a short rest is between one and three in the afternoon. Even if you do not fall completely asleep, closing your eyes in a quiet room for fifteen minutes gives your brain a useful break."
       ],
       "kelimeler": [
-        { "en": "recommend", "tr": "önermek" },
-        { "en": "nap", "tr": "kısa gündüz uykusu, şekerleme" },
-        { "en": "improve", "tr": "geliştirmek, iyileştirmek" },
-        { "en": "confused", "tr": "kafası karışmış, sersemlemiş" },
-        { "en": "fall asleep", "tr": "uykuya dalmak" }
+        {
+          "en": "recommend",
+          "tr": "önermek"
+        },
+        {
+          "en": "nap",
+          "tr": "kısa gündüz uykusu, şekerleme"
+        },
+        {
+          "en": "improve",
+          "tr": "geliştirmek, iyileştirmek"
+        },
+        {
+          "en": "confused",
+          "tr": "kafası karışmış, sersemlemiş"
+        },
+        {
+          "en": "fall asleep",
+          "tr": "uykuya dalmak"
+        }
       ],
       "sorular": [
         {
           "soru": "How long is an ideal afternoon nap according to the text?",
-          "secenekler": ["5 minutes", "15 to 20 minutes", "45 to 60 minutes", "2 hours"],
+          "secenekler": [
+            "5 minutes",
+            "15 to 20 minutes",
+            "45 to 60 minutes",
+            "2 hours"
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta 15–20 dakikalık kısa bir uykunun dikkat, ruh hali ve hafızayı iyileştirdiği belirtiliyor."
         },
         {
           "soru": "What is a problem with sleeping for an hour or more in the afternoon?",
-          "secenekler": ["You get hungry.", "You enter deep sleep and wake up feeling heavy.", "You cannot drink coffee.", "Your memory becomes worse permanently."],
+          "secenekler": [
+            "You get hungry.",
+            "You enter deep sleep and wake up feeling heavy.",
+            "You cannot drink coffee.",
+            "Your memory becomes worse permanently."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta derin uykuya geçilince uyanıldığında ağır ve sersem hissedildiği, gece uykusunun da zorlaştığı yazıyor."
         },
         {
           "soru": "What if you cannot fall completely asleep during a 15-minute rest?",
-          "secenekler": ["It is a complete waste of time.", "You should stay awake all night.", "Closing your eyes in a quiet room still gives your brain a useful break.", "You must sleep for two hours instead."],
+          "secenekler": [
+            "It is a complete waste of time.",
+            "You should stay awake all night.",
+            "Closing your eyes in a quiet room still gives your brain a useful break.",
+            "You must sleep for two hours instead."
+          ],
           "dogru": 2,
           "aciklama": "Son cümlede tamamen uyuyamasan bile gözleri kapatmanın beyne yararlı bir mola verdiği söyleniyor."
         }
@@ -176,34 +302,69 @@
         "Because of these trade-offs, many companies have moved toward a hybrid model: two or three days in the office for collaboration, and the remaining days at home for deep, uninterrupted focus. Although no single schedule fits every personality, most experts agree that clear boundaries matter more than the location itself."
       ],
       "kelimeler": [
-        { "en": "widespread", "tr": "yaygın" },
-        { "en": "novelty", "tr": "yenilik, ilk heyecan" },
-        { "en": "switch off", "tr": "işten kopmak, zihni kapatmak" },
-        { "en": "trade-off", "tr": "ödünleşim, bir kazanım karşılığı kayıp" },
-        { "en": "boundary", "tr": "sınır" }
+        {
+          "en": "widespread",
+          "tr": "yaygın"
+        },
+        {
+          "en": "novelty",
+          "tr": "yenilik, ilk heyecan"
+        },
+        {
+          "en": "switch off",
+          "tr": "işten kopmak, zihni kapatmak"
+        },
+        {
+          "en": "trade-off",
+          "tr": "ödünleşim, bir kazanım karşılığı kayıp"
+        },
+        {
+          "en": "boundary",
+          "tr": "sınır"
+        }
       ],
       "sorular": [
         {
           "soru": "Why did junior employees in particular struggle with full remote work?",
-          "secenekler": ["They did not have fast internet.", "They lost casual office conversations where they could get quick advice.", "They preferred longer commutes.", "They were paid less than senior staff."],
+          "secenekler": [
+            "They did not have fast internet.",
+            "They lost casual office conversations where they could get quick advice.",
+            "They preferred longer commutes.",
+            "They were paid less than senior staff."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta koridordaki gündelik sohbetlerin kaybolması nedeniyle genç çalışanların yalnız hissettiği vurgulanıyor."
         },
         {
           "soru": "What is the main purpose of the hybrid model described in paragraph 3?",
-          "secenekler": ["To reduce office rent to zero", "To combine in-office collaboration with uninterrupted focus at home", "To force everyone back to the office full-time", "To monitor employees more closely"],
+          "secenekler": [
+            "To reduce office rent to zero",
+            "To combine in-office collaboration with uninterrupted focus at home",
+            "To force everyone back to the office full-time",
+            "To monitor employees more closely"
+          ],
           "dogru": 1,
           "aciklama": "Üçüncü paragrafta ofis günlerinin iş birliği, ev günlerinin ise bölünmeden odaklanma için kullanıldığı anlatılıyor."
         },
         {
           "soru": "According to most experts, what is more important than where you work?",
-          "secenekler": ["Working at least ten hours a day", "Having clear boundaries between work and personal time", "Living close to the city center", "Using video calls all day"],
+          "secenekler": [
+            "Working at least ten hours a day",
+            "Having clear boundaries between work and personal time",
+            "Living close to the city center",
+            "Using video calls all day"
+          ],
           "dogru": 1,
           "aciklama": "Son cümlede uzmanların konumdan çok net sınırların önemli olduğu konusunda anlaştığı belirtiliyor."
         },
         {
           "soru": "What does 'switch off' mean in paragraph 2?",
-          "secenekler": ["Turn off the lights", "Change to a different job", "Stop thinking about work and relax", "Cancel an online meeting"],
+          "secenekler": [
+            "Turn off the lights",
+            "Change to a different job",
+            "Stop thinking about work and relax",
+            "Cancel an online meeting"
+          ],
           "dogru": 2,
           "aciklama": "Bağlamda akşamları işten zihnen kopup dinlenebilmek anlamında kullanılıyor."
         }
@@ -220,28 +381,58 @@
         "This is why short daily sessions outperform long weekend cramming. Ten minutes of active recall every day may feel less impressive than a three-hour marathon, yet after three months, the daily learner remembers far more with less total effort."
       ],
       "kelimeler": [
-        { "en": "assume", "tr": "varsaymak" },
-        { "en": "vanish", "tr": "kaybolmak, uçup gitmek" },
-        { "en": "durable", "tr": "dayanıklı, kalıcı" },
-        { "en": "outperform", "tr": "daha iyi sonuç vermek" },
-        { "en": "cramming", "tr": "son dakika yığma ezber" }
+        {
+          "en": "assume",
+          "tr": "varsaymak"
+        },
+        {
+          "en": "vanish",
+          "tr": "kaybolmak, uçup gitmek"
+        },
+        {
+          "en": "durable",
+          "tr": "dayanıklı, kalıcı"
+        },
+        {
+          "en": "outperform",
+          "tr": "daha iyi sonuç vermek"
+        },
+        {
+          "en": "cramming",
+          "tr": "son dakika yığma ezber"
+        }
       ],
       "sorular": [
         {
           "soru": "What is 'the illusion of fluency'?",
-          "secenekler": ["Speaking two languages at once", "Thinking you have learned something well just because it feels easy right now", "Forgetting words during an exam", "Reading very fast without understanding"],
+          "secenekler": [
+            "Speaking two languages at once",
+            "Thinking you have learned something well just because it feels easy right now",
+            "Forgetting words during an exam",
+            "Reading very fast without understanding"
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta çalışma anında rahat hissetmenin uzun vadeli hafızayı garanti etmemesi 'akıcılık yanılsaması' diye tanımlanıyor."
         },
         {
           "soru": "Why is immediate repetition (ten seconds later) less effective?",
-          "secenekler": ["It takes too much time.", "It requires almost no mental effort, so the brain treats it as unimportant.", "It confuses the spelling.", "It only works for children."],
+          "secenekler": [
+            "It takes too much time.",
+            "It requires almost no mental effort, so the brain treats it as unimportant.",
+            "It confuses the spelling.",
+            "It only works for children."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta 10 saniye sonra tekrarın neredeyse hiç çaba gerektirmediği için beynin bunu önemsiz saydığı açıklanıyor."
         },
         {
           "soru": "What conclusion does the author reach in the final paragraph?",
-          "secenekler": ["Weekend marathons are best for busy adults.", "Short daily active-recall sessions beat long occasional cramming.", "You should study three hours every evening.", "Memory cannot be improved after childhood."],
+          "secenekler": [
+            "Weekend marathons are best for busy adults.",
+            "Short daily active-recall sessions beat long occasional cramming.",
+            "You should study three hours every evening.",
+            "Memory cannot be improved after childhood."
+          ],
           "dogru": 1,
           "aciklama": "Son paragrafta günlük kısa aktif geri çağırma oturumlarının uzun hafta sonu yığmalarından daha verimli olduğu vurgulanıyor."
         }
@@ -258,34 +449,69 @@
         "Nevertheless, expanding a city's canopy is more complex than simply planting saplings. Young trees in dense neighborhoods frequently die within five years due to compacted soil, limited root space, and summer drought. Successful programs therefore budget not just for planting, but for long-term maintenance, permeable pavements, and drought-tolerant native species."
       ],
       "kelimeler": [
-        { "en": "phenomenon", "tr": "olgu, fenomen" },
-        { "en": "infrastructure", "tr": "altyapı" },
-        { "en": "canopy", "tr": "ağaç örtüsü / taç tabakası" },
-        { "en": "compacted", "tr": "sıkışmış (toprak)" },
-        { "en": "drought-tolerant", "tr": "kuraklığa dayanıklı" }
+        {
+          "en": "phenomenon",
+          "tr": "olgu, fenomen"
+        },
+        {
+          "en": "infrastructure",
+          "tr": "altyapı"
+        },
+        {
+          "en": "canopy",
+          "tr": "ağaç örtüsü / taç tabakası"
+        },
+        {
+          "en": "compacted",
+          "tr": "sıkışmış (toprak)"
+        },
+        {
+          "en": "drought-tolerant",
+          "tr": "kuraklığa dayanıklı"
+        }
       ],
       "sorular": [
         {
           "soru": "Why do cities remain warm even after sunset?",
-          "secenekler": ["Trees trap heat under their leaves.", "Dark roofs and paved surfaces absorb heat all day and release it slowly at night.", "Wind never blows in urban areas.", "Air conditioners only run at night."],
+          "secenekler": [
+            "Trees trap heat under their leaves.",
+            "Dark roofs and paved surfaces absorb heat all day and release it slowly at night.",
+            "Wind never blows in urban areas.",
+            "Air conditioners only run at night."
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta koyu çatıların ve asfaltın gün boyu ısıyı emip güneş battıktan sonra yavaşça saldığı anlatılıyor."
         },
         {
           "soru": "How has urban planners' attitude toward street trees changed?",
-          "secenekler": ["They now see trees as essential infrastructure rather than mere decoration.", "They prefer artificial shade structures.", "They stopped planting trees because of maintenance costs.", "They only plant trees in rural areas."],
+          "secenekler": [
+            "They now see trees as essential infrastructure rather than mere decoration.",
+            "They prefer artificial shade structures.",
+            "They stopped planting trees because of maintenance costs.",
+            "They only plant trees in rural areas."
+          ],
           "dogru": 0,
           "aciklama": "İkinci paragrafta ağaçların artık süs değil temel altyapı olarak görüldüğü belirtiliyor."
         },
         {
           "soru": "Why do many newly planted urban trees fail to survive?",
-          "secenekler": ["Residents cut them down.", "They receive too much rain.", "Compacted soil, tight root space, and summer drought kill them.", "Native species grow too fast."],
+          "secenekler": [
+            "Residents cut them down.",
+            "They receive too much rain.",
+            "Compacted soil, tight root space, and summer drought kill them.",
+            "Native species grow too fast."
+          ],
           "dogru": 2,
           "aciklama": "Üçüncü paragrafta sıkışmış toprak, dar kök alanı ve yaz kuraklığı nedeniyle ilk beş yılda öldükleri yazıyor."
         },
         {
           "soru": "Which of the following is NOT mentioned as a benefit of urban greenery?",
-          "secenekler": ["Absorbing stormwater runoff", "Reducing street noise", "Lowering resident stress", "Increasing property taxes"],
+          "secenekler": [
+            "Absorbing stormwater runoff",
+            "Reducing street noise",
+            "Lowering resident stress",
+            "Increasing property taxes"
+          ],
           "dogru": 3,
           "aciklama": "Yağmur suyu emilimi, gürültü azaltma ve stres düşüşü metinde geçiyor; emlak vergisi hiç anılmıyor."
         }
@@ -302,28 +528,58 @@
         "Removing unnecessary daily choices does not limit freedom; rather, it preserves energy for the work that actually counts. When the routine is pre-decided, starting takes seconds instead of willpower."
       ],
       "kelimeler": [
-        { "en": "unprecedented", "tr": "eşi görülmemiş" },
-        { "en": "intuitively", "tr": "sezgisel olarak" },
-        { "en": "threshold", "tr": "eşik" },
-        { "en": "procrastinate", "tr": "ertelemek" },
-        { "en": "willpower", "tr": "irade gücü" }
+        {
+          "en": "unprecedented",
+          "tr": "eşi görülmemiş"
+        },
+        {
+          "en": "intuitively",
+          "tr": "sezgisel olarak"
+        },
+        {
+          "en": "threshold",
+          "tr": "eşik"
+        },
+        {
+          "en": "procrastinate",
+          "tr": "ertelemek"
+        },
+        {
+          "en": "willpower",
+          "tr": "irade gücü"
+        }
       ],
       "sorular": [
         {
           "soru": "What happens when the number of choices passes a certain threshold?",
-          "secenekler": ["Decisions become faster and happier.", "Extra options often produce hesitation and dissatisfaction.", "People stop using technology.", "Willpower increases automatically."],
+          "secenekler": [
+            "Decisions become faster and happier.",
+            "Extra options often produce hesitation and dissatisfaction.",
+            "People stop using technology.",
+            "Willpower increases automatically."
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta belirli bir eşiğin ötesinde fazla seçeneğin tereddüt ve memnuniyetsizlik yarattığı belirtiliyor."
         },
         {
           "soru": "Why do many evening study plans fail according to paragraph 2?",
-          "secenekler": ["Learners lack internet access.", "Evening memory is always poor.", "After a day of micro-decisions, choosing what and how to study triggers procrastination.", "Apps are too expensive."],
+          "secenekler": [
+            "Learners lack internet access.",
+            "Evening memory is always poor.",
+            "After a day of micro-decisions, choosing what and how to study triggers procrastination.",
+            "Apps are too expensive."
+          ],
           "dogru": 2,
           "aciklama": "Gün içindeki yüzlerce küçük karardan sonra akşam ne çalışacağını seçmek karar yorgunluğunu ve ertelemeyi tetikliyor."
         },
         {
           "soru": "What is the author's main argument in the final paragraph?",
-          "secenekler": ["Pre-deciding routines saves mental energy for meaningful work.", "Routines destroy personal freedom.", "People should avoid all habits.", "Willpower is unlimited if you sleep well."],
+          "secenekler": [
+            "Pre-deciding routines saves mental energy for meaningful work.",
+            "Routines destroy personal freedom.",
+            "People should avoid all habits.",
+            "Willpower is unlimited if you sleep well."
+          ],
           "dogru": 0,
           "aciklama": "Son paragrafta gereksiz günlük kararları önceden sabitlemenin zihinsel enerjiyi asıl işe sakladığı savunuluyor."
         }
@@ -340,34 +596,69 @@
         "This does not mean AI has no place in learning. On the contrary, when constrained to act as a diagnostic partner—pointing out two or three recurring error patterns without supplying the finished version—it can accelerate feedback loops that once required a private tutor. The decisive variable is agency: who does the cognitive heavy lifting?"
       ],
       "kelimeler": [
-        { "en": "spotless", "tr": "kusursuz, lekesiz" },
-        { "en": "friction", "tr": "sürtünme, zorlayıcı direnç" },
-        { "en": "elusive", "tr": "yakalanması zor, akla gelmeyen" },
-        { "en": "diagnostic", "tr": "tanı koyucu, tespit edici" },
-        { "en": "agency", "tr": "öznelik, kontrolün kişide olması" }
+        {
+          "en": "spotless",
+          "tr": "kusursuz, lekesiz"
+        },
+        {
+          "en": "friction",
+          "tr": "sürtünme, zorlayıcı direnç"
+        },
+        {
+          "en": "elusive",
+          "tr": "yakalanması zor, akla gelmeyen"
+        },
+        {
+          "en": "diagnostic",
+          "tr": "tanı koyucu, tespit edici"
+        },
+        {
+          "en": "agency",
+          "tr": "öznelik, kontrolün kişide olması"
+        }
       ],
       "sorular": [
         {
           "soru": "Why do cognitive scientists view writing as more than 'packaging finished thoughts'?",
-          "secenekler": ["Because writing is slower than speaking.", "Because the act of writing itself clarifies vague ideas.", "Because AI cannot check grammar accurately.", "Because emails are always too long."],
+          "secenekler": [
+            "Because writing is slower than speaking.",
+            "Because the act of writing itself clarifies vague ideas.",
+            "Because AI cannot check grammar accurately.",
+            "Because emails are always too long."
+          ],
           "dogru": 1,
           "aciklama": "İlk paragrafta yazmanın bulanık fikirlerin netleşmesini sağlayan mekanizma olduğu vurgulanıyor."
         },
         {
           "soru": "In paragraph 2, why is 'friction' described as valuable for a language learner?",
-          "secenekler": ["It makes the final text longer.", "Struggling to revise and choose structures drives actual language acquisition.", "It helps learners type faster.", "It prevents teachers from grading."],
+          "secenekler": [
+            "It makes the final text longer.",
+            "Struggling to revise and choose structures drives actual language acquisition.",
+            "It helps learners type faster.",
+            "It prevents teachers from grading."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta doğru bağlacı aramak ve paragrafı düzeltmek gibi zihinsel zorlanmanın edinimi tetiklediği anlatılıyor."
         },
         {
           "soru": "Under what condition does the author consider AI helpful for learning?",
-          "secenekler": ["When it rewrites the entire essay immediately", "When it acts as a diagnostic partner that flags a few patterns while leaving the revision to the learner", "Only for native speakers", "When it replaces all human reading"],
+          "secenekler": [
+            "When it rewrites the entire essay immediately",
+            "When it acts as a diagnostic partner that flags a few patterns while leaving the revision to the learner",
+            "Only for native speakers",
+            "When it replaces all human reading"
+          ],
           "dogru": 1,
           "aciklama": "Son paragrafta yapay zekânın metni baştan yazmadan 2–3 hata türünü gösteren tanı ortağı olarak kullanıldığında etkili olduğu belirtiliyor."
         },
         {
           "soru": "What does 'the decisive variable is agency' imply?",
-          "secenekler": ["Software companies decide what students learn.", "Learning depends on whether the learner remains the one doing the mental work.", "Private tutors are always better than tools.", "Grammar rules change every year."],
+          "secenekler": [
+            "Software companies decide what students learn.",
+            "Learning depends on whether the learner remains the one doing the mental work.",
+            "Private tutors are always better than tools.",
+            "Grammar rules change every year."
+          ],
           "dogru": 1,
           "aciklama": "Belirleyici değişkenin 'agency' olması, zihinsel yükü kimin üstlendiğinin (öğrencinin aktif kalmasının) sonucu belirlediği anlamına geliyor."
         }
@@ -384,28 +675,58 @@
         "Encouragingly, reading brains remain remarkably plastic throughout adulthood. Rebuilding depth does not require abandoning digital tools altogether; simple structural choices—such as reading long-form articles without switching tabs, annotating unfamiliar ideas, and summarizing a passage in one's own words—can swiftly restore the capacity for sustained attention."
       ],
       "kelimeler": [
-        { "en": "sustained", "tr": "kesintisiz, sürdürülen" },
-        { "en": "taxing", "tr": "yorucu, zihnen zorlayıcı" },
-        { "en": "inherently", "tr": "doğası gereği" },
-        { "en": "atrophy", "tr": "körelmek, zayıflamak" },
-        { "en": "plastic", "tr": "esnek, yeniden şekillenebilir (beyin)" }
+        {
+          "en": "sustained",
+          "tr": "kesintisiz, sürdürülen"
+        },
+        {
+          "en": "taxing",
+          "tr": "yorucu, zihnen zorlayıcı"
+        },
+        {
+          "en": "inherently",
+          "tr": "doğası gereği"
+        },
+        {
+          "en": "atrophy",
+          "tr": "körelmek, zayıflamak"
+        },
+        {
+          "en": "plastic",
+          "tr": "esnek, yeniden şekillenebilir (beyin)"
+        }
       ],
       "sorular": [
         {
           "soru": "What is the author's attitude toward skimming?",
-          "secenekler": ["It should be banned completely.", "It is useful as a filter, but risky if it replaces deep reading altogether.", "It is superior to deep reading.", "It only affects teenagers."],
+          "secenekler": [
+            "It should be banned completely.",
+            "It is useful as a filter, but risky if it replaces deep reading altogether.",
+            "It is superior to deep reading.",
+            "It only affects teenagers."
+          ],
           "dogru": 1,
           "aciklama": "İkinci paragrafta hızlı göz gezdirmenin filtre olarak yararlı olduğu, ancak tek okuma biçimine dönüştüğünde derin okumayı körelttiği belirtiliyor."
         },
         {
           "soru": "What does 'atrophy' mean in paragraph 2?",
-          "secenekler": ["Grow rapidly", "Gradually weaken from lack of use", "Become more entertaining", "Spread to other skills"],
+          "secenekler": [
+            "Grow rapidly",
+            "Gradually weaken from lack of use",
+            "Become more entertaining",
+            "Spread to other skills"
+          ],
           "dogru": 1,
           "aciklama": "Bilinçli pratik yapılmazsa derin bilişsel sabrın kullanılmamaktan zamanla köreleceği anlamında geçiyor."
         },
         {
           "soru": "Why does the final paragraph strike an optimistic tone?",
-          "secenekler": ["Because algorithms are being removed from phones", "Because adult brains stay adaptable and simple habits can restore deep attention", "Because printed books are now free", "Because skimming improves memory"],
+          "secenekler": [
+            "Because algorithms are being removed from phones",
+            "Because adult brains stay adaptable and simple habits can restore deep attention",
+            "Because printed books are now free",
+            "Because skimming improves memory"
+          ],
           "dogru": 1,
           "aciklama": "Yetişkin beyninin esnekliğini koruduğu ve sekme değiştirmeden okuma, not alma, özetleme gibi basit alışkanlıkların derin dikkati geri getirdiği söyleniyor."
         }
@@ -422,17 +743,37 @@
         "Over the next century, journalists and novelists invented dramatic theories involving pirates, sea monsters, and mutiny. However, none of these stories matched the physical evidence: there were no signs of violence, and the cargo had not been stolen. Modern historians favor a far more practical explanation. Nine of the alcohol barrels were found empty, suggesting that dangerous fumes may have built up inside the hold. Fearing an explosion, Captain Briggs probably ordered everyone into the lifeboat temporarily, planning to return once the air cleared—only for a sudden change in wind to carry the ship out of reach."
       ],
       "kelimeler": [
-        { "en": "drift", "tr": "akıntıyla sürüklenmek" },
-        { "en": "seaworthy", "tr": "denize elverişli, sağlam" },
-        { "en": "intact", "tr": "sağlam, dokunulmamış" },
-        { "en": "mutiny", "tr": "isyan (gemide)" },
-        { "en": "fumes", "tr": "zehirli/yanıcı buhar, duman" }
+        {
+          "en": "drift",
+          "tr": "akıntıyla sürüklenmek"
+        },
+        {
+          "en": "seaworthy",
+          "tr": "denize elverişli, sağlam"
+        },
+        {
+          "en": "intact",
+          "tr": "sağlam, dokunulmamış"
+        },
+        {
+          "en": "mutiny",
+          "tr": "isyan (gemide)"
+        },
+        {
+          "en": "fumes",
+          "tr": "zehirli/yanıcı buhar, duman"
+        }
       ],
       "sorular": [
         {
           "tur": "referans",
           "soru": "What does 'they' in paragraph 1 ('they found the American merchant ship') refer to?",
-          "secenekler": ["Captain Briggs and his family", "The sailors from the Dei Gratia", "The seven crew members of the Mary Celeste", "British investigators in London"],
+          "secenekler": [
+            "Captain Briggs and his family",
+            "The sailors from the Dei Gratia",
+            "The seven crew members of the Mary Celeste",
+            "British investigators in London"
+          ],
           "dogru": 1,
           "aciklama": "1. paragrafta 'they', incelemek için kürek çeken Dei Gratia denizcilerini ('sailors') gösterir."
         },
@@ -451,28 +792,46 @@
         {
           "tur": "dy",
           "soru": "The Mary Celeste had run out of drinking water and food when it was discovered.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 1,
           "aciklama": "False — 2. paragrafta gemide hâlâ altı aylık yiyecek ve temiz su bulunduğu açıkça yazıyor."
         },
         {
           "tur": "dy",
           "soru": "Captain Briggs had crossed the Atlantic Ocean more than ten times before 1872.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 2,
           "aciklama": "Not Given — Kaptan Briggs'in 1872'den önce kaç kez Atlantik'i geçtiği metinde yer almıyor."
         },
         {
           "tur": "coktan",
           "soru": "Why do modern historians reject the pirate and mutiny theories?",
-          "secenekler": ["Because the ship sank shortly after discovery", "Because there was no sign of violence and the cargo was not stolen", "Because Captain Briggs left a diary explaining everything", "Because no barrels were found on board"],
+          "secenekler": [
+            "Because the ship sank shortly after discovery",
+            "Because there was no sign of violence and the cargo was not stolen",
+            "Because Captain Briggs left a diary explaining everything",
+            "Because no barrels were found on board"
+          ],
           "dogru": 1,
           "aciklama": "3. paragrafta şiddet izi olmaması ve kargonun çalınmaması nedeniyle bu teorilerin kanıtla uyuşmadığı belirtiliyor."
         },
         {
           "tur": "coktan",
           "soru": "According to the modern explanation, why did the crew most likely leave the ship?",
-          "secenekler": ["They wanted to escape to the Azores.", "They feared an explosion from alcohol fumes and planned to return.", "The ship's hull broke in two.", "They ran out of navigation instruments."],
+          "secenekler": [
+            "They wanted to escape to the Azores.",
+            "They feared an explosion from alcohol fumes and planned to return.",
+            "The ship's hull broke in two.",
+            "They ran out of navigation instruments."
+          ],
           "dogru": 1,
           "aciklama": "Dokuz varilin boş olması yanıcı buhar birikmesine işaret ediyor; kaptanın patlamadan korkup geçici olarak filikaya geçirdiği düşünülüyor."
         }
@@ -489,17 +848,37 @@
         "The breakthrough came more than two decades later through the work of Jean-François Champollion, a French linguist who was fluent in Coptic, the descendant of the ancient Egyptian language. By comparing royal names enclosed in oval rings called cartouches—such as Ptolemy and Cleopatra—Champollion realized that hieroglyphs were a clever hybrid: some signs stood for sounds, while others clarified meaning. In 1822, his discovery unlocked three thousand years of Egyptian history in a single stroke."
       ],
       "kelimeler": [
-        { "en": "intricate", "tr": "girift, ince detaylı" },
-        { "en": "stall", "tr": "durdurmak, sekteye uğratmak" },
-        { "en": "decree", "tr": "ferman, resmî kararname" },
-        { "en": "breakthrough", "tr": "çığır açan buluş, atılım" },
-        { "en": "hybrid", "tr": "melez, karma yapı" }
+        {
+          "en": "intricate",
+          "tr": "girift, ince detaylı"
+        },
+        {
+          "en": "stall",
+          "tr": "durdurmak, sekteye uğratmak"
+        },
+        {
+          "en": "decree",
+          "tr": "ferman, resmî kararname"
+        },
+        {
+          "en": "breakthrough",
+          "tr": "çığır açan buluş, atılım"
+        },
+        {
+          "en": "hybrid",
+          "tr": "melez, karma yapı"
+        }
       ],
       "sorular": [
         {
           "tur": "referans",
           "soru": "What does 'they' in paragraph 1 ('nobody knew what they actually said') refer to?",
-          "secenekler": ["European scholars", "Ancient Egyptian hieroglyphs / intricate carvings", "Temple walls", "French soldiers"],
+          "secenekler": [
+            "European scholars",
+            "Ancient Egyptian hieroglyphs / intricate carvings",
+            "Temple walls",
+            "French soldiers"
+          ],
           "dogru": 1,
           "aciklama": "1. paragrafta 'they', tapınak duvarlarındaki hiyeroglif oymalarını ('intricate carvings' / 'hieroglyphs') gösterir."
         },
@@ -518,28 +897,46 @@
         {
           "tur": "dy",
           "soru": "The Rosetta Stone contained three completely different stories in three languages.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 1,
           "aciklama": "False — 2. paragrafta aynı kraliyet fermanının ('the same royal decree') üç farklı yazıyla kazındığı belirtiliyor."
         },
         {
           "tur": "dy",
           "soru": "Champollion spent several years living in Egypt before 1822.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 2,
           "aciklama": "Not Given — Champollion'un 1822'den önce Mısır'da yaşayıp yaşamadığı metinde belirtilmiyor."
         },
         {
           "tur": "coktan",
           "soru": "Why did Champollion's knowledge of Coptic help him succeed where others failed?",
-          "secenekler": ["Coptic was written in the Greek alphabet only.", "Coptic was a direct descendant of the ancient Egyptian language, helping him recognize phonetic values.", "Coptic was the language spoken by French soldiers.", "Coptic had no symbols for sounds."],
+          "secenekler": [
+            "Coptic was written in the Greek alphabet only.",
+            "Coptic was a direct descendant of the ancient Egyptian language, helping him recognize phonetic values.",
+            "Coptic was the language spoken by French soldiers.",
+            "Coptic had no symbols for sounds."
+          ],
           "dogru": 1,
           "aciklama": "3. paragrafta Kıptîcenin antik Mısır dilinin devamı olması sayesinde Champollion'un ses değerlerini çözebildiği anlatılıyor."
         },
         {
           "tur": "coktan",
           "soru": "What key realization did Champollion make about how hieroglyphs worked?",
-          "secenekler": ["Every single picture stood for a whole sentence.", "They were purely alphabetical like Greek.", "They combined sound signs with meaning signs in a hybrid system.", "Only royal names could be read aloud."],
+          "secenekler": [
+            "Every single picture stood for a whole sentence.",
+            "They were purely alphabetical like Greek.",
+            "They combined sound signs with meaning signs in a hybrid system.",
+            "Only royal names could be read aloud."
+          ],
           "dogru": 2,
           "aciklama": "3. paragrafta hiyerogliflerin hem ses hem anlam işaretlerini birleştiren melez ('hybrid') bir sistem olduğu vurgulanıyor."
         }
@@ -556,17 +953,37 @@
         "Psychologists attribute this hesitation to two forces: diffusion of responsibility—the comforting assumption that someone else has already called for help—and pluralistic ignorance, where people look at calm faces around them and conclude that the situation must not be serious. Fortunately, knowing about the effect weakens it. Emergency trainers advise victims not to shout 'Somebody help!' into a crowd, but to point directly at one person and assign a clear task: 'You in the blue jacket, call an ambulance.'"
       ],
       "kelimeler": [
-        { "en": "counterintuitive", "tr": "sezgiye aykırı" },
-        { "en": "intervene", "tr": "müdahale etmek, araya girmek" },
-        { "en": "seep", "tr": "sızmak (duman, su)" },
-        { "en": "diffusion", "tr": "yayılma, dağılma" },
-        { "en": "assign", "tr": "görev vermek, atamak" }
+        {
+          "en": "counterintuitive",
+          "tr": "sezgiye aykırı"
+        },
+        {
+          "en": "intervene",
+          "tr": "müdahale etmek, araya girmek"
+        },
+        {
+          "en": "seep",
+          "tr": "sızmak (duman, su)"
+        },
+        {
+          "en": "diffusion",
+          "tr": "yayılma, dağılma"
+        },
+        {
+          "en": "assign",
+          "tr": "görev vermek, atamak"
+        }
       ],
       "sorular": [
         {
           "tur": "referans",
           "soru": "What does 'it' in paragraph 2 ('and ignored it') refer to?",
-          "secenekler": ["The questionnaire", "The harmless smoke", "The laboratory", "The participant"],
+          "secenekler": [
+            "The questionnaire",
+            "The harmless smoke",
+            "The laboratory",
+            "The participant"
+          ],
           "dogru": 1,
           "aciklama": "2. paragrafta 'it', havalandırmadan sızan zararsız dumanı ('harmless smoke') gösterir."
         },
@@ -585,28 +1002,46 @@
         {
           "tur": "dy",
           "soru": "In the smoke experiment, participants reported the smoke much more often when they were alone.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 0,
           "aciklama": "True — Yalnızken %75 (üçte dördü), iki pasif yabancıyla birlikteyken yalnız %10'u dumanı bildirdi."
         },
         {
           "tur": "dy",
           "soru": "Darley and Latané repeated the smoke experiment in European cities during the 1970s.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 2,
           "aciklama": "Not Given — Deneyin 1970'lerde Avrupa şehirlerinde tekrarlanıp tekrarlanmadığı metinde geçmiyor."
         },
         {
           "tur": "coktan",
           "soru": "What is 'pluralistic ignorance' as explained in paragraph 3?",
-          "secenekler": ["Refusing to learn first aid", "Assuming an emergency is not serious because everyone else looks calm", "Calling two ambulances at the same time", "Forgetting emergency phone numbers"],
+          "secenekler": [
+            "Refusing to learn first aid",
+            "Assuming an emergency is not serious because everyone else looks calm",
+            "Calling two ambulances at the same time",
+            "Forgetting emergency phone numbers"
+          ],
           "dogru": 1,
           "aciklama": "3. paragrafta insanların etraftaki sakin yüzlere bakıp durumun ciddi olmadığı sonucuna varması olarak tanımlanıyor."
         },
         {
           "tur": "coktan",
           "soru": "Why do emergency trainers recommend pointing at a specific person in a crowd?",
-          "secenekler": ["It makes the crowd leave the area.", "It removes diffusion of responsibility by making one individual clearly accountable.", "It is louder than shouting.", "It prevents people from filming."],
+          "secenekler": [
+            "It makes the crowd leave the area.",
+            "It removes diffusion of responsibility by making one individual clearly accountable.",
+            "It is louder than shouting.",
+            "It prevents people from filming."
+          ],
           "dogru": 1,
           "aciklama": "Tek bir kişiye doğrudan görev vermek sorumluluk dağılmasını ortadan kaldırır."
         }
@@ -623,17 +1058,37 @@
         "None of this suggests that belief can shrink a tumor or replace antibiotics for a bacterial infection. Rather, the placebo effect operates primarily on subjective symptoms regulated by the brain, such as pain, nausea, and fatigue. Understanding its boundaries reminds clinicians that empathy, clear communication, and patient trust are not soft extras—they are active components of effective treatment."
       ],
       "kelimeler": [
-        { "en": "inert", "tr": "etkisiz, tepkimeye girmeyen" },
-        { "en": "dismissive", "tr": "küçümseyici, önemsemeyen" },
-        { "en": "dampen", "tr": "hafifletmek, bastırmak (sinyal/ağrı)" },
-        { "en": "startling", "tr": "şaşırtıcı, çarpıcı" },
-        { "en": "subjective", "tr": "öznel, kişiye bağlı" }
+        {
+          "en": "inert",
+          "tr": "etkisiz, tepkimeye girmeyen"
+        },
+        {
+          "en": "dismissive",
+          "tr": "küçümseyici, önemsemeyen"
+        },
+        {
+          "en": "dampen",
+          "tr": "hafifletmek, bastırmak (sinyal/ağrı)"
+        },
+        {
+          "en": "startling",
+          "tr": "şaşırtıcı, çarpıcı"
+        },
+        {
+          "en": "subjective",
+          "tr": "öznel, kişiye bağlı"
+        }
       ],
       "sorular": [
         {
           "tur": "referans",
           "soru": "What does 'that dismissive view' in paragraph 2 refer to?",
-          "secenekler": ["The belief that neuroimaging is unreliable", "Treating the placebo response as mere statistical noise or an illusion", "Using antibiotics for bacterial infections", "Telling patients that pills are sugar"],
+          "secenekler": [
+            "The belief that neuroimaging is unreliable",
+            "Treating the placebo response as mere statistical noise or an illusion",
+            "Using antibiotics for bacterial infections",
+            "Telling patients that pills are sugar"
+          ],
           "dogru": 1,
           "aciklama": "1. paragrafın sonunda plasebo tepkisinin yalnızca istatistiksel gürültü ve yanılsama olarak görülmesine atıf yapıyor."
         },
@@ -652,28 +1107,46 @@
         {
           "tur": "dy",
           "soru": "Brain scans confirm that placebo pain relief involves real biochemical activity in the nervous system.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 0,
           "aciklama": "True — 2. paragrafta merkezi sinir sisteminin kendi doğal opioid ve kanabinoidlerini salgıladığı belirtiliyor."
         },
         {
           "tur": "dy",
           "soru": "Placebo pills have been proven to cure bacterial infections without antibiotics.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 1,
           "aciklama": "False — 3. paragrafın ilk cümlesinde inancın bakteriyel enfeksiyonlarda antibiyotiğin yerini alamayacağı açıkça yazıyor."
         },
         {
           "tur": "coktan",
           "soru": "Why are 'open-label' placebo trials described as especially startling?",
-          "secenekler": ["They are cheaper than normal trials.", "Patients still experience relief even when they know the pill contains no active drug.", "Doctors do not know which patients receive the placebo.", "They only work on healthy volunteers."],
+          "secenekler": [
+            "They are cheaper than normal trials.",
+            "Patients still experience relief even when they know the pill contains no active drug.",
+            "Doctors do not know which patients receive the placebo.",
+            "They only work on healthy volunteers."
+          ],
           "dogru": 1,
           "aciklama": "2. paragrafta hastalar hapın etkisiz olduğunu açıkça bildikleri halde ölçülebilir rahatlama yaşadıkları belirtiliyor."
         },
         {
           "tur": "coktan",
           "soru": "What practical lesson does the author draw for clinicians in the final sentence?",
-          "secenekler": ["Replace chemical drugs with sugar pills.", "Recognize that empathy, clear communication, and trust are active parts of treatment.", "Avoid discussing side effects with patients.", "Stop running clinical trials."],
+          "secenekler": [
+            "Replace chemical drugs with sugar pills.",
+            "Recognize that empathy, clear communication, and trust are active parts of treatment.",
+            "Avoid discussing side effects with patients.",
+            "Stop running clinical trials."
+          ],
           "dogru": 1,
           "aciklama": "Son cümlede empati, açık iletişim ve güvenin etkili tedavinin aktif bileşenleri olduğu vurgulanıyor."
         }
@@ -690,17 +1163,37 @@
         "Far from being an idle riddle, this question surfaces constantly in modern life and law. Almost every cell in the human body is replaced over time, yet courts still hold a person accountable for contracts signed twenty years earlier. Similarly, a software product or a historic football club may change its entire codebase, stadium, and roster while preserving its legal identity. In practice, societies resolve the paradox not by insisting on unchanged parts, but by valuing continuity of function, memory, and purpose."
       ],
       "kelimeler": [
-        { "en": "deceptively", "tr": "yanıltıcı derecede" },
-        { "en": "plank", "tr": "kalas, tahta levha" },
-        { "en": "discarded", "tr": "atılmış, gözden çıkarılmış" },
-        { "en": "accountable", "tr": "sorumlu, hesap verebilir" },
-        { "en": "continuity", "tr": "süreklilik" }
+        {
+          "en": "deceptively",
+          "tr": "yanıltıcı derecede"
+        },
+        {
+          "en": "plank",
+          "tr": "kalas, tahta levha"
+        },
+        {
+          "en": "discarded",
+          "tr": "atılmış, gözden çıkarılmış"
+        },
+        {
+          "en": "accountable",
+          "tr": "sorumlu, hesap verebilir"
+        },
+        {
+          "en": "continuity",
+          "tr": "süreklilik"
+        }
       ],
       "sorular": [
         {
           "tur": "referans",
           "soru": "What does 'them' in paragraph 2 ('and reassembled them into a second ship') refer to?",
-          "secenekler": ["Philosophers", "Every discarded plank", "Two vessels", "Craftsmen in Athens"],
+          "secenekler": [
+            "Philosophers",
+            "Every discarded plank",
+            "Two vessels",
+            "Craftsmen in Athens"
+          ],
           "dogru": 1,
           "aciklama": "2. paragrafta 'them', atılan eski tahtaları ('every discarded plank') gösterir."
         },
@@ -719,23 +1212,1086 @@
         {
           "tur": "dy",
           "soru": "Thomas Hobbes invented the original Ship of Theseus story in the seventeenth century.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 1,
           "aciklama": "False — 1. paragrafta hikâyeyi yaklaşık iki bin yıl önce Plutarch'ın kaydettiği, Hobbes'un ise 17. yüzyılda ikinci gemi bükümünü eklediği yazıyor."
         },
         {
           "tur": "dy",
           "soru": "Modern courts generally define identity through continuity of function and purpose rather than unchanged physical parts.",
-          "secenekler": ["True", "False", "Not Given"],
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
           "dogru": 0,
           "aciklama": "True — 3. paragrafın son cümlesinde toplumların değişmeyen parçalar yerine işlev, hafıza ve amaç sürekliliğine değer verdiği belirtiliyor."
         },
         {
           "tur": "coktan",
           "soru": "Why does the author mention software products and football clubs in paragraph 3?",
-          "secenekler": ["To argue that sports are more important than philosophy", "To show that the Ship of Theseus paradox applies to everyday legal and modern identities", "To prove that old stadiums should never be rebuilt", "To explain how Plutarch influenced software engineers"],
+          "secenekler": [
+            "To argue that sports are more important than philosophy",
+            "To show that the Ship of Theseus paradox applies to everyday legal and modern identities",
+            "To prove that old stadiums should never be rebuilt",
+            "To explain how Plutarch influenced software engineers"
+          ],
           "dogru": 1,
           "aciklama": "3. paragrafta bu paradoksun yalnızca soyut bir bilmece olmadığını, modern hukuk ve günlük kurumlarda sürekli karşımıza çıktığını göstermek için örnek veriliyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-train-journey",
+      "seviye": "A1",
+      "konu": "Seyahat",
+      "baslik": "A Morning Train to Ankara",
+      "metin": [
+        "Emre buys a train ticket online on Friday evening. He wants to visit his grandparents in Ankara for the weekend. On Saturday morning, he wakes up early, packs a small blue backpack, and walks to the train station. The station is already busy with families and students.",
+        "The train leaves at eight o'clock sharp. Emre finds his seat near the window and puts his bag on the shelf above him. Soon, the city buildings disappear, and he sees green hills, small villages, and cows in the fields. He takes out a book and reads quietly for an hour.",
+        "At ten thirty, a worker pushes a small cart down the aisle. Emre buys a cup of hot tea and a cheese sandwich. They taste very good on the moving train. When the train arrives in Ankara at noon, his grandfather is waiting on the platform with a big smile."
+      ],
+      "kelimeler": [
+        {
+          "en": "ticket",
+          "tr": "bilet"
+        },
+        {
+          "en": "backpack",
+          "tr": "sırt çantası"
+        },
+        {
+          "en": "disappear",
+          "tr": "gözden kaybolmak"
+        },
+        {
+          "en": "aisle",
+          "tr": "koridor"
+        },
+        {
+          "en": "platform",
+          "tr": "peron"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'They' in paragraph 3 ('They taste very good on the moving train.') refer to?",
+          "secenekler": [
+            "The workers on the train",
+            "The hot tea and cheese sandwich",
+            "Emre's grandparents",
+            "The green hills and villages"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'They', Emre'nin aldığı sıcak çay ve peynirli sandviçi ('hot tea and a cheese sandwich') ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'full of people and activity'.",
+          "cevap": "busy",
+          "aciklama": "1. paragrafta istasyonun aileler ve öğrencilerle dolu olması 'busy' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'the narrow passage between rows of seats'.",
+          "cevap": "aisle",
+          "aciklama": "3. paragrafta görevlinin küçük arabayı ittiği koridor 'aisle' kelimesiyle geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Emre buys his train ticket at the station on Saturday morning.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta bileti Cuma akşamı internetten aldığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Emre's grandmother is cooking lunch at home while he is on the train.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Büyükannesinin evde öğle yemeği pişirdiğine dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is Emre traveling to Ankara?",
+          "secenekler": [
+            "To start a new job",
+            "To visit his grandparents for the weekend",
+            "To buy a new backpack",
+            "To take photos of villages"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta hafta sonu Ankara'daki büyükanne ve büyükbabasını ziyaret etmek istediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does Emre spend part of his time after the city buildings disappear?",
+          "secenekler": [
+            "He sleeps until noon.",
+            "He talks to students.",
+            "He reads a book for an hour.",
+            "He works on his laptop."
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta kitabını çıkarıp bir saat sessizce okuduğu yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-first-day-city",
+      "seviye": "A1",
+      "konu": "Günlük Yaşam",
+      "baslik": "My First Day in a New City",
+      "metin": [
+        "Selin moves to Izmir on Sunday for her new university classes. On Monday morning, she wakes up early in her small apartment near the sea. She feels a little nervous because she does not know anyone in this big city yet. Everything on the street looks new and unfamiliar to her.",
+        "After a quick breakfast of tea and toast, she puts on comfortable shoes and goes out to explore her neighborhood. She finds a bakery, a pharmacy, and a bus stop just five minutes from her building. A friendly baker smiles and gives her a warm simit when she asks for directions to the nearest supermarket.",
+        "In the afternoon, Selin walks along the seaside park and watches people riding bikes and walking their dogs. She sits on a bench, calls her mother, and tells her about the kind baker. By evening, Selin feels much happier and ready for her classes tomorrow."
+      ],
+      "kelimeler": [
+        {
+          "en": "nervous",
+          "tr": "gergin, heyecanlı"
+        },
+        {
+          "en": "unfamiliar",
+          "tr": "tanıdık olmayan, yabancı"
+        },
+        {
+          "en": "explore",
+          "tr": "keşfetmek"
+        },
+        {
+          "en": "directions",
+          "tr": "yol tarifi"
+        },
+        {
+          "en": "bench",
+          "tr": "bank"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'her' in paragraph 3 ('tells her about the kind baker') refer to?",
+          "secenekler": [
+            "The friendly baker",
+            "Selin's mother",
+            "A neighbor in the park",
+            "Selin's teacher"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Selin'in annesini arayıp ona ('her') nazik fırıncıdan bahsettiği yazıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'worried or slightly afraid'.",
+          "cevap": "nervous",
+          "aciklama": "1. paragrafta kimseyi tanımadığı için biraz gergin hissetmesi 'nervous' kelimesiyle ifade ediliyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'to walk around a place to learn about it'.",
+          "cevap": "explore",
+          "aciklama": "2. paragrafta mahallesini keşfetmek için dışarı çıkması 'explore' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The bus stop is twenty minutes away from Selin's apartment.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta otobüs durağının binasından sadece beş dakika uzaklıkta olduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Selin's mother plans to visit Izmir next month.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Annesinin gelecek ay İzmir'i ziyaret edeceğine dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does Selin feel nervous on Monday morning?",
+          "secenekler": [
+            "She lost her apartment keys.",
+            "She does not know anyone in the new city yet.",
+            "The weather is very cold.",
+            "She missed her first class."
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta henüz şehirde kimseyi tanımadığı için biraz gergin hissettiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do Selin's feelings change by the end of the day?",
+          "secenekler": [
+            "She wants to go back home.",
+            "She feels angry at the baker.",
+            "She feels happier and ready for her classes.",
+            "She decides to buy a bicycle."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafın son cümlesinde akşam olduğunda çok daha mutlu ve yarınki derslere hazır hissettiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-street-food",
+      "seviye": "A1",
+      "konu": "Yemek",
+      "baslik": "Evening Street Food in the Square",
+      "metin": [
+        "Every evening at six o'clock, the main square in the old town comes alive with food carts. Bright lights hang above the small wooden stalls, and the warm smell of grilled corn and roasted chestnuts fills the air. Students, workers, and tourists stop here for a quick and cheap snack.",
+        "Near the fountain, a woman sells hot stuffed mussels with fresh lemon juice. Next to her, a young man makes crispy potato spirals on a wooden stick. Most people do not sit at tables; they stand together, chat, and eat while watching street musicians.",
+        "Mert and his friend Ali visit the square every Wednesday after football practice. They usually share a plate of spicy meatballs in warm bread and drink cold ayran. For them, street food is not just dinner; it is the best way to relax after a tiring day."
+      ],
+      "kelimeler": [
+        {
+          "en": "square",
+          "tr": "meydan"
+        },
+        {
+          "en": "stall",
+          "tr": "tezgâh"
+        },
+        {
+          "en": "snack",
+          "tr": "atıştırmalık"
+        },
+        {
+          "en": "crispy",
+          "tr": "çıtır"
+        },
+        {
+          "en": "tiring",
+          "tr": "yorucu"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('For them, street food is not just dinner') refer to?",
+          "secenekler": [
+            "The street musicians",
+            "Mert and Ali",
+            "The tourists in the square",
+            "The food cart owners"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'them', Mert ve arkadaşı Ali'yi ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'a small amount of food eaten between meals'.",
+          "cevap": "snack",
+          "aciklama": "1. paragrafta insanların hızlı ve ucuz bir atıştırmalık için durduğu 'snack' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'pleasantly hard and dry on the outside'.",
+          "cevap": "crispy",
+          "aciklama": "2. paragrafta çıtır patates spiralleri 'crispy' kelimesiyle tanımlanıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People usually sit at large restaurant tables in the square.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta çoğu insanın masalarda oturmadığı, ayakta sohbet edip yediği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The food carts stay open until two o'clock in the morning.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Tezgâhların gece kaça kadar açık kaldığı metinde belirtilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "When do Mert and Ali go to the square?",
+          "secenekler": [
+            "Every Saturday morning",
+            "Every Wednesday after football practice",
+            "Only during summer holidays",
+            "Every Friday before school"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta her Çarşamba futbol antrenmanından sonra meydana gittikleri yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What makes the square attractive in the evening?",
+          "secenekler": [
+            "Cheap clothes shops",
+            "Quiet libraries and parks",
+            "Warm food smells, bright lights, and street music",
+            "Free bus rides for students"
+          ],
+          "dogru": 2,
+          "aciklama": "1. ve 2. paragraflarda parlak ışıklar, sıcak yemek kokuları ve sokak müzisyenlerinden bahsediliyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-library-card",
+      "seviye": "A1",
+      "konu": "Günlük Yaşam",
+      "baslik": "Getting a Library Card",
+      "metin": [
+        "Zeynep loves reading stories, but buying new books every week is very expensive for a student. One Tuesday afternoon, she walks into the public library near the city park. Inside, tall wooden shelves hold thousands of books, and the big reading room is bright, clean, and peaceful.",
+        "She goes to the front desk and asks how to borrow books. A kind librarian gives her a short form to fill out. Zeynep writes her name, address, and phone number, and shows her student ID card. Five minutes later, she receives her own green library card for free.",
+        "Now Zeynep can borrow up to four books for two weeks at a time. She walks slowly along the shelves and chooses a simple English novel and a colorful cookbook with easy soup recipes. She feels excited because a whole world of free stories is now open to her."
+      ],
+      "kelimeler": [
+        {
+          "en": "expensive",
+          "tr": "pahalı"
+        },
+        {
+          "en": "peaceful",
+          "tr": "huzurlu, sakin"
+        },
+        {
+          "en": "borrow",
+          "tr": "ödünç almak"
+        },
+        {
+          "en": "librarian",
+          "tr": "kütüphaneci"
+        },
+        {
+          "en": "recipe",
+          "tr": "yemek tarifi"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'her' in paragraph 2 ('A kind librarian gives her a short form') refer to?",
+          "secenekler": [
+            "The librarian",
+            "Zeynep",
+            "Zeynep's sister",
+            "Another reader"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta kütüphanecinin Zeynep'e ('her') kısa bir form verdiği yazıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'quiet and calm'.",
+          "cevap": "peaceful",
+          "aciklama": "1. paragrafta okuma odasının aydınlık ve sakin olması 'peaceful' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'to take and use something that belongs to someone else and return it later'.",
+          "cevap": "borrow",
+          "aciklama": "2. paragrafta kitap ödünç almak için 'borrow' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Zeynep pays a small fee for her green library card.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafın sonunda kütüphane kartını ücretsiz ('for free') aldığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The library is closed on Sundays.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Kütüphanenin Pazar günleri kapalı olup olmadığı metinde geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does Zeynep decide to visit the public library?",
+          "secenekler": [
+            "She wants to work as a librarian.",
+            "Buying new books every week costs too much.",
+            "Her friend works near the park.",
+            "She needs a quiet place to sleep."
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta her hafta yeni kitap almanın pahalı olduğu için kütüphaneye gittiği anlaşılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How many books can Zeynep take home at one time?",
+          "secenekler": [
+            "Up to two books",
+            "Up to four books",
+            "Up to ten books",
+            "Only one book"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta aynı anda en fazla dört kitap ödünç alabildiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-changing-weather",
+      "seviye": "A1",
+      "konu": "Günlük Yaşam",
+      "baslik": "Four Seasons in One Day",
+      "metin": [
+        "The weather in spring can be very surprising and change very quickly. This morning, the sky is clear and blue, and the bright sun shines warmly through the bedroom window. Can puts on a light white T-shirt and leaves his umbrella at home because he thinks it will be a dry day.",
+        "By lunchtime, dark gray clouds cover the whole sky, and a strong wind starts to blow. Suddenly, heavy rain falls on the busy streets for twenty minutes. Can stands under a shop roof with other people and watches the wet pavement. He wishes he had his blue raincoat.",
+        "At four o'clock, the rain stops as quickly as it started. The sun comes out again, and a colorful rainbow appears over the buildings. Can smiles and walks home slowly in the cool, fresh air, promising himself to check the weather forecast tomorrow."
+      ],
+      "kelimeler": [
+        {
+          "en": "surprising",
+          "tr": "şaşırtıcı"
+        },
+        {
+          "en": "cover",
+          "tr": "kaplamak, örtmek"
+        },
+        {
+          "en": "pavement",
+          "tr": "kaldırım"
+        },
+        {
+          "en": "rainbow",
+          "tr": "gökkuşağı"
+        },
+        {
+          "en": "forecast",
+          "tr": "hava tahmini"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('he thinks it will be a dry day') refer to?",
+          "secenekler": [
+            "The window",
+            "The weather / day",
+            "His umbrella",
+            "His T-shirt"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it', o günün/havanın kuru geçeceğini düşündüğü günü ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'the hard path beside a street for people to walk on'.",
+          "cevap": "pavement",
+          "aciklama": "2. paragrafta ıslak kaldırım 'wet pavement' olarak geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'a statement about what the weather will be like'.",
+          "cevap": "forecast",
+          "aciklama": "3. paragrafta yarın hava tahminine bakacağına söz vermesi 'forecast' kelimesiyle ifade ediliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Can carries his umbrella with him in the morning.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta şemsiyesini evde bıraktığı ('leaves his umbrella at home') yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Can buys a hot drink while waiting under the shop roof.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Beklerken sıcak bir içecek satın aldığına dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does Can stand under a shop roof at lunchtime?",
+          "secenekler": [
+            "He is waiting for a friend.",
+            "He wants to stay dry during heavy rain.",
+            "He is looking at shoes in the window.",
+            "The sun is too hot."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta şiddetli yağmur yağdığı ve yağmurluğu olmadığı için bir dükkân çatısının altında beklediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does Can decide to do in the future?",
+          "secenekler": [
+            "Stay at home in spring",
+            "Buy a new car",
+            "Check the weather forecast before going out",
+            "Always wear a heavy winter coat"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafın sonunda ertesi gün hava tahminini kontrol edeceğine söz verdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-cycling-to-work",
+      "seviye": "A1",
+      "konu": "Günlük Yaşam",
+      "baslik": "Riding a Bike to Work",
+      "metin": [
+        "Every morning, hundreds of cars wait in slow traffic on the main road into the city center. Hakan used to sit on a crowded bus for forty-five minutes every day, and he often felt tired before work even started. Last month, he bought a simple blue city bicycle and started riding to his office instead.",
+        "The bike path runs beside a quiet canal, far from the noisy cars and tall buses. Hakan always wears a bright yellow helmet and keeps a small lock in his backpack. His morning ride takes only twenty minutes, so he saves time and also gets fresh morning exercise.",
+        "On rainy days, Hakan still takes the bus, because safety always comes first. However, on sunny mornings, cycling makes him feel awake, healthy, and cheerful. He arrives at work with much more energy and spends much less money on bus tickets every month."
+      ],
+      "kelimeler": [
+        {
+          "en": "traffic",
+          "tr": "trafik"
+        },
+        {
+          "en": "crowded",
+          "tr": "kalabalık"
+        },
+        {
+          "en": "helmet",
+          "tr": "kask"
+        },
+        {
+          "en": "safety",
+          "tr": "güvenlik"
+        },
+        {
+          "en": "cheerful",
+          "tr": "neşeli"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'his' in paragraph 2 ('keeps a small lock in his backpack') refer to?",
+          "secenekler": [
+            "A bus driver's",
+            "Hakan's",
+            "A friend's",
+            "A mechanic's"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'his', kendi çantasında küçük bir kilit taşıyan Hakan'ı ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'full of too many people'.",
+          "cevap": "crowded",
+          "aciklama": "1. paragrafta kalabalık otobüs 'crowded bus' ifadesiyle geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'a hard hat that protects your head'.",
+          "cevap": "helmet",
+          "aciklama": "2. paragrafta parlak sarı kask takması 'helmet' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cycling to work takes Hakan longer than taking the bus.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. ve 2. paragraflara göre otobüs 45 dakika sürerken bisiklet sadece 20 dakika sürüyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Hakan's office has a special indoor room for bicycles.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Ofiste bisikletler için özel bir kapalı oda olup olmadığı metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does Hakan do when it rains?",
+          "secenekler": [
+            "He rides faster on the bike path.",
+            "He works from home.",
+            "He takes the bus to stay safe.",
+            "He walks along the canal."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta yağmurlu günlerde güvenlik önce geldiği için hâlâ otobüse bindiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What are two benefits of cycling mentioned in the text?",
+          "secenekler": [
+            "Meeting new friends and seeing movies",
+            "Saving time and spending less money",
+            "Buying a new bag and sleeping later",
+            "Avoiding exercise and eating more"
+          ],
+          "dogru": 1,
+          "aciklama": "2. ve 3. paragraflarda hem zamandan tasarruf ettiği hem de otobüs biletine daha az para harcadığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-corner-cafe",
+      "seviye": "A1",
+      "konu": "Yemek & Günlük Yaşam",
+      "baslik": "The Little Corner Café",
+      "metin": [
+        "On the quiet corner of Oak Street sits a tiny café with only six wooden tables. Its friendly owner, Mrs. Kaya, opens the door at seven o'clock every morning. Outside, two pots of red flowers stand beside a small black chalkboard showing the daily specials for breakfast.",
+        "Inside, the café is warm and smells like fresh butter, coffee, and sweet cinnamon. Mrs. Kaya bakes apple pies and soft cheese pastries herself before the first customers arrive. People from the neighborhood stop by to read the morning newspaper, chat quietly, or enjoy a slow cup of coffee.",
+        "There is no loud music and no rush inside this cozy little place. Even when all six wooden tables are full, Mrs. Kaya remembers everyone's favorite drink and asks about their families. For many regular guests, this small café feels like a second living room."
+      ],
+      "kelimeler": [
+        {
+          "en": "tiny",
+          "tr": "küçücük"
+        },
+        {
+          "en": "owner",
+          "tr": "sahip"
+        },
+        {
+          "en": "bake",
+          "tr": "fırında pişirmek"
+        },
+        {
+          "en": "customer",
+          "tr": "müşteri"
+        },
+        {
+          "en": "regular",
+          "tr": "düzenli, müdavim"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'Its' in paragraph 1 ('Its owner, Mrs. Kaya, opens the door') refer to?",
+          "secenekler": [
+            "Oak Street's",
+            "The tiny café's",
+            "The chalkboard's",
+            "The neighborhood's"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'Its', sokağın köşesindeki küçücük kafenin ('a tiny café') sahibi olduğunu gösterir."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'very small'.",
+          "cevap": "tiny",
+          "aciklama": "1. paragrafta sadece altı masası olan küçücük kafe 'tiny' kelimesiyle tanımlanıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'the people who buy things from a shop or café' (singular or plural).",
+          "cevap": "customers",
+          "aciklama": "2. paragrafta ilk müşterilerin gelmesi 'first customers' ifadesiyle geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Mrs. Kaya buys her apple pies from a large factory.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta elmalı turtaları ve peynirli börekleri kendisinin pişirdiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The café plays loud pop music all day long.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta kafede yüksek sesli müzik olmadığı ('no loud music') açıkça belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What can people see outside the café?",
+          "secenekler": [
+            "A large parking lot",
+            "Two pots of red flowers and a small chalkboard",
+            "A row of bicycles",
+            "A newspaper stand"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta dışarıda iki saksı kırmızı çiçek ve günün spesiyallerini gösteren küçük bir kara tahta olduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the café feel like a second living room to regular guests?",
+          "secenekler": [
+            "It has televisions on every wall.",
+            "It is calm, friendly, and the owner knows their favorite drinks.",
+            "Everything on the menu is free.",
+            "It stays open all night."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta acele ve gürültü olmaması, Bayan Kaya'nın herkesin sevdiği içeceği hatırlaması nedeniyle ikinci bir oturma odası gibi hissettirdiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-adopting-a-cat",
+      "seviye": "A1",
+      "konu": "Aile & Günlük Yaşam",
+      "baslik": "A New Cat at Home",
+      "metin": [
+        "For a long time, Elif and her younger brother Tarik wanted a friendly pet at home. Last Saturday, their parents took them to a local animal shelter near the town center. There were many playful puppies and quiet cats waiting for a loving home. In one corner, a small orange cat looked at Elif with bright green eyes.",
+        "The family decided to adopt the orange cat and named him Pamuk. On the first day, Pamuk was shy and hid under the living room sofa for two hours. Elif put a clean bowl of water and some dry food nearby and waited very patiently.",
+        "After a few days, Pamuk became very comfortable in his new home. Now he sleeps on a soft blanket near the window and loves chasing a small blue ball. Every evening, he greets the children at the front door when they return from school."
+      ],
+      "kelimeler": [
+        {
+          "en": "shelter",
+          "tr": "barınak"
+        },
+        {
+          "en": "adopt",
+          "tr": "sahiplenmek"
+        },
+        {
+          "en": "shy",
+          "tr": "utangaç, çekingen"
+        },
+        {
+          "en": "patiently",
+          "tr": "sabırla"
+        },
+        {
+          "en": "greet",
+          "tr": "karşılamak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'him' in paragraph 2 ('and named him Pamuk') refer to?",
+          "secenekler": [
+            "Tarik",
+            "The orange cat",
+            "A playful puppy",
+            "Elif's father"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'him', ailenin sahiplendiği turuncu kediyi ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'a safe place for homeless animals'.",
+          "cevap": "shelter",
+          "aciklama": "1. paragrafta hayvan barınağı 'animal shelter' olarak geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'nervous and quiet around new people or places'.",
+          "cevap": "shy",
+          "aciklama": "2. paragrafta Pamuk'un ilk gün çekingen olup kanepenin altına saklanması 'shy' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Pamuk ran around the house happily during his very first hour.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta ilk gün çekingen olduğu ve iki saat kanepenin altında saklandığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Pamuk already knows how to open the front door by himself.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Pamuk'un ön kapıyı kendi başına açabildiğine dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did Elif help Pamuk feel safe on the first day?",
+          "secenekler": [
+            "She pulled him out from under the sofa.",
+            "She placed food and water nearby and waited patiently.",
+            "She took him back to the shelter.",
+            "She invited all her friends over."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yakınına su ve kuru mama koyup sabırla beklediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does Pamuk do every evening now?",
+          "secenekler": [
+            "He hides under the bed.",
+            "He goes outside to play with puppies.",
+            "He welcomes the children at the door after school.",
+            "He sleeps in the kitchen."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafın son cümlesinde her akşam çocuklar okuldan döndüğünde onları kapıda karşıladığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-weekend-picnic",
+      "seviye": "A1",
+      "konu": "Aile",
+      "baslik": "A Sunday Picnic by the Lake",
+      "metin": [
+        "When the weather is warm and sunny, Ayse's family loves spending Sunday outdoors together. Yesterday, they packed a large basket with cheese sandwiches, fresh fruit, and cold homemade lemonade. Ayse's father also put a big checkered blanket and a bright kite in the back of the car.",
+        "They drove forty minutes to a quiet blue lake outside the busy city. Tall green pine trees stood around the water, and several white ducks swam near the shore. Ayse and her younger cousin ran across the soft grass and tried to fly the red kite in the gentle breeze.",
+        "After eating lunch together under a large shady tree, the adults drank hot Turkish tea and talked while the children collected smooth white stones by the lake. Nobody looked at a phone all afternoon. On the drive home, everyone felt tired but very happy."
+      ],
+      "kelimeler": [
+        {
+          "en": "basket",
+          "tr": "sepet"
+        },
+        {
+          "en": "shore",
+          "tr": "kıyı"
+        },
+        {
+          "en": "breeze",
+          "tr": "hafif rüzgâr, esinti"
+        },
+        {
+          "en": "shady",
+          "tr": "gölgeli"
+        },
+        {
+          "en": "smooth",
+          "tr": "pürüzsüz, düz"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('Yesterday, they packed a large basket') refer to?",
+          "secenekler": [
+            "The ducks at the lake",
+            "Ayse's family",
+            "Ayse's school friends",
+            "The adults only"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they', büyük bir sepet hazırlayan Ayşe'nin ailesini ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'a light, pleasant wind'.",
+          "cevap": "breeze",
+          "aciklama": "2. paragrafta hafif esintide uçurtma uçurmaya çalışmaları 'breeze' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'protected from direct sunlight'.",
+          "cevap": "shady",
+          "aciklama": "3. paragrafta gölgeli bir ağacın altında öğle yemeği yemeleri 'shady' kelimesiyle geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The lake is inside the busy city center.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta gölün şehrin dışında ('outside the city') sakin bir yerde olduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Ayse's father caught three fish in the lake.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Babasının gölde balık tuttuğuna dair metinde bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What did the children do after lunch?",
+          "secenekler": [
+            "They played games on their phones.",
+            "They swam across the lake.",
+            "They gathered smooth stones near the water.",
+            "They slept in the car."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta çocukların göl kenarında pürüzsüz taşlar topladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is special about their afternoon at the lake?",
+          "secenekler": [
+            "They spent time together without using phones.",
+            "They met many famous people.",
+            "They bought food from a lake restaurant.",
+            "It rained all afternoon."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta bütün öğleden sonra kimsenin telefona bakmadığı ve birlikte vakit geçirdikleri vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-old-photograph",
+      "seviye": "A1",
+      "konu": "Aile",
+      "baslik": "The Old Black-and-White Photograph",
+      "metin": [
+        "On a rainy Saturday afternoon, Burak helps his grandfather clean an old wooden cupboard in the living room. At the bottom of a dusty cardboard box, Burak finds a small black-and-white photograph. The paper is slightly yellow at the edges, but the picture is still very clear and easy to see.",
+        "In the photo, a young man in a neat dark suit stands next to a vintage bicycle in front of a stone school. Burak looks closely at the face and laughs, because the young man has the exact same smile as his grandfather. \"That is me at age twenty,\" his grandfather says proudly.",
+        "They sit together on the sofa, and his grandfather tells stories about his youth, his best friends, and his first job as a teacher. Burak puts the photo in a new frame on the bookshelf so the family can see it every day."
+      ],
+      "kelimeler": [
+        {
+          "en": "cupboard",
+          "tr": "dolap"
+        },
+        {
+          "en": "edge",
+          "tr": "kenar"
+        },
+        {
+          "en": "vintage",
+          "tr": "eski dönemlere ait, klasik"
+        },
+        {
+          "en": "proudly",
+          "tr": "gururla"
+        },
+        {
+          "en": "frame",
+          "tr": "çerçeve"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 3 ('so the family can see it every day') refer to?",
+          "secenekler": [
+            "The old cupboard",
+            "The photograph",
+            "The sofa",
+            "The vintage bicycle"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'it', Burak'ın yeni bir çerçeveye koyduğu eski fotoğrafı ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'the outside borders of an object or surface'.",
+          "cevap": "edges",
+          "aciklama": "1. paragrafta kenarları hafifçe sararmış kâğıt 'yellow at the edges' ifadesiyle geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'a border of wood or metal around a picture'.",
+          "cevap": "frame",
+          "aciklama": "3. paragrafta fotoğrafı yeni bir çerçeveye koyması 'frame' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Burak finds the photograph inside a kitchen fridge.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta fotoğrafı oturma odasındaki eski ahşap dolapta bir kutunun dibinde bulduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Burak's grandfather still rides that same bicycle today.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Dedesinin bugün hâlâ o bisikleti sürüp sürmediği metinde belirtilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How old was Burak's grandfather in the photograph?",
+          "secenekler": [
+            "Ten years old",
+            "Twenty years old",
+            "Thirty years old",
+            "Fifty years old"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta dedesinin \"Bu benim yirmi yaşındaki halim\" dediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does Burak put the photograph in a new frame?",
+          "secenekler": [
+            "To sell it at a market",
+            "To hide it in a box again",
+            "So the whole family can see it every day",
+            "To send it to his school"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta ailenin her gün görebilmesi için fotoğrafı kitaplıktaki yeni bir çerçeveye koyduğu yazıyor."
         }
       ]
     }
