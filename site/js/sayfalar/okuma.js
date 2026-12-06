@@ -1,5 +1,10 @@
-// Etkileşimli Okuma Parçaları modülü (A1–C1):
-// Metin okuyucu, yazı boyutu, WPM hız ölçer, anahtar kelimeleri 1 tıkla SRS kartına ekleme ve açıklamalı soru kontrolü.
+// Etkileşimli Okuma Parçaları modülü (A1–C1, More to Read soru formatı):
+// Kategori + seviye filtresi, sayfalama, numaralı paragraflar, WPM hız ölçer,
+// anahtar kelimeleri 1 tıkla SRS kartına ekleme ve 4 soru tipi:
+//   - referans (What does 'it/they' refer to?)
+//   - kelime_bul (Metinden kelime bulma — yazarak cevaplama)
+//   - dy (True / False / Not Given)
+//   - coktan (Ana fikir & çıkarım)
 
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
@@ -8,8 +13,15 @@ function kelimeSay(paragraflar) {
   return paragraflar.join(' ').trim().split(/\s+/).filter(Boolean).length;
 }
 
+const TUR_ETIKET = {
+  referans: { ad: 'Referans', sinif: 'mavi' },
+  kelime_bul: { ad: 'Metinden Kelime Bul', sinif: 'warn' },
+  dy: { ad: 'True / False / Not Given', sinif: '' },
+  coktan: { ad: 'Anlama & Çıkarım', sinif: '' },
+};
+
 export function okumaCiz(kok, baglam, seciliId) {
-  const { okumaVeri, durum, durumDegistir, bildir } = baglam;
+  const { okumaVeri, durum } = baglam;
   const parcalar = okumaVeri?.parcalar || [];
 
   if (seciliId) {
@@ -21,16 +33,25 @@ export function okumaCiz(kok, baglam, seciliId) {
   }
 
   let seviye = 'hepsi';
+  let kategori = 'hepsi';
+  let arama = '';
+  let sayfa = 1;
+  const SAYFA_BOYUTU = 12;
+
+  const kategoriler = [...new Set(parcalar.map((p) => p.konu))].sort((a, b) => a.localeCompare(b, 'tr'));
+
   const kpi = document.createElement('section');
   kpi.className = 'kpi-izgara';
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
+  const sayfaKap = document.createElement('div');
 
   kok.appendChild(kpi);
   kok.appendChild(filtreKart);
   kok.appendChild(iz);
+  kok.appendChild(sayfaKap);
 
   function ciz() {
     const kayitlar = durum.okuma || {};
@@ -40,10 +61,10 @@ export function okumaCiz(kok, baglam, seciliId) {
     const ort = toplamSoru ? Math.round((toplamDogru / toplamSoru) * 100) : 0;
 
     kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Toplam parça</div><div class="kpi-deger">${parcalar.length}</div><div class="kpi-alt">A1’den C1’e</div></div>
+      <div class="kpi-kart"><div class="kpi-etiket">Toplam parça</div><div class="kpi-deger">${parcalar.length}</div><div class="kpi-alt">${kategoriler.length} kategori · A1–C1</div></div>
       <div class="kpi-kart"><div class="kpi-etiket">Tamamlanan</div><div class="kpi-deger" style="color:var(--ok)">${bitenler.length} / ${parcalar.length}</div><div class="kpi-alt">Çözülen metin</div></div>
       <div class="kpi-kart"><div class="kpi-etiket">Ortalama başarı</div><div class="kpi-deger">${toplamSoru ? `%${ort}` : '—'}</div><div class="kpi-alt">${toplamDogru}/${toplamSoru} doğru</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Açık kaynak ek</div><div class="kpi-deger" style="font-size:17px">VOA · BNE</div><div class="kpi-alt">Aşağıda dış bağlantılar</div></div>
+      <div class="kpi-kart"><div class="kpi-etiket">Soru formatı</div><div class="kpi-deger" style="font-size:17px">4 soru tipi</div><div class="kpi-alt">Referans · Kelime · T/F/NG · Çıkarım</div></div>
     `;
 
     const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
@@ -51,28 +72,77 @@ export function okumaCiz(kok, baglam, seciliId) {
       <div class="kart-baslik">
         <div>
           <h1 class="sayfa-baslik">Okuma parçaları (A1–C1)</h1>
-          <p class="alt-yazi">Yetişkinlere yönelik özgün okuma metinleri, hız ölçer, anahtar kelime kartları ve açıklamalı anlama soruları.</p>
+          <p class="alt-yazi">Özgün vaka, bilim ve kültür metinleri — referans, metinden kelime bulma, True/False/Not Given ve çıkarım sorularıyla.</p>
         </div>
       </div>
-      <div class="hafta-secici">
+      <div class="hafta-secici" style="margin-bottom:12px">
         ${seviyeler.map((s) => {
           const n = s === 'hepsi' ? parcalar.length : parcalar.filter((p) => p.seviye === s).length;
           return `<button type="button" class="hafta-hap${seviye === s ? ' aktif' : ''}" data-s="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tümü' : s} <span style="opacity:.7;font-weight:500">${n}</span></button>`;
         }).join('')}
       </div>
+      <div class="kayit-izgara">
+        <div class="alan">
+          <input type="text" id="okuma-ara" value="${kacir(arama)}" placeholder="Başlık veya konu ara…">
+        </div>
+        <div class="alan">
+          <select id="okuma-kat" aria-label="Kategori filtresi">
+            <option value="hepsi"${kategori === 'hepsi' ? ' selected' : ''}>Tüm kategoriler (${kategoriler.length})</option>
+            ${kategoriler.map((kat) => `<option value="${kacir(kat)}"${kategori === kat ? ' selected' : ''}>${kacir(kat)}</option>`).join('')}
+          </select>
+        </div>
+      </div>
     `;
+
     filtreKart.querySelectorAll('[data-s]').forEach((b) => {
       b.addEventListener('click', () => {
         seviye = b.dataset.s;
+        sayfa = 1;
         ciz();
       });
     });
+    filtreKart.querySelector('#okuma-kat').addEventListener('change', (e) => {
+      kategori = e.target.value;
+      sayfa = 1;
+      ciz();
+    });
+    filtreKart.querySelector('#okuma-ara').addEventListener('input', (e) => {
+      arama = e.target.value;
+      sayfa = 1;
+      listeyiCiz();
+    });
 
-    const liste = seviye === 'hepsi' ? parcalar : parcalar.filter((p) => p.seviye === seviye);
+    listeyiCiz();
+  }
+
+  function listeyiCiz() {
+    const kayitlar = durum.okuma || {};
+    const q = arama.trim().toLowerCase();
+    const liste = parcalar.filter((p) => {
+      if (seviye !== 'hepsi' && p.seviye !== seviye) return false;
+      if (kategori !== 'hepsi' && p.konu !== kategori) return false;
+      if (q && !p.baslik.toLowerCase().includes(q) && !p.konu.toLowerCase().includes(q)) return false;
+      return true;
+    });
+
+    const toplamSayfa = Math.max(1, Math.ceil(liste.length / SAYFA_BOYUTU));
+    if (sayfa > toplamSayfa) sayfa = toplamSayfa;
+    const bas = (sayfa - 1) * SAYFA_BOYUTU;
+    const goster = liste.slice(bas, bas + SAYFA_BOYUTU);
+
     iz.innerHTML = '';
-    for (const p of liste) {
+    if (!goster.length) {
+      iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen parça bulunamadı.</div></div>';
+      sayfaKap.innerHTML = '';
+      return;
+    }
+
+    for (const p of goster) {
       const k = kayitlar[p.id];
       const ks = kelimeSay(p.metin);
+      const turler = new Set(p.sorular.map((s) => s.tur || 'coktan'));
+      const derinMi = turler.has('referans') || turler.has('kelime_bul');
+
       const a = document.createElement('a');
       a.href = `#okuma/${p.id}`;
       a.className = `yol-kart${k ? ' simdi' : ''}`;
@@ -85,11 +155,29 @@ export function okumaCiz(kok, baglam, seciliId) {
         <div class="yol-alt">${kacir(p.metin[0].slice(0, 115))}…</div>
         <div class="gorev-meta">
           <span class="hap">${p.sorular.length} soru</span>
-          <span class="hap">${p.kelimeler.length} kelime</span>
+          ${derinMi ? '<span class="hap mavi">Tam format</span>' : ''}
           ${k ? `<span class="hap ok">${k.dogru}/${k.toplam} doğru${k.wpm ? ` · ${k.wpm} k/dk` : ''}</span>` : ''}
         </div>
       `;
       iz.appendChild(a);
+    }
+
+    sayfaKap.innerHTML = '';
+    if (toplamSayfa > 1) {
+      const bar = document.createElement('div');
+      bar.className = 'sayfa-bar';
+      bar.innerHTML = `
+        <button type="button" class="btn ince" data-yon="-1"${sayfa <= 1 ? ' disabled' : ''}>← Önceki</button>
+        <span class="kucuk-yazi">Sayfa <strong>${sayfa}</strong> / ${toplamSayfa} (${liste.length} parça)</span>
+        <button type="button" class="btn ince" data-yon="1"${sayfa >= toplamSayfa ? ' disabled' : ''}>Sonraki →</button>
+      `;
+      bar.querySelectorAll('[data-yon]').forEach((b) => {
+        b.addEventListener('click', () => {
+          sayfa = Math.max(1, Math.min(toplamSayfa, sayfa + Number(b.dataset.yon)));
+          listeyiCiz();
+        });
+      });
+      sayfaKap.appendChild(bar);
     }
   }
 
@@ -100,7 +188,7 @@ export function okumaCiz(kok, baglam, seciliId) {
   ek.className = 'kart';
   ek.innerHTML = `
     <h2>Ek ücretsiz okuma kaynakları (dış bağlantılar)</h2>
-    <p class="alt-yazi">Daha fazla okuma pratiği için açık/ücretsiz seviyeli okuma siteleri:</p>
+    <p class="alt-yazi">Daha fazla okuma ve sesli dinleme pratiği için açık/ücretsiz kaynaklar:</p>
     <div class="satir-btn" style="margin-top:12px">
       <a class="btn ince" href="https://learningenglish.voanews.com" target="_blank" rel="noopener noreferrer">VOA Learning English (Kamu malı) ↗</a>
       <a class="btn ince" href="https://breakingnewsenglish.com" target="_blank" rel="noopener noreferrer">Breaking News English (7 seviye) ↗</a>
@@ -108,6 +196,19 @@ export function okumaCiz(kok, baglam, seciliId) {
     </div>
   `;
   kok.appendChild(ek);
+}
+
+function normalizeKelime(s) {
+  return String(s || '').trim().toLowerCase().replace(/^[^a-z]+|[^a-z]+$/g, '');
+}
+
+function soruDogruMu(soru, cevap) {
+  if (soru.tur === 'kelime_bul') {
+    const beklenenler = Array.isArray(soru.cevap) ? soru.cevap : [soru.cevap];
+    const yaz = normalizeKelime(cevap);
+    return yaz !== '' && beklenenler.some((b) => normalizeKelime(b) === yaz);
+  }
+  return cevap === soru.dogru;
 }
 
 function okuyucuCiz(kok, baglam, parca) {
@@ -155,7 +256,7 @@ function okuyucuCiz(kok, baglam, parca) {
         </div>
       </div>
       <div class="okuma-metin" style="font-size:${yaziBoyut}px">
-        ${parca.metin.map((p) => `<p>${kacir(p)}</p>`).join('')}
+        ${parca.metin.map((p, i) => `<p><span class="paragraf-no">P${i + 1}</span> ${kacir(p)}</p>`).join('')}
       </div>
     `;
 
@@ -220,12 +321,12 @@ function okuyucuCiz(kok, baglam, parca) {
   }
 
   function sorulariCiz() {
-    const dogruSayi = parca.sorular.filter((s, i) => secimler[i] === s.dogru).length;
+    const dogruSayi = parca.sorular.filter((s, i) => soruDogruMu(s, secimler[i])).length;
     soruKart.innerHTML = `
       <div class="kart-baslik">
         <div>
           <h2>Anlama soruları (${parca.sorular.length})</h2>
-          ${kontrolEdildi ? `<p class="alt-yazi">Sonuç: <strong>${dogruSayi} / ${parca.sorular.length}</strong> doğru (%${Math.round((dogruSayi / parca.sorular.length) * 100)})</p>` : '<p class="kucuk-yazi" style="margin:3px 0 0">Seçenekleri işaretle, bitince cevapları kontrol et.</p>'}
+          ${kontrolEdildi ? `<p class="alt-yazi">Sonuç: <strong>${dogruSayi} / ${parca.sorular.length}</strong> doğru (%${Math.round((dogruSayi / parca.sorular.length) * 100)})</p>` : '<p class="kucuk-yazi" style="margin:3px 0 0">Tüm soruları yanıtla, bitince cevapları kontrol et.</p>'}
         </div>
       </div>
       <div class="sutun-yigin" id="soru-liste"></div>
@@ -240,35 +341,56 @@ function okuyucuCiz(kok, baglam, parca) {
     parca.sorular.forEach((s, idx) => {
       const box = document.createElement('div');
       box.className = 'soru-kutu';
+      const tur = s.tur || 'coktan';
+      const et = TUR_ETIKET[tur] || TUR_ETIKET.coktan;
       const secili = secimler[idx];
-      box.innerHTML = `
-        <div class="soru-metin">${idx + 1}. ${kacir(s.soru)}</div>
-        <div class="secenek-liste">
-          ${s.secenekler.map((opt, oi) => {
-            let sinif = 'secenek-btn';
-            if (kontrolEdildi) {
-              if (oi === s.dogru) sinif += ' dogru';
-              else if (secili === oi) sinif += ' yanlis';
-            } else if (secili === oi) {
-              sinif += ' secili';
-            }
-            return `<button type="button" class="${sinif}" data-oi="${oi}"${kontrolEdildi ? ' disabled' : ''}>${kacir(opt)}</button>`;
-          }).join('')}
-        </div>
-        ${kontrolEdildi ? `<div class="uyari ${secili === s.dogru ? 'yesil' : 'sari'}" style="margin-top:8px">${kacir(s.aciklama)}</div>` : ''}
-      `;
-      box.querySelectorAll('[data-oi]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          secimler[idx] = Number(btn.dataset.oi);
-          sorulariCiz();
+      const okMu = kontrolEdildi && soruDogruMu(s, secili);
+
+      if (tur === 'kelime_bul') {
+        const beklenen = Array.isArray(s.cevap) ? s.cevap[0] : s.cevap;
+        box.innerHTML = `
+          <div class="gorev-meta" style="margin:0 0 8px"><span class="hap ${et.sinif}">${et.ad}</span></div>
+          <div class="soru-metin">${idx + 1}. ${kacir(s.soru)}</div>
+          <div class="alan" style="margin-top:6px">
+            <input type="text" class="kelime-input" data-kb="${idx}" value="${kacir(secili || '')}" placeholder="Metindeki kelimeyi yaz…"${kontrolEdildi ? ' disabled' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          ${kontrolEdildi ? `<div class="uyari ${okMu ? 'yesil' : 'sari'}" style="margin-top:8px"><strong>${okMu ? '✓ Doğru!' : `Doğru cevap: ${kacir(beklenen)}`}</strong> — ${kacir(s.aciklama)}</div>` : ''}
+        `;
+        box.querySelector('[data-kb]')?.addEventListener('input', (e) => {
+          secimler[idx] = e.target.value;
         });
-      });
+      } else {
+        box.innerHTML = `
+          <div class="gorev-meta" style="margin:0 0 8px"><span class="hap ${et.sinif}">${et.ad}</span></div>
+          <div class="soru-metin">${idx + 1}. ${kacir(s.soru)}</div>
+          <div class="secenek-liste${tur === 'dy' ? ' dy-satir' : ''}">
+            ${s.secenekler.map((opt, oi) => {
+              let sinif = 'secenek-btn';
+              if (kontrolEdildi) {
+                if (oi === s.dogru) sinif += ' dogru';
+                else if (secili === oi) sinif += ' yanlis';
+              } else if (secili === oi) {
+                sinif += ' secili';
+              }
+              return `<button type="button" class="${sinif}" data-oi="${oi}"${kontrolEdildi ? ' disabled' : ''}>${kacir(opt)}</button>`;
+            }).join('')}
+          </div>
+          ${kontrolEdildi ? `<div class="uyari ${okMu ? 'yesil' : 'sari'}" style="margin-top:8px">${kacir(s.aciklama)}</div>` : ''}
+        `;
+        box.querySelectorAll('[data-oi]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            secimler[idx] = Number(btn.dataset.oi);
+            sorulariCiz();
+          });
+        });
+      }
+
       liste.appendChild(box);
     });
 
     soruKart.querySelector('#soru-kontrol')?.addEventListener('click', () => {
       kontrolEdildi = true;
-      const dSay = parca.sorular.filter((s, i) => secimler[i] === s.dogru).length;
+      const dSay = parca.sorular.filter((s, i) => soruDogruMu(s, secimler[i])).length;
       durumDegistir((d) => {
         d.okuma[parca.id] = {
           dogru: dSay,

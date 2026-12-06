@@ -410,6 +410,334 @@
           "aciklama": "Yetişkin beyninin esnekliğini koruduğu ve sekme değiştirmeden okuma, not alma, özetleme gibi basit alışkanlıkların derin dikkati geri getirdiği söyleniyor."
         }
       ]
+    },
+    {
+      "id": "b1-mary-celeste",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Mystery of the Mary Celeste",
+      "metin": [
+        "On December 4, 1872, the crew of a British ship called the Dei Gratia spotted another vessel drifting aimlessly in the Atlantic Ocean, about 400 miles east of the Azores. When sailors rowed over to investigate, they found the American merchant ship Mary Celeste completely empty. Not a single person was on board: Captain Benjamin Briggs, his wife, their two-year-old daughter, and seven crew members had all vanished.",
+        "What puzzled investigators most was the ship's condition. Although there was some water in the lower hold, the vessel was entirely seaworthy and still carried six months of food and fresh water. Personal belongings—including clothing, boots, and the captain's navigation instruments—remained neatly in their places. The ship's cargo of 1,701 barrels of industrial alcohol was mostly intact, yet the single lifeboat was missing.",
+        "Over the next century, journalists and novelists invented dramatic theories involving pirates, sea monsters, and mutiny. However, none of these stories matched the physical evidence: there were no signs of violence, and the cargo had not been stolen. Modern historians favor a far more practical explanation. Nine of the alcohol barrels were found empty, suggesting that dangerous fumes may have built up inside the hold. Fearing an explosion, Captain Briggs probably ordered everyone into the lifeboat temporarily, planning to return once the air cleared—only for a sudden change in wind to carry the ship out of reach."
+      ],
+      "kelimeler": [
+        { "en": "drift", "tr": "akıntıyla sürüklenmek" },
+        { "en": "seaworthy", "tr": "denize elverişli, sağlam" },
+        { "en": "intact", "tr": "sağlam, dokunulmamış" },
+        { "en": "mutiny", "tr": "isyan (gemide)" },
+        { "en": "fumes", "tr": "zehirli/yanıcı buhar, duman" }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('they found the American merchant ship') refer to?",
+          "secenekler": ["Captain Briggs and his family", "The sailors from the Dei Gratia", "The seven crew members of the Mary Celeste", "British investigators in London"],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they', incelemek için kürek çeken Dei Gratia denizcilerini ('sailors') gösterir."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'to disappear suddenly without explanation'.",
+          "cevap": "vanished",
+          "aciklama": "1. paragrafın son cümlesinde 'vanished' (ortadan kayboldu) geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'undamaged and complete'.",
+          "cevap": "intact",
+          "aciklama": "2. paragrafta kargonun büyük ölçüde hasarsız olduğu 'intact' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Mary Celeste had run out of drinking water and food when it was discovered.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta gemide hâlâ altı aylık yiyecek ve temiz su bulunduğu açıkça yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Captain Briggs had crossed the Atlantic Ocean more than ten times before 1872.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 2,
+          "aciklama": "Not Given — Kaptan Briggs'in 1872'den önce kaç kez Atlantik'i geçtiği metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do modern historians reject the pirate and mutiny theories?",
+          "secenekler": ["Because the ship sank shortly after discovery", "Because there was no sign of violence and the cargo was not stolen", "Because Captain Briggs left a diary explaining everything", "Because no barrels were found on board"],
+          "dogru": 1,
+          "aciklama": "3. paragrafta şiddet izi olmaması ve kargonun çalınmaması nedeniyle bu teorilerin kanıtla uyuşmadığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to the modern explanation, why did the crew most likely leave the ship?",
+          "secenekler": ["They wanted to escape to the Azores.", "They feared an explosion from alcohol fumes and planned to return.", "The ship's hull broke in two.", "They ran out of navigation instruments."],
+          "dogru": 1,
+          "aciklama": "Dokuz varilin boş olması yanıcı buhar birikmesine işaret ediyor; kaptanın patlamadan korkup geçici olarak filikaya geçirdiği düşünülüyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-rosetta-stone",
+      "seviye": "B2",
+      "konu": "Tarih & Dil",
+      "baslik": "Cracking the Rosetta Stone",
+      "metin": [
+        "For nearly fourteen centuries, ancient Egyptian hieroglyphs remained completely unreadable. Travelers admired the intricate carvings of birds, eyes, and reeds on temple walls, yet nobody knew what they actually said. Most European scholars assumed that each picture represented a whole idea rather than a sound, a misunderstanding that stalled every attempt to decode the script.",
+        "The turning point arrived in 1799, when French soldiers rebuilding a fort near the Egyptian town of Rashid uncovered a dark granite slab. The stone carried the same royal decree from 196 BCE carved in three scripts: Egyptian hieroglyphs at the top, everyday Demotic script in the middle, and Ancient Greek at the bottom. Because scholars already knew Ancient Greek, they could finally read the meaning of the text—even though matching individual Greek words to the symbols above proved extraordinarily difficult.",
+        "The breakthrough came more than two decades later through the work of Jean-François Champollion, a French linguist who was fluent in Coptic, the descendant of the ancient Egyptian language. By comparing royal names enclosed in oval rings called cartouches—such as Ptolemy and Cleopatra—Champollion realized that hieroglyphs were a clever hybrid: some signs stood for sounds, while others clarified meaning. In 1822, his discovery unlocked three thousand years of Egyptian history in a single stroke."
+      ],
+      "kelimeler": [
+        { "en": "intricate", "tr": "girift, ince detaylı" },
+        { "en": "stall", "tr": "durdurmak, sekteye uğratmak" },
+        { "en": "decree", "tr": "ferman, resmî kararname" },
+        { "en": "breakthrough", "tr": "çığır açan buluş, atılım" },
+        { "en": "hybrid", "tr": "melez, karma yapı" }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('nobody knew what they actually said') refer to?",
+          "secenekler": ["European scholars", "Ancient Egyptian hieroglyphs / intricate carvings", "Temple walls", "French soldiers"],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they', tapınak duvarlarındaki hiyeroglif oymalarını ('intricate carvings' / 'hieroglyphs') gösterir."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'delayed or stopped progress'.",
+          "cevap": "stalled",
+          "aciklama": "1. paragrafın son cümlesinde 'stalled' (sekteye uğrattı / durdurdu) geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'an official order issued by a ruler'.",
+          "cevap": "decree",
+          "aciklama": "2. paragrafta 'royal decree' (kraliyet fermanı) ifadesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Rosetta Stone contained three completely different stories in three languages.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta aynı kraliyet fermanının ('the same royal decree') üç farklı yazıyla kazındığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Champollion spent several years living in Egypt before 1822.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 2,
+          "aciklama": "Not Given — Champollion'un 1822'den önce Mısır'da yaşayıp yaşamadığı metinde belirtilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Champollion's knowledge of Coptic help him succeed where others failed?",
+          "secenekler": ["Coptic was written in the Greek alphabet only.", "Coptic was a direct descendant of the ancient Egyptian language, helping him recognize phonetic values.", "Coptic was the language spoken by French soldiers.", "Coptic had no symbols for sounds."],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Kıptîcenin antik Mısır dilinin devamı olması sayesinde Champollion'un ses değerlerini çözebildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What key realization did Champollion make about how hieroglyphs worked?",
+          "secenekler": ["Every single picture stood for a whole sentence.", "They were purely alphabetical like Greek.", "They combined sound signs with meaning signs in a hybrid system.", "Only royal names could be read aloud."],
+          "dogru": 2,
+          "aciklama": "3. paragrafta hiyerogliflerin hem ses hem anlam işaretlerini birleştiren melez ('hybrid') bir sistem olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-bystander-effect",
+      "seviye": "B2",
+      "konu": "Psikoloji",
+      "baslik": "The Bystander Effect: Why Crowds Sometimes Freeze",
+      "metin": [
+        "Most people assume that if you suffer a sudden emergency in public, being surrounded by a large crowd makes you safer. After all, with thirty pairs of eyes watching, surely someone will step forward immediately. Yet decades of social psychology research reveal a counterintuitive pattern: the more witnesses are present, the less likely any single individual is to intervene.",
+        "Researchers John Darley and Bibb Latané investigated this phenomenon in the late 1960s through a series of controlled laboratory experiments. In one classic study, participants sat alone in a room filling out a questionnaire while harmless smoke began seeping through a vent. When participants were by themselves, three-quarters reported the smoke within minutes. When two passive strangers sat in the same room and ignored it, however, reporting dropped to just ten percent.",
+        "Psychologists attribute this hesitation to two forces: diffusion of responsibility—the comforting assumption that someone else has already called for help—and pluralistic ignorance, where people look at calm faces around them and conclude that the situation must not be serious. Fortunately, knowing about the effect weakens it. Emergency trainers advise victims not to shout 'Somebody help!' into a crowd, but to point directly at one person and assign a clear task: 'You in the blue jacket, call an ambulance.'"
+      ],
+      "kelimeler": [
+        { "en": "counterintuitive", "tr": "sezgiye aykırı" },
+        { "en": "intervene", "tr": "müdahale etmek, araya girmek" },
+        { "en": "seep", "tr": "sızmak (duman, su)" },
+        { "en": "diffusion", "tr": "yayılma, dağılma" },
+        { "en": "assign", "tr": "görev vermek, atamak" }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('and ignored it') refer to?",
+          "secenekler": ["The questionnaire", "The harmless smoke", "The laboratory", "The participant"],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it', havalandırmadan sızan zararsız dumanı ('harmless smoke') gösterir."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'contrary to common sense or what one would expect'.",
+          "cevap": "counterintuitive",
+          "aciklama": "1. paragrafta 'counterintuitive' (sezgiye aykırı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'to give a specific job or duty to someone'.",
+          "cevap": "assign",
+          "aciklama": "3. paragrafın son cümlesinde 'assign a clear task' (net bir görev vermek) geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the smoke experiment, participants reported the smoke much more often when they were alone.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 0,
+          "aciklama": "True — Yalnızken %75 (üçte dördü), iki pasif yabancıyla birlikteyken yalnız %10'u dumanı bildirdi."
+        },
+        {
+          "tur": "dy",
+          "soru": "Darley and Latané repeated the smoke experiment in European cities during the 1970s.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 2,
+          "aciklama": "Not Given — Deneyin 1970'lerde Avrupa şehirlerinde tekrarlanıp tekrarlanmadığı metinde geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is 'pluralistic ignorance' as explained in paragraph 3?",
+          "secenekler": ["Refusing to learn first aid", "Assuming an emergency is not serious because everyone else looks calm", "Calling two ambulances at the same time", "Forgetting emergency phone numbers"],
+          "dogru": 1,
+          "aciklama": "3. paragrafta insanların etraftaki sakin yüzlere bakıp durumun ciddi olmadığı sonucuna varması olarak tanımlanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do emergency trainers recommend pointing at a specific person in a crowd?",
+          "secenekler": ["It makes the crowd leave the area.", "It removes diffusion of responsibility by making one individual clearly accountable.", "It is louder than shouting.", "It prevents people from filming."],
+          "dogru": 1,
+          "aciklama": "Tek bir kişiye doğrudan görev vermek sorumluluk dağılmasını ortadan kaldırır."
+        }
+      ]
+    },
+    {
+      "id": "c1-placebo-paradox",
+      "seviye": "C1",
+      "konu": "Bilim & Sağlık",
+      "baslik": "The Placebo Paradox: How Belief Shapes Biology",
+      "metin": [
+        "In modern clinical trials, a new drug is rarely judged solely by whether patients improve after taking it. Instead, its performance must be measured against a placebo—an inert sugar pill or saline injection that contains no active chemical ingredient. For decades, doctors treated the placebo response as mere statistical noise, an annoying illusion to be subtracted from real medicine.",
+        "Neuroimaging studies over the past twenty years have overturned that dismissive view. When patients experience pain relief from a placebo, brain scans show genuine biochemical changes: the central nervous system releases its own natural opioids and cannabinoids, dampening pain signals along the spinal cord. Even more startling are 'open-label' placebo trials, in which patients with chronic conditions are explicitly told that their pills contain no active drug—yet many still report measurable relief. Researchers believe that the ritual of clinical care, combined with the brain's learned associations with medicine, can trigger automatic healing pathways.",
+        "None of this suggests that belief can shrink a tumor or replace antibiotics for a bacterial infection. Rather, the placebo effect operates primarily on subjective symptoms regulated by the brain, such as pain, nausea, and fatigue. Understanding its boundaries reminds clinicians that empathy, clear communication, and patient trust are not soft extras—they are active components of effective treatment."
+      ],
+      "kelimeler": [
+        { "en": "inert", "tr": "etkisiz, tepkimeye girmeyen" },
+        { "en": "dismissive", "tr": "küçümseyici, önemsemeyen" },
+        { "en": "dampen", "tr": "hafifletmek, bastırmak (sinyal/ağrı)" },
+        { "en": "startling", "tr": "şaşırtıcı, çarpıcı" },
+        { "en": "subjective", "tr": "öznel, kişiye bağlı" }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that dismissive view' in paragraph 2 refer to?",
+          "secenekler": ["The belief that neuroimaging is unreliable", "Treating the placebo response as mere statistical noise or an illusion", "Using antibiotics for bacterial infections", "Telling patients that pills are sugar"],
+          "dogru": 1,
+          "aciklama": "1. paragrafın sonunda plasebo tepkisinin yalnızca istatistiksel gürültü ve yanılsama olarak görülmesine atıf yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'chemically inactive'.",
+          "cevap": "inert",
+          "aciklama": "1. paragrafta 'an inert sugar pill' (kimyasal olarak etkisiz şeker hapı) ifadesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'to weaken or reduce the intensity of something'.",
+          "cevap": "dampening",
+          "aciklama": "2. paragrafta 'dampening pain signals' (ağrı sinyallerini bastıran/hafifleten) geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Brain scans confirm that placebo pain relief involves real biochemical activity in the nervous system.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta merkezi sinir sisteminin kendi doğal opioid ve kanabinoidlerini salgıladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Placebo pills have been proven to cure bacterial infections without antibiotics.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafın ilk cümlesinde inancın bakteriyel enfeksiyonlarda antibiyotiğin yerini alamayacağı açıkça yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are 'open-label' placebo trials described as especially startling?",
+          "secenekler": ["They are cheaper than normal trials.", "Patients still experience relief even when they know the pill contains no active drug.", "Doctors do not know which patients receive the placebo.", "They only work on healthy volunteers."],
+          "dogru": 1,
+          "aciklama": "2. paragrafta hastalar hapın etkisiz olduğunu açıkça bildikleri halde ölçülebilir rahatlama yaşadıkları belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What practical lesson does the author draw for clinicians in the final sentence?",
+          "secenekler": ["Replace chemical drugs with sugar pills.", "Recognize that empathy, clear communication, and trust are active parts of treatment.", "Avoid discussing side effects with patients.", "Stop running clinical trials."],
+          "dogru": 1,
+          "aciklama": "Son cümlede empati, açık iletişim ve güvenin etkili tedavinin aktif bileşenleri olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-ship-of-theseus",
+      "seviye": "C1",
+      "konu": "Felsefe & Hukuk",
+      "baslik": "The Ship of Theseus and the Puzzle of Identity",
+      "metin": [
+        "Nearly two thousand years ago, the Greek historian Plutarch recorded a deceptively simple thought experiment. The wooden ship of the mythical hero Theseus was preserved in Athens for centuries. Whenever a plank rotted, craftsmen replaced it with a fresh piece of timber. Eventually, not a single original board remained. Was the vessel sitting in the harbor still the Ship of Theseus, or had it quietly become an entirely different ship?",
+        "Philosopher Thomas Hobbes sharpened the paradox in the seventeenth century by adding a twist: suppose someone collected every discarded plank and reassembled them into a second ship. Now two vessels exist—one with continuous form and history, the other built from the original matter. Which one holds the rightful claim to the name?",
+        "Far from being an idle riddle, this question surfaces constantly in modern life and law. Almost every cell in the human body is replaced over time, yet courts still hold a person accountable for contracts signed twenty years earlier. Similarly, a software product or a historic football club may change its entire codebase, stadium, and roster while preserving its legal identity. In practice, societies resolve the paradox not by insisting on unchanged parts, but by valuing continuity of function, memory, and purpose."
+      ],
+      "kelimeler": [
+        { "en": "deceptively", "tr": "yanıltıcı derecede" },
+        { "en": "plank", "tr": "kalas, tahta levha" },
+        { "en": "discarded", "tr": "atılmış, gözden çıkarılmış" },
+        { "en": "accountable", "tr": "sorumlu, hesap verebilir" },
+        { "en": "continuity", "tr": "süreklilik" }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('and reassembled them into a second ship') refer to?",
+          "secenekler": ["Philosophers", "Every discarded plank", "Two vessels", "Craftsmen in Athens"],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them', atılan eski tahtaları ('every discarded plank') gösterir."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'thrown away as no longer useful'.",
+          "cevap": "discarded",
+          "aciklama": "2. paragrafta 'every discarded plank' (atılan her tahta) ifadesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'legally or morally responsible for one's actions'.",
+          "cevap": "accountable",
+          "aciklama": "3. paragrafta mahkemelerin kişiyi 20 yıl önceki sözleşmelerden sorumlu tutması 'accountable' kelimesiyle ifade ediliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Thomas Hobbes invented the original Ship of Theseus story in the seventeenth century.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta hikâyeyi yaklaşık iki bin yıl önce Plutarch'ın kaydettiği, Hobbes'un ise 17. yüzyılda ikinci gemi bükümünü eklediği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Modern courts generally define identity through continuity of function and purpose rather than unchanged physical parts.",
+          "secenekler": ["True", "False", "Not Given"],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafın son cümlesinde toplumların değişmeyen parçalar yerine işlev, hafıza ve amaç sürekliliğine değer verdiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author mention software products and football clubs in paragraph 3?",
+          "secenekler": ["To argue that sports are more important than philosophy", "To show that the Ship of Theseus paradox applies to everyday legal and modern identities", "To prove that old stadiums should never be rebuilt", "To explain how Plutarch influenced software engineers"],
+          "dogru": 1,
+          "aciklama": "3. paragrafta bu paradoksun yalnızca soyut bir bilmece olmadığını, modern hukuk ve günlük kurumlarda sürekli karşımıza çıktığını göstermek için örnek veriliyor."
+        }
+      ]
     }
   ]
 }

@@ -112,7 +112,7 @@ test('havuz.json güncel ve A1–C2 seviyelerinin hepsi dolu', () => {
 // ---- Okuma Parçaları (A1–C1) ----
 const okuma = JSON.parse(oku('site/veri/okuma.json'));
 
-test('okuma.json: A1–C1 her seviyede en az 2 parça ve geçerli sorular var', () => {
+test('okuma.json: A1–C1 her seviyede en az 2 parça ve tüm soru/cevap anahtarları doğrulanmış', () => {
   for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
     assert.ok(okuma.parcalar.filter((p) => p.seviye === s).length >= 2, `${s} okuma eksik`);
   }
@@ -121,9 +121,15 @@ test('okuma.json: A1–C1 her seviyede en az 2 parça ve geçerli sorular var', 
     assert.ok(!idler.has(p.id), `tekrarlanan id: ${p.id}`);
     idler.add(p.id);
     assert.ok(p.metin.length >= 2 && p.kelimeler.length >= 3 && p.sorular.length >= 3, p.id);
+    const tamMetin = p.metin.join(' ').toLowerCase();
     for (const s of p.sorular) {
-      assert.ok(s.dogru >= 0 && s.dogru < s.secenekler.length, `${p.id}: geçersiz doğru indeks`);
       assert.ok(s.aciklama && s.aciklama.length > 5, `${p.id}: açıklama yok`);
+      if (s.tur === 'kelime_bul') {
+        const cevap = Array.isArray(s.cevap) ? s.cevap[0] : s.cevap;
+        assert.ok(cevap && tamMetin.includes(cevap.toLowerCase()), `${p.id}: kelime_bul cevabı "${cevap}" metinde geçmiyor!`);
+      } else {
+        assert.ok(s.dogru >= 0 && s.dogru < s.secenekler.length, `${p.id}: geçersiz doğru indeks`);
+      }
     }
   }
 });
