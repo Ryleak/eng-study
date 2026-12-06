@@ -20,7 +20,49 @@ const TUR_ETIKET = {
   coktan: { ad: 'Anlama & Çıkarım', sinif: '' },
 };
 
+const ttsDestekli = () =>
+  typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+
+let aktifOturumNo = 0;
+
+function sesiDurdur() {
+  aktifOturumNo++;
+  if (ttsDestekli()) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch { /* yoksay */ }
+  }
+}
+
+if (typeof window !== 'undefined') {
+  window.addEventListener('hashchange', sesiDurdur);
+}
+
+function ingilizceSesSec() {
+  if (!ttsDestekli()) return null;
+  const sesler = window.speechSynthesis.getVoices() || [];
+  const en = sesler.filter((v) => /^en(-|_)/i.test(v.lang));
+  return (
+    en.find((v) => /natural|neural|google us english|samantha|aria|jenny/i.test(v.name)) ||
+    en.find((v) => /en[-_]US/i.test(v.lang)) ||
+    en[0] ||
+    null
+  );
+}
+
+function tekMetinOku(metin, hiz = 1) {
+  if (!ttsDestekli()) return;
+  sesiDurdur();
+  const u = new SpeechSynthesisUtterance(metin);
+  u.lang = 'en-US';
+  u.rate = hiz;
+  const ses = ingilizceSesSec();
+  if (ses) u.voice = ses;
+  window.speechSynthesis.speak(u);
+}
+
 export function okumaCiz(kok, baglam, seciliId) {
+  sesiDurdur();
   const { okumaVeri, durum } = baglam;
   const parcalar = okumaVeri?.parcalar || [];
 
@@ -175,6 +217,7 @@ export function okumaCiz(kok, baglam, seciliId) {
         b.addEventListener('click', () => {
           sayfa = Math.max(1, Math.min(toplamSayfa, sayfa + Number(b.dataset.yon)));
           listeyiCiz();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
         });
       });
       sayfaKap.appendChild(bar);
@@ -221,6 +264,91 @@ function okuyucuCiz(kok, baglam, parca) {
   const secimler = {};
   let kontrolEdildi = false;
 
+  // Dinleme (TTS) durumu
+  const ttsVar = ttsDestekli();
+  let dinlemeHiz = 1;
+  let dinlemeDurum = 'bosta'; // 'bosta' | 'caliyor' | 'duraklatildi'
+  let aktifParagraf = -1;
+
+  function paragrafVurgula(idx) {
+    aktifParagraf = idx;
+    metinKart.querySelectorAll('.okuma-metin p').forEach((el, i) => {
+      el.classList.toggle('okunan-paragraf', i === idx);
+    });
+    const durumEl = metinKart.querySelector('#dinle-durum');
+    if (durumEl) {
+      if (dinlemeDurum === 'caliyor' && idx >= 0) {
+        durumEl.textContent = `Paragraf ${idx + 1} / ${parca.metin.length} okunuyor…`;
+      } else if (dinlemeDurum === 'duraklatildi' && idx >= 0) {
+        durumEl.textContent = `Paragraf ${idx + 1} / ${parca.metin.length} duraklatıldı`;
+      } else {
+        durumEl.textContent = 'P1, P2… numarasına tıklayarak istediğin paragraftan dinleyebilirsin.';
+      }
+    }
+  }
+
+  function dinlemeyiDurdur() {
+    sesiDurdur();
+    dinlemeDurum = 'bosta';
+    aktifParagraf = -1;
+    dinleKontrolGuncelle();
+    paragrafVurgula(-1);
+  }
+
+  function paragraftanBasla(basIndex) {
+    if (!ttsVar) return;
+    sesiDurdur();
+    const oturum = aktifOturumNo;
+    dinlemeDurum = 'caliyor';
+    dinleKontrolGuncelle();
+
+    function siradakiniOku(i) {
+      if (oturum !== aktifOturumNo) return;
+      if (i >= parca.metin.length) {
+        dinlemeDurum = 'bosta';
+        aktifParagraf = -1;
+        dinleKontrolGuncelle();
+        paragrafVurgula(-1);
+        return;
+      }
+      paragrafVurgula(i);
+      const u = new SpeechSynthesisUtterance(parca.metin[i]);
+      u.lang = 'en-US';
+      u.rate = dinlemeHiz;
+      const ses = ingilizceSesSec();
+      if (ses) u.voice = ses;
+      u.onend = () => {
+        if (oturum === aktifOturumNo && dinlemeDurum === 'caliyor') {
+          siradakiniOku(i + 1);
+        }
+      };
+      u.onerror = () => {
+        if (oturum === aktifOturumNo) {
+          dinlemeDurum = 'bosta';
+          aktifParagraf = -1;
+          dinleKontrolGuncelle();
+          paragrafVurgula(-1);
+        }
+      };
+      window.speechSynthesis.speak(u);
+    }
+
+    siradakiniOku(basIndex);
+  }
+
+  function dinleKontrolGuncelle() {
+    const btn = metinKart.querySelector('#dinle-btn');
+    const durBtn = metinKart.querySelector('#dinle-dur-btn');
+    if (btn) {
+      btn.textContent =
+        dinlemeDurum === 'caliyor' ? '⏸ Duraklat' : dinlemeDurum === 'duraklatildi' ? '▶ Devam et' : '🔊 Parçayı dinle';
+      btn.classList.toggle('birincil', dinlemeDurum === 'caliyor');
+    }
+    if (durBtn) {
+      durBtn.style.display = dinlemeDurum === 'bosta' ? 'none' : '';
+    }
+  }
+
   const ust = document.createElement('div');
   ust.className = 'satir-btn';
   ust.innerHTML = `<a href="#okuma" class="btn ince">← Tüm okuma parçaları</a>`;
@@ -255,10 +383,49 @@ function okuyucuCiz(kok, baglam, parca) {
           <button type="button" class="btn ince${baslangicMs ? ' birincil' : ''}" id="hiz-btn">${baslangicMs ? 'Okumayı bitirdim' : 'Hız ölç (WPM)'}</button>
         </div>
       </div>
+      ${ttsVar ? `
+      <div class="dinle-bar">
+        <button type="button" class="btn ince${dinlemeDurum === 'caliyor' ? ' birincil' : ''}" id="dinle-btn">${dinlemeDurum === 'caliyor' ? '⏸ Duraklat' : dinlemeDurum === 'duraklatildi' ? '▶ Devam et' : '🔊 Parçayı dinle'}</button>
+        <button type="button" class="btn ince" id="dinle-dur-btn" style="${dinlemeDurum === 'bosta' ? 'display:none' : ''}">■ Durdur</button>
+        <select id="dinle-hiz" aria-label="Okuma hızı">
+          ${[0.8, 0.9, 1, 1.15, 1.3].map((r) => `<option value="${r}"${dinlemeHiz === r ? ' selected' : ''}>${r}× hız</option>`).join('')}
+        </select>
+        <span class="dinle-durum" id="dinle-durum">P1, P2… numarasına tıklayarak istediğin paragraftan dinleyebilirsin.</span>
+      </div>` : ''}
       <div class="okuma-metin" style="font-size:${yaziBoyut}px">
-        ${parca.metin.map((p, i) => `<p><span class="paragraf-no">P${i + 1}</span> ${kacir(p)}</p>`).join('')}
+        ${parca.metin.map((p, i) => `<p class="${i === aktifParagraf ? 'okunan-paragraf' : ''}"><button type="button" class="paragraf-no" data-dinle-p="${i}" title="Bu paragraftan dinle">P${i + 1}</button>${kacir(p)}</p>`).join('')}
       </div>
     `;
+
+    if (ttsVar) {
+      metinKart.querySelector('#dinle-btn')?.addEventListener('click', () => {
+        if (dinlemeDurum === 'bosta') {
+          paragraftanBasla(0);
+        } else if (dinlemeDurum === 'caliyor') {
+          window.speechSynthesis.pause();
+          dinlemeDurum = 'duraklatildi';
+          dinleKontrolGuncelle();
+          paragrafVurgula(aktifParagraf);
+        } else {
+          window.speechSynthesis.resume();
+          dinlemeDurum = 'caliyor';
+          dinleKontrolGuncelle();
+          paragrafVurgula(aktifParagraf);
+        }
+      });
+      metinKart.querySelector('#dinle-dur-btn')?.addEventListener('click', dinlemeyiDurdur);
+      metinKart.querySelector('#dinle-hiz')?.addEventListener('change', (e) => {
+        dinlemeHiz = Number(e.target.value) || 1;
+        if (dinlemeDurum === 'caliyor' && aktifParagraf >= 0) {
+          paragraftanBasla(aktifParagraf);
+        }
+      });
+      metinKart.querySelectorAll('[data-dinle-p]').forEach((b) => {
+        b.addEventListener('click', () => {
+          paragraftanBasla(Number(b.dataset.dinleP));
+        });
+      });
+    }
 
     metinKart.querySelector('#yazi-kucult').addEventListener('click', () => {
       yaziBoyut = Math.max(14, yaziBoyut - 1.5);
@@ -301,11 +468,20 @@ function okuyucuCiz(kok, baglam, parca) {
           const varMi = mevcutlar.has(w.en.toLowerCase());
           return `<div class="okuma-kelime">
             <div><strong>${kacir(w.en)}</strong><div class="kucuk-yazi">${kacir(w.tr)}</div></div>
-            ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-k-ekle="${kacir(w.en)}">+ Kart</button>`}
+            <div class="satir-btn" style="gap:6px">
+              ${ttsVar ? `<button type="button" class="ses-mini-btn" data-k-ses="${kacir(w.en)}" aria-label="${kacir(w.en)} telaffuzunu dinle" title="Telaffuzu dinle">🔊</button>` : ''}
+              ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-k-ekle="${kacir(w.en)}">+ Kart</button>`}
+            </div>
           </div>`;
         }).join('')}
       </div>
     `;
+    kelimeKart.querySelectorAll('[data-k-ses]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        dinlemeyiDurdur();
+        tekMetinOku(btn.dataset.kSes, 0.9);
+      });
+    });
     kelimeKart.querySelectorAll('[data-k-ekle]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const w = parca.kelimeler.find((x) => x.en === btn.dataset.kEkle);

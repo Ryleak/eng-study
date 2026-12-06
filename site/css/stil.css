@@ -882,7 +882,17 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 
 /* Okuma Parçaları modülü */
 .okuma-metin { max-width: 72ch; line-height: 1.8; color: var(--ink); }
-.okuma-metin p { margin: 0 0 14px; }
+.okuma-metin p {
+  margin: 0 0 14px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border-left: 3px solid transparent;
+  transition: background .18s, border-color .18s;
+}
+.okuma-metin p.okunan-paragraf {
+  background: color-mix(in srgb, var(--accent-soft) 70%, transparent);
+  border-left-color: var(--accent);
+}
 .paragraf-no {
   display: inline-block;
   font-family: var(--mono);
@@ -894,7 +904,62 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
   border-radius: 6px;
   margin-right: 6px;
   vertical-align: 1px;
+  border: 0;
+  cursor: pointer;
 }
+.paragraf-no:hover { background: var(--accent); color: #fff; }
+.dinle-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  margin: 0 0 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.dinle-bar select {
+  width: auto;
+  min-height: 38px;
+  padding: 0 34px 0 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface);
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink-2) 50%), linear-gradient(135deg, var(--ink-2) 50%, transparent 50%);
+  background-position: calc(100% - 16px) 50%, calc(100% - 11px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  appearance: none;
+  cursor: pointer;
+  transition: border-color .15s, box-shadow .15s, background-color .15s;
+}
+.dinle-bar select:hover { border-color: var(--accent); background-color: var(--surface-alt); }
+.dinle-bar select:focus { outline: none; border-color: var(--accent); box-shadow: var(--ring); }
+.dinle-durum {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-left: auto;
+}
+.ses-mini-btn {
+  min-height: 34px;
+  min-width: 34px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 0 9px;
+  font-size: 13.5px;
+  cursor: pointer;
+  line-height: 1;
+  transition: border-color .15s, background-color .15s, color .15s;
+}
+.ses-mini-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.ses-mini-btn:focus-visible { outline: none; border-color: var(--accent); box-shadow: var(--ring); }
 .secenek-liste.dy-satir { flex-direction: row; flex-wrap: wrap; }
 .secenek-liste.dy-satir .secenek-btn { flex: 1 1 100px; text-align: center; }
 .okuma-kelime-izgara {
