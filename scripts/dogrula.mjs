@@ -2,6 +2,7 @@
 //   1. Üretilen JSON dosyaları md kaynaklarıyla güncel mi?
 //   2. Tüm birim testleri geçiyor mu?
 import { spawnSync } from 'node:child_process';
+import { readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -16,6 +17,11 @@ function calistir(ad, args) {
   }
 }
 
+const testDosyalari = readdirSync(join(KOK, 'test'))
+  .filter((f) => f.endsWith('.test.mjs'))
+  .sort()
+  .map((f) => join('test', f));
+
 calistir('Veri güncelliği kontrolü', ['scripts/plan-uret.mjs', '--kontrol']);
-calistir('Birim ve gizlilik testleri', ['--test', 'test/']);
+calistir('Birim ve gizlilik testleri', ['--test', ...testDosyalari]);
 console.log('\n✔ Tüm doğrulamalar geçti.');
