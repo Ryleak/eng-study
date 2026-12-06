@@ -4394,6 +4394,1056 @@
           "aciklama": "3. paragrafta tarihi saat kulelerinin ziyaretçilerin buluşup fotoğraf çektiği sevilen simge yapılar olarak kaldığı belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "a2-walking-and-the-brain",
+      "seviye": "A2",
+      "konu": "Sağlık & Beyin",
+      "baslik": "How Walking Helps the Brain",
+      "metin": [
+        "Many people think walking is only good for the legs and the heart, yet it also gives the brain a helpful boost. When you walk at a steady pace, your heart pumps more blood and oxygen to your head. This fresh flow helps brain cells work smoothly and keeps you feeling awake during a long afternoon.",
+        "Researchers have also noticed that walking improves creative thinking. In one study, adults solved problems much better while moving outdoors than while sitting at a desk. Without staring at a bright screen, the mind feels calmer and connects ideas more easily.",
+        "You do not need an expensive gym or heavy equipment to enjoy these benefits. Even a brief twenty-minute walk around your neighborhood can lower daily worry and improve your memory. Next time you feel stuck on a difficult task, stepping outside for fresh air might be the simplest solution."
+      ],
+      "kelimeler": [
+        {
+          "en": "steady",
+          "tr": "düzenli, sabit"
+        },
+        {
+          "en": "oxygen",
+          "tr": "oksijen"
+        },
+        {
+          "en": "creative",
+          "tr": "yaratıcı"
+        },
+        {
+          "en": "brief",
+          "tr": "kısa"
+        },
+        {
+          "en": "solution",
+          "tr": "çözüm"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('yet it also gives') refer to?",
+          "secenekler": [
+            "The heart",
+            "Walking",
+            "A long afternoon",
+            "Fresh blood"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' kelimesi yürüyüş yapmayı (walking) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"regular and even, not changing suddenly\".",
+          "cevap": "steady",
+          "aciklama": "1. paragrafta 'steady' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"short in time\".",
+          "cevap": "brief",
+          "aciklama": "3. paragrafta 'brief' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In one study, people solved problems better while walking outdoors than while sitting.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta yetişkinlerin dışarıda yürürken masa başında oturmaya göre problemleri çok daha iyi çözdüğü yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "You must walk at least two hours every day to protect your memory.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta yirmi dakikalık kısa bir yürüyüşün bile hafızayı iyileştirebileceği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does walking help brain cells during a long afternoon?",
+          "secenekler": [
+            "It stops blood from reaching the legs",
+            "It brings more blood and oxygen to the head",
+            "It replaces the need for night sleep",
+            "It makes screens brighter and clearer"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta kalbin başa daha fazla kan ve oksijen pompalamasının beyin hücrelerinin verimli çalışmasına yardımcı olduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does the writer suggest when you feel stuck on a hard task?",
+          "secenekler": [
+            "Buy expensive gym equipment",
+            "Work faster at your desk",
+            "Go outside for a short walk",
+            "Drink cold water immediately"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta zor bir işte takılınca temiz hava almak için dışarı çıkmanın en basit çözüm olabileceği öneriliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-drinking-water-myth",
+      "seviye": "A2",
+      "konu": "Sağlık & Alışkanlıklar",
+      "baslik": "The Eight-Glass Water Myth",
+      "metin": [
+        "Almost everyone has heard the popular rule that a healthy person must drink eight full glasses of water every single day. For decades, magazines and posters have repeated this exact number. However, medical experts say there is no single rule that fits every human body.",
+        "In reality, our daily water needs depend on our size, the local climate, and how active we are. Someone exercising in hot weather needs much more liquid than someone sitting inside a cool office. Furthermore, we do not get liquid only from plain water; soups, tea, milk, and juicy fruits like watermelon also keep us hydrated.",
+        "Fortunately, the human body has a reliable alarm system called thirst. When you begin to lose fluid, your brain quickly sends a clear signal asking for a drink. Checking the pale color of your urine is another easy clue that you are drinking enough."
+      ],
+      "kelimeler": [
+        {
+          "en": "decade",
+          "tr": "on yıl"
+        },
+        {
+          "en": "climate",
+          "tr": "iklim"
+        },
+        {
+          "en": "liquid",
+          "tr": "sıvı"
+        },
+        {
+          "en": "reliable",
+          "tr": "güvenilir"
+        },
+        {
+          "en": "signal",
+          "tr": "sinyal, işaret"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this exact number' in paragraph 1 refer to?",
+          "secenekler": [
+            "One human body",
+            "Eight glasses of water",
+            "Ten decades",
+            "Every single day"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'this exact number' ifadesi günde sekiz bardak su kuralını belirtiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"the usual weather conditions in an area\".",
+          "cevap": "climate",
+          "aciklama": "2. paragrafta 'climate' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"that can be trusted to work well\".",
+          "cevap": "reliable",
+          "aciklama": "3. paragrafta 'reliable' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Tea and juicy fruits can also give the body liquid.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta çorba, çay, süt ve karpuz gibi sulu meyvelerin de sıvı sağladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The eight-glass rule was first invented by a famous doctor in 1945.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — kuralın 1945 yılında ünlü bir doktor tarafından bulunduğuna dair metinde bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 1, what do medical experts say about the eight-glass rule?",
+          "secenekler": [
+            "Everyone should drink twelve glasses instead",
+            "No single number fits every person",
+            "Water is only needed during summer",
+            "Magazines created the healthiest rule"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta tıp uzmanlarının her insan vücuduna uyan tek bir kural olmadığını söylediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the body warn you when you need water?",
+          "secenekler": [
+            "By making you feel sleepy",
+            "By sending a signal of thirst",
+            "By raising room temperature",
+            "By making fruit taste sweeter"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta sıvı kaybetmeye başlayınca beynin susuzluk (thirst) sinyali gönderdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-blue-light-and-sleep",
+      "seviye": "A2",
+      "konu": "Sağlık & Uyku",
+      "baslik": "Blue Light and Night Sleep",
+      "metin": [
+        "Before electric bulbs existed, people followed the natural rhythm of the sun every single day. When the evening sky grew dark, the brain produced a sleep hormone called melatonin to prepare the body for rest. Today, however, most of us stare at smartphones, tablets, and televisions late at night, and these bright screens shine a strong stream of blue light directly into our eyes.",
+        "During the daytime, blue light is actually useful because it keeps us alert, lifts our mood, and improves our attention at school or work. At night, though, it confuses the brain. The eyes send a false message that it is still midday, so the body delays releasing melatonin and makes falling asleep much harder.",
+        "Thankfully, small habits can protect your rest without giving up modern technology completely. Putting devices away thirty minutes before bed gives your eyes a quiet break. Reading a paper book under a warm lamp or turning on night mode can also help you sleep deeply and wake up refreshed."
+      ],
+      "kelimeler": [
+        {
+          "en": "rhythm",
+          "tr": "ritim, düzen"
+        },
+        {
+          "en": "alert",
+          "tr": "uyanık, tetikte"
+        },
+        {
+          "en": "delay",
+          "tr": "geciktirmek"
+        },
+        {
+          "en": "device",
+          "tr": "cihaz"
+        },
+        {
+          "en": "refreshed",
+          "tr": "dinlenmiş, zinde"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('it keeps us alert') refer to?",
+          "secenekler": [
+            "A paper book",
+            "Blue light",
+            "Attention",
+            "The daytime"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' kelimesi gündüzleri bizi tetikte tutan mavi ışığı (blue light) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"awake and able to think quickly\".",
+          "cevap": "alert",
+          "aciklama": "2. paragrafta 'alert' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"feeling rested and full of energy again\".",
+          "cevap": "refreshed",
+          "aciklama": "3. paragrafta 'refreshed' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Blue light is harmful at all hours of the day, even at noon.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta mavi ışığın gündüz saatlerinde yararlı olduğu ve dikkati artırdığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Turning on night mode on a phone completely stops eye strain.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — gece modunun göz yorgunluğunu tamamen durdurup durdurmadığına dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does blue light at night make falling asleep harder?",
+          "secenekler": [
+            "It makes the room physically warmer",
+            "It tricks the brain into thinking it is still daytime",
+            "It creates loud noise inside televisions",
+            "It speeds up melatonin production too much"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta gözlerin hâlâ öğle vakti olduğu mesajını vermesiyle beynin melatonin salgılamayı geciktirdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is one simple step the author recommends before bed?",
+          "secenekler": [
+            "Stop using all technology forever",
+            "Put screens away thirty minutes before sleeping",
+            "Keep a bright tablet next to your pillow",
+            "Sleep only during the afternoon"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yatmadan otuz dakika önce cihazları kenara koymanın gözlere mola vereceği öneriliyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-laughter-and-stress",
+      "seviye": "A2",
+      "konu": "Sağlık & Psikoloji",
+      "baslik": "Why Laughter Relieves Stress",
+      "metin": [
+        "A good laugh with close friends feels wonderful, and scientists say it also acts like natural medicine for the human body. When you laugh heartily, your breathing becomes deeper and your chest expands to take in more air. Meanwhile, your muscles tighten briefly before relaxing completely, so even ten minutes of real laughter can leave your shoulders and neck feeling much looser.",
+        "Inside the brain, laughter causes several helpful chemical changes. It lowers stress hormones like cortisol and increases endorphins, which naturally lift your mood and reduce mild pain. At the same time, laughing boosts blood flow and sends extra oxygen to your heart, lungs, and brain.",
+        "Sharing humor also builds stronger social connections in everyday life. People who laugh together at work or home often feel safer and trust one another more quickly. Whether you watch a funny film or recall a silly childhood story, making time for laughter is an easy way to protect your daily health."
+      ],
+      "kelimeler": [
+        {
+          "en": "medicine",
+          "tr": "ilaç"
+        },
+        {
+          "en": "muscle",
+          "tr": "kas"
+        },
+        {
+          "en": "mild",
+          "tr": "hafif"
+        },
+        {
+          "en": "humor",
+          "tr": "mizah"
+        },
+        {
+          "en": "recall",
+          "tr": "hatırlamak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'It' in paragraph 2 ('It lowers stress hormones') refer to?",
+          "secenekler": [
+            "Cortisol",
+            "Laughter",
+            "Mild pain",
+            "The brain"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'It' kelimesi stres hormonlarını düşüren kahkahayı (laughter) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"not severe or strong\".",
+          "cevap": "mild",
+          "aciklama": "2. paragrafta 'mild' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"to remember something from the past\".",
+          "cevap": "recall",
+          "aciklama": "3. paragrafta 'recall' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Laughter raises the level of stress hormones in the body.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta kahkahanın kortizol gibi stres hormonlarını düşürdüğü yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People who laugh together can build trust more quickly.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta birlikte gülen insanların kendilerini daha güvende hissedip birbirine daha hızlı güvendiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens to your muscles after a good laugh?",
+          "secenekler": [
+            "They stay tight for hours",
+            "They tighten briefly and then relax",
+            "They stop receiving oxygen",
+            "They become too weak to move"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta kahkaha sırasında kasların kısa süreli gerilip ardından tamamen gevşediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main purpose of the passage?",
+          "secenekler": [
+            "To explain how laughter helps physical and mental health",
+            "To list the funniest movies ever made",
+            "To warn readers against laughing too loudly",
+            "To compare breathing exercises with running"
+          ],
+          "dogru": 0,
+          "aciklama": "Parça boyunca kahkahanın bedene, beyin kimyasına ve sosyal bağlara olan olumlu etkileri anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-history-of-handwashing",
+      "seviye": "A2",
+      "konu": "Sağlık & Tarih",
+      "baslik": "The Doctor Who Fought for Clean Hands",
+      "metin": [
+        "Today, washing hands with soap seems obvious to everyone, especially in hospitals. Yet in the 1840s, doctors did not know about tiny germs. In Vienna, a young Hungarian doctor named Ignaz Semmelweis noticed a tragic problem: many mothers were dying of fever right after giving birth in one hospital ward.",
+        "Semmelweis observed that medical students often examined dead bodies in the morning and then delivered babies without washing their hands. When he ordered doctors and students to wash their hands in a special cleaning liquid, the number of deaths fell sharply within months.",
+        "Sadly, many senior doctors felt insulted and refused to believe that their own hands could carry invisible danger. Semmelweis lost his job, and his simple idea was ignored for years. Only after later scientists proved how germs spread did the medical world finally honor his life-saving discovery."
+      ],
+      "kelimeler": [
+        {
+          "en": "obvious",
+          "tr": "açık, bariz"
+        },
+        {
+          "en": "germ",
+          "tr": "mikrop"
+        },
+        {
+          "en": "observe",
+          "tr": "gözlemlemek"
+        },
+        {
+          "en": "insulted",
+          "tr": "hakarete uğramış"
+        },
+        {
+          "en": "discovery",
+          "tr": "keşif"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'his' in paragraph 3 ('his simple idea') refer to?",
+          "secenekler": [
+            "A medical student",
+            "Ignaz Semmelweis",
+            "A senior doctor",
+            "A later scientist"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'his' kelimesi fikri yıllarca görmezden gelinen Ignaz Semmelweis'i ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"easy to see or understand\".",
+          "cevap": "obvious",
+          "aciklama": "1. paragrafta 'obvious' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"watched carefully in order to learn something\".",
+          "cevap": "observed",
+          "aciklama": "2. paragrafta 'observed' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Doctors in the 1840s already knew a lot about tiny germs.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta 1840larda doktorların mikroplar hakkında bilgisi olmadığı açıkça yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Semmelweis later moved to London to open his own private clinic.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Semmelweis’in Londra’ya taşınıp klinik açtığına dair metinde bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happened after Semmelweis asked staff to wash their hands with cleaning liquid?",
+          "secenekler": [
+            "The hospital closed down immediately",
+            "Deaths in the ward dropped sharply",
+            "Students refused to attend morning classes",
+            "Mothers stopped visiting Vienna"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta el yıkama emrinden sonraki aylar içinde ölüm sayısının keskin biçimde düştüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did senior doctors reject Semmelweis’s idea at first?",
+          "secenekler": [
+            "Cleaning liquid was too expensive to buy",
+            "They felt offended by the suggestion that their hands caused harm",
+            "They thought soap was dangerous for babies",
+            "They preferred using hot water alone"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta kıdemli doktorların kendi ellerinin tehlike taşıyabileceği fikrini hakaret sayıp inanmayı reddettikleri yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-music-and-focus",
+      "seviye": "B1",
+      "konu": "Sağlık & Biliş",
+      "baslik": "Music and Focus: Helpful or Distracting?",
+      "metin": [
+        "Walk into any university library today and you will see dozens of students wearing headphones while they study. Many learners swear that their favorite playlist helps them concentrate for hours without getting bored. However, cognitive scientists who study human attention say the relationship between music and focus is far more complicated than a simple yes or no.",
+        "Research suggests that background music can boost your mood and block out sudden noises like traffic or nearby conversations. When you feel relaxed and slightly happier, starting a dull or repetitive task becomes noticeably easier. Yet the type of music matters enormously. Songs with loud lyrics often compete with reading and writing because the brain tries to process spoken words from both the page and the track at the same time.",
+        "For deep mental work such as learning new vocabulary or solving complex math problems, silence or gentle instrumental music usually produces better results. Steady rhythms without singing—such as classical pieces, ambient sounds, or soft jazz—create a predictable soundscape that fades into the background. In contrast, energetic pop songs with fast beat changes may suit light chores rather than heavy study. Ultimately, paying attention to your own performance is the best guide: if you find yourself rereading the same sentence three times, it might be time to pause the music."
+      ],
+      "kelimeler": [
+        {
+          "en": "concentrate",
+          "tr": "odaklanmak"
+        },
+        {
+          "en": "complicated",
+          "tr": "karmaşık"
+        },
+        {
+          "en": "repetitive",
+          "tr": "tekrarlayıcı"
+        },
+        {
+          "en": "lyric",
+          "tr": "şarkı sözü"
+        },
+        {
+          "en": "predictable",
+          "tr": "öngörülebilir"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('while they study') refer to?",
+          "secenekler": [
+            "Headphones",
+            "Students",
+            "Cognitive scientists",
+            "Libraries"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they' kelimesi ders çalışırken kulaklık takan öğrencileri (students) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"difficult to understand because it has many parts\".",
+          "cevap": "complicated",
+          "aciklama": "1. paragrafta 'complicated' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"boring and not interesting\".",
+          "cevap": "dull",
+          "aciklama": "2. paragrafta 'dull' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Background music can help hide unexpected sounds such as street traffic.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta arka plan müziğinin trafik veya yakın konuşmalar gibi ani sesleri bastırabildiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Classical music is proven to increase IQ scores by ten percent.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — klasik müziğin IQ puanını yüzde on artırdığına dair metinde hiçbir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do songs with lyrics often make reading harder?",
+          "secenekler": [
+            "They cause headphones to feel uncomfortable",
+            "The brain tries to process words from the song and the text simultaneously",
+            "They always have slower rhythms than jazz",
+            "They lower blood flow to the eyes"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta beynin hem sayfadaki hem de şarkıdaki sözleri aynı anda işlemeye çalışmasının okuma ve yazmayla rekabet ettiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "When does the author suggest pausing your music?",
+          "secenekler": [
+            "Whenever you begin a light household chore",
+            "If you notice you keep rereading the same sentence",
+            "Before entering any university library",
+            "Right after finishing a math problem"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta aynı cümleyi üç kez tekrar okuduğunuzu fark ederseniz müziği durdurma vaktinin gelmiş olabileceği söyleniyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-colors-and-mood",
+      "seviye": "B1",
+      "konu": "Sağlık & Psikoloji",
+      "baslik": "How Colors Influence Mood",
+      "metin": [
+        "Walk into a brightly painted café or a quiet hospital waiting room, and you may notice your feelings shift within moments. Designers and psychologists have long studied how surrounding colors subtly affect our emotions, energy levels, and even how fast time seems to pass during a busy afternoon. While color does not control human behavior directly, it creates a visual atmosphere that gently nudges the mind in certain directions.",
+        "Warm shades like red and orange often capture immediate attention and raise physical alertness. Busy restaurants sometimes use warm tones because they feel lively and can stimulate appetite, whereas bright red traffic signs signal urgency and warn drivers to show caution. In contrast, cool colors such as soft blue and sage green are commonly linked with calmness and lower tension, which explains why many bedrooms and clinics choose them.",
+        "Still, color psychology is never completely universal because personal memories and cultural traditions shape our reactions. In some cultures, white represents purity and peaceful beginnings, while in others it is strongly associated with mourning and quiet respect. Likewise, a person who grew up in a sunny yellow kitchen may find yellow comforting, whereas someone else might find the same shade overwhelming. Understanding both biology and culture helps explain why color feels so personal."
+      ],
+      "kelimeler": [
+        {
+          "en": "subtly",
+          "tr": "incelikle, hafifçe"
+        },
+        {
+          "en": "stimulate",
+          "tr": "uyarmak, tetiklemek"
+        },
+        {
+          "en": "urgency",
+          "tr": "aciliyet"
+        },
+        {
+          "en": "universal",
+          "tr": "evrensel"
+        },
+        {
+          "en": "overwhelming",
+          "tr": "bunaltıcı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('choose them') refer to?",
+          "secenekler": [
+            "Restaurants",
+            "Cool colors",
+            "Traffic signs",
+            "Warm shades"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them' kelimesi birçok yatak odası ve kliniğin tercih ettiği soğuk renkleri (cool colors) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"the state of needing immediate action\".",
+          "cevap": "urgency",
+          "aciklama": "2. paragrafta 'urgency' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"feeling deep sadness after someone dies\".",
+          "cevap": "mourning",
+          "aciklama": "3. paragrafta 'mourning' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every color produces the exact same emotional reaction in all cultures around the world.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta renk psikolojisinin tamamen evrensel olmadığı, kişisel anılar ve kültürel geleneklerin tepkileri şekillendirdiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Warm tones in restaurants can make places feel lively and encourage appetite.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta restoranların canlılık hissi verdiği ve iştahı uyarabildiği için sıcak tonlar kullanabildiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do clinics and bedrooms often use soft blue or green?",
+          "secenekler": [
+            "They are cheaper to paint than red walls",
+            "They are linked with calmness and reduced tension",
+            "They make people eat faster",
+            "They look brighter in the dark"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yumuşak mavi ve adaçayı yeşili gibi soğuk renklerin sakinlik ve daha düşük gerginlikle ilişkilendirildiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What example does paragraph 3 use to show personal differences in color reactions?",
+          "secenekler": [
+            "Comparing traffic lights in two cities",
+            "Two people reacting differently to sunny yellow",
+            "Hospital staff wearing dark blue uniforms",
+            "A café painting its ceiling black"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta güneşli sarı bir mutfakta büyüyen birinin sarıyı rahatlatıcı bulurken başka birinin bunaltıcı bulabileceği örnekleniyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-contagious-yawning",
+      "seviye": "B1",
+      "konu": "Sağlık & Biyoloji",
+      "baslik": "Why Yawning Is Contagious",
+      "metin": [
+        "Sit across from someone who lets out a big yawn on a quiet morning train, and you will probably feel a sudden urge to yawn just seconds later. Even reading a short article about yawning or hearing the sound over a phone can trigger the reflex. Scientists call this \"contagious yawning,\" and it happens not only in humans, but also in chimpanzees, dogs, and several other social animals.",
+        "For a long time, people assumed we yawn simply because our blood lacks enough oxygen. Modern laboratory experiments have largely disproved that idea, showing that breathing extra oxygen does not stop yawning at all. Instead, researchers now think yawning helps cool the brain slightly by bringing in cooler air and stretching facial muscles to increase blood flow, especially when we feel tired, bored, or overheated.",
+        "Still, cooling the brain alone does not explain why we automatically copy another person’s yawn. Many psychologists connect this everyday habit to empathy and social bonding. Brain scans reveal that watching someone yawn activates mirror regions linked with understanding other people’s feelings. Studies also show that you are far more likely to catch a yawn from a close friend or family member than from a stranger, suggesting this small reflex silently keeps groups connected."
+      ],
+      "kelimeler": [
+        {
+          "en": "urge",
+          "tr": "dürtü, güçlü istek"
+        },
+        {
+          "en": "reflex",
+          "tr": "refleks"
+        },
+        {
+          "en": "disprove",
+          "tr": "çürütmek, aksini kanıtlamak"
+        },
+        {
+          "en": "empathy",
+          "tr": "empati, duygudaşlık"
+        },
+        {
+          "en": "stranger",
+          "tr": "yabancı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that idea' in paragraph 2 ('disproved that idea') refer to?",
+          "secenekler": [
+            "That dogs also yawn",
+            "That yawning happens because blood lacks oxygen",
+            "That facial muscles stretch when tired",
+            "That mirror regions exist in the brain"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'that idea' ifadesi esnemenin kandaki oksijen eksikliğinden kaynaklandığı düşüncesini belirtiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a strong desire or impulse to do something\".",
+          "cevap": "urge",
+          "aciklama": "1. paragrafta 'urge' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"the ability to understand and share someone else’s feelings\".",
+          "cevap": "empathy",
+          "aciklama": "3. paragrafta 'empathy' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Contagious yawning happens only in human beings.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta bulaşıcı esnemenin şempanzelerde, köpeklerde ve başka sosyal hayvanlarda da görüldüğü yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People yawn more often in winter than in summer.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — insanların kışın yazdan daha sık esnediğine dair metinde bilgi bulunmuyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to modern researchers, what physical benefit may yawning provide?",
+          "secenekler": [
+            "It cools the brain slightly",
+            "It permanently cures tiredness",
+            "It lowers heart rate to zero",
+            "It replaces deep sleep"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta araştırmacıların esnemenin daha serin hava alarak ve kan akışını artırarak beyni hafifçe serinlettiğini düşündüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Who are you most likely to catch a yawn from, according to studies?",
+          "secenekler": [
+            "Someone speaking on television",
+            "A complete stranger on a bus",
+            "A close friend or family member",
+            "A doctor during an exam"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta yakın bir arkadaş veya aile üyesinden esneme kapma olasılığının bir yabancıya göre daha yüksek olduğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-taste-and-smell",
+      "seviye": "B1",
+      "konu": "Sağlık & Duyular",
+      "baslik": "Why Food Loses Its Flavor When You Have a Cold",
+      "metin": [
+        "Have you ever bitten into a warm bowl of chicken soup while suffering from a blocked nose and wondered why it tasted like plain hot water? Most of us naturally assume our tongue does all the hard work when we enjoy a delicious meal. In truth, what we call \"flavor\" is a close teamwork project between two different senses working together: taste and smell.",
+        "Your tongue’s taste buds can actually detect only five basic qualities: sweet, salty, sour, bitter, and savory, often known as umami. Everything else—such as the clear difference between a fresh strawberry and a cherry, or cinnamon and vanilla—comes from tiny scent molecules rising up the back of your throat into your nose while you chew. Scientists refer to this hidden internal pathway as retronasal smell.",
+        "When you catch a common cold, thick mucus blocks that narrow air passage, preventing food aromas from reaching the smell receptors high inside your nose. Because your tongue still works normally, you can easily tell whether a fresh lemon is sour or a chocolate cookie is sweet, yet all the rich details disappear. Once the congestion finally clears after a few days, the brain combines both signals again and food immediately regains its full character."
+      ],
+      "kelimeler": [
+        {
+          "en": "flavor",
+          "tr": "lezzet, tat aroması"
+        },
+        {
+          "en": "detect",
+          "tr": "algılamak, tespit etmek"
+        },
+        {
+          "en": "bitter",
+          "tr": "acı"
+        },
+        {
+          "en": "pathway",
+          "tr": "yol, geçit"
+        },
+        {
+          "en": "congestion",
+          "tr": "tıkanıklık"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('why it tasted like plain hot water') refer to?",
+          "secenekler": [
+            "A blocked nose",
+            "A bowl of soup",
+            "Your tongue",
+            "Teamwork"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' kelimesi burnu tıkalıyken sade sıcak su gibi gelen çorbayı (bowl of soup) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"to notice or discover something using your senses\".",
+          "cevap": "detect",
+          "aciklama": "2. paragrafta 'detect' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"the condition of being blocked, especially in the nose\".",
+          "cevap": "congestion",
+          "aciklama": "3. paragrafta 'congestion' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The human tongue alone can identify the difference between strawberry and cherry flavors.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta dilin yalnızca beş temel tadı algıladığı, çilek ile kiraz arasındaki farkın ise buruna yükselen koku moleküllerinden geldiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "During a cold, the tongue’s ability to sense sweetness or sourness still works.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta nezle sırasında dilin normal çalışmaya devam ettiği, bu yüzden limonun ekşi veya kurabiyenin tatlı olduğunun anlaşıldığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens during \"retronasal smell\"?",
+          "secenekler": [
+            "The tongue sends sweet signals to the ears",
+            "Scent molecules travel from the back of the throat into the nose while chewing",
+            "Mucus cleans the taste buds after every meal",
+            "Cold air enters the stomach directly"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta çiğnerken koku moleküllerinin boğazın arkasından buruna yükselmesine bilim insanlarının retronasal koku adını verdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does food lose its rich taste when you have a cold?",
+          "secenekler": [
+            "Your taste buds stop working completely",
+            "Mucus blocks aromas from reaching smell receptors in the nose",
+            "Hot soup damages the throat pathway",
+            "Your brain forgets how spices smell"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yoğun mukusun hava geçidini tıkayarak yemek aromalarının burundaki koku alıcılarına ulaşmasını engellediği açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-cold-showers",
+      "seviye": "B1",
+      "konu": "Sağlık & Beden",
+      "baslik": "The Science Behind Cold Showers",
+      "metin": [
+        "In recent years, athletes and wellness fans have turned daily cold showers into a popular morning challenge. Stepping under icy water certainly takes willpower, and the first few seconds almost always trigger a sharp gasp and fast breathing. Yet enthusiastic advocates claim this uncomfortable routine wakes up the nervous system, builds mental toughness, and starts the morning with focus.",
+        "From a biological perspective, sudden cold water narrows blood vessels near the skin and speeds up your heart rate for a brief moment. This brief shock triggers the release of adrenaline and dopamine, natural chemicals that boost alertness and create a noticeable lift in mood afterwards. Some sports studies also suggest that alternating between warm and cold water may help sore, tired muscles recover slightly faster after intense physical exercise.",
+        "At the same time, doctors remind people to approach the trend sensibly rather than treating it as a miracle cure for every health problem. Finishing a regular warm shower with thirty seconds of cool water is usually enough to gain the energizing effect safely without discomfort. Anyone with existing heart conditions or very high blood pressure should consult a physician first, since extreme cold places sudden stress on the whole body."
+      ],
+      "kelimeler": [
+        {
+          "en": "willpower",
+          "tr": "irade gücü"
+        },
+        {
+          "en": "advocate",
+          "tr": "savunucu"
+        },
+        {
+          "en": "vessel",
+          "tr": "damar"
+        },
+        {
+          "en": "sensibly",
+          "tr": "mantıklı bir şekilde"
+        },
+        {
+          "en": "physician",
+          "tr": "hekim, doktor"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 3 ('treating it as a miracle cure') refer to?",
+          "secenekler": [
+            "A warm shower",
+            "The cold shower trend",
+            "Blood pressure",
+            "Intense exercise"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'it' kelimesi mucize bir tedavi gibi görülmemesi gereken soğuk duş akımını (the trend) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"people who publicly support a particular idea or practice\".",
+          "cevap": "advocates",
+          "aciklama": "1. paragrafta 'advocates' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"a medical doctor\".",
+          "cevap": "physician",
+          "aciklama": "3. paragrafta 'physician' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Doctors recommend taking ten-minute freezing showers for every person regardless of health.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta otuz saniyelik serin suyun yeterli olduğu ve kalp veya yüksek tansiyon sorunu olanların doktora danışması gerektiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cold water showers can cause a temporary rise in alertness and mood.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta soğuk şokun adrenalin ve dopamin salgılanmasını tetikleyerek uyanıklığı artırdığı ve ruh halini yükselttiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does cold water affect blood vessels near the skin?",
+          "secenekler": [
+            "It widens them immediately",
+            "It narrows them and briefly increases heart rate",
+            "It stops blood from returning to the heart",
+            "It cools only the fingers and toes"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ani soğuk suyun deriye yakın kan damarlarını daralttığı ve kalp atış hızını kısa süreli artırdığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What safe way to try the habit is mentioned in paragraph 3?",
+          "secenekler": [
+            "Jumping directly into ice water outdoors",
+            "Ending a normal warm shower with thirty seconds of cool water",
+            "Taking five cold showers before breakfast",
+            "Skipping exercise on cold days"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta normal sıcak duşu otuz saniyelik serin suyla bitirmenin genellikle güvenli ve yeterli olduğu belirtiliyor."
+        }
+      ]
     }
   ]
 }
