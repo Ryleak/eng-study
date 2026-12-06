@@ -73,19 +73,27 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
   return { veri: gocEt(parsed), sonGuncelleme: parsed.sonGuncelleme || data.updated_at || null };
 }
 
-/** Mevcut gizli Gist'e güncel veriyi yazar. */
+/** Mevcut gizli Gist'e güncel veriyi yazar (409 çakışmasında otomatik yeniden dener). */
 export async function gistGonder(token, gistId, durum, fetchFn = globalThis.fetch) {
-  const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}`, {
-    method: 'PATCH',
-    headers: basliklar(token),
-    body: JSON.stringify({
-      files: {
-        [DOSYA_ADI]: { content: JSON.stringify(durum, null, 2) },
-      },
-    }),
+  const govde = JSON.stringify({
+    files: {
+      [DOSYA_ADI]: { content: JSON.stringify(durum, null, 2) },
+    },
   });
-  if (!r.ok) throw new Error(`Gist güncellenemedi (HTTP ${r.status}).`);
-  return true;
+  for (let deneme = 0; deneme < 3; deneme++) {
+    const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}`, {
+      method: 'PATCH',
+      headers: basliklar(token),
+      body: govde,
+    });
+    if (r.ok) return true;
+    if (r.status === 409 && deneme < 2) {
+      await new Promise((res) => setTimeout(res, 900 * (deneme + 1)));
+      continue;
+    }
+    throw new Error(`Gist güncellenemedi (HTTP ${r.status}).`);
+  }
+  return false;
 }
 
 /** İki durumdan hangisinin daha yeni olduğuna karar verir ('bulut' | 'yerel' | 'ayni'). */
