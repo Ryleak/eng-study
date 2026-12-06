@@ -7,7 +7,7 @@ export const MAX_ARALIK = 180; // gün (03-kelime.md §5.2)
 export const SIZINTI_ESIK = 6; // 6 unutma -> leech / sızıntı etiketi
 
 /** Yeni kart nesnesi oluşturur. */
-export function kartOlustur({ ifade, tur = 'kelime', tr = '', cumleler = [], not = '', id }) {
+export function kartOlustur({ ifade, tur = 'kelime', tr = '', cumleler = [], not = '', seviye = '', id }) {
   const temizCumleler = cumleler
     .filter((c) => c && (c.en || c.tr))
     .map((c) => ({ en: String(c.en || '').trim(), tr: String(c.tr || '').trim() }));
@@ -15,6 +15,7 @@ export function kartOlustur({ ifade, tur = 'kelime', tr = '', cumleler = [], not
     id: id || `k-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
     ifade: String(ifade || '').trim(),
     tur: ['kelime', 'kalıp', 'hata'].includes(tur) ? tur : 'kelime',
+    seviye: String(seviye || '').trim(),
     tr: String(tr || '').trim(),
     cumleler: temizCumleler,
     not: String(not || '').trim(),
