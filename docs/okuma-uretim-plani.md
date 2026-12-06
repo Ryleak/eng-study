@@ -16,10 +16,11 @@ docs/okuma-uretim-plani.md dosyasını oku. Sıradaki ilk boş [ ] paketteki 10 
 ## 1. Kalite ve şema kuralları (her parça için zorunlu)
 
 1. **%100 özgün ve açık lisanslı (ADR-0003):** Hiçbir kitaptan (*More to Read*, Oxford vb.) metin kopyalanmaz; konular gerçek tarih, bilim, psikoloji, kültür ve toplum vakalarından özgün olarak yazılır.
-2. **Metin uzunluğu:**
+2. **Metin uzunluğu (seviye ilerledikçe uzar):**
    - **A1–A2:** 3 paragraf, toplam ~140–200 kelime.
-   - **B1:** 3 paragraf, toplam ~200–260 kelime.
-   - **B2–C1:** 3–4 paragraf, toplam ~240–320 kelime.
+   - **B1:** 3–4 paragraf, toplam ~250–320 kelime.
+   - **B2:** 4 paragraf, toplam ~320–400 kelime.
+   - **C1:** 4–5 paragraf, toplam ~400–500 kelime.
 3. **Anahtar kelimeler (`kelimeler`):** Her parçada en az **5 kelime** (`{ "en": "...", "tr": "..." }`), metinde gerçekten geçen kelimeler.
 4. **Sorular (`sorular` — 6 veya 7 soru, 4 soru türünün hepsi):**
    - **1× `referans`:** `"What does 'it/they/this' in paragraph N (...) refer to?"` (4 seçenek, `dogru`: 0–3).
