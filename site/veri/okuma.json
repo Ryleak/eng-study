@@ -9658,6 +9658,1066 @@
           "aciklama": "4. paragrafta uyku derinleşip ellerindeki nesne ses çıkararak düştüğünde uyanıp zihinlerinde dolaşan yarı rüya imgelerini kaydettikleri anlatılıyor."
         }
       ]
+    },
+    {
+      "id": "b2-penicillin-discovery",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "The Mold That Changed Medicine: How Penicillin Was Found",
+      "metin": [
+        "In September 1928, Scottish bacteriologist Alexander Fleming returned to his cramped London laboratory after a short family holiday. Known for leaving stacks of glass culture dishes on his bench, Fleming began sorting through the old plates he had left behind before dropping them into a tray of disinfectant. One dish containing Staphylococcus bacteria immediately caught his attention. A stray speck of bluish-green mold had drifted in and grown on the surface, and all the bacteria surrounding it had dissolved into a clear ring.",
+        "Rather than dismissing the spoiled plate as an ordinary laboratory nuisance, Fleming inspected it closely. He realized the fungus—later identified as Penicillium notatum—was releasing a chemical substance capable of killing dangerous bacteria without harming human white blood cells. In his published paper the following year, he named this active agent penicillin. Although Fleming recognized its potential as an antiseptic, he struggled to isolate and purify the compound in quantities large enough to treat patients reliably.",
+        "For nearly a decade, penicillin remained little more than a scientific curiosity sitting quietly on a shelf. That changed in the late 1930s at Oxford University, when biochemist Ernst Chain and pathologist Howard Florey assembled a dedicated team of chemists and technicians to revisit Fleming’s neglected paper. Working under the growing pressure of the Second World War, they developed practical methods to extract, concentrate, and freeze-dry the fragile substance. By 1941, their small clinical trials on severely infected patients showed dramatic recoveries until the scarce supply ran out.",
+        "Turning a laboratory success into a global medicine required industrial-scale manufacturing, which wartime Britain could barely spare while factories focused on weapons and aircraft. Florey traveled to the United States, where agricultural researchers in Peoria, Illinois, discovered a far higher-yielding strain of mold growing on an ordinary supermarket cantaloupe and perfected deep-tank fermentation. By 1944, pharmaceutical plants were producing enough penicillin to treat wounded Allied soldiers across Europe. What began as an unwashed dish on a cluttered desk became the foundation of modern antibiotics, saving hundreds of millions of lives."
+      ],
+      "kelimeler": [
+        {
+          "en": "disinfectant",
+          "tr": "dezenfektan, mikrop kırıcı"
+        },
+        {
+          "en": "nuisance",
+          "tr": "can sıkıcı durum, dert"
+        },
+        {
+          "en": "isolate",
+          "tr": "ayrıştırmak, izole etmek"
+        },
+        {
+          "en": "neglected",
+          "tr": "ihmal edilmiş, göz ardı edilmiş"
+        },
+        {
+          "en": "fermentation",
+          "tr": "fermantasyon, mayalanma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('all the bacteria surrounding it had dissolved') refer to?",
+          "secenekler": [
+            "The tray of disinfectant on the bench",
+            "The bluish-green mold growing on the dish",
+            "Fleming’s published paper from the following year",
+            "The family holiday he had just returned from"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' zamiri, kültür kabının yüzeyinde büyüyen mavimsi yeşil küf lekesini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"crowded and lacking enough space\".",
+          "cevap": "cramped",
+          "aciklama": "1. paragrafta 'cramped' (sıkışık, dar) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"easily broken, damaged, or destroyed\".",
+          "cevap": "fragile",
+          "aciklama": "3. paragrafta 'fragile' (kırılgan, hassas) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Alexander Fleming immediately succeeded in producing pure penicillin in large quantities for hospitals.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta Fleming’in maddeyi hastaları güvenilir biçimde tedavi edecek miktarda ayrıştırıp saflaştırmakta zorlandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Alexander Fleming and Howard Florey jointly received a knighthood from the British government in 1944.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Fleming veya Florey’e verilen unvanlar ya da şövalyelik nişanıyla ilgili herhangi bir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why was the Oxford team’s work in paragraph 3 crucial for penicillin?",
+          "secenekler": [
+            "They were the first scientists to observe Staphylococcus bacteria under a microscope.",
+            "They found ways to extract, concentrate, and preserve the active compound for patient trials.",
+            "They replaced penicillin with a synthetic chemical made in Illinois.",
+            "They proved that mold could survive inside boiling disinfectant trays."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Chain ve Florey ekibinin kırılgan maddeyi özütleme, yoğunlaştırma ve dondurarak kurutma yöntemleri geliştirip hasta denemeleri yaptığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What helped turn penicillin into a mass-produced medicine during the Second World War?",
+          "secenekler": [
+            "Closing all university laboratories in Britain to save electricity",
+            "Using a productive mold strain from a cantaloupe and deep-tank fermentation in the US",
+            "Asking soldiers to collect wild molds from hospital walls across Europe",
+            "Publishing Fleming’s 1929 article in European newspapers"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta Illinois’deki araştırmacıların süpermarket kavunundan daha verimli bir küf türü bulup derin tank fermantasyonunu geliştirmesiyle seri üretimin sağlandığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-x-rays-discovery",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Seeing Through Solid Matter: Röntgen and the Discovery of X-Rays",
+      "metin": [
+        "Late on a November evening in 1895, German physicist Wilhelm Conrad Röntgen was working alone in his darkened laboratory in Würzburg. He had wrapped a glass cathode-ray tube in thick black cardboard to block out every trace of visible light while testing electrical discharges. Yet as he switched on the high-voltage coil, a faint greenish glow shimmered across the room on a paper screen coated with a fluorescent chemical. Since no ordinary light could escape the cardboard cover, Röntgen knew he was witnessing an invisible form of radiation.",
+        "Intrigued by the unexpected glow, Röntgen spent the next seven weeks eating and sleeping in his laboratory to investigate the mysterious rays. He placed books, wooden blocks, and thin sheets of metal between the tube and the screen, discovering that the rays passed easily through low-density materials while denser objects cast sharp shadows. Because their true nature remained unknown, he borrowed the mathematical symbol for an unknown quantity and called them X-rays.",
+        "One of the most dramatic moments came when Röntgen asked his wife, Anna Bertha, to hold her hand over a photographic plate for fifteen minutes while the tube ran above it. When the plate was developed, the image revealed the dark outline of her finger bones and wedding ring suspended inside a pale shadow of soft tissue. Looking at the ghostly picture of her own skeleton, Anna Bertha reportedly exclaimed, \"I have seen my death!\" Within weeks of Röntgen’s announcement in January 1896, newspapers around the world printed the astonishing radiograph.",
+        "Doctors immediately grasped the medical value of looking inside a living human body without making a single surgical cut. Within months, hospitals were using X-rays to locate swallowed coins, broken bones, and lodged bullets on battlefields. At the same time, early enthusiasts underestimated the biological hazards of prolonged radiation exposure, leading to severe burns before protective shielding became standard. Röntgen himself refused to patent his discovery, believing scientific breakthroughs belonged to humanity, and in 1901 he received the very first Nobel Prize in Physics."
+      ],
+      "kelimeler": [
+        {
+          "en": "shimmered",
+          "tr": "hafifçe parıldadı, titreşti"
+        },
+        {
+          "en": "intrigued",
+          "tr": "meraklanmış, ilgisi uyanmış"
+        },
+        {
+          "en": "outline",
+          "tr": "dış hat, silüet"
+        },
+        {
+          "en": "prolonged",
+          "tr": "uzun süreli"
+        },
+        {
+          "en": "patent",
+          "tr": "patentini almak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('called them X-rays') refer to?",
+          "secenekler": [
+            "The wooden blocks and metal sheets on his desk",
+            "The unknown invisible rays produced by the tube",
+            "The thick black cardboard covers he wrapped around the glass",
+            "The seven weeks he spent inside the laboratory"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them' zamiri, gerçek doğası henüz bilinmeyen görünmez ışınları ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"unable to be seen by the human eye\".",
+          "cevap": "invisible",
+          "aciklama": "1. paragrafta 'invisible' (görünmez) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"risks or potential sources of danger\".",
+          "cevap": "hazards",
+          "aciklama": "4. paragrafta 'hazards' (tehlikeler, riskler) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Röntgen wrapped the cathode-ray tube in black cardboard specifically to create stronger X-rays.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta kartonun görünür ışığın her türlü izini engellemek için sarıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Röntgen’s wife, Anna Bertha, later worked as a hospital radiographer in Würzburg.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Anna Bertha’nın daha sonra hastanede radyografi uzmanı olarak çalıştığına dair bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Röntgen choose the name \"X-rays\" in paragraph 2?",
+          "secenekler": [
+            "The rays traveled only in X-shaped patterns across the room.",
+            "He borrowed the mathematical symbol for an unknown because their nature was not yet clear.",
+            "His fluorescent screen was shaped like the letter X.",
+            "The German government required secret military labels for new inventions."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ışınların gerçek doğası bilinmediği için matematikte bilinmeyen nicelik simgesinden esinlenerek X-ışınları adını verdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What can be inferred from paragraph 4 about early medical uses of X-rays?",
+          "secenekler": [
+            "Physicians waited nearly twenty years before trying X-rays on patients.",
+            "They quickly solved diagnostic problems, though safety precautions lagged behind.",
+            "Protective lead shielding was invented before the first hospital radiograph.",
+            "Röntgen grew wealthy by charging hospitals a fee for every image taken."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta hastanelerin aylarca içinde kırık kemik ve kurşunları tespit etmek için X-ışını kullanmaya başladığı, ancak koruyucu önlemler standartlaşmadan önce uzun süreli radyasyonun tehlikelerinin hafife alındığı anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-crispr-gene-editing",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Molecular Scissors: Understanding CRISPR Gene Editing",
+      "metin": [
+        "For decades, altering a specific letter inside an organism’s DNA resembled trying to replace a single misspelled word in a thousand-volume encyclopedia while blindfolded. Earlier genetic engineering tools were slow, expensive, and had to be rebuilt from scratch for every new target. That landscape transformed dramatically in 2012, when biochemists Jennifer Doudna and Emmanuelle Charpentier showed how a natural bacterial defense system could be reprogrammed into a fast, precise editing tool known as CRISPR-Cas9.",
+        "The story began inside ordinary bacteria, which constantly face attacks from viruses. Scientists noticed that surviving bacteria kept short fragments of viral DNA tucked between repeating genetic sequences—a pattern named CRISPR. When the same virus returned, the bacterium copied those saved fragments into guide molecules and paired them with an enzyme called Cas9. Acting like a molecular security guard, Cas9 scanned incoming DNA and sliced apart any sequence matching the viral mugshot.",
+        "Doudna and Charpentier realized that researchers did not have to limit this natural bacterial mechanism to fighting viruses. By supplying Cas9 with a custom-designed piece of guide RNA in the laboratory, scientists could direct the enzyme to cut DNA at almost any chosen location inside plants, animals, or human cells. Once the double strand is snipped, the cell’s natural repair machinery rushes in to mend the break, allowing geneticists either to disable a faulty gene or to insert a healthy replacement sequence with remarkable accuracy.",
+        "Within just a few years, CRISPR moved rapidly from basic university research into commercial agriculture and clinical medicine. Plant breeders have used it to develop resilient crops that resist prolonged drought and destructive fungal diseases, while early clinical trials have already produced promising therapies for inherited blood disorders such as sickle cell disease. At the same time, the power to rewrite DNA raises profound ethical questions about permanent changes that could be passed down to future generations, reminding society that technical precision must always be paired with careful international regulation."
+      ],
+      "kelimeler": [
+        {
+          "en": "landscape",
+          "tr": "alan, mevcut durum"
+        },
+        {
+          "en": "fragments",
+          "tr": "parçalar, kırıntılar"
+        },
+        {
+          "en": "custom-designed",
+          "tr": "özel olarak tasarlanmış"
+        },
+        {
+          "en": "faulty",
+          "tr": "kusurlu, arızalı"
+        },
+        {
+          "en": "profound",
+          "tr": "derin, köklü"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('paired them with an enzyme called Cas9') refer to?",
+          "secenekler": [
+            "The surviving viruses attacking the bacteria",
+            "The guide molecules copied from saved viral DNA fragments",
+            "Earlier genetic engineering tools built before 2012",
+            "Healthy replacement sequences in human cells"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them' zamiri, kaydedilmiş virüs DNA parçalarından kopyalanan rehber molekülleri ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"exact and accurate\".",
+          "cevap": "precise",
+          "aciklama": "1. paragrafta 'precise' (hassas, tam isabetli) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"passed down genetically from parents to children\".",
+          "cevap": "inherited",
+          "aciklama": "4. paragrafta 'inherited' (kalıtsal, miras alınan) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "CRISPR was originally discovered as a natural system that bacteria use to defend against viruses.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta bakterilerin virüs saldırılarına karşı savunma amacıyla virüs DNA parçalarını saklayıp Cas9 enzimiyle eşleştirdiği anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "CRISPR-edited crops are currently banned from sale in every country outside North America.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde CRISPR ile geliştirilmiş ürünlerin hangi ülkelerde yasaklandığı veya satıldığı hakkında bir bilgi bulunmuyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did Doudna and Charpentier adapt the bacterial system in paragraph 3?",
+          "secenekler": [
+            "They removed Cas9 completely so that DNA would repair itself without cutting.",
+            "They gave Cas9 a custom guide RNA so it could target almost any chosen DNA site.",
+            "They infected human blood cells with harmless bacteria to block viruses.",
+            "They printed paper encyclopedias containing every known bacterial genome."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Cas9’a özel tasarlanmış bir rehber RNA verilerek enzimin hemen her seçilen DNA noktasına yönlendirilebildiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main purpose of the final paragraph?",
+          "secenekler": [
+            "To argue that agricultural research is more profitable than medical trials",
+            "To balance CRISPR’s real-world benefits against the ethical need for oversight",
+            "To explain why sickle cell disease cannot be studied in laboratories",
+            "To describe how earlier tools were rebuilt from scratch before 2012"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta CRISPR’ın tarım ve tıptaki başarıları aktarılırken gelecek nesillere geçebilecek kalıcı değişikliklerin etik sorumluluk ve düzenleme gerektirdiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-voyager-golden-record",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Messages Across the Stars: The Voyager Golden Record",
+      "metin": [
+        "When NASA launched the twin Voyager spacecraft in 1977 to study the outer planets, engineers knew the probes would eventually leave our solar system altogether and drift through interstellar space for billions of years. Astronomer Carl Sagan and a small committee saw a poetic opportunity in that endless journey. Rather than sending silent metal machines into the void, they designed a twelve-inch gold-plated copper phonograph disc—mounted onto each spacecraft—to serve as a time capsule of life on Earth.",
+        "Assembling the Golden Record required tough editorial decisions within a tight deadline of roughly six months. The team selected 115 encoded photographs showing human anatomy, snow-covered mountains, bustling city streets, and children eating ice cream, while deliberately excluding images of war and poverty so the message would remain welcoming. Alongside the pictures, they recorded spoken greetings in fifty-five languages, ranging from ancient Akkadian to Mandarin, as well as natural sounds like whale songs, thunder, and a human heartbeat.",
+        "Music occupied the largest portion of the ninety-minute disc because Sagan’s committee felt melodies could express human emotion better than spoken words alone. The carefully curated playlist moved effortlessly across continents and centuries, pairing European masters such as Johann Sebastian Bach and Ludwig van Beethoven with Chuck Berry’s energetic rock-and-roll classic \"Johnny B. Goode,\" traditional Peruvian wedding songs, and Azerbaijani mugham. Every track had to represent both technical artistry and the sheer cultural variety of our planet.",
+        "Because any hypothetical extraterrestrial finder would lack a modern stereo manual or turntable instructions, the protective aluminum cover of the record carries engraved diagrams written in universal scientific language. The visual instructions explain how fast to spin the disc, how to decode the analog video signals, and where Earth is located relative to fourteen pulsing stars called pulsars. Nearly five decades later, both Voyager probes have crossed far beyond the planets into interstellar space, carrying humanity’s quiet greeting into a cosmic ocean where it may outlast the sun itself."
+      ],
+      "kelimeler": [
+        {
+          "en": "interstellar",
+          "tr": "yıldızlararası"
+        },
+        {
+          "en": "deliberately",
+          "tr": "bilinçli olarak, kasten"
+        },
+        {
+          "en": "sheer",
+          "tr": "katıksız, saf, muazzam"
+        },
+        {
+          "en": "engraved",
+          "tr": "kazınmış, işlenmiş"
+        },
+        {
+          "en": "outlast",
+          "tr": "daha uzun süre dayanmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 4 ('where it may outlast the sun itself') refer to?",
+          "secenekler": [
+            "A modern stereo manual from 1977",
+            "Humanity’s quiet greeting on the Golden Record",
+            "One of the fourteen pulsing stars",
+            "The audio recording of a thunderstorm"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta 'it' zamiri, altın plakla taşınan insanlığın sessiz selamını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"full of energetic and noisy activity\".",
+          "cevap": "bustling",
+          "aciklama": "2. paragrafta 'bustling' (hareketli, cıvıl cıvıl) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"imagined or possible rather than proven to exist\".",
+          "cevap": "hypothetical",
+          "aciklama": "4. paragrafta 'hypothetical' (varsayımsal) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Golden Record committee included photographs of historical wars to give a complete picture of human history.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta mesajın dostane kalması için savaş ve yoksulluk görüntülerinin bilinçli olarak dışarıda bırakıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Copies of the Voyager Golden Record are also displayed at several museums on Earth.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Dünya’daki müzelerde kopyaların sergilenip sergilenmediğine dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did the creators include engraved scientific diagrams on the aluminum cover?",
+          "secenekler": [
+            "To protect the copper disc from cosmic dust during launch",
+            "To help a non-human finder play the disc and locate Earth using pulsars",
+            "To list the names of all NASA engineers who built the spacecraft",
+            "To translate the fifty-five spoken greetings into English"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta kapağa kazınan şemaların plağın nasıl döndürüleceğini, görüntü sinyallerinin nasıl çözüleceğini ve Dünya’nın pulsarlara göre konumunu açıkladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What guided the musical selection on the Golden Record in paragraph 3?",
+          "secenekler": [
+            "Focusing strictly on classical European composers from the eighteenth century",
+            "Showcasing emotional depth and wide cultural diversity across eras and regions",
+            "Choosing only songs that contained English lyrics about space travel",
+            "Keeping the entire recording under ten minutes to save weight"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta müziğin duyguyu ifade etme gücü nedeniyle en büyük payı aldığı ve farklı kıtalardan, çağlardan eserlerle gezegenin kültürel çeşitliliğinin yansıtıldığı anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-dark-matter",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "The Invisible Scaffold of the Cosmos: Searching for Dark Matter",
+      "metin": [
+        "When you look up at the night sky, every glowing star, glowing nebula, and swirling galaxy seems to fill the universe with visible substance. Yet modern astrophysics points to an astonishing conclusion: everything we can directly see—atoms, planets, stars, and gas clouds—accounts for less than five percent of the cosmos. Roughly twenty-seven percent appears to consist of dark matter, a mysterious, invisible substance that neither emits nor absorbs light, yet exerts enough gravity to hold entire galaxies together.",
+        "The first strong clues emerged in the 1930s, when Swiss astronomer Fritz Zwicky measured how fast galaxies inside the Coma Cluster were moving. Based on the total mass of the visible stars, the galaxies were racing so rapidly that they should have flung themselves apart into empty space. Decades later, in the 1970s, American astronomer Vera Rubin confirmed an equally puzzling pattern inside individual spiral galaxies: stars near the outer edges orbited just as quickly as stars near the bright center.",
+        "According to Isaac Newton’s laws of gravity, objects far from a galaxy’s dense core ought to slow down, much as distant Neptune orbits the sun far more slowly than nearby Mercury. The flat orbital speeds Rubin observed implied that each visible galaxy sits embedded inside a vast, unseen halo of extra mass. Without that hidden gravitational glue, spiral galaxies would gradually tear apart as they spin, and early cosmic structures might never have clumped together after the Big Bang.",
+        "Despite overwhelming indirect evidence from gravitational lensing—a phenomenon where massive unseen halos bend light traveling from distant galaxies like a giant cosmic magnifying glass—physicists still do not know what dark matter actually is. Deep underground laboratories, shielded from interfering cosmic rays by kilometers of solid rock, wait patiently with ultra-cold detectors for a single dark matter particle to bump into an atomic nucleus. Meanwhile, giant particle accelerators and orbiting space telescopes test competing alternative theories. Solving this cosmic puzzle remains one of the greatest challenges in contemporary science."
+      ],
+      "kelimeler": [
+        {
+          "en": "exerts",
+          "tr": "uygulamak, etki göstermek"
+        },
+        {
+          "en": "embedded",
+          "tr": "gömülü, içine yerleşmiş"
+        },
+        {
+          "en": "overwhelming",
+          "tr": "ezici, çok güçlü"
+        },
+        {
+          "en": "shielded",
+          "tr": "korunmuş, kalkanlanmış"
+        },
+        {
+          "en": "contemporary",
+          "tr": "çağdaş, günümüz"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('they should have flung themselves apart') refer to?",
+          "secenekler": [
+            "The visible stars inside Mercury’s orbit",
+            "The galaxies inside the Coma Cluster",
+            "The underground detectors built by physicists",
+            "Vera Rubin’s research assistants"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'they' zamiri, Fritz Zwicky’nin hızlarını ölçtüğü Coma Kümesi içindeki galaksileri ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"gives off or sends out light, heat, or energy\".",
+          "cevap": "emits",
+          "aciklama": "1. paragrafta 'emits' (yayar, salar) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"suggested indirectly without being stated directly\".",
+          "cevap": "implied",
+          "aciklama": "3. paragrafta 'implied' (ima etti, işaret etti) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Visible matter such as stars, planets, and gas makes up more than half of the universe.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta doğrudan görebildiğimiz her şeyin evrenin yüzde beşinden azını oluşturduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Physicists have already captured and weighed individual dark matter particles in underground mines.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta yeraltı laboratuvarlarının hâlâ tek bir karanlık madde parçacığının atom çekirdeğine çarpmasını beklediği ve fizikçilerin bunun ne olduğunu henüz bilmediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why was Vera Rubin’s finding in the 1970s surprising under Newtonian gravity?",
+          "secenekler": [
+            "Stars near the outer edges of spiral galaxies orbited just as fast as those near the center.",
+            "All planets in our solar system were discovered to move at identical speeds.",
+            "Spiral galaxies were found to contain no stars near their centers.",
+            "Light from distant stars stopped bending around massive clusters."
+          ],
+          "dogru": 0,
+          "aciklama": "2. ve 3. paragraflarda Newton yasalarına göre merkeze uzak yıldızların yavaşlaması gerekirken Rubin’in dış kenarlardaki yıldızların da merkezdekiler kadar hızlı döndüğünü gözlemlediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are dark matter detectors often placed kilometers underground in paragraph 4?",
+          "secenekler": [
+            "Because dark matter only exists inside Earth’s rocky crust",
+            "To shield sensitive instruments from interference by cosmic rays",
+            "To keep the telescopes warm without using electrical heaters",
+            "Because gravitational lensing works best inside deep tunnels"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta yeraltı laboratuvarlarının kilometrelerce kaya ile kozmik ışınlardan korunduğu ifade ediliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-biomimicry",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Nature as Engineer: How Biomimicry Inspires Modern Design",
+      "metin": [
+        "Before humans ever sketched a blueprint or fired a furnace, living organisms had spent billions of years solving problems of energy, movement, and shelter. Biomimicry—the practice of studying biological strategies and translating them into sustainable human engineering—treats nature not as a warehouse of raw materials, but as a seasoned mentor. Rather than forcing metal and concrete to overcome physics through brute power, biomimetic designers ask how a beetle, leaf, or bird handles the same challenge with minimal waste.",
+        "One classic example travels along Japan’s high-speed railways. In the 1990s, the Shinkansen bullet train suffered from a noisy side effect: whenever it roared out of a narrow tunnel, compressed air produced a thunderous boom that disturbed nearby neighborhoods. Engineer Eiji Nakatsu, an avid birdwatcher, noticed that the kingfisher dives from air into water with scarcely a splash thanks to its long, wedge-shaped beak. Redesigning the train’s nose to mirror that streamlined profile eliminated the tunnel boom, cut electricity use by fifteen percent, and raised cruising speeds.",
+        "Biomimicry also helps modern architects cool large public buildings without relying heavily on expensive air conditioning. In Harare, Zimbabwe, the celebrated Eastgate Centre draws inspiration from the towering earthen mounds built by Macrotermes termites. Although outside temperatures swing sharply between scorching afternoons and chilly desert nights, termites maintain a remarkably steady internal nest climate by opening and closing networks of vents that channel cool air upward and let warm air escape. Using similar passive airflow ducts and heat-absorbing concrete slabs, Eastgate operates on roughly a tenth of the energy used by comparable office towers.",
+        "From microscopic sharkskin-patterned hospital surfaces that physically discourage dangerous bacteria from clinging, to massive wind turbine blades shaped with bumpy edges modeled on humpback whale flippers, nature-inspired innovations continue to multiply across industries. Looking closely at resilient ecosystems reminds modern engineers that lasting efficiency rarely comes from making machines louder, hotter, or heavier; often, the smartest technical solution has already been quietly thriving outdoors for millions of years."
+      ],
+      "kelimeler": [
+        {
+          "en": "blueprint",
+          "tr": "taslak plan, mimari proje"
+        },
+        {
+          "en": "seasoned",
+          "tr": "deneyimli, tecrübeli"
+        },
+        {
+          "en": "scarcely",
+          "tr": "neredeyse hiç, güçlükle"
+        },
+        {
+          "en": "scorching",
+          "tr": "kavurucu, yakıcı"
+        },
+        {
+          "en": "clinging",
+          "tr": "tutunma, yapışma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that streamlined profile' in paragraph 2 ('mirror that streamlined profile') refer to?",
+          "secenekler": [
+            "The narrow concrete walls of Japanese railway tunnels",
+            "The long, wedge-shaped beak of the kingfisher",
+            "The noisy side effect caused by compressed air",
+            "The fifteen percent electricity reduction achieved later"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'that streamlined profile' ifadesi, yalıçapkını kuşunun suya neredeyse hiç sıçratmadan dalmasını sağlayan uzun, kama biçimli gagasını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"enthusiastic and deeply interested in an activity\".",
+          "cevap": "avid",
+          "aciklama": "2. paragrafta 'avid' (hevesli, tutkulu) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"without mechanical power or active cooling machines\".",
+          "cevap": "passive",
+          "aciklama": "3. paragrafta 'passive' (edilgen, mekanik sistem gerektirmeyen pasif) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Redesigning the Shinkansen train’s nose reduced noise but forced the train to travel more slowly.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yeni burun tasarımının tünel patlamasını ortadan kaldırdığı, elektriği %15 azalttığı ve seyir hızını artırdığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Eiji Nakatsu won an international architecture prize in Zimbabwe for his train design.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Eiji Nakatsu’nun Zimbabve’de bir ödül aldığına dair hiçbir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the Eastgate Centre save energy in paragraph 3?",
+          "secenekler": [
+            "It runs giant underground fans imported from Japan.",
+            "It uses passive airflow ducts and heat-absorbing concrete modeled on termite mounds.",
+            "It relies on solar panels shaped like humpback whale flippers.",
+            "It closes completely during scorching summer afternoons."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta binanın termit yuvalarından esinlenen pasif hava kanalları ve ısı emen beton kullanarak benzer ofis kulelerinin yaklaşık onda biri enerjiyle çalıştığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What core principle of biomimicry is emphasized throughout the passage?",
+          "secenekler": [
+            "Harvesting rare biological materials directly from endangered forests",
+            "Learning efficient, low-waste strategies from organisms shaped by evolution",
+            "Replacing every steel bridge with natural wooden structures",
+            "Building louder and heavier engines to overcome air resistance"
+          ],
+          "dogru": 1,
+          "aciklama": "1. ve 4. paragraflarda biyomimikrinin doğayı hammadde deposu değil bir akıl hocası gibi görerek az atıkla yüksek verim sağlayan biyolojik stratejileri mühendisliğe uyarladığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-superconductors",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Zero Resistance: The Promise and Challenge of Superconductors",
+      "metin": [
+        "Whenever electricity flows through an ordinary copper wire, some energy is inevitably lost as wasted heat because moving electrons collide with vibrating metal atoms along the way. That electrical resistance warms up phone chargers, drains long-distance power lines, and limits how efficiently electric motors can run. Yet in 1911, Dutch physicist Heike Kamerlingh Onnes discovered a startling exception while cooling solid mercury to just four degrees above absolute zero—around minus 269 degrees Celsius. At that extreme chill, mercury’s electrical resistance vanished completely without warning.",
+        "Materials that behave this way are called superconductors, and they possess two remarkable physical properties that fascinate engineers. First, an electric current sent around a closed superconducting loop can theoretically circulate forever without losing any strength over time. Second, superconductors actively expel magnetic fields from their interior, a surprising phenomenon known as the Meissner effect. When a small permanent magnet is placed above a chilled superconductor, the opposing magnetic force causes the magnet to hover steadily in mid-air, demonstrating clean, frictionless magnetic levitation.",
+        "Today, superconductivity powers several indispensable modern technologies despite its demanding cooling needs. Major hospitals rely on powerful superconducting magnets inside MRI scanners to create vivid, high-resolution images of internal organs without invasive surgery. Giant particle accelerators such as the Large Hadron Collider use thousands of superconducting coils to steer subatomic beams near the speed of light, while experimental maglev trains in Japan glide silently above dedicated guideways at speeds exceeding five hundred kilometers per hour.",
+        "The main obstacle keeping superconductors out of everyday household wiring and neighborhood power stations is operating temperature. Most commercial superconductors still require expensive liquid helium or liquid nitrogen baths to stay cold enough to function reliably. For decades, physicists have chased the ambitious dream of discovering a practical room-temperature superconductor operating safely under normal atmospheric pressure. Achieving that long-sought breakthrough could revolutionize electrical grids by eliminating transmission losses, transform large-scale energy storage, and usher in a cleaner electrical infrastructure worldwide."
+      ],
+      "kelimeler": [
+        {
+          "en": "inevitably",
+          "tr": "kaçınılmaz olarak"
+        },
+        {
+          "en": "vanished",
+          "tr": "tamamen ortadan kayboldu"
+        },
+        {
+          "en": "expel",
+          "tr": "dışarı itmek, püskürtmek"
+        },
+        {
+          "en": "indispensable",
+          "tr": "vazgeçilmez, olmazsa olmaz"
+        },
+        {
+          "en": "transmission",
+          "tr": "iletim, aktarım"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('they possess two remarkable properties') refer to?",
+          "secenekler": [
+            "Ordinary copper wires used in phone chargers",
+            "Superconductors cooled below their critical temperature",
+            "Vibrating metal atoms inside power lines",
+            "Experimental maglev trains in Japan"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'they' zamiri, önceki cümlede tanımlanan süperiletkenleri (superconductors) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"hit each other forcefully while moving\".",
+          "cevap": "collide",
+          "aciklama": "1. paragrafta 'collide' (çarpışmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"float in the air without visible support\".",
+          "cevap": "hover",
+          "aciklama": "2. paragrafta 'hover' (havada asılı durmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Heike Kamerlingh Onnes first observed zero electrical resistance in copper at room temperature.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta Onnes’in sıfır direnci katı cıvayı mutlak sıfırın dört derece üzerine soğuturken gözlemlediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Japanese maglev trains carry more passengers per year than traditional bullet trains.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde maglev trenlerinin hızı belirtiliyor ancak yıllık yolcu sayılarının geleneksel trenlerle karşılaştırması yapılmıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens during the Meissner effect described in paragraph 2?",
+          "secenekler": [
+            "A chilled superconductor loses all magnetic properties and melts.",
+            "A superconductor pushes magnetic fields out, allowing a magnet to float above it.",
+            "An electric current stops flowing inside a superconducting loop after one hour.",
+            "Copper wires produce extra heat when placed next to liquid helium."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta Meissner etkisiyle süperiletkenin manyetik alanları dışarı ittiği ve üzerine konan mıknatısın sürtünmesiz biçimde havada asılı kaldığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are superconductors not yet used in ordinary household power lines in paragraph 4?",
+          "secenekler": [
+            "Because they generate too much heat inside residential walls",
+            "Because they still need extreme cooling with costly liquids like helium or nitrogen",
+            "Because magnetic levitation makes household cables float dangerously",
+            "Because copper wires carry electricity with zero energy loss"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta süperiletkenlerin gündelik ev kablolarında kullanılmasının önündeki ana engelin maliyetli sıvı helyum veya sıvı azot gerektiren düşük çalışma sıcaklıkları olduğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-history-of-vaccines",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Training the Immune System: The Evolution of Vaccines",
+      "metin": [
+        "Long before microscopes revealed bacteria or viruses, communities across Asia, Africa, and the Ottoman Empire practiced an early form of protection against deadly smallpox. Known as variolation, the method involved introducing a tiny trace of fluid from a mild smallpox blister into a healthy person’s skin. In the early 1700s, writer Lady Mary Wortley Montagu observed this practice in Istanbul and championed it in Britain. Although variolation often prevented fatal illness, it still carried a serious risk of triggering a full-blown outbreak.",
+        "A safer turning point arrived in 1796 with English country doctor Edward Jenner. Paying attention to rural folklore, Jenner noticed that milkmaids who caught cowpox—a mild cattle infection—almost never contracted deadly smallpox. To test the idea, he inoculated an eight-year-old boy named James Phipps with matter from a cowpox sore and later exposed him to smallpox. The boy remained completely healthy. Jenner called his procedure vaccination, from the Latin word for cow, vacca, proving that a harmless relative could train the body’s defenses.",
+        "Nearly a century later, French chemist Louis Pasteur broadened vaccination from a lucky observation into a deliberate laboratory science. Studying chicken cholera and rabies in the 1880s, Pasteur demonstrated that dangerous microbes could be deliberately weakened or killed in the lab so they could still teach the immune system to recognize an enemy without causing severe disease. Throughout the twentieth century, this principle yielded vaccines against polio, measles, and tetanus, cutting childhood mortality dramatically.",
+        "In recent decades, vaccine design has moved from handling whole microbes to copying tiny genetic blueprints inside clean laboratories. Instead of growing weakened viruses in large industrial vats, modern mRNA vaccines deliver a fragile strip of instructions telling human cells to build one harmless viral protein temporarily. The immune system practices fighting that single target and remembers it vividly for future encounters. Through coordinated global immunization campaigns, humanity even wiped out smallpox entirely in 1980, demonstrating how collective prevention can conquer ancient threats."
+      ],
+      "kelimeler": [
+        {
+          "en": "championed",
+          "tr": "savundu, öncülük etti"
+        },
+        {
+          "en": "contracted",
+          "tr": "hastalığa yakalandı"
+        },
+        {
+          "en": "broadened",
+          "tr": "genişletti, kapsamını büyüttü"
+        },
+        {
+          "en": "mortality",
+          "tr": "ölüm oranı"
+        },
+        {
+          "en": "conquer",
+          "tr": "alt etmek, yenmek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('championed it in Britain') refer to?",
+          "secenekler": [
+            "The invention of modern electron microscopes",
+            "The practice of variolation she observed in Istanbul",
+            "Edward Jenner’s cowpox experiment on James Phipps",
+            "A full-blown smallpox outbreak in Europe"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' zamiri, Lady Mary Wortley Montagu’nun İstanbul’da gözlemlediği variolasyon yöntemini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"causing death; lethal\".",
+          "cevap": "fatal",
+          "aciklama": "1. paragrafta 'fatal' (ölümcül) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"intentional and carefully planned\".",
+          "cevap": "deliberate",
+          "aciklama": "3. paragrafta 'deliberate' (kasıtlı, planlı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Variolation was completely free of risk and never caused severe illness.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta variolasyonun ölümcül hastalığı çoğu kez önlese de tam teşekküllü bir salgın başlatma riski taşıdığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Edward Jenner received significant financial rewards from the French Academy of Sciences.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Jenner’ın Fransız Bilimler Akademisi’nden maddi ödül aldığına dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What was Louis Pasteur’s key contribution in paragraph 3?",
+          "secenekler": [
+            "He discovered cowpox in milkmaids across rural England.",
+            "He showed that microbes could be intentionally weakened or killed in a lab to make vaccines.",
+            "He replaced all injections with mRNA genetic strips in the 1880s.",
+            "He proved that smallpox had already disappeared by 1900."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta Pasteur’ün tehlikeli mikropların laboratuvarda bilinçli olarak zayıflatılabileceğini veya öldürülebileceğini kanıtlayarak aşılamayı sistematik bir bilime dönüştürdüğü anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do modern mRNA vaccines differ from older methods in paragraph 4?",
+          "secenekler": [
+            "They inject live cowpox fluid gathered from cattle farms.",
+            "They provide genetic instructions for one harmless viral protein instead of whole microbes.",
+            "They require patients to swallow weakened bacteria over several weeks.",
+            "They only work against diseases that have already been wiped out."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta modern mRNA aşılarının bütün mikropları büyütmek yerine hücrelere tek bir zararsız viral protein üretme talimatı verdiği açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-solar-storms",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Fury from the Sun: Understanding Solar Storms and Space Weather",
+      "metin": [
+        "From ninety-three million miles away, the sun appears as a steady, comforting lamp in our daytime sky. Yet beneath that calm illusion lies a churning ball of magnetized plasma capable of unleashing colossal eruptions. During intense solar storms, twisted magnetic fields near dark sunspots suddenly snap and reconnect, hurling bursts of radiation called solar flares alongside giant clouds of charged particles known as coronal mass ejections into space at millions of kilometers per hour.",
+        "History’s most dramatic warning struck in September 1859, when British astronomer Richard Carrington sketched an unusually bright cluster of sunspots just before a blinding flash erupted from the solar surface. Less than eighteen hours later, a massive wave of solar plasma slammed into Earth’s magnetic field. Brilliant auroras rippled as far south as the Caribbean, waking gold miners in the Rocky Mountains who thought dawn had arrived. Across North America and Europe, telegraph lines sparked violently, shocking operators and setting paper strips ablaze.",
+        "In the nineteenth century, society’s dependence on long electrical wires was still modest; today, a storm of the Carrington Event’s magnitude would pose far wider technological risks. When surging solar particles rattle Earth’s protective magnetosphere, they induce powerful extra currents in high-voltage power grids, potentially overheating giant transformers that take months to manufacture and install. Satellites orbiting high above the dense atmosphere face severe radiation damage, sudden radio blackouts can disrupt polar airline flights, and everyday GPS navigation signals may drift far off target.",
+        "To guard against these invisible gusts of space weather, international space agencies operate continuous solar observatories such as the Solar and Heliospheric Observatory and NASA’s Parker Solar Probe. Positioned along the line between Earth and the sun, specialized monitoring satellites detect incoming coronal mass ejections roughly fifteen to sixty minutes before impact. Although scientists cannot prevent the sun from erupting, timely alerts allow electrical grid operators to adjust power loads and satellite controllers to switch delicate onboard instruments into safe mode until the magnetic storm passes."
+      ],
+      "kelimeler": [
+        {
+          "en": "churning",
+          "tr": "çalkalanan, kaynayan"
+        },
+        {
+          "en": "colossal",
+          "tr": "devasa, muazzam"
+        },
+        {
+          "en": "rippled",
+          "tr": "dalgalandı"
+        },
+        {
+          "en": "induce",
+          "tr": "tetiklemek, akım oluşturmak"
+        },
+        {
+          "en": "delicate",
+          "tr": "hassas, nazik"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 3 ('they induce powerful extra currents') refer to?",
+          "secenekler": [
+            "Telegraph operators across North America",
+            "Surging solar particles rattling Earth’s magnetosphere",
+            "Giant transformers kept in reserve by utilities",
+            "Polar airline flights crossing the Arctic"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'they' zamiri, Dünya’nın manyetosferini sarsan yoğun güneş parçacıklarını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"releasing suddenly with great force\".",
+          "cevap": "unleashing",
+          "aciklama": "1. paragrafta 'unleashing' (serbest bırakan, patlatan) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"limited in scale or amount; not extreme\".",
+          "cevap": "modest",
+          "aciklama": "3. paragrafta 'modest' (ölçülü, sınırlı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "During the 1859 Carrington Event, auroras were visible much closer to the equator than usual.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta parlak kutup ışıklarının Karayipler kadar güneyde dalgalandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The 1859 storm caused greater financial damage in Asia than in North America.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde 1859 fırtınasının Asya’daki mali hasarına dair herhangi bir karşılaştırma yapılmıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why would a storm like the 1859 Carrington Event be more disruptive today than it was then?",
+          "secenekler": [
+            "Because modern society depends heavily on vast power grids, satellites, and GPS signals",
+            "Because nineteenth-century telegraph wires were protected by underground rocks",
+            "Because auroras no longer appear outside the North and South Poles",
+            "Because modern transformers can be manufactured in less than a day"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 19. yüzyılda elektrik kablolarına bağımlılığın sınırlı olduğu, bugün ise benzer bir fırtınanın yüksek gerilim şebekelerine, uydulara, radyo iletişimine ve GPS sinyallerine zarar verebileceği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do early warning satellites help protect modern infrastructure in paragraph 4?",
+          "secenekler": [
+            "They absorb incoming radiation before it reaches Earth’s magnetic field.",
+            "They give operators enough notice to rebalance grids and place satellites into safe mode.",
+            "They shut down the sun’s magnetic fields near dark sunspots.",
+            "They replace damaged high-voltage transformers automatically from orbit."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta gelen uyarıların şebeke operatörlerinin güç yüklerini ayarlamasına ve uydu yöneticilerinin hassas cihazları güvenli moda almasına olanak sağladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-cultivated-meat",
+      "seviye": "B2",
+      "konu": "Bilim & Buluşlar",
+      "baslik": "Steaks Without Slaughter: The Science of Cultivated Meat",
+      "metin": [
+        "Raising livestock provides protein for billions of people, yet conventional meat production places an enormous strain on land, fresh water, and the global climate. Seeking an alternative that keeps real animal tissue on the menu without slaughtering animals, food scientists have turned to cellular agriculture. Cultivated meat—sometimes called lab-grown meat—is produced by taking a painless biopsy of cells from a living animal and growing those cells inside stainless-steel tanks similar to brewery fermenters.",
+        "Inside these sterile bioreactors, the harvested stem cells are bathed in a warm, oxygen-rich nutrient broth containing sugars, amino acids, vitamins, and essential minerals. Under carefully monitored temperature and acidity levels, the cells multiply rapidly and eventually receive biological signals to specialize into real muscle fibers and fat cells. When blended together or grown on edible plant-based scaffolds, those tissues faithfully replicate the texture, savory aroma, and nutritional profile of traditional beef, chicken, or fish.",
+        "The concept crossed an important milestone in 2013, when Dutch researcher Mark Post unveiled the world’s first cultivated beef burger at a live tasting in London. That single patty cost more than three hundred thousand dollars to produce and required months of meticulous laboratory labor. Since then, startups around the world have worked to slash expenses by replacing costly pharmaceutical-grade ingredients with agricultural nutrients and eliminating animal-derived growth serums. Regulatory agencies in Singapore, the United States, and Israel have already approved the first commercial cultivated chicken products.",
+        "Still, significant technical and cultural hurdles stand between boutique restaurant tastings and everyday supermarket aisles. Building and operating industrial bioreactors consumes substantial amounts of electricity, meaning the long-term environmental advantage of cultivated meat depends heavily on powering manufacturing facilities with clean renewable energy. Furthermore, many consumers hold mixed feelings about eating real animal food grown inside steel vats rather than green pastures. Whether cultivated meat eventually becomes an everyday staple alongside plant proteins or remains a niche luxury will depend on falling production prices, clean energy, and public trust."
+      ],
+      "kelimeler": [
+        {
+          "en": "strain",
+          "tr": "baskı, yük, zorlanma"
+        },
+        {
+          "en": "biopsy",
+          "tr": "biyopsi, doku örneği alma"
+        },
+        {
+          "en": "edible",
+          "tr": "yenilebilir"
+        },
+        {
+          "en": "meticulous",
+          "tr": "titiz, özenli"
+        },
+        {
+          "en": "staple",
+          "tr": "temel gıda, vazgeçilmez ürün"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those tissues' in paragraph 2 ('those tissues replicate the texture') refer to?",
+          "secenekler": [
+            "The stainless-steel brewery fermenters",
+            "Muscle fibers and fat cells grown from stem cells",
+            "Pharmaceutical-grade vitamins used in hospitals",
+            "Live animals raised on traditional pastures"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'those tissues' ifadesi, kök hücrelerden çoğaltılıp farklılaştırılan kas lifleri ve yağ hücrelerini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"usual, traditional, or widely practiced\".",
+          "cevap": "conventional",
+          "aciklama": "1. paragrafta 'conventional' (geleneksel, alışılmış) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"introduced or showed something to the public for the first time\".",
+          "cevap": "unveiled",
+          "aciklama": "3. paragrafta 'unveiled' (ilk kez tanıttı, görücüye çıkardı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Producing cultivated meat requires slaughtering the donor animal before cells can be collected.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta hücrelerin yaşayan bir hayvandan ağrısız bir biyopsi ile alındığı ve hayvan kesilmeden üretildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most professional chefs in London prefer cultivated chicken over traditional poultry.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Londra’daki şeflerin tercihine dair hiçbir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How have companies reduced the high cost of cultivated meat since 2013 in paragraph 3?",
+          "secenekler": [
+            "By replacing costly pharmaceutical ingredients and animal growth serums with agricultural nutrients",
+            "By feeding live cattle with stainless-steel brewery waste",
+            "By skipping bioreactors and harvesting meat directly from plants",
+            "By limiting sales exclusively to live tasting events in London"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta girişimlerin maliyetli ilaç sınıfı bileşenleri tarımsal besinlerle değiştirip hayvan kaynaklı büyüme serumlarını ortadan kaldırarak giderleri düşürdüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the environmental benefit of cultivated meat depend on renewable energy in paragraph 4?",
+          "secenekler": [
+            "Because animals in pastures generate electricity for farms",
+            "Because operating large industrial bioreactors requires a lot of electricity",
+            "Because edible plant scaffolds only grow under solar lamps",
+            "Because Singapore requires all food factories to use wind turbines"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta endüstriyel biyoreaktörlerin önemli miktarda elektrik tükettiği, bu nedenle çevresel avantajın tesislerin yenilenebilir enerjiyle çalıştırılmasına bağlı olduğu açıklanıyor."
+        }
+      ]
     }
   ]
 }
