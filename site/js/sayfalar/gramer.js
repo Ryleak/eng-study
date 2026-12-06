@@ -9,6 +9,14 @@ function vurguHtml(metin) {
   return kacir(metin).replace(/\*\*([^*]+)\*\*/g, '<mark class="gramer-vurgu">$1</mark>');
 }
 
+// Düz Türkçe açıklamalarda baştaki etiketi ("Hızlı Kontrol:") ve tırnak içi İngilizce örnekleri vurgular.
+function zenginMetinHtml(metin) {
+  let h = vurguHtml(metin);
+  h = h.replace(/&quot;([^&]{2,120})&quot;/g, '<span class="ornek-alinti">“$1”</span>');
+  h = h.replace(/^([^:<>]{2,34}:)(\s+)/, '<strong class="metin-etiket">$1</strong>$2');
+  return h;
+}
+
 function normalizeCevap(s) {
   return String(s || '')
     .trim()
@@ -207,6 +215,8 @@ function konuDetayCiz(kok, baglam, konular, idx) {
   anlatimKart.className = 'kart';
   const ornekKart = document.createElement('section');
   ornekKart.className = 'kart';
+  const trickKart = document.createElement('section');
+  trickKart.className = 'kart';
   const hataKart = document.createElement('section');
   hataKart.className = 'kart';
   const testKart = document.createElement('section');
@@ -215,6 +225,30 @@ function konuDetayCiz(kok, baglam, konular, idx) {
 
   kok.appendChild(anlatimKart);
   kok.appendChild(ornekKart);
+  if (konu.tablo) {
+    const tabloKart = document.createElement('section');
+    tabloKart.className = 'kart';
+    tabloKart.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h2>📊 ${kacir(konu.tablo.baslik)}</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Tek bakışta karşılaştırma ve hızlı tekrar tablosu.</p>
+        </div>
+      </div>
+      <div class="tablo-sar">
+        <table>
+          <thead>
+            <tr>${konu.tablo.sutunlar.map((s) => `<th>${kacir(s)}</th>`).join('')}</tr>
+          </thead>
+          <tbody>
+            ${konu.tablo.satirlar.map((r) => `<tr>${r.map((h, i) => `<td>${i === 0 ? `<strong>${kacir(h)}</strong>` : kacir(h)}</td>`).join('')}</tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+    kok.appendChild(tabloKart);
+  }
+  kok.appendChild(trickKart);
   kok.appendChild(hataKart);
   kok.appendChild(testKart);
 
@@ -241,7 +275,7 @@ function konuDetayCiz(kok, baglam, konular, idx) {
 
       <div class="gramer-mantik">
         <div class="gramer-alt-baslik">Mantığı ne?</div>
-        <p>${kacir(konu.mantik)}</p>
+        <p>${zenginMetinHtml(konu.mantik)}</p>
       </div>
 
       <div class="gramer-alt-baslik" style="margin-top:18px">Kalıp & Formül</div>
@@ -249,13 +283,13 @@ function konuDetayCiz(kok, baglam, konular, idx) {
         ${konu.kalip.map((k) => `
           <div class="gramer-kalip">
             <span class="gramer-kalip-etiket">${kacir(k.etiket)}</span>
-            <span class="gramer-kalip-formul">${kacir(k.formul)}</span>
+            <span class="gramer-kalip-formul">${zenginMetinHtml(k.formul)}</span>
           </div>
         `).join('')}
       </div>
 
       <div class="uyari yesil" style="margin-top:16px">
-        <strong>Altın kural:</strong> ${kacir(konu.ipucu)}
+        <strong>Altın kural:</strong> ${zenginMetinHtml(konu.ipucu)}
       </div>
     `;
 
@@ -293,6 +327,28 @@ function konuDetayCiz(kok, baglam, konular, idx) {
     </div>
   `;
 
+  const trickler = konu.trickler || [];
+  const detaylar = konu.detaylar || [];
+  trickKart.innerHTML = `
+    <div class="kart-baslik">
+      <div>
+        <h2>⚡ Sınav & Konuşma Trickleri</h2>
+        <p class="kucuk-yazi" style="margin:3px 0 0">Kitaplardan ve sınavlardan süzülen hızlı kısayollar ve tuzak önleyiciler.</p>
+      </div>
+    </div>
+    <div class="gramer-trick-liste">
+      ${trickler.map((t) => `<div class="gramer-trick"><span class="gramer-trick-ikon">⚡</span><span>${zenginMetinHtml(t)}</span></div>`).join('')}
+    </div>
+    ${detaylar.length ? `
+      <details class="gramer-detay">
+        <summary>İnce detaylar ve istisnaları göster (${detaylar.length} not)</summary>
+        <ul>
+          ${detaylar.map((d) => `<li>${zenginMetinHtml(d)}</li>`).join('')}
+        </ul>
+      </details>
+    ` : ''}
+  `;
+
   hataKart.innerHTML = `
     <div class="kart-baslik">
       <div>
@@ -305,7 +361,7 @@ function konuDetayCiz(kok, baglam, konular, idx) {
         <div class="gramer-hata">
           <div class="gramer-hata-satir yanlis"><span class="gramer-rozet-x">✗</span> <span>${kacir(h.yanlis)}</span></div>
           <div class="gramer-hata-satir dogru"><span class="gramer-rozet-ok">✓</span> <span>${vurguHtml(h.dogru)}</span></div>
-          <div class="kucuk-yazi" style="margin-top:6px">${kacir(h.neden)}</div>
+          <div class="kucuk-yazi" style="margin-top:6px">${zenginMetinHtml(h.neden)}</div>
         </div>
       `).join('')}
     </div>

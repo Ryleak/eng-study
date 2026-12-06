@@ -258,7 +258,7 @@ function okuyucuCiz(kok, baglam, parca) {
   const { durum, durumDegistir, bildir } = baglam;
   const ks = kelimeSay(parca.metin);
 
-  let yaziBoyut = 16.5;
+  let yaziBoyut = 17;
   let baslangicMs = null;
   let olculenWpm = durum.okuma?.[parca.id]?.wpm || null;
   const secimler = {};
