@@ -13,6 +13,7 @@ export function dahaCiz(kok) {
   kok.appendChild(bas);
 
   const ogeler = [
+    ['#gramer', 'Gramer (A1–C1)', 'Baştan sona 30 gramer konusu: gerund/infinitive, zamanlar, kipler, vurgulu örnekler, sık hatalar ve konu testleri.'],
     ['#okuma', 'Okuma parçaları (A1–C1)', 'Özgün seviyeli metinler, okuma hızı ölçer (WPM), anahtar kelime kartları ve açıklamalı sorular.'],
     ['#kartlar', 'Kelime kartları (SRS)', 'Anki yerine yerleşik aralıklı tekrar kartları: rastgele bağlam cümlesi, Again/Good, A1–C2 havuz.'],
     ['#tarama', 'Kelime taraması (NGSL)', '1.200 kelimelik etkileşimli başlangıç taraması; yazarak cevapla, tek tıkla kontrol et.'],

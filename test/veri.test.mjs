@@ -134,6 +134,33 @@ test('okuma.json: A1–C1 her seviyede en az 2 parça ve tüm soru/cevap anahtar
   }
 });
 
+// ---- Gramer Modülü (A1–C1) ----
+const gramer = JSON.parse(oku('site/veri/gramer.json'));
+
+test('gramer.json: A1–C1 tüm seviyeler dolu, 30 konu ve tüm soru/cevap anahtarları doğrulanmış', () => {
+  assert.ok(gramer.konular.length >= 30, 'en az 30 gramer konusu olmalı');
+  for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+    assert.ok(gramer.konular.filter((k) => k.seviye === s).length >= 4, `${s} gramer konuları eksik`);
+  }
+  const idler = new Set();
+  for (const k of gramer.konular) {
+    assert.ok(!idler.has(k.id), `tekrarlanan gramer id: ${k.id}`);
+    idler.add(k.id);
+    assert.ok(k.baslik && k.ozet && k.mantik && k.ipucu, `${k.id}: temel alan eksik`);
+    assert.ok(k.kalip.length >= 2 && k.ornekler.length >= 4 && k.hatalar.length >= 2, `${k.id}: içerik eksik`);
+    assert.ok(k.sorular.length >= 5, `${k.id}: en az 5 soru olmalı`);
+    for (const s of k.sorular) {
+      assert.ok(s.soru && s.aciklama && s.aciklama.length > 5, `${k.id}: soru/açıklama eksik`);
+      if (s.tur === 'bosluk') {
+        assert.ok(Array.isArray(s.cevap) && s.cevap.length >= 1 && s.cevap[0].length > 0, `${k.id}: boşluk cevabı eksik`);
+      } else {
+        assert.ok(Array.isArray(s.secenekler) && s.secenekler.length === 4, `${k.id}: 4 seçenek olmalı`);
+        assert.ok(s.dogru >= 0 && s.dogru < s.secenekler.length, `${k.id}: geçersiz doğru indeks`);
+      }
+    }
+  }
+});
+
 // ---- plan.json ↔ 01-oturum-ve-hafta.md ----
 const md01 = oku('docs/metot/01-oturum-ve-hafta.md');
 const gorevTablosu = nesneler(tablolar(bolum(md01, /^3\. Haftalık çekirdek görevler/))[0]);

@@ -8,6 +8,7 @@ import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
 import { kartlarCiz } from './sayfalar/kartlar.js';
 import { okumaCiz } from './sayfalar/okuma.js';
+import { gramerCiz } from './sayfalar/gramer.js';
 import {
   dahaCiz,
   taramaCiz,
@@ -84,13 +85,14 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri] = await Promise.all([
+  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
     fetch('./veri/promptlar.json').then((r) => r.json()),
     fetch('./veri/havuz.json').then((r) => r.json()),
     fetch('./veri/okuma.json').then((r) => r.json()),
+    fetch('./veri/gramer.json').then((r) => r.json()),
   ]);
 
   let durum = durumYukle();
@@ -206,6 +208,7 @@ async function baslat() {
     promptlarVeri,
     havuzVeri,
     okumaVeri,
+    gramerVeri,
     get durum() {
       return durum;
     },
@@ -277,6 +280,7 @@ async function baslat() {
     tarama: 'Kelime taraması',
     kartlar: 'Kelime kartları',
     okuma: 'Okuma parçaları',
+    gramer: 'Gramer',
     promptlar: 'Promptlar',
     kaynaklar: 'Kaynaklar',
     rehber: 'Rehber ve sözlük',
@@ -284,7 +288,7 @@ async function baslat() {
     ayarlar: 'Ayarlar',
   };
 
-  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
   function ustBilgiGuncelle(sayfa) {
     const k = konum(plan, baglam.bugunTarih(), durum.ayar);
@@ -322,6 +326,7 @@ async function baslat() {
     else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam);
     else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam);
     else if (sayfa === 'okuma') okumaCiz(icerikEl, baglam, param);
+    else if (sayfa === 'gramer') gramerCiz(icerikEl, baglam, param);
     else if (sayfa === 'promptlar') promptlarCiz(icerikEl, baglam);
     else if (sayfa === 'kaynaklar') kaynaklarCiz(icerikEl, baglam);
     else if (sayfa === 'rehber') rehberCiz(icerikEl, baglam);
