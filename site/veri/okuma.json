@@ -6494,6 +6494,1056 @@
           "aciklama": "3. paragrafta arkeologların içindeki kırılgan hazineleri yok etmeden inceleyebilecek daha hassas araçlara sahip gelecek bilim insanları için odayı kapalı tutmayı seçtiği belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "b1-octopus-intelligence",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Eight Arms and a Brilliant Mind: Octopus Intelligence",
+      "metin": [
+        "Most invertebrates have simple nervous systems that react automatically to light or danger, yet the octopus breaks this biological rule completely. Scientists studying common octopuses in marine laboratories have watched them unscrew tight jar lids from the inside, navigate complex underwater mazes, and open childproof medicine bottles to reach hidden crabs. Remarkably, an octopus carries more than half of its neurons inside its eight flexible arms rather than inside its central brain. Because of this unusual anatomy, each arm can taste, touch, and solve small physical problems independently while the animal explores a rocky reef.",
+        "Beyond solving puzzles in tanks, wild octopuses demonstrate clear planning for the future. On the sandy ocean floor near Indonesia, veined octopuses collect discarded coconut shell halves left behind by humans. They carry these curved shells underneath their bodies across long distances, even though the heavy shells slow them down while swimming. When a predator approaches or evening arrives, the octopus quickly pulls two shell halves together to build a temporary protective shelter in the open sand.",
+        "Octopuses also display individual personalities and playful curiosity that surprise marine biologists. In aquariums, some individuals enthusiastically squirt water jets at floating plastic bottles just to watch them spin, while shyer octopuses prefer hiding inside dark pipes until visitors leave. Because octopuses usually live for only one or two years and grow up without parental care, researchers remain fascinated by how such brief, solitary lives produce such remarkable problem-solving abilities."
+      ],
+      "kelimeler": [
+        {
+          "en": "invertebrates",
+          "tr": "omurgasızlar"
+        },
+        {
+          "en": "independently",
+          "tr": "bağımsız olarak"
+        },
+        {
+          "en": "discarded",
+          "tr": "atılmış, terk edilmiş"
+        },
+        {
+          "en": "predator",
+          "tr": "yırtıcı hayvan"
+        },
+        {
+          "en": "solitary",
+          "tr": "yalnız, tek başına yaşayan"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 1 ('watched them unscrew tight jar lids') refer to?",
+          "secenekler": [
+            "Marine laboratories",
+            "Common octopuses",
+            "Hidden crabs",
+            "Medicine bottles"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'them' zamiri kavanoz kapaklarını açarken gözlemlenen bayağı ahtapotları (common octopuses) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"able to bend easily without breaking\".",
+          "cevap": "flexible",
+          "aciklama": "1. paragrafta 'flexible' (esnek) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"lasting for only a short time\".",
+          "cevap": "temporary",
+          "aciklama": "2. paragrafta 'temporary' (geçici) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most of an octopus's neurons are located in its central brain rather than its arms.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta ahtapotun nöronlarının yarısından fazlasının merkezî beyninde değil, sekiz kolunda bulunduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Scientists first discovered veined octopuses using coconut shells in 1998.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 2. paragrafta Endonezya yakınlarındaki damarlı ahtapotların hindistan cevizi kabuğu kullandığı yazıyor ancak ilk keşif yılı verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do veined octopuses carry heavy coconut shells across the ocean floor?",
+          "secenekler": [
+            "To hide crabs inside them for later meals",
+            "To assemble a safe shelter when danger appears",
+            "To impress potential mates during summer",
+            "To protect their eggs from strong currents"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ahtapotların bir yırtıcı yaklaştığında veya akşam olduğunda açık kumda korunaklı geçici bir barınak yapmak için kabukları taşıdığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do researchers find octopus intelligence especially surprising in paragraph 3?",
+          "secenekler": [
+            "Octopuses cannot see colors in deep water.",
+            "They develop clever skills despite short lives and no parents to teach them.",
+            "Their arms stop growing before they reach adulthood.",
+            "They learn everything by watching dolphins in the wild."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta ahtapotların yalnızca bir-iki yıl yaşamalarına ve ebeveyn bakımı olmadan tek başlarına büyümelerine rağmen bu kadar gelişmiş problem çözme becerisine sahip olmalarının araştırmacıları şaşırttığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-migratory-bird-navigation",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Guided by the Earth: How Migratory Birds Find Their Way",
+      "metin": [
+        "Every autumn, billions of birds leave their northern breeding grounds and fly thousands of kilometers toward warmer winter habitats. Amazingly, tiny songbirds weighing less than thirty grams often return to the exact same garden or forest patch they left the previous spring. Unlike human travelers, migratory birds cannot check digital maps or road signs high above clouds and open oceans. Instead, evolution has equipped them with several overlapping navigation systems that work together smoothly across changing weather conditions.",
+        "During clear days, many species track the position of the sun across the sky and combine it with an internal biological clock to determine direction. At night, nocturnal migrants rely heavily on star patterns rotating around the North Star to stay on course. Even more impressively, scientists have discovered that birds can sense Earth's invisible magnetic field. Special light-sensitive proteins inside their eyes may actually allow them to see magnetic lines as faint visual shadows over the landscape.",
+        "Young birds migrating alone for the very first time prove that much of this directional sense is inherited rather than learned. However, experience still plays a vital role during long journeys across unfamiliar continents. Older birds remember major geographic landmarks such as mountain ranges, coastlines, and winding rivers, while also recognizing familiar scents carried by regional winds. When thick fog hides the sky, these combined natural compasses help flocks adjust their routes safely and reach distant destinations without getting lost."
+      ],
+      "kelimeler": [
+        {
+          "en": "breeding",
+          "tr": "üreme"
+        },
+        {
+          "en": "nocturnal",
+          "tr": "gececil, gece aktif olan"
+        },
+        {
+          "en": "invisible",
+          "tr": "görünmez"
+        },
+        {
+          "en": "inherited",
+          "tr": "kalıtsal, doğuştan gelen"
+        },
+        {
+          "en": "landmarks",
+          "tr": "yer işaretleri, belirgin noktalar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('combine it with an internal biological clock') refer to?",
+          "secenekler": [
+            "A clear day",
+            "The position of the sun",
+            "The North Star",
+            "An invisible magnetic field"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' zamiri yön belirlemek için içsel biyolojik saatle birleştirilen güneşin gökyüzündeki konumunu (the position of the sun) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"the natural homes or environments of animals or plants\".",
+          "cevap": "habitats",
+          "aciklama": "1. paragrafta 'habitats' (yaşam alanları) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"extremely important or necessary\".",
+          "cevap": "vital",
+          "aciklama": "3. paragrafta 'vital' (hayati, çok önemli) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Small songbirds are unable to return to the same forest they visited the year before.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta otuz gramdan hafif küçük ötücü kuşların bile önceki baharda ayrıldıkları aynı bahçeye ya da ormanlık alana sıkça geri döndüğü yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Migratory birds may detect Earth's magnetic field through special proteins in their eyes.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta gözlerindeki ışığa duyarlı özel proteinlerin manyetik çizgileri hafif görsel gölgeler olarak görmelerini sağlayabileceği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the author show that birds do not rely on just one navigation method?",
+          "secenekler": [
+            "By explaining that birds use the sun, stars, magnetic fields, landmarks, and scents together",
+            "By comparing birds with human pilots using digital maps",
+            "By stating that young birds only travel during sunny afternoons",
+            "By describing how mountain winds push flocks off course"
+          ],
+          "dogru": 0,
+          "aciklama": "1., 2. ve 3. paragraflarda kuşların güneşi, yıldızları, manyetik alanı, coğrafi işaretleri ve kokuları birbirini tamamlayan sistemler olarak kullandığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What advantage do older migratory birds have over young ones making their first flight?",
+          "secenekler": [
+            "They have stronger wings that ignore heavy fog.",
+            "They recall key landscape features and regional smells from past trips.",
+            "They do not need an internal biological clock.",
+            "They fly much higher above the clouds than songbirds."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yaşlı kuşların dağ sıraları, kıyı şeritleri ve nehirler gibi coğrafi işaretleri ve rüzgârla taşınan tanıdık kokuları hatırlayarak deneyimden yararlandığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-fungal-networks",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "The Wood Wide Web: Underground Fungal Networks",
+      "metin": [
+        "When people walk through a quiet forest, they usually see tall trees competing silently for sunlight above the soil. Beneath their boots, however, a hidden underground partnership connects neighboring plants across wide distances. Threadlike fungal strands called mycelium grow closely around tree roots, forming microscopic bridges known as mycorrhizal networks. Through these living threads, trees and fungi trade essential resources in an ancient exchange that benefits both organisms.",
+        "Because fungi cannot perform photosynthesis like green leaves, they depend on trees for energy-rich sugars produced from sunlight. In return, the fine fungal threads reach much farther into tight soil spaces than thick tree roots ever could. They absorb crucial minerals such as phosphorus and nitrogen along with extra water, delivering them directly to the host trees. Scientists have even used harmless chemical markers to trace carbon moving from sunlit adult trees down through fungal links into shaded seedlings nearby.",
+        "Researchers often describe these fungal pathways as the \"Wood Wide Web\" because signals travel along them as well as nutrients. When insects attack one pine tree, chemical warnings can pass through the underground network, prompting neighboring trees to boost their natural defenses before pests arrive. Although scientists still debate how widely trees help unrelated neighbors versus serving their own survival, studying forest fungi has completely transformed how ecologists view woodland ecosystems."
+      ],
+      "kelimeler": [
+        {
+          "en": "microscopic",
+          "tr": "mikroskobik, gözle görülemeyecek kadar küçük"
+        },
+        {
+          "en": "absorb",
+          "tr": "emmek, soğurmak"
+        },
+        {
+          "en": "seedlings",
+          "tr": "fideler, genç fidanlar"
+        },
+        {
+          "en": "nutrients",
+          "tr": "besin maddeleri"
+        },
+        {
+          "en": "prompting",
+          "tr": "harekete geçirerek, teşvik ederek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('delivering them directly to the host trees') refer to?",
+          "secenekler": [
+            "Green leaves",
+            "Thick tree roots",
+            "Crucial minerals and extra water",
+            "Harmless chemical markers"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'them' zamiri mantar iplikçiklerinin topraktan emip konak ağaçlara doğrudan ilettiği önemli mineraller ile ekstra suyu (crucial minerals ... along with extra water) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"growing or situated next to something\".",
+          "cevap": "neighboring",
+          "aciklama": "1. paragrafta 'neighboring' (komşu, bitişik) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"changed completely in form or nature\".",
+          "cevap": "transformed",
+          "aciklama": "3. paragrafta 'transformed' (dönüştürdü, tamamen değiştirdi) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Fungi produce their own sugars using sunlight through photosynthesis.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta mantarların yeşil yapraklar gibi fotosentez yapamadığı ve enerji açısından zengin şekerler için ağaçlara bağlı olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Some mycorrhizal fungi can survive for more than three hundred years underground.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde yeraltı mantar ağlarının ömrü veya kaç yıl yaşayabildiği hakkında bilgi verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are fungal threads better at gathering soil minerals than tree roots alone?",
+          "secenekler": [
+            "They pull minerals directly out of rainwater in the air.",
+            "They are thin enough to spread much deeper into narrow soil spaces.",
+            "They scare away insects that eat tree roots.",
+            "They grow faster above the ground during winter."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ince mantar iplikçiklerinin kalın ağaç köklerinin ulaşamayacağı dar toprak boşluklarına çok daha uzağa uzanabildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens when insects attack a tree connected to a fungal network?",
+          "secenekler": [
+            "Nearby trees may receive chemical alerts and strengthen their defenses.",
+            "The fungus immediately cuts off water to the damaged tree.",
+            "Shaded seedlings lose all of their carbon reserves.",
+            "Ecologists remove the infected pine tree from the forest."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta böcekler bir çam ağacına saldırdığında yeraltı ağından geçen kimyasal uyarıların komşu ağaçların zararlılar gelmeden önce doğal savunmalarını artırmasını tetikleyebildiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-polar-bear-fur",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Not Really White: The Clever Science of Polar Bear Fur",
+      "metin": [
+        "Against a backdrop of Arctic snow and sea ice, a polar bear appears completely white from nose to tail. Surprisingly, a close look under a microscope reveals that polar bear hairs contain no white pigment at all. Each outer guard hair is actually hollow and transparent, much like a tiny glass straw filled with air. These clear hairs scatter and reflect visible sunlight in every direction, creating the bright white appearance that helps bears blend into frozen landscapes while hunting seals.",
+        "Underneath that thick, reflective coat lies another surprise: the skin of a polar bear is completely black. Dark skin absorbs incoming solar warmth that passes through the outer fur, while a layer of fat up to ten centimeters thick locks body heat inside. Furthermore, the air trapped inside millions of hollow hairs acts as lightweight insulation, keeping freezing Arctic winds away from the bear's body even when winter temperatures plunge below minus forty degrees Celsius.",
+        "This clever natural design works efficiently in icy water as well as on dry land. Beneath the long, oily guard hairs sits a dense undercoat that repels water and prevents cold seawater from reaching the skin during long swims between ice floes. Interestingly, engineers have studied polar bear hairs to design warmer winter jackets and solar heating panels, though rapid Arctic sea ice loss now threatens the bears' hunting grounds more than extreme cold ever could."
+      ],
+      "kelimeler": [
+        {
+          "en": "transparent",
+          "tr": "saydam, şeffaf"
+        },
+        {
+          "en": "scatter",
+          "tr": "saçmak, dağıtmak"
+        },
+        {
+          "en": "insulation",
+          "tr": "yalıtım, ısı koruma"
+        },
+        {
+          "en": "plunge",
+          "tr": "aniden düşmek, dalmak"
+        },
+        {
+          "en": "repels",
+          "tr": "iter, geçirmez"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'These clear hairs' in paragraph 1 refer to?",
+          "secenekler": [
+            "Frozen landscapes",
+            "Hollow transparent guard hairs",
+            "Arctic snow crystals",
+            "Dark skin cells"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'These clear hairs' ifadesi bir önceki cümlede tanımlanan içi boş ve saydam koruyucu kılları (hollow and transparent outer guard hairs) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"having an empty space inside\".",
+          "cevap": "hollow",
+          "aciklama": "1. paragrafta 'hollow' (içi boş) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"closely packed together; thick\".",
+          "cevap": "dense",
+          "aciklama": "3. paragrafta 'dense' (yoğun, sık) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Polar bear hairs look bright white because they are packed with white pigment.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta kutup ayısı kıllarının hiç beyaz pigment içermediği, saydam kılların ışığı saçıp yansıtarak beyaz görünüm oluşturduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "A layer of fat under the bear's black skin helps prevent body heat from escaping.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta on santimetreye kadar kalınlıktaki yağ tabakasının vücut ısısını içeride tuttuğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does black skin benefit a polar bear living in the Arctic?",
+          "secenekler": [
+            "It frightens seals away from breathing holes.",
+            "It absorbs sunlight warmth that travels through the clear fur.",
+            "It makes the bear weigh less while swimming long distances.",
+            "It stops oily guard hairs from sticking together."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta koyu renkli derinin dış kürkten geçen güneş ısısını emdiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does paragraph 3 suggest about the biggest danger facing polar bears today?",
+          "secenekler": [
+            "Freezing winter temperatures below minus forty degrees",
+            "Heavy winter jackets worn by Arctic researchers",
+            "Disappearing sea ice where the bears hunt for food",
+            "Saltwater damaging their dense undercoats"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafın sonunda hızla eriyen Arktik deniz buzunun, ayıların avlanma alanlarını aşırı soğuktan çok daha fazla tehdit ettiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-coral-reefs",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Underwater Cities: Why Coral Reefs Matter",
+      "metin": [
+        "Although coral reefs look like colorful underwater rock gardens, they are actually built by millions of tiny living animals called polyps. Related to jellyfish and sea anemones, each soft polyp builds a hard limestone skeleton around itself to stay protected from hungry predators. Over thousands of years, countless generations of skeletons pile up slowly to form massive reef structures that stretch for hundreds of kilometers along warm, shallow tropical coastlines.",
+        "Inside the clear tissues of healthy corals live microscopic algae known as zooxanthellae. These two organisms share one of nature's most productive partnerships. Using sunlight that filters through shallow water, the algae produce sugars and oxygen that feed the coral polyps, while the polyps provide safe shelter and essential nutrients in return. Those tiny algae also give coral reefs their vivid pinks, golds, and greens, turning barren seabeds into thriving marine neighborhoods.",
+        "Even though coral reefs cover less than one percent of the ocean floor, scientists estimate that roughly a quarter of all marine species depend on them for food, shelter, or breeding space. Reefs also protect coastal towns by absorbing strong wave energy during tropical storms. Unfortunately, rising ocean temperatures stress corals and force them to expel their helpful algae, leaving behind pale white skeletons in a dangerous process called coral bleaching."
+      ],
+      "kelimeler": [
+        {
+          "en": "limestone",
+          "tr": "kireçtaşı"
+        },
+        {
+          "en": "tissues",
+          "tr": "dokular"
+        },
+        {
+          "en": "vivid",
+          "tr": "canlı, parlak"
+        },
+        {
+          "en": "thriving",
+          "tr": "gelişen, canlılık dolu"
+        },
+        {
+          "en": "expel",
+          "tr": "dışarı atmak, kovmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('depend on them for food, shelter, or breeding space') refer to?",
+          "secenekler": [
+            "Microscopic algae",
+            "Coral reefs",
+            "Coastal towns",
+            "Tropical storms"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'them' zamiri tüm deniz türlerinin yaklaşık dörtte birinin besin, barınak ve üreme alanı için bağlı olduğu mercan resiflerini (coral reefs) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not deep\".",
+          "cevap": "shallow",
+          "aciklama": "1. paragrafta 'shallow' (sığ, derin olmayan) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"light in color or lacking brightness\".",
+          "cevap": "pale",
+          "aciklama": "3. paragrafta 'pale' (soluk, solgun) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Coral reefs cover more than ten percent of the world's ocean floor.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta mercan resiflerinin okyanus tabanının yüzde birinden daha azını kapladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Australia's Great Barrier Reef is the oldest coral reef system on Earth.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Büyük Set Resifi veya Dünya’daki en eski resif sistemi hakkında hiçbir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens to corals when ocean water becomes too warm?",
+          "secenekler": [
+            "Their limestone skeletons melt into the sand.",
+            "They push out their microscopic algae and turn white.",
+            "They grow faster to block strong storm waves.",
+            "They swim away toward deeper, colder waters."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta artan okyanus sıcaklıklarının mercanları strese soktuğu, yararlı alglerini dışarı atmalarına yol açtığı ve geride beyaz iskeletler bıraktığı (coral bleaching) anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which statement best summarizes the relationship between corals and zooxanthellae?",
+          "secenekler": [
+            "Algae steal nutrients from polyps until the reef dies.",
+            "Polyps eat algae whenever sunlight disappears.",
+            "Both organisms help each other survive by exchanging food and protection.",
+            "Algae build hard stone walls to keep jellyfish away."
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta alglerin mercana şeker ve oksijen sağladığı, poliplerin ise algler için güvenli barınak ve besin maddeleri sunduğu karşılıklı yarar ilişkisi anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-ant-colonies",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Tiny Architects: Cooperation Inside Ant Colonies",
+      "metin": [
+        "A single ant wandering across a kitchen counter seems weak and simple, yet an entire colony behaves like one remarkably organized superorganism. No central ruler gives spoken orders inside an ant nest; even the queen focuses mostly on laying eggs rather than managing daily traffic. Instead, millions of worker ants coordinate complex tasks such as farming underground fungi, building ventilated tunnels, and defending territory using simple local signals.",
+        "Chemical scents called pheromones serve as the colony's primary language. When a scout ant discovers a rich piece of fruit, she walks back toward the nest leaving a faint invisible scent trail along the ground. Other workers quickly detect that odor with their sensitive antennae and follow the path straight to the food. As more ants carry pieces back and add their own scent, the trail grows stronger until the food disappears and the odor naturally fades.",
+        "In addition to finding food, certain ant species display astonishing teamwork in harsh environments. When heavy tropical rains flood the forest floor, fire ants link their legs and jaws together within seconds to form living, waterproof rafts that float safely for weeks. Meanwhile, army ants lock bodies across gaps between branches to construct temporary living bridges, proving that simple individual rules can create extraordinary collective intelligence."
+      ],
+      "kelimeler": [
+        {
+          "en": "ventilated",
+          "tr": "havalandırılmış"
+        },
+        {
+          "en": "territory",
+          "tr": "bölge, egemenlik alanı"
+        },
+        {
+          "en": "scout",
+          "tr": "keşifçi, öncü"
+        },
+        {
+          "en": "odor",
+          "tr": "koku"
+        },
+        {
+          "en": "collective",
+          "tr": "kolektif, toplu"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that odor' in paragraph 2 ('detect that odor with their sensitive antennae') refer to?",
+          "secenekler": [
+            "The smell of a fresh piece of fruit",
+            "The scent trail left by the scout ant",
+            "Underground fungi inside the nest",
+            "Tropical rain on the forest floor"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'that odor' ifadesi keşifçi karıncanın yere bıraktığı görünmez koku izini (invisible scent trail) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a person or leader who controls a group or country\".",
+          "cevap": "ruler",
+          "aciklama": "1. paragrafta 'ruler' (yönetici, hükümdar) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"gradually becomes weaker or disappears\".",
+          "cevap": "fades",
+          "aciklama": "2. paragrafta 'fades' (solar, zayıflar, kaybolur) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The queen ant directs every worker's daily tasks from inside the nest.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta kraliçenin bile günlük trafiği yönetmek yerine çoğunlukla yumurta bırakmaya odaklandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Fire ants can join their bodies together to stay afloat during floods.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta ateş karıncalarının su baskınlarında bacaklarını ve çenelerini kenetleyerek haftalarca yüzebilen su geçirmez canlı sallar oluşturduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does a pheromone food trail eventually stop attracting more ants?",
+          "secenekler": [
+            "The queen orders scouts to block the tunnel.",
+            "Once the food is gone, ants stop reinforcing the scent and it disappears.",
+            "Heavy winds blow all worker ants off the trail.",
+            "The fruit releases a strong smell that confuses their antennae."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yiyecek bitene kadar kokunun güçlendiği, yiyecek tükendiğinde ise kokunun doğal olarak kaybolduğu açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main idea of the passage?",
+          "secenekler": [
+            "Kitchen ants are much smarter than forest fire ants.",
+            "Without a central leader, ants use signals and teamwork to achieve complex goals.",
+            "Pheromones only help army ants build bridges across trees.",
+            "Most ant colonies collapse quickly when tropical rain falls."
+          ],
+          "dogru": 1,
+          "aciklama": "Parça boyunca merkezi bir yönetici olmadan karıncaların kimyasal sinyaller ve işbirliğiyle karmaşık görevleri nasıl başardığı anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-whale-songs",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Echoes Across the Ocean: The Songs of Whales",
+      "metin": [
+        "Deep beneath the ocean waves, sunlight vanishes quickly, making sight almost useless across long distances. For giant marine mammals like whales, sound travels four times faster through water than through air, turning the sea into an acoustic highway. Male humpback whales are particularly famous for singing haunting, structured melodies that can echo clearly across dozens of kilometers of open ocean during the winter breeding season.",
+        "A humpback whale song is far more organized than random animal calls. Researchers have found that a complete song contains repeated phrases grouped into themes, often lasting ten to twenty minutes before the whale starts again from the beginning. Strangely, every male whale within the same ocean region sings nearly the exact same song during a given year. Over time, however, small musical changes appear, and within a few seasons the entire local population adopts a brand-new tune.",
+        "Not all whales sing long, melodic ballads. Sperm whales communicate using rapid patterns of clicks called codas, which vary slightly among different family clans like regional human dialects. Unfortunately, growing commercial ship traffic now fills busy sea lanes with constant low engine noise. Marine biologists warn that this underwater noise pollution makes it harder for whales to locate food, keep track of calves, and hear distant companions."
+      ],
+      "kelimeler": [
+        {
+          "en": "vanishes",
+          "tr": "kaybolur, gözden yiter"
+        },
+        {
+          "en": "acoustic",
+          "tr": "akustik, sesle ilgili"
+        },
+        {
+          "en": "haunting",
+          "tr": "akıldan çıkmayan, etkileyici"
+        },
+        {
+          "en": "adopts",
+          "tr": "benimser, kabul eder"
+        },
+        {
+          "en": "calves",
+          "tr": "yavrular (balina/büyük memeli yavrusu)"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'which' in paragraph 3 ('which vary slightly among different family clans') refer to?",
+          "secenekler": [
+            "Long, melodic ballads",
+            "Rapid patterns of clicks called codas",
+            "Commercial ship lanes",
+            "Distant companions"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'which' ilgi zamiri farklı aile klanları arasında bölgesel lehçeler gibi değişiklik gösteren 'koda' adlı hızlı tıklama örüntülerini (rapid patterns of clicks called codas) niteliyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"disappears completely from view\".",
+          "cevap": "vanishes",
+          "aciklama": "1. paragrafta 'vanishes' (kaybolur, yiter) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"happening by chance without a clear pattern\".",
+          "cevap": "random",
+          "aciklama": "2. paragrafta 'random' (rastgele) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Sound travels faster through ocean water than it does through air.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta sesin suda havadakinden dört kat daha hızlı yayıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every male humpback whale keeps the exact same unique song for its whole life.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta zamanla küçük müzikal değişikliklerin ortaya çıktığı ve birkaç sezon içinde tüm yerel popülasyonun yepyeni bir ezgiyi benimsediği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do sperm whale codas resemble human language?",
+          "secenekler": [
+            "They are written down on underwater rocks.",
+            "Different family groups have slightly different local styles.",
+            "Only female whales can understand them during winter.",
+            "Each click lasts for ten to twenty minutes."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta ispermeçet balinalarının kodalarının tıpkı bölgesel insan lehçeleri gibi farklı aile klanları arasında hafif farklılıklar gösterdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are marine biologists concerned about commercial ship traffic in paragraph 3?",
+          "secenekler": [
+            "Ships regularly block whales from reaching the surface to breathe.",
+            "Engine noise interferes with whale communication and hunting.",
+            "Whales imitate loud ship horns instead of singing ballads.",
+            "Warm water from ship engines drives fish into deeper seas."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta gemi motorlarının çıkardığı sürekli düşük frekanslı gürültünün balinaların yiyecek bulmasını, yavrularını takip etmesini ve uzaktaki eşlerini duymasını zorlaştırdığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-desert-plants",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Masters of Drought: How Desert Plants Survive",
+      "metin": [
+        "At first glance, arid deserts seem too harsh for green life, with scorching afternoon heat and months without a drop of rain. Yet specialized desert plants thrive in these dry regions thanks to remarkable adaptations in their roots, stems, and leaves. Rather than fighting dryness with a single trick, desert flora combine water collection, careful storage, and strict moisture conservation to endure extreme droughts.",
+        "Many cacti spread wide, shallow root networks just centimeters beneath the sandy surface so they can drink rapidly whenever a brief storm arrives. Inside their thick, expandable stems, spongy tissues swell like accordions to store hundreds of liters of water for dry seasons ahead. Meanwhile, species like the mesquite tree send a single deep taproot twenty meters or more underground to reach hidden water tables far below the baking sand.",
+        "Saving water is just as vital as collecting it under intense desert sunlight. Most desert plants replace wide, flat leaves with sharp spines or tiny waxy scales that reduce evaporation and shade the stem from direct heat. Furthermore, cacti keep their breathing pores tightly closed during hot afternoons and open them only in the cool night air. By taking in carbon dioxide after sunset, these clever plants perform photosynthesis safely without losing precious moisture."
+      ],
+      "kelimeler": [
+        {
+          "en": "arid",
+          "tr": "kurak"
+        },
+        {
+          "en": "scorching",
+          "tr": "kavurucu"
+        },
+        {
+          "en": "endure",
+          "tr": "dayanmak, katlanmak"
+        },
+        {
+          "en": "evaporation",
+          "tr": "buharlaşma"
+        },
+        {
+          "en": "pores",
+          "tr": "gözenekler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('open them only in the cool night air') refer to?",
+          "secenekler": [
+            "Wide, flat leaves",
+            "Sharp spines",
+            "Breathing pores",
+            "Spongy tissues"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta 'them' zamiri kaktüslerin sıcak öğleden sonraları sıkıca kapalı tutup yalnızca serin gece havasında açtığı solunum gözeneklerini (breathing pores) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"able to grow larger in size or volume\".",
+          "cevap": "expandable",
+          "aciklama": "2. paragrafta 'expandable' (genişleyebilir) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"sharp pointed parts growing on a plant\".",
+          "cevap": "spines",
+          "aciklama": "3. paragrafta 'spines' (dikenler) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "All desert plants rely on deep underground roots to reach hidden water tables.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta mesquite ağacı derin kazık kök salarken, birçok kaktüsün kısa yağmurları hemen emmek için yüzeyin hemen altında geniş ve sığ kök ağları yaydığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Cacti lose less water by opening their pores at night rather than during the afternoon.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta kaktüslerin gözeneklerini sıcak öğleden sonraları kapalı tutup serin gece havasında açarak değerli nemi kaybetmeden fotosentez yaptığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do many cacti have thick stems with spongy tissue?",
+          "secenekler": [
+            "To keep desert birds from building nests on them",
+            "To swell up and hold large amounts of rainwater for dry months",
+            "To push their roots deeper into rocky desert layers",
+            "To reflect moonlight away from their spines"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta süngerimsi dokuların akordeon gibi şişerek kurak mevsimler için yüzlerce litre su depoladığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What are two functions of sharp spines and waxy scales mentioned in paragraph 3?",
+          "secenekler": [
+            "They attract rain clouds and cool the sand.",
+            "They cut down water evaporation and provide shade for the stem.",
+            "They absorb morning dew and turn it into sugar.",
+            "They help plants release oxygen faster at noon."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta keskin dikenlerin ve mumsu pulların buharlaşmayı azalttığı ve gövdeye doğrudan güneş ışığına karşı gölge sağladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-dormant-volcanoes",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Quiet Giants: Understanding Dormant Volcanoes",
+      "metin": [
+        "When people picture a volcano, they usually imagine glowing orange lava pouring down a smoking mountain cone. Yet many of the world’s tallest volcanic peaks sit completely silent for centuries, covered in green forests, alpine meadows, or thick snowfields. Geologists classify these quiet mountains as dormant volcanoes: peaks that have not erupted in recent memory, yet still hold pools of hot magma deep beneath Earth’s crust and could awaken again someday.",
+        "Unlike extinct volcanoes, which are permanently cut off from underground magma supplies, dormant volcanoes remain slowly active out of sight. Far below the quiet summit, rising magma gently heats groundwater, feeding natural hot springs and releasing invisible gases through tiny cracks in the rock. Famous mountains such as Mount Fuji in Japan, which last erupted in 1707, and Mount Rainier in the United States belong to this sleeping category.",
+        "Because dormant volcanoes stay peaceful for generations, millions of people build cities and farms along their fertile lower slopes. Volcanic soil is rich in minerals, making those valleys ideal for growing crops. However, volcanologists watch these quiet giants closely using satellites, gas sensors, and earthquake monitors. Even slight ground swelling or tiny underground tremors can give scientists precious weeks of warning before a sleeping giant wakes up."
+      ],
+      "kelimeler": [
+        {
+          "en": "dormant",
+          "tr": "uyuyan, geçici olarak aktif olmayan"
+        },
+        {
+          "en": "extinct",
+          "tr": "sönmüş (yanardağ için), nesli tükenmiş"
+        },
+        {
+          "en": "summit",
+          "tr": "zirve, doruk"
+        },
+        {
+          "en": "fertile",
+          "tr": "verimli"
+        },
+        {
+          "en": "tremors",
+          "tr": "sarsıntılar, küçük depremler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this sleeping category' in paragraph 2 refer to?",
+          "secenekler": [
+            "Extinct volcanoes",
+            "Natural hot springs",
+            "Dormant volcanoes",
+            "Alpine meadows"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'this sleeping category' ifadesi Japonya'daki Fuji Dağı ve ABD'deki Rainier Dağı'nın dâhil olduğu uyuyan yanardağlar (dormant volcanoes) sınıfını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"the hard outer layer of Earth\".",
+          "cevap": "crust",
+          "aciklama": "1. paragrafta 'crust' (yer kabuğu) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"becoming larger or rounder than usual\".",
+          "cevap": "swelling",
+          "aciklama": "3. paragrafta 'swelling' (şişme, kabarma) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Extinct volcanoes are expected to erupt again within the next century.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta sönmüş (extinct) yanardağların yeraltı magma kaynaklarından kalıcı olarak kesildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Mount Fuji experienced its most recent eruption in 1707.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta Japonya’daki Fuji Dağı’nın en son 1707 yılında patladığı açıkça belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do large populations settle near dormant volcanoes despite potential risks?",
+          "secenekler": [
+            "Volcanic valleys contain mineral-rich soil ideal for farming.",
+            "Hot springs keep winter temperatures warm across the whole valley.",
+            "Satellites prevent magma from rising toward the surface.",
+            "Mountain slopes block destructive ocean storms."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta volkanik toprağın mineraller bakımından zengin olması nedeniyle bu vadilerin tarım için ideal olduğu ve milyonlarca insanın buralara yerleştiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How can scientists tell that a dormant volcano might be preparing to erupt?",
+          "secenekler": [
+            "Snowfields on the summit immediately turn black.",
+            "Sensors detect small earthquakes, gas changes, or ground swelling.",
+            "Farms on the lower slopes stop producing healthy crops.",
+            "Nearby extinct volcanoes begin releasing orange lava first."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta volkanologların uydular, gaz sensörleri ve deprem monitörleriyle hafif zemin kabarmalarını ve yeraltı sarsıntılarını izleyerek önceden uyarı alabildiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-deep-sea-creatures",
+      "seviye": "B1",
+      "konu": "Doğa & Hayvanlar",
+      "baslik": "Life in Total Darkness: Wonders of the Deep Sea",
+      "metin": [
+        "Below two hundred meters, sunlight fades into permanent midnight, and water pressure becomes strong enough to crush an ordinary submarine. For centuries, people assumed this freezing abyss was empty and lifeless. Yet modern deep-sea submersibles have revealed an astonishing world full of unusual animals. Because food rarely reaches the ocean floor from above, creatures living in the deep zone have evolved extreme bodies and clever survival strategies.",
+        "One of the most common abilities in the deep sea is bioluminescence—making living light through chemical reactions inside the body. Nearly three-quarters of deep-water animals glow in soft blues or greens. The female anglerfish uses a glowing lure dangling in front of her mouth to attract curious prey straight into her sharp teeth. Meanwhile, certain deep-sea squid release clouds of glowing fluid when startled, confusing predators while they escape safely into the dark.",
+        "Even stranger ecosystems thrive around hydrothermal vents—volcanic cracks on the ocean floor that shoot out superheated, mineral-rich water. Without any sunlight, specialized bacteria convert toxic chemicals from these vents into food energy, forming the base of a rich food chain. Giant red tube worms, blind white crabs, and pale octopuses crowd around these underwater chimneys, proving that life on Earth can flourish in places once thought completely impossible."
+      ],
+      "kelimeler": [
+        {
+          "en": "abyss",
+          "tr": "derin uçurum, dipsiz deniz derinliği"
+        },
+        {
+          "en": "lure",
+          "tr": "yem, tuzak (avı çeken parça)"
+        },
+        {
+          "en": "dangling",
+          "tr": "sallanan, sarkan"
+        },
+        {
+          "en": "startled",
+          "tr": "ürkmüş, irkilmiş"
+        },
+        {
+          "en": "flourish",
+          "tr": "gelişip serpilmek, çoğalmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('while they escape safely into the dark') refer to?",
+          "secenekler": [
+            "Deep-water predators",
+            "Female anglerfish",
+            "Certain deep-sea squid",
+            "Curious prey"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'they' zamiri ürktüğünde parlayan sıvı bulutları salıp karanlığa güvenle kaçan bazı derin deniz kalamarlarını (certain deep-sea squid) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"to press something so hard that it breaks or loses shape\".",
+          "cevap": "crush",
+          "aciklama": "1. paragrafta 'crush' (ezmek, parçalamak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"poisonous or harmful to living things\".",
+          "cevap": "toxic",
+          "aciklama": "3. paragrafta 'toxic' (zehirli) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Very few animals in the deep ocean can produce their own biological light.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta derin su hayvanlarının yaklaşık dörtte üçünün mavi veya yeşil tonlarda ışık yayabildiği (bioluminescence) belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Giant red tube worms near hydrothermal vents can grow longer than three meters.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta dev kırmızı tüp solucanlarından bahsediliyor ancak uzunluklarının üç metreyi aşıp aşmadığı verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the deep-sea food chain around hydrothermal vents survive without sunlight?",
+          "secenekler": [
+            "Fish carry seaweed down from shallow coastal waters.",
+            "Bacteria turn chemicals from volcanic vents into food energy.",
+            "Tube worms absorb faint blue light from anglerfish lures.",
+            "Blind white crabs eat fallen rocks from ocean trenches."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta özelleşmiş bakterilerin güneş ışığı olmadan hidrotermal bacalardan çıkan zehirli kimyasalları besin enerjisine dönüştürerek besin zincirinin temelini oluşturduğu anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What are two different ways deep-sea animals use bioluminescence in paragraph 2?",
+          "secenekler": [
+            "To warm freezing water and melt ice",
+            "To hunt prey and to confuse dangerous predators",
+            "To guide submarines and avoid underwater vents",
+            "To find sunken ships and communicate with whales"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta fener balığının av çekmek için parlayan yem kullandığı, derin deniz kalamarlarının ise yırtıcıları şaşırtıp kaçmak için parlayan sıvı saldığı belirtiliyor."
+        }
+      ]
     }
   ]
 }
