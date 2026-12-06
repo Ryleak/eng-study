@@ -12838,6 +12838,1071 @@
           "aciklama": "4. paragrafta konut savunucularının asgari alan, gürültü ve gün ışığı kuralları zayıflatılırsa müteahhitlerin küçük daireleri metrekare başına fahiş fiyatlarla satabileceği konusunda uyardığı belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "b2-endangered-languages",
+      "seviye": "B2",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Vanishing Voices: Why Endangered Languages Matter to All of Us",
+      "metin": [
+        "Linguists estimate that roughly seven thousand languages are spoken across the globe today, yet nearly half of them face a serious risk of disappearing before the end of this century. Every few weeks, an elderly fluent speaker passes away in a remote village or city neighborhood, taking with them the last living memory of a community’s ancestral tongue. While globalization, international trade, and digital media connect distant continents through a handful of dominant world languages, they also accelerate the rapid shift away from smaller regional speech.",
+        "When a language dies, humanity loses far more than an unusual vocabulary list or a set of intricate grammatical endings. Many indigenous languages encode centuries of precise ecological knowledge that modern science has only recently begun to document carefully. Words for seasonal wind shifts, medicinal forest plants, migratory fish patterns, and subtle ice formations often carry detailed instructions for survival in fragile ecosystems. Once these specialized terms vanish from daily speech, local communities and visiting researchers alike lose an irreplaceable archive of environmental observation.",
+        "Language loss rarely happens by simple personal choice; it is frequently driven by economic pressure and historical government policy. For generations, many national school systems punished children for speaking minority tongues on the playground, convincing parents that abandoning their heritage language was the only realistic path to steady employment and social respect. As young people leave rural provinces and move to major cities for university degrees or service jobs, they naturally adopt the dominant urban language, leaving fewer everyday opportunities to pass native idioms down to the next generation.",
+        "Encouragingly, communities around the world are proving that language decline is not irreversible. In New Zealand, early-childhood \"language nests\" pair Māori elders with toddlers in full immersion settings, rebuilding conversational fluency from the ground up before primary school begins. Elsewhere, interactive mobile dictionaries, local community radio stations, and bilingual street signs restore everyday prestige to Welsh, Hawaiian, and Sámi. Digital technology, once widely blamed for erasing local diversity, is increasingly becoming a vital tool for keeping endangered voices alive."
+      ],
+      "kelimeler": [
+        {
+          "en": "ancestral",
+          "tr": "atalardan kalma, köklü"
+        },
+        {
+          "en": "indigenous",
+          "tr": "yerli, bölgeye özgü"
+        },
+        {
+          "en": "irreplaceable",
+          "tr": "yeri doldurulamaz"
+        },
+        {
+          "en": "irreversible",
+          "tr": "geri döndürülemez"
+        },
+        {
+          "en": "immersion",
+          "tr": "yoğun dilsel daldırma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('they also accelerate the rapid shift') refer to?",
+          "secenekler": [
+            "Elderly speakers",
+            "Globalization, international trade, and digital media",
+            "Grammatical endings",
+            "Community radio stations"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they' zamiri küreselleşme, uluslararası ticaret ve dijital medyayı (globalization, international trade, and digital media) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"delicate and easily damaged or destroyed\".",
+          "cevap": "fragile",
+          "aciklama": "2. paragrafta 'fragile' (kırılgan, hassas) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"respect and high standing in society\".",
+          "cevap": "prestige",
+          "aciklama": "4. paragrafta 'prestige' (saygınlık, prestij) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Nearly half of the world’s roughly seven thousand languages could disappear before this century ends.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta dünyadaki yaklaşık yedi bin dilin neredeyse yarısının bu yüzyıl bitmeden yok olma riskiyle karşı karşıya olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The United Nations provides full funding for every mobile dictionary project in Europe.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Birleşmiş Milletlerin Avrupa’daki sözlük projelerini finanse ettiğine dair bir bilgi bulunmuyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 2, why is the loss of indigenous languages a setback for science?",
+          "secenekler": [
+            "Scientists cannot translate poetry without indigenous grammars",
+            "Those languages contain detailed ecological observations about plants, weather, and landscapes",
+            "Modern laboratories require every researcher to speak three languages",
+            "Regional dialects are easier to program into computers"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yerli dillerin rüzgâr değişimleri, şifalı bitkiler, balık göçleri ve buz oluşumları hakkında yüzyıllık hassas ekolojik bilgi barındırdığı vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What example of language revitalization is described in paragraph 4?",
+          "secenekler": [
+            "Banning dominant languages from urban universities",
+            "Replacing spoken storytelling with silent museum exhibits",
+            "Pairing elders with young children in Māori immersion programs",
+            "Requiring every tourist to pass a Welsh vocabulary exam"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta Yeni Zelanda’daki \"dil yuvaları\"nda Māori büyüklerinin küçük çocuklarla tam daldırma ortamında eşleştirildiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-bilingual-brain",
+      "seviye": "B2",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Two Tongues, One Mind: How Bilingualism Reshapes the Brain",
+      "metin": [
+        "For much of the early twentieth century, educators and doctors in many countries worried that raising young children with two languages would cause severe linguistic confusion and slow overall academic progress. Modern neuroimaging and cognitive psychology have overturned that assumption completely over the past three decades. Researchers now understand that the bilingual brain is not simply two separate monolingual systems sitting passively side by side; instead, both languages remain active simultaneously in neural networks, even when a speaker is actively using only one of them in daily conversation.",
+        "This constant co-activation creates a subtle mental workout every single time a bilingual person holds a conversation, reads a newspaper, or watches television. To select the right word in Spanish while smoothly suppressing its equally familiar equivalent in English, the brain relies heavily on the prefrontal cortex—the frontal region responsible for sustained attention, strategic planning, and impulse control. Over many decades, this continuous daily practice strengthens what psychologists call executive function, helping speakers switch effortlessly between competing tasks and filter out irrelevant background distractions.",
+        "Neuroscientists have also observed compelling long-term effects on healthy brain aging. Large clinical studies conducted across hospitals in North America, Europe, and Asia suggest that lifelong bilinguals tend to develop clinical symptoms of dementia four to five years later than monolinguals who show comparable levels of underlying brain pathology on scans. Bilingualism does not physically stop age-related cell damage from occurring, but it appears to build \"cognitive reserve\"—extra neural flexibility and alternate pathways that allow the brain to compensate smoothly around weakened circuits.",
+        "Equally important is the encouraging fact that these cognitive benefits are not reserved exclusively for people fortunate enough to grow up in bilingual households. Adults who systematically study a second language through classes, reading, or regular conversation also show measurable increases in gray-matter density and stronger connections between language and control networks. Even when adult learners speak with a noticeable accent or pause occasionally to search for accurate grammar, the daily mental effort of navigating a second linguistic world keeps neural circuits remarkably adaptable well into later life."
+      ],
+      "kelimeler": [
+        {
+          "en": "overturned",
+          "tr": "tersine çevirdi, çürüttü"
+        },
+        {
+          "en": "simultaneously",
+          "tr": "aynı anda, eşzamanlı olarak"
+        },
+        {
+          "en": "suppressing",
+          "tr": "bastırarak, engelleyerek"
+        },
+        {
+          "en": "compensate",
+          "tr": "telafi etmek, dengelemek"
+        },
+        {
+          "en": "adaptable",
+          "tr": "uyum sağlayabilen, esnek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that assumption' in paragraph 1 ('have overturned that assumption') refer to?",
+          "secenekler": [
+            "The belief that both languages stay active at once",
+            "The worry that raising children with two languages causes confusion and delays",
+            "The theory that adults learn faster than infants",
+            "The idea that neuroimaging is unreliable"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'that assumption' ifadesi iki dilli yetiştirilen çocukların kafa karışıklığı ve akademik yavaşlama yaşayacağı yönündeki eski endişeye gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"unimportant or not related to the current situation\".",
+          "cevap": "irrelevant",
+          "aciklama": "2. paragrafta 'irrelevant' (ilgisiz, konu dışı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"persuasive and strongly supported by evidence\".",
+          "cevap": "compelling",
+          "aciklama": "3. paragrafta 'compelling' (ikna edici, güçlü) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Speaking two languages prevents all age-related physical damage to brain cells.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta iki dilliliğin yaşa bağlı hücre hasarını fiziksel olarak durdurmadığı, bunun yerine bilişsel rezerv oluşturduğu açıkça belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Both languages in a bilingual brain remain active even while the person speaks only one of them.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta konuşmacı yalnızca tek bir dili kullanırken bile iki dilin aynı anda etkin kaldığı ifade ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does managing two languages strengthen executive function according to paragraph 2?",
+          "secenekler": [
+            "It forces the brain to memorize dictionary pages every morning",
+            "It removes the need for the prefrontal cortex during speech",
+            "Selecting one language while inhibiting the other trains attention and task-switching",
+            "It reduces the total number of words a speaker needs to learn"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta bir dildeki kelimeyi seçerken diğer dildeki karşılığını bastırmanın dikkat, planlama ve görev geçişlerini yöneten yürütücü işlevi güçlendirdiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What conclusion does paragraph 4 draw about adult language learners?",
+          "secenekler": [
+            "They cannot gain any brain benefits unless they start before age five",
+            "They lose their native accent within six months of study",
+            "Systematic study still increases gray-matter density and keeps neural networks flexible",
+            "Only professional translators develop measurable changes in brain connectivity"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta ikinci bir dili düzenli çalışan yetişkinlerin de gri madde yoğunluğunda artış ve sinir ağlarında daha güçlü bağlantılar kazandığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-untranslatable-words",
+      "seviye": "B2",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Lost—and Found—in Translation: The Myth of Untranslatable Words",
+      "metin": [
+        "Travelers, writers, and language enthusiasts love collecting so-called \"untranslatable\" words—single terms from another tongue that seem to capture a complex emotion or cherished social ritual with uncanny precision. Portuguese speakers famously use saudade for a bittersweet longing toward someone or something distant, while Japanese offers komorebi to describe sunlight filtering delicately through shifting forest leaves. In Spanish, sobremesa names the unhurried, affectionate conversation shared around a dining table long after the empty plates have been cleared.",
+        "Strictly speaking, however, professional linguists point out that virtually any human idea can be translated from one language into another. The descriptive phrase we just read in English—sunlight filtering delicately through shifting forest leaves—already conveys the exact visual meaning of komorebi accurately. What makes a foreign word feel untranslatable is not an absolute barrier of human thought or emotion, but rather lexical compression: one culture has packaged a recurring everyday experience into a single memorable label, whereas another language requires a multi-word phrase.",
+        "This kind of linguistic packaging reflects what a community notices, values, and discusses regularly over many generations. Coastal and maritime societies often maintain dozens of specialized nouns for shifting tide directions, seasonal winds, and breaking wave shapes, just as culinary traditions rich in fermentation develop precise vocabulary for subtle stages of texture and flavor. When a society talks about a feeling, landscape feature, or daily social practice frequently enough, language naturally streamlines it into one efficient word instead of repeating a cumbersome description every single time.",
+        "Understanding these culturally dense words offers language learners and readers a valuable lesson about real-world communication. Skilled translation is rarely a mechanical process of swapping one isolated dictionary entry for another; instead, it involves unpacking cultural context, emotional tone, and unspoken social expectations for a new audience. Rather than proving that distant cultures cannot truly understand one another, \"untranslatable\" words invite us to slow down, ask curious questions, and see familiar human moments through someone else’s lens."
+      ],
+      "kelimeler": [
+        {
+          "en": "uncanny",
+          "tr": "şaşırtıcı derecede isabetli"
+        },
+        {
+          "en": "compression",
+          "tr": "sıkıştırma, yoğunlaştırma"
+        },
+        {
+          "en": "streamlines",
+          "tr": "yalınlaştırır, pratikleştirir"
+        },
+        {
+          "en": "cumbersome",
+          "tr": "hantal, uzun ve zahmetli"
+        },
+        {
+          "en": "swapping",
+          "tr": "değiş tokuş etme, yerine koyma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 3 ('language naturally streamlines it') refer to?",
+          "secenekler": [
+            "A feeling, landscape feature, or social practice discussed frequently",
+            "A coastal tide direction",
+            "A mechanical dictionary entry",
+            "An unfamiliar culinary spice"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 'it' zamiri bir toplumun sıkça konuştuğu duygu, coğrafi özellik veya toplumsal pratiği (a feeling, landscape feature, or social practice) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a sad yet pleasant feeling mixed with nostalgia\".",
+          "cevap": "bittersweet",
+          "aciklama": "1. paragrafta 'bittersweet' (acı tatlı, hüzünlü ama güzel) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"communicates or expresses an idea clearly\".",
+          "cevap": "conveys",
+          "aciklama": "2. paragrafta 'conveys' (aktarır, iletir) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Linguists believe it is completely impossible to explain the meaning of komorebi in English.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta dilbilimcilerin hemen her fikrin başka bir dile aktarılabileceğini, İngilizce bir ifadeyle komorebi anlamının doğru biçimde verilebildiğini söylediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Portuguese dictionaries officially list saudade as the most common word in modern literature.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Portekizce sözlüklerde saudade kelimesinin modern edebiyattaki sıklığına dair bir veri verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 2, what actually makes certain foreign words seem \"untranslatable\"?",
+          "secenekler": [
+            "One language packs a familiar concept into a single word while another uses a longer phrase",
+            "Human brains in different countries experience completely incompatible emotions",
+            "Older languages contain fewer nouns than modern languages",
+            "Translators are legally forbidden from explaining cultural idioms"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta bunun bir düşünce engeli değil, \"sözlüksel sıkıştırma\" olduğu; bir kültürün tek kelimeye sığdırdığı durumu başka bir dilin bir kelime öbeğiyle anlattığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does paragraph 4 suggest is the real lesson for language learners?",
+          "secenekler": [
+            "Memorizing single-word dictionary equivalents is always sufficient",
+            "Effective translation requires paying attention to cultural context and tone",
+            "Learners should avoid idioms until they achieve native pronunciation",
+            "Every table conversation in Spain follows strict formal rules"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta iyi çevirinin mekanik kelime değişimi değil, kültürel bağlamı, duygusal tonu ve toplumsal beklentileri çözme işi olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-universal-body-language",
+      "seviye": "B2",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Reading the Room: How Universal Is Body Language?",
+      "metin": [
+        "Long before human infants speak their first meaningful sentences, they communicate clearly through raised eyebrows, tense shoulders, and open palms. In the 1960s, psychologist Paul Ekman conducted pioneering cross-cultural experiments showing that people from urban industrialized nations and geographically isolated communities in Papua New Guinea recognized basic facial expressions—such as happiness, fear, anger, sadness, and disgust—with remarkable consistency. His findings strongly suggested that certain core emotional signals are wired deeply into human biology rather than learned solely from local custom.",
+        "Yet shared biology tells only half the story of nonverbal human communication. Once we move from largely involuntary facial expressions to deliberate hand gestures, body posture, and greeting rituals, cultural differences quickly become dramatic. A thumbs-up signals enthusiastic approval or success in much of North America and Europe, whereas in parts of the Middle East and West Africa it has traditionally carried an offensive meaning. Similarly, nodding your head up and down means \"yes\" in most countries, yet in Bulgaria and parts of Greece a single upward nod can actually signal \"no.\"",
+        "Even silent everyday habits like eye contact and conversational distance carry unspoken rules that vary sharply across national borders. In some societies, steady direct eye contact demonstrates personal honesty, attentiveness, and professional confidence during a job interview or classroom discussion. In others, holding a supervisor’s or elder’s gaze too intensely may be interpreted as disrespectful or confrontational. Likewise, standing slightly closer during conversation feels warm and friendly in Latin America or the Mediterranean, while speakers accustomed to wider personal bubbles may instinctively step backward.",
+        "Understanding where biological universality ends and cultural convention begins protects international travelers, teachers, and multicultural teams from unnecessary daily misunderstandings. Misreading a shy colleague’s lowered eyes as dishonesty, or assuming a quiet listener disagrees simply because they politely avoid interrupting, reflects cultural bias rather than accurate social perception. When communicating across cultures, paying humble attention to local context—and asking politely instead of guessing—often speaks far louder than any single gesture."
+      ],
+      "kelimeler": [
+        {
+          "en": "pioneering",
+          "tr": "öncü, çığır açan"
+        },
+        {
+          "en": "involuntary",
+          "tr": "istemsiz, refleksif"
+        },
+        {
+          "en": "deliberate",
+          "tr": "kasıtlı, bilinçli"
+        },
+        {
+          "en": "confrontational",
+          "tr": "çatışmacı, meydan okuyan"
+        },
+        {
+          "en": "convention",
+          "tr": "toplumsal uzlaşı, gelenek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'His findings' in paragraph 1 ('His findings strongly suggested') refer to?",
+          "secenekler": [
+            "Paul Ekman’s cross-cultural experiments on facial expressions",
+            "Modern guidelines for international job interviews",
+            "Research on conversational distance in the Mediterranean",
+            "Studies of hand gestures in ancient Greece"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'His findings' ifadesi psikolog Paul Ekman’ın kültürlerarası yüz ifadesi deneylerinden elde ettiği bulgulara işaret ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"cut off from others and far away from main centers\".",
+          "cevap": "isolated",
+          "aciklama": "1. paragrafta 'isolated' (izole, dış dünyadan kopuk) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"rude, insulting, or likely to upset someone\".",
+          "cevap": "offensive",
+          "aciklama": "2. paragrafta 'offensive' (kırıcı, hakaret içeren) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Nodding the head signals agreement in every country around the world without exception.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta Bulgaristan ve Yunanistan’ın bazı bölgelerinde yukarı doğru kafa sallamanın \"hayır\" anlamına gelebildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Ekman’s studies showed consistent recognition of emotions like fear and happiness across different cultures.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta sanayileşmiş toplumlar ile Papua Yeni Gine’deki izole toplulukların mutluluk, korku, öfke ve tiksinti gibi temel yüz ifadelerini tutarlı biçimde tanıdığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why might two colleagues misread each other’s eye contact according to paragraph 3?",
+          "secenekler": [
+            "Because steady eye contact is biologically impossible in bright offices",
+            "Because cultures interpret direct gazes differently—from honesty to disrespect",
+            "Because job interviews prohibit any nonverbal movement",
+            "Because Latin American speakers never use hand gestures"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta sabit göz temasının bazı toplumlarda dürüstlük ve dikkat göstergesiyken, diğerlerinde saygısızlık veya meydan okuma olarak algılanabildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What practical advice does paragraph 4 give for cross-cultural communication?",
+          "secenekler": [
+            "Avoid all hand movements when speaking abroad",
+            "Notice context and ask politely rather than assuming a gesture’s meaning",
+            "Memorize only facial expressions and ignore posture",
+            "Adopt the widest personal space bubble in every situation"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta kültürlerarası iletişimde bağlama dikkat etmenin ve tahminde bulunmak yerine nazikçe sormanın yanlış anlamaları önlediği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-evolution-of-storytelling",
+      "seviye": "B2",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "From Campfire to Screen: The Changing Craft of Storytelling",
+      "metin": [
+        "Human beings have always organized shared experience through memorable stories. Tens of thousands of years before written alphabets existed, families and clans gathered around evening fires to recount dramatic hunts, seasonal migrations, and cautionary myths. In early oral cultures, storytelling served simultaneously as evening entertainment and living social memory. Traveling bards and village elders relied heavily on rhythmic meter, repetition, and vivid imagery so listeners—and future storytellers—could recall long epic poems accurately across generations without consulting a single written page.",
+        "The invention of writing, followed centuries later by the movable-type printing press, gradually transformed storytelling from a communal performance into an intimate, private encounter. Instead of hearing a poet improvise before a lively crowd in a tavern or hall, solitary readers could now follow intricate multi-layered plots inside printed novels at their own quiet pace. Because authors no longer depended on memory-friendly rhymes or stock formulas, written prose grew far more psychological, exploring hidden inner thoughts, unreliable narrators, and subtle moral conflicts across hundreds of pages.",
+        "The twentieth century brought another profound transformation when cinema and television replaced verbal description with moving camera images, framing, and evocative musical scores. A single lingering close-up on an actor’s quiet face could communicate grief, relief, or sudden hesitation faster than two dense paragraphs of printed prose. Meanwhile, classic radio dramas proved that carefully timed sound effects and vocal tone alone could construct entire imaginary worlds inside a listener’s mind, demonstrating that each new medium reshapes how stories pace tension and evoke emotion.",
+        "Today, interactive digital platforms allow modern audiences to participate directly inside narratives rather than simply watching passively from the sidelines. Video games let players make branching moral choices that alter endings, podcasts revive the warm intimacy of a human voice speaking directly into one’s ear, and short vertical videos condense dramatic arcs into sixty tightly edited seconds. Despite these shifting formats and tools, the core engine of storytelling remains remarkably unchanged: audiences still seek relatable characters they care about facing meaningful stakes."
+      ],
+      "kelimeler": [
+        {
+          "en": "cautionary",
+          "tr": "uyarıcı, ibret verici"
+        },
+        {
+          "en": "improvise",
+          "tr": "doğaçlama yapmak"
+        },
+        {
+          "en": "solitary",
+          "tr": "tek başına, yalnız"
+        },
+        {
+          "en": "lingering",
+          "tr": "uzun süren, üzerinde duran"
+        },
+        {
+          "en": "condense",
+          "tr": "yoğunlaştırmak, kısaltmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'these shifting formats' in paragraph 4 ('Despite these shifting formats') refer to?",
+          "secenekler": [
+            "Video games, podcasts, and short vertical videos",
+            "Rhythmic meter and repetition in epic poems",
+            "Unreliable narrators in printed novels",
+            "Evening campfires and seasonal migrations"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta 'these shifting formats' ifadesi video oyunları, podcast’ler ve kısa dikey videolar gibi güncel dijital anlatım biçimlerine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"descriptive language that creates clear pictures in the mind\".",
+          "cevap": "imagery",
+          "aciklama": "1. paragrafta 'imagery' (imgelem, canlı betimleme) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"very deep, strong, or far-reaching\".",
+          "cevap": "profound",
+          "aciklama": "3. paragrafta 'profound' (derin, köklü) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Oral storytellers used rhythm and repetition partly to help preserve long epics without written texts.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta gezgin ozanların ve büyüklerin uzun destanları yazılı sayfa olmadan kuşaklar boyu doğru hatırlayabilmek için ritmik ölçü ve tekrara dayandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Printed novels completely eliminated public oral storytelling by the end of the nineteenth century.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde basılı romanların 19. yüzyıl sonunda sözlü hikâye anlatıcılığını tamamen ortadan kaldırdığına dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did the rise of printed novels change the style of storytelling according to paragraph 2?",
+          "secenekler": [
+            "Authors were required to write exclusively in strict poetic meter",
+            "Stories became shorter because readers disliked long plots",
+            "Freed from memory aids, prose explored inner psychology and subtle moral conflicts",
+            "Novels were always performed aloud in crowded public halls"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta yazarların hafızayı kolaylaştıran kafiyelere bağlı kalmayınca düzyazının psikolojik derinliğe, güvenilmez anlatıcılara ve ince ahlaki çatışmalara yöneldiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does the author conclude about modern storytelling in paragraph 4?",
+          "secenekler": [
+            "Short videos have destroyed audience interest in character development",
+            "Interactive media still relies on caring about characters facing real stakes",
+            "Podcasts will soon replace both cinema and printed books",
+            "Modern audiences prefer stories without any dramatic conflict"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta biçimler değişse de hikâye anlatıcılığının özünün değişmediği; izleyicilerin hâlâ önem verdikleri karakterlerin anlamlı risklerle yüzleşmesini aradığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-constructed-languages-esperanto",
+      "seviye": "C1",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Engineered Tongues: The Promise and Limits of Esperanto",
+      "metin": [
+        "In 1887, an ophthalmologist named Ludwik Lejzer Zamenhof published a modest forty-page booklet in Warsaw under the pseudonym \"Doktoro Esperanto\"—meaning \"one who hopes.\" Having grown up in the fiercely multilingual city of Białystok, where Polish, Russian, Yiddish, and German communities frequently clashed amid mutual suspicion, Zamenhof became convinced that part of humanity’s recurring hostility stemmed from the absence of a neutral bridge language. His goal was never to replace native tongues, which he regarded as vital anchors of personal and cultural identity, but to offer an easy-to-learn second language belonging to no single empire or nation.",
+        "From a purely structural standpoint, Esperanto was engineered with remarkable economy and foresight. Its sixteen core grammatical rules allow zero irregular verbs, every singular noun ends cleanly in \"-o,\" adjectives consistently take \"-a,\" and transparent prefixes or suffixes generate dozens of related concepts from a single lexical root. Because spelling corresponds strictly to spoken pronunciation, dedicated learners spend weeks rather than years mastering basic mechanics. Empirical classroom trials conducted in several European countries have even suggested that studying Esperanto briefly as a preparatory \"springboard\" accelerates students’ subsequent acquisition of natural languages.",
+        "Yet linguistic elegance and logical symmetry alone rarely determine global adoption. Critics early on observed that Zamenhof’s core vocabulary drew overwhelmingly from Romance, Germanic, and Slavic roots—a sensible compromise for nineteenth-century Europe, yet far less transparent to native speakers of Mandarin, Arabic, or Swahili. More decisively, languages spread across continents through geopolitical power, maritime commerce, and cultural prestige rather than rational design. As English rode the twin engines of British imperial reach and postwar American economic and scientific dominance, Esperanto remained a passionate niche movement rather than the world’s standard auxiliary tongue.",
+        "Interestingly, while international auxiliary languages struggled to achieve mass diplomatic consensus, a vibrant parallel tradition of constructed languages—\"conlangs\"—flourished inside modern speculative fiction. Writers and trained linguists such as J.R.R. Tolkien, who invented Quenya and Sindarin long before drafting The Lord of the Rings, and Marc Okrand, creator of Klingon for Star Trek, demonstrated that invented grammars could lend extraordinary depth and historical weight to imaginary civilizations. Unlike Zamenhof’s streamlined ideal, artistic conlangs deliberately incorporate messy historical sound changes, exceptions, and irregular idioms precisely to feel authentically human.",
+        "Today, Esperanto endures in an unexpected digital renaissance more than a century after its debut. Roughly one to two million speakers worldwide exchange messages online, translate literature, attend annual international congresses, and host traveling enthusiasts through a volunteer hospitality network called Pasporta Servo. Even if Zamenhof’s utopian vision of universal peace through shared syntax remains unfulfilled, the quiet survival of Esperanto proves that a language born on a single physician’s desk can cultivate genuine community, poetry, and enduring cross-border friendship."
+      ],
+      "kelimeler": [
+        {
+          "en": "pseudonym",
+          "tr": "takma ad, mahlas"
+        },
+        {
+          "en": "stem",
+          "tr": "kaynaklanmak, doğmak"
+        },
+        {
+          "en": "subsequent",
+          "tr": "sonraki, ardından gelen"
+        },
+        {
+          "en": "auxiliary",
+          "tr": "yardımcı, destekleyici"
+        },
+        {
+          "en": "utopian",
+          "tr": "ütopik, idealist"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'His goal' in paragraph 1 ('His goal was never to replace') refer to?",
+          "secenekler": [
+            "Zamenhof’s aim in creating Esperanto",
+            "Marc Okrand’s design of Klingon",
+            "Tolkien’s method for drafting novels",
+            "The objective of European empires in Warsaw"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'His goal' ifadesi Zamenhof’un Esperanto’yu oluşturma amacına (yerel dilleri silmek yerine tarafsız bir ikinci dil sunmak) gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"based on observation or experiment rather than theory alone\".",
+          "cevap": "empirical",
+          "aciklama": "2. paragrafta 'empirical' (deneysel, gözleme dayalı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"grew vigorously and succeeded\".",
+          "cevap": "flourished",
+          "aciklama": "4. paragrafta 'flourished' (serpilip gelişti) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Zamenhof intended Esperanto to replace all existing native languages within two generations.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta Zamenhof’un amacının ana dilleri değiştirmek değil, kimliğin temeli saydığı bu dillerin yanında kolay öğrenilen tarafsız bir ikinci dil sunmak olduğu açıkça yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Esperanto’s sixteen core grammar rules contain no irregular verbs.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta Esperanto’nun on altı temel dilbilgisi kuralında düzensiz fiillere hiç yer verilmediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Esperanto fail to become the primary global auxiliary language according to paragraph 3?",
+          "secenekler": [
+            "Its spelling system was too inconsistent for schoolteachers",
+            "Global language adoption depends on political and economic power rather than rational design",
+            "European governments outlawed Esperanto congresses in the 1920s",
+            "Mandarin and Arabic speakers refused to learn any European vocabulary"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta dillerin rasyonel tasarımla değil, siyasi güç, ticaret ve kültürel prestijle yayıldığı; İngilizcenin imparatorluk ve savaş sonrası ekonomik güçle öne geçtiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do fictional \"conlangs\" in paragraph 4 differ from Zamenhof’s original design philosophy?",
+          "secenekler": [
+            "Fictional conlangs deliberately include irregular idioms and messy sound shifts for realism",
+            "Fictional conlangs have strictly sixteen rules and no irregular verbs",
+            "Fictional conlangs are designed exclusively for international diplomacy",
+            "Fictional conlangs avoid spoken pronunciation altogether"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta kurgusal dillerin Zamenhof’un yalın idealinin aksine, insani doğallık hissi vermek için kasıtlı olarak karmaşık tarihsel ses değişimleri ve düzensiz deyimler içerdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-humor-across-cultures",
+      "seviye": "C1",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Why Jokes Stumble at the Border: The Cultural Mechanics of Humor",
+      "metin": [
+        "Laughter appears on the surface to be a universal human reflex, yet anyone who has watched a foreign comedy with confused subtitles quickly realizes how fragile humor can be across cultural boundaries. Linguists and philosophers frequently explain humor through \"incongruity theory\": sudden amusement erupts when an ordinary setup leads the listener to expect one logical outcome, only for the punchline to deliver an unexpected twist. Because those baseline expectations are shaped by local habits, shared history, and unspoken social norms, what feels effortlessly clever in one city can land in awkward silence just across a national border.",
+        "One major dividing line lies in how directly different cultures express irony, exaggeration, and social criticism. British humor, for instance, famously relies on dry understatement and deadpan delivery—describing a catastrophic basement flood as \"a spot of damp weather\" without altering a single facial muscle. To audiences accustomed to warmer, more overtly expressive storytelling, this restraint can easily be misread as cold indifference or literal truth. Conversely, broad physical slapstick and exaggerated situational comedy travel far more reliably across continents because visual chaos requires minimal linguistic decoding.",
+        "Shared cultural reference points pose an equally stubborn hurdle for professional literary and screen translators. Wordplay, subtle puns, and sharp political satire depend heavily on double meanings embedded inside a specific language’s sound system and current public affairs. When a stand-up comedian riffs rapidly on a regional accent, an outdated television jingle, or a parliamentary scandal, a translator faces an unenviable dilemma: preserve the original joke alongside an exhausting explanatory footnote that kills the comic timing, or invent a local equivalent that inevitably alters the authentic cultural setting.",
+        "Beyond linguistic mechanics, societies also draw markedly different boundaries around who may legitimately be mocked and in what public setting. In some egalitarian traditions, self-deprecating humor signals personal warmth, modesty, and high social intelligence, helping speakers build rapid trust during business meetings or keynote speeches. In more strictly hierarchical contexts, however, poking fun at oneself—or teasing a senior colleague—may undermine institutional authority and trigger mutual embarrassment rather than relaxed laughter.",
+        "Recognizing why jokes misfire teaches us something profound about cross-cultural fluency. Mastering a second language means far more than acquiring accurate syntax and professional vocabulary; it requires learning the invisible scaffolding of shared historical allusions, taboos, and understatement that native speakers absorb effortlessly from childhood. When a subtle joke finally clicks in another tongue without any explanation, it often marks the quiet moment a learner stops merely translating words and starts genuinely inhabiting another social world."
+      ],
+      "kelimeler": [
+        {
+          "en": "incongruity",
+          "tr": "uyumsuzluk, bağdaşmazlık"
+        },
+        {
+          "en": "understatement",
+          "tr": "küçümseyerek/hafifleterek anlatma"
+        },
+        {
+          "en": "restraint",
+          "tr": "ölçülülük, kendini tutma"
+        },
+        {
+          "en": "unenviable",
+          "tr": "imrenilmeyecek, zorlu"
+        },
+        {
+          "en": "scaffolding",
+          "tr": "iskele, görünmez yapı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this restraint' in paragraph 2 ('this restraint can easily be misread') refer to?",
+          "secenekler": [
+            "British dry understatement and deadpan delivery",
+            "Broad physical slapstick comedy",
+            "Exhausting footnotes added by translators",
+            "Excessive laughter during business speeches"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'this restraint' ifadesi İngiliz mizahındaki duygusuz/ifadeyi bozmayan sunum ve durumu olduğundan hafif gösterme (understatement) tutumuna işaret ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"lacking comfort, embarrassing, or socially clumsy\".",
+          "cevap": "awkward",
+          "aciklama": "1. paragrafta 'awkward' (garip, mahcup edici) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"weakens or damages gradually\".",
+          "cevap": "undermine",
+          "aciklama": "4. paragrafta 'undermine' (zayıflatmak, sarsmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Visual slapstick comedy usually crosses cultural borders more easily than linguistic puns.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta fiziksel kaba güldürünün ve abartılı durum komedisinin en az düzeyde dilsel çözümleme gerektirdiği için kıtalar arasında daha güvenilir biçimde aktarıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Self-deprecating jokes are encouraged during formal ceremonies in every hierarchical society.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta daha katı hiyerarşik bağlamlarda kişinin kendiyle dalga geçmesinin kurumsal otoriteyi sarsabileceği ve karşılıklı mahcubiyet yaratabileceği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What dilemma do translators face with wordplay and political satire according to paragraph 3?",
+          "secenekler": [
+            "Whether to explain the original reference slowly in a footnote or replace it with a local equivalent",
+            "Whether to censor all parliamentary scandals from foreign films",
+            "How to shorten television jingles to fit standard subtitle lines",
+            "Why audiences prefer silent movies over translated comedies"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta çevirmenlerin ya komik zamanlamayı öldüren açıklayıcı bir dipnotla özgün şakayı korumak ya da özgün kültürel bağlamı değiştiren yerel bir karşılık üretmek arasında kaldığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does paragraph 5 suggest happens when a joke finally works for a language learner?",
+          "secenekler": [
+            "They have memorized every slang dictionary published in the country",
+            "They have begun grasping the subtle cultural allusions and norms behind the language",
+            "They no longer need to pay attention to grammar rules",
+            "They are ready to work immediately as professional comedy writers"
+          ],
+          "dogru": 1,
+          "aciklama": "5. paragrafta başka bir dilde bir şakanın açıklamasız anlaşılmasının, öğrencinin yalnızca kelime çevirmekten çıkıp o toplumun görünmez göndermelerini ve normlarını kavramaya başladığını gösterdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-written-word-to-emoji",
+      "seviye": "C1",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Punctuation With a Pulse: From Ancient Pictograms to Digital Emoji",
+      "metin": [
+        "When colorful emoji first migrated from Japanese mobile networks onto global smartphone keyboards in the early 2010s, alarmed media commentators predicted a sudden cultural regression back toward ancient hieroglyphs. Newspaper headlines warned that digital picture symbols were steadily eroding literacy and reducing complex human thought to simple cartoon faces. Yet professional linguists quickly pushed back against that panic, noting that human writing has never been a static stone monument; from Mesopotamian clay accounting tokens to modern punctuation marks, written communication has continuously adapted to solve practical expressive limitations.",
+        "Face-to-face spoken conversation carries a rich acoustic and visual soundtrack: rising intonation signals genuine curiosity, a brief pause conveys thoughtful hesitation, and a slight smile softens blunt constructive criticism. When everyday communication moved abruptly into rapid text messages and workplace emails, all of those subtle paralinguistic cues vanished overnight. In bare black-and-white text, an abrupt \"Okay.\" can easily read as cold anger or impatience rather than simple confirmation. Emoji stepped neatly into this expressive vacuum, functioning less as miniature nouns and more as emotional punctuation that restores warmth, sarcasm, or playfulness to silent pixels.",
+        "Crucially, computational linguists who analyze millions of online messages find that emoji rarely replace grammatical structure or sophisticated vocabulary. Instead, they operate smoothly alongside written clauses to disambiguate intent—clarifying immediately whether \"Look what you did\" is meant as an affectionate tease or an angry accusation. In fact, younger digital natives routinely combine traditional punctuation with shifting pragmatic nuance: placing a strict period at the end of a one-word text message can suddenly feel stern or passive-aggressive, whereas leaving it out signals casual everyday friendliness.",
+        "At the same time, visual symbols introduce subtle interpretive risks of their own across generations and devices. A single thumbs-up or smiling face may convey sincere politeness to an older manager while striking younger colleagues as chilly, sarcastic, or dismissive. Moreover, because competing software companies render the exact same Unicode character in noticeably different artistic styles across operating systems, an expression intended as mild sheepish embarrassment on one phone can appear far more dramatic or furious on another. Far from flattening language, digital iconography demands sharp new pragmatic awareness.",
+        "Seen in broad historical perspective, emoji do not mark the death of the written word; rather, they reveal how relentlessly speakers reshape new technology to preserve subtle human nuance. Just as medieval scribes invented blank spaces between words and early question marks to make silent reading effortless, today’s writers weave tiny icons into sentences to carry emotional tone across glass screens. Human language continues to evolve precisely because people insist on being truly understood—not merely decoded."
+      ],
+      "kelimeler": [
+        {
+          "en": "regression",
+          "tr": "geriye gidiş, gerileme"
+        },
+        {
+          "en": "paralinguistic",
+          "tr": "dil ötesi (ses tonu, mimik vb.)"
+        },
+        {
+          "en": "disambiguate",
+          "tr": "anlam belirsizliğini gidermek"
+        },
+        {
+          "en": "pragmatic",
+          "tr": "bağlamsal, kullanımsal"
+        },
+        {
+          "en": "relentlessly",
+          "tr": "durmaksızın, kararlılıkla"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that panic' in paragraph 1 ('pushed back against that panic') refer to?",
+          "secenekler": [
+            "Fears that emoji would destroy literacy and return writing to hieroglyphs",
+            "Complaints about Japanese mobile network pricing",
+            "Debates over Mesopotamian clay tokens",
+            "Confusion caused by Unicode rendering differences"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'that panic' ifadesi emojilerin okuryazarlığı aşındırıp yazıyı hiyerogliflere geri döndüreceği yönündeki endişelere gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"direct and plain in a way that can seem rude\".",
+          "cevap": "blunt",
+          "aciklama": "2. paragrafta 'blunt' (patavatsız, sertçe açık) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"showing fondness, warmth, or gentle caring\".",
+          "cevap": "affectionate",
+          "aciklama": "3. paragrafta 'affectionate' (şefkatli, sevgi dolu) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Linguistic studies show that emoji have largely replaced grammatical structures in modern text messages.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta araştırmacıların emojilerin nadiren dilbilgisinin veya gelişmiş söz dağarcığının yerini aldığını, bunun yerine yazılı cümlelerle birlikte niyeti netleştirdiğini bulduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Different software platforms can display the exact same Unicode emoji with noticeably different visual styles.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta yazılım şirketlerinin aynı Unicode karakterini işletim sistemleri arasında belirgin biçimde farklı sanatsal stillerde çizdiği ifade ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 2, why did emoji become so useful in digital messaging?",
+          "secenekler": [
+            "They allow users to type three times faster than standard keyboards",
+            "They supply emotional tone that vanishes when vocal cues are missing from text",
+            "They were mandated by international email standards in 2010",
+            "They translate Japanese idioms automatically into European languages"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yazılı mesajlarda ses tonu, duraksama ve gülümseme gibi dil ötesi ipuçlarının kaybolduğu, emojilerin ise duygusal noktalama işlevi görerek bu boşluğu doldurduğu anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author compare emoji to medieval scribes inventing word spaces in paragraph 5?",
+          "secenekler": [
+            "To argue that both represent practical innovations that help readers grasp written intent",
+            "To suggest that smartphones will eventually stop using punctuation marks",
+            "To prove that medieval manuscripts contained hidden cartoon faces",
+            "To warn that modern readers no longer read long printed books"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta ortaçağ kâtiplerinin sessiz okumayı kolaylaştırmak için kelime boşlukları ve soru işaretleri icat etmesi gibi, bugünkü yazarların da ekranlar arasında tonu aktarmak için emojileri kullandığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-language-of-diplomacy",
+      "seviye": "C1",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "The Fine Art of Saying Nothing Too Soon: How Diplomacy Uses Language",
+      "metin": [
+        "In everyday conversation and technical writing, direct clarity is almost universally praised as a virtue: saying precisely what one means saves valuable time and prevents costly confusion. In high-stakes international diplomacy, however, extreme bluntness can derail months of delicate preparation before rival leaders even sit down at the same negotiating table. Experienced diplomat-linguists therefore cultivate a specialized formal register built on measured understatement, conditional phrasing, and deliberate pacing—where even the subtle choice between \"deeply regret\" and \"strongly condemn\" carries calculated geopolitical weight.",
+        "One of the most celebrated instruments in this linguistic repertoire is \"constructive ambiguity.\" When opposing governments remain deadlocked over a sensitive maritime boundary or historical sovereignty claim, skilled negotiators sometimes draft treaty clauses deliberately vague enough for each side to present the signed outcome as acceptable to skeptical domestic voters. Far from mere linguistic laziness or evasion, strategic vagueness buys essential political breathing room: it halts immediate armed escalation and keeps diplomatic dialogue alive until changing conditions allow a more concrete settlement.",
+        "Modern history also illustrates how the working language of diplomacy shifts quietly alongside global economic and military power. For centuries across Europe, written Latin served as the shared legal and scholarly medium, before French eclipsed it during the seventeenth and eighteenth centuries because of its famed reputation for precision and courtly prestige. Following the First World War, English gained equal official footing at the 1919 Paris Peace Conference and gradually emerged as the primary lingua franca of multilateral summits, though the United Nations still maintains six official languages to balance symbolic global representation.",
+        "Yet relying heavily on simultaneous translation during tense political crises carries formidable practical risks. Subtle shifts in modal verbs—such as whether a binding resolution obligates a state to \"take necessary measures\" or merely \"consider appropriate steps\"—can spark decades of legal dispute among international lawyers. Even more perilous are colorful idioms or folk metaphors spoken off-script during live press briefings; a casual phrase intended as harmless domestic rhetoric can sound like an explicit military ultimatum once translated literally into another capital’s morning headlines.",
+        "For this crucial reason, seasoned conference interpreters operate under immense cognitive pressure, translating not just specialized vocabulary but delicate diplomatic register in real time. A stray adjective softened or sharpened inadvertently by mistake can alter the emotional temperature of an entire summit room. Ultimately, the carefully guarded language of diplomacy demonstrates that words do not merely describe international politics after the fact; in moments of fragile peace, calibrated syntax is often the thin bridge holding open conflict at bay."
+      ],
+      "kelimeler": [
+        {
+          "en": "register",
+          "tr": "dil düzeyi, üslup biçimi"
+        },
+        {
+          "en": "escalation",
+          "tr": "tırmanma, şiddetlenme"
+        },
+        {
+          "en": "eclipsed",
+          "tr": "gölgede bıraktı, yerini aldı"
+        },
+        {
+          "en": "multilateral",
+          "tr": "çok taraflı"
+        },
+        {
+          "en": "calibrated",
+          "tr": "ince ayarlanmış, ölçülü"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('it halts immediate armed escalation') refer to?",
+          "secenekler": [
+            "Strategic vagueness / constructive ambiguity",
+            "A domestic election campaign",
+            "The Paris Peace Conference",
+            "A literal translation error"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'it' zamiri stratejik belirsizliğe / yapıcı muğlaklığa (strategic vagueness) gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"carefully planned to achieve a specific effect\".",
+          "cevap": "calculated",
+          "aciklama": "1. paragrafta 'calculated' (hesaplı, planlı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"very dangerous or full of serious risk\".",
+          "cevap": "perilous",
+          "aciklama": "4. paragrafta 'perilous' (tehlikeli, riskli) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "French remained the sole official language of the United Nations after its founding.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta İngilizcenin Paris Barış Konferansı’ndan sonra eşit konuma geldiği ve Birleşmiş Milletlerin sembolik temsili dengelemek için altı resmi dili koruduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Small wording differences in modal verbs can trigger long-lasting legal disagreements between states.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta \"gerekli önlemleri almak\" ile \"uygun adımları değerlendirmek\" gibi ince kip/fiil farklarının on yıllarca sürecek hukuki tartışmaları tetikleyebileceği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do diplomats sometimes intentionally use \"constructive ambiguity\" in treaties?",
+          "secenekler": [
+            "To hide grammatical mistakes made by rushed translators",
+            "To let rival sides accept an interim deal and keep talks alive without immediate conflict",
+            "Because Latin and French lack precise legal vocabulary",
+            "To prevent journalists from reading official peace documents"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yapıcı muğlaklığın her iki tarafın da sonucu kendi seçmenine kabul edilebilir sunmasına imkân tanıyarak acil çatışma tırmanışını durdurduğu ve diyaloğu açık tuttuğu açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What danger is highlighted regarding off-script remarks in paragraph 4?",
+          "secenekler": [
+            "Domestic idioms translated literally abroad can be mistaken for serious threats",
+            "Interpreters refuse to translate metaphors during live press conferences",
+            "Press briefings are usually conducted only in Latin",
+            "Morning newspapers deliberately omit all quotes from foreign leaders"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta basın toplantılarında doğaçlama söylenen yerel deyim veya metaforların başka bir başkente birebir çevrildiğinde askeri ültimatom gibi algılanabileceği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-accent-bias-society",
+      "seviye": "C1",
+      "konu": "Dil, İletişim & Kültür",
+      "baslik": "Judged by the Vowel: Understanding Accent Bias in Modern Society",
+      "metin": [
+        "Within seconds of hearing an unfamiliar stranger say \"hello,\" listeners routinely form rapid, silent judgments about that person’s formal education, trustworthiness, and socioeconomic background. Sociolinguists distinguish sharply between dialect—systematic regional differences in grammar and vocabulary—and accent, which refers strictly to patterns of pronunciation, stress, and rhythm. Every speaker on earth speaks with an accent, yet modern societies rarely treat all accents as equal. Instead, the speech habits of politically and economically dominant regions tend to be elevated as \"neutral\" or \"standard,\" while working-class or foreign-influenced pronunciations are unfairly labeled defective.",
+        "Experimental psychology reveals two intertwined forces operating behind this pervasive phenomenon: learned social prejudice and cognitive processing fluency. When listeners encounter an unfamiliar accent, their auditory cortex initially works slightly harder to match incoming spoken sounds to stored mental words. Remarkably, laboratory studies show that humans frequently misinterpret this mild cognitive effort—not as an ordinary signal of personal unfamiliarity, but as vague suspicion toward the speaker’s credibility or competence. In simulated courtroom and workplace experiments, identical factual statements have been rated less persuasive simply because they were delivered in a stigmatized regional or non-native accent.",
+        "The tangible real-world consequences of this \"linguistic profiling\" extend well beyond awkward initial social impressions. Controlled housing audits conducted in multiple countries have documented landlords rejecting prospective tenants over the telephone solely because their voices signaled a minority ethnic or regional background, even when financial credentials were identical. Similarly, in corporate hiring, qualified international candidates frequently hit an invisible glass ceiling when recruiters confuse polished prestige pronunciation with genuine analytical competence, overlooking brilliant engineers, scientists, or managers whose fluent English still carries traces of their mother tongue.",
+        "Faced with such stubborn barriers, millions of ambitious professionals spend substantial money on private accent-reduction courses, hoping to erase vocal markers of origin. Linguists, however, question both the ethics and the practical necessity of placing the entire communicative burden on the speaker alone. Controlled listening studies clearly demonstrate that human ears adapt astonishingly fast: after listening attentively to an unfamiliar accent for only a few minutes, listener comprehension rates climb sharply. Effective communication, after all, is a shared two-way street rather than a solo vocal performance.",
+        "Forward-looking universities and global corporations are gradually beginning to address accent bias through structural awareness rather than demanding artificial vocal uniformity. Training hiring interviewers to separate vocal delivery style from intellectual substance, evaluating blind work samples early in recruitment, and exposing students regularly to diverse global Englishes all help dismantle unspoken vocal hierarchies. As modern workplaces grow ever more interconnected, the true mark of linguistic sophistication may lie not in sounding identical to everyone else, but in listening carefully without prejudice."
+      ],
+      "kelimeler": [
+        {
+          "en": "intertwined",
+          "tr": "iç içe geçmiş, bağlantılı"
+        },
+        {
+          "en": "credibility",
+          "tr": "güvenilirlik, inandırıcılık"
+        },
+        {
+          "en": "stigmatized",
+          "tr": "damgalanmış, küçümsenen"
+        },
+        {
+          "en": "uniformity",
+          "tr": "tekdüzelik, aynılık"
+        },
+        {
+          "en": "dismantle",
+          "tr": "yıkmak, ortadan kaldırmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this pervasive phenomenon' in paragraph 2 ('behind this pervasive phenomenon') refer to?",
+          "secenekler": [
+            "The unequal social judgment of different accents",
+            "The distinction between grammar and vocabulary",
+            "Landlords conducting telephone housing audits",
+            "Universities teaching diverse global Englishes"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'this pervasive phenomenon' ifadesi 1. paragrafta anlatılan aksanların eşit görülmemesi ve güçlü grupların aksanının üstün sayılması olgusuna gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"having flaws, incomplete, or not working properly\".",
+          "cevap": "defective",
+          "aciklama": "1. paragrafta 'defective' (kusurlu, bozuk) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"likely or expected to become something, such as a future renter\".",
+          "cevap": "prospective",
+          "aciklama": "3. paragrafta 'prospective' (potansiyel, müstakbel) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Linguists define \"accent\" as differences in both vocabulary and grammatical rules.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta dilbilgisindeki ve kelime dağarcığındaki sistematik farkların \"lehçe\" (dialect), aksanın ise yalnızca telaffuz, vurgu ve ritim örüntüleri olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Listeners’ comprehension of an unfamiliar accent improves quickly after just a few minutes of exposure.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta kontrollü dinleme çalışmalarının insan kulağının birkaç dakika dikkatli dinleme sonrasında yabancı bir aksana hızla uyum sağladığını gösterdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 2, how does \"processing fluency\" contribute to accent bias?",
+          "secenekler": [
+            "Listeners mistake the slight extra mental effort of decoding unfamiliar sounds for lower speaker credibility",
+            "People with regional accents speak significantly slower in courtrooms",
+            "The auditory cortex stops functioning when it hears non-native vowels",
+            "Speakers intentionally use harder vocabulary when talking to strangers"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta dinleyicilerin yabancı bir aksanı çözerken harcadıkları hafif ek zihinsel çabayı yanlışlıkla konuşmacının güvenilirliğine dair şüphe olarak yorumladığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What solution does paragraph 5 advocate for reducing accent bias in institutions?",
+          "secenekler": [
+            "Requiring all international students to complete accent-reduction therapy",
+            "Replacing spoken interviews entirely with automated phone screenings",
+            "Training evaluators to judge substance over vocal style and normalizing diverse accents",
+            "Standardizing a single global pronunciation rulebook across universities"
+          ],
+          "dogru": 2,
+          "aciklama": "5. paragrafta mülakatçıların ses tarzını içerikten ayırmak üzere eğitilmesi, kör iş örnekleri kullanılması ve çeşitli küresel aksanlara aşinalık kazandırılması öneriliyor."
+        }
+      ]
     }
   ]
 }
