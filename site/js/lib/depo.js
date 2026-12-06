@@ -7,6 +7,7 @@ export const SEMA_SURUMU = 1;
 export function bosDurum() {
   return {
     surum: SEMA_SURUMU,
+    sonGuncelleme: null,
     ayar: {
       tema: 'sistem', // 'sistem' | 'acik' | 'koyu'
       hafta0Pazartesi: null, // null -> plan.json'daki tarih kullanılır
@@ -52,6 +53,7 @@ export function haftaDurumuAl(durum, takvimHaftasi) {
 export function gocEt(ham) {
   const temel = bosDurum();
   if (!ham || typeof ham !== 'object') return temel;
+  if (typeof ham.sonGuncelleme === 'string') temel.sonGuncelleme = ham.sonGuncelleme;
   if (ham.ayar && typeof ham.ayar === 'object') {
     if (['sistem', 'acik', 'koyu'].includes(ham.ayar.tema)) temel.ayar.tema = ham.ayar.tema;
     if (typeof ham.ayar.hafta0Pazartesi === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ham.ayar.hafta0Pazartesi)) {

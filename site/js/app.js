@@ -2,6 +2,7 @@
 
 import { bugun, konum } from './lib/takvim.js';
 import { durumYukle, durumKaydet, haftaAnahtari, haftaDurumuAl } from './lib/depo.js';
+import { bulutAyarYukle, gistCek, gistGonder, hangisiYeni } from './lib/bulut.js';
 import { bugunCiz } from './sayfalar/bugun.js';
 import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
@@ -20,6 +21,7 @@ import {
 const icerikEl = document.getElementById('icerik');
 const ustBaslikEl = document.getElementById('ust-baslik');
 const ustHaftaEl = document.getElementById('ust-hafta-hap');
+const bulutDurumEl = document.getElementById('bulut-durum');
 const yanDurumEl = document.getElementById('yan-durum');
 const bildirimEl = document.getElementById('bildirim');
 
@@ -94,9 +96,71 @@ async function baslat() {
   let durum = durumYukle();
   temaUygula(durum.ayar.tema);
 
+  let bulutZamanlayici = null;
+
+  function bulutRozet(metin, sinif = '') {
+    if (!bulutDurumEl) return;
+    const ayar = bulutAyarYukle();
+    if (!ayar.token || !ayar.gistId) {
+      bulutDurumEl.hidden = true;
+      return;
+    }
+    bulutDurumEl.hidden = false;
+    bulutDurumEl.textContent = metin;
+    bulutDurumEl.className = `hap${sinif ? ' ' + sinif : ''}`;
+  }
+
+  async function bulutEsitle(sessiz = false) {
+    const { token, gistId } = bulutAyarYukle();
+    if (!token || !gistId) {
+      bulutRozet('');
+      return;
+    }
+    bulutRozet('☁ Eşitleniyor…', 'mavi');
+    try {
+      const bulut = await gistCek(token, gistId);
+      const karar = hangisiYeni(durum.sonGuncelleme, bulut.sonGuncelleme);
+      if (karar === 'bulut') {
+        durum = bulut.veri;
+        durum.sonGuncelleme = bulut.sonGuncelleme;
+        durumKaydet(durum);
+        temaUygula(durum.ayar.tema);
+        rotaCiz();
+        bulutRozet('☁ Eşitlendi', 'ok');
+        if (!sessiz) bildir('Buluttan güncel veriler çekildi');
+      } else {
+        await gistGonder(token, gistId, durum);
+        bulutRozet('☁ Eşitlendi', 'ok');
+        if (!sessiz) bildir('Bulutla eşitlendi');
+      }
+    } catch (err) {
+      bulutRozet('☁ Hata', 'err');
+      if (!sessiz) bildir(`Eşitleme hatası: ${err.message}`);
+    }
+  }
+
+  function bulutPlanla() {
+    const { token, gistId } = bulutAyarYukle();
+    if (!token || !gistId) return;
+    bulutRozet('☁ Kaydediliyor…', 'warn');
+    clearTimeout(bulutZamanlayici);
+    bulutZamanlayici = setTimeout(async () => {
+      try {
+        await gistGonder(token, gistId, durum);
+        bulutRozet('☁ Eşitlendi', 'ok');
+      } catch {
+        bulutRozet('☁ Hata', 'err');
+      }
+    }, 1800);
+  }
+
   const kaydet = () => {
+    durum.sonGuncelleme = new Date().toISOString();
     durumKaydet(durum);
+    bulutPlanla();
   };
+
+  bulutDurumEl?.addEventListener('click', () => bulutEsitle(false));
 
   const durumDegistir = (fn, yenidenCiz = true) => {
     fn(durum);
@@ -133,6 +197,7 @@ async function baslat() {
     paketGetir,
     bildir,
     panoyaKopyala,
+    bulutEsitle,
     bugunTarih: () => bugun(),
   };
 
@@ -243,6 +308,9 @@ async function baslat() {
 
   window.addEventListener('hashchange', rotaCiz);
   rotaCiz();
+
+  // Bulut senkronizasyonu ayarlıysa açılışta sessizce eşitle
+  bulutEsitle(true);
 
   // PWA Service Worker kaydı
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {

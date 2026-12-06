@@ -2,6 +2,7 @@
 // Kelime taraması (NGSL), Promptlar, Kaynaklar, Rehber & sözlük, İlerleme & ölçümler, Ayarlar & yedek.
 
 import { haftaDurumuAl, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
+import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
 
@@ -488,8 +489,78 @@ export function ilerlemeCiz(kok, baglam) {
 
 // ---- 6. Ayarlar ve Yedek ----
 export function ayarlarCiz(kok, baglam) {
-  const { plan, durum, durumDegistir, durumYenile, bildir } = baglam;
+  const { plan, durum, durumDegistir, durumYenile, bildir, panoyaKopyala, bulutEsitle } = baglam;
   const basTarih = durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi;
+  const bulut = bulutAyarYukle();
+  const bagli = !!(bulut.token && bulut.gistId);
+
+  // Bulut senkronizasyonu kartı (isteğe bağlı)
+  const bulutKart = document.createElement('section');
+  bulutKart.className = 'kart';
+  bulutKart.innerHTML = `
+    <div class="kart-baslik">
+      <div>
+        <h2>Otomatik bulut senkronizasyonu (İsteğe bağlı)</h2>
+        <p class="alt-yazi">Telefon ve bilgisayar arasında dosya taşımadan otomatik eşitleme için kendi GitHub hesabında gizli bir Gist kullanır. Başka kullanıcıların buna ihtiyacı yoktur; token yalnız bu tarayıcıda durur.</p>
+      </div>
+      <span class="hap ${bagli ? 'ok' : ''}">${bagli ? '☁ Bağlı' : 'Kapalı'}</span>
+    </div>
+    <ol class="gorev-adimlar" style="margin-bottom:12px">
+      <li><a href="https://github.com/settings/tokens/new?scopes=gist&description=eng-study-sync" target="_blank" rel="noopener noreferrer">GitHub Token sayfasını aç ↗</a>, yalnız <code>gist</code> kutusunu işaretleyip token üret.</li>
+      <li>İlk cihazda yalnız token’ı yapıştırıp <strong>Bağla</strong>’ya bas; gizli Gist kodu otomatik oluşur.</li>
+      <li>İkinci cihazda (ör. telefon) aynı token ve Gist kodunu gir — sonrası tamamen otomatik.</li>
+    </ol>
+    <div class="kayit-izgara">
+      <div class="alan">
+        <label for="b-token">GitHub Token (yalnız <code>gist</code> izinli)</label>
+        <input id="b-token" type="password" value="${kacir(bulut.token)}" placeholder="ghp_...">
+      </div>
+      <div class="alan">
+        <label for="b-gist">Gist Kodu (ilk cihazda boş bırak)</label>
+        <input id="b-gist" type="text" value="${kacir(bulut.gistId)}" placeholder="İlk cihaz otomatik oluşturur">
+      </div>
+    </div>
+    <div class="satir-btn" style="margin-top:14px">
+      <button type="button" class="btn birincil" id="b-bagla">${bagli ? 'Ayarları güncelle ve eşitle' : 'Bağla ve eşitle'}</button>
+      ${bagli ? '<button type="button" class="btn" id="b-esitle">Şimdi eşitle</button>' : ''}
+      ${bulut.gistId ? '<button type="button" class="btn" id="b-kopyala">Gist kodunu kopyala</button>' : ''}
+      ${bagli ? '<button type="button" class="btn tehlike" id="b-kes">Bağlantıyı kes</button>' : ''}
+    </div>
+  `;
+
+  bulutKart.querySelector('#b-bagla').addEventListener('click', async () => {
+    const token = bulutKart.querySelector('#b-token').value.trim();
+    let gistId = bulutKart.querySelector('#b-gist').value.trim();
+    if (!token) {
+      bildir('Önce GitHub token’ını yapıştır');
+      return;
+    }
+    try {
+      if (!gistId) {
+        bildir('Gizli Gist oluşturuluyor…');
+        gistId = await gistOlustur(token, baglam.durum);
+      }
+      bulutAyarKaydet({ token, gistId });
+      await bulutEsitle(false);
+      ayarlarCizYenile();
+    } catch (err) {
+      bildir(`Hata: ${err.message}`);
+    }
+  });
+  bulutKart.querySelector('#b-esitle')?.addEventListener('click', () => bulutEsitle(false));
+  bulutKart.querySelector('#b-kopyala')?.addEventListener('click', () => panoyaKopyala(bulut.gistId, 'Gist kodu kopyalandı'));
+  bulutKart.querySelector('#b-kes')?.addEventListener('click', () => {
+    bulutAyarSil();
+    bildir('Bulut bağlantısı kesildi (yerel verilerin duruyor)');
+    ayarlarCizYenile();
+  });
+
+  function ayarlarCizYenile() {
+    kok.innerHTML = '';
+    ayarlarCiz(kok, baglam);
+  }
+
+  kok.appendChild(bulutKart);
 
   const kart = document.createElement('section');
   kart.className = 'kart';
