@@ -2294,6 +2294,1056 @@
           "aciklama": "3. paragrafta ailenin her gün görebilmesi için fotoğrafı kitaplıktaki yeni bir çerçeveye koyduğu yazıyor."
         }
       ]
+    },
+    {
+      "id": "a1-tea-culture",
+      "seviye": "A1",
+      "konu": "Kültür",
+      "baslik": "Tea Around the World",
+      "metin": [
+        "Tea is one of the oldest and most popular drinks on Earth. People in many countries enjoy a warm cup of tea in the morning, after lunch, or before bed. In Turkey, black tea is served in small, tulip-shaped glasses throughout the day, and hosts always offer it to guests as a sign of friendship.",
+        "In Japan, tea is also an important part of daily life and tradition. During a traditional ceremony, a host prepares green tea slowly and carefully in front of visitors. Everyone sits quietly on the floor, watches each movement, and enjoys the calm atmosphere.",
+        "In the United Kingdom, many people drink tea with a splash of milk in the afternoon. Sometimes they eat small sandwiches or sweet biscuits alongside their cup. Even though the styles are very different, tea brings people together in every corner of the world."
+      ],
+      "kelimeler": [
+        {
+          "en": "popular",
+          "tr": "popüler, sevilen"
+        },
+        {
+          "en": "guest",
+          "tr": "misafir"
+        },
+        {
+          "en": "tradition",
+          "tr": "gelenek"
+        },
+        {
+          "en": "calm",
+          "tr": "sakin, huzurlu"
+        },
+        {
+          "en": "alongside",
+          "tr": "yanında, ile birlikte"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('hosts always offer it to guests') refer to?",
+          "secenekler": [
+            "A warm cup of coffee",
+            "Black tea",
+            "A tulip-shaped glass",
+            "Friendship"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it', ev sahiplerinin misafirlere her zaman ikram ettiği siyah çayı (black tea) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'liked by many people'.",
+          "cevap": "popular",
+          "aciklama": "1. paragrafta birçok kişi tarafından sevilen anlamına gelen 'popular' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'peaceful and quiet'.",
+          "cevap": "calm",
+          "aciklama": "2. paragrafta sakin ve huzurlu atmosfer anlamında 'calm' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Japan, people usually drink green tea with milk during a ceremony.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta Japonya’daki törende yeşil çayın özenle hazırlandığı yazıyor; süt ekledikleri ise 3. paragrafta Birleşik Krallık için söyleniyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Tea was first discovered in China more than four thousand years ago.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Çayın ilk olarak nerede veya kaç yıl önce keşfedildiği metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How is black tea usually served in Turkey?",
+          "secenekler": [
+            "In large ceramic bowls",
+            "In small, tulip-shaped glasses",
+            "With ice and lemon",
+            "With sweet biscuits on the floor"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta Türkiye’de siyah çayın küçük, lale biçimli bardaklarda sunulduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main idea of the passage?",
+          "secenekler": [
+            "Green tea is healthier than black tea.",
+            "People in different countries have different ways of enjoying tea, and it connects them.",
+            "Afternoon tea in the UK is the oldest tradition.",
+            "Tea ceremonies take several hours to prepare."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafın sonunda tarzlar farklı olsa da çayın dünyanın her yerinde insanları bir araya getirdiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-running-a-marathon",
+      "seviye": "A2",
+      "konu": "Spor",
+      "baslik": "Training for a Marathon",
+      "metin": [
+        "A marathon is a long running race of 42.195 kilometers. Every year, thousands of amateur and professional runners gather in big cities like Istanbul, Berlin, and New York to test their limits. Crossing the finish line requires months of careful preparation, not just a single day of effort.",
+        "Most beginners follow a training plan that lasts about sixteen weeks. During the first month, they run short distances three or four times a week so their muscles and joints can adapt safely. Gradually, they add longer weekend runs to build endurance, while also making sure to take rest days for recovery.",
+        "Good nutrition and sleep are just as important as running shoes. Runners eat balanced meals with enough carbohydrates for energy and drink plenty of water before and after practice. When race day finally arrives, the cheering crowds along the streets give them extra motivation to keep moving forward."
+      ],
+      "kelimeler": [
+        {
+          "en": "amateur",
+          "tr": "amatör"
+        },
+        {
+          "en": "preparation",
+          "tr": "hazırlık"
+        },
+        {
+          "en": "adapt",
+          "tr": "uyum sağlamak"
+        },
+        {
+          "en": "endurance",
+          "tr": "dayanıklılık"
+        },
+        {
+          "en": "motivation",
+          "tr": "motivasyon, istek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('give them extra motivation') refer to?",
+          "secenekler": [
+            "The cheering crowds",
+            "Balanced meals",
+            "The runners",
+            "The streets"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta 'them', yarış günü sokaklardaki kalabalığın destek verdiği koşucuları (runners) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'slowly, step by step over time'.",
+          "cevap": "gradually",
+          "aciklama": "2. paragrafta zamanla, adım adım anlamında 'Gradually' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'the ability to continue doing something difficult for a long time'.",
+          "cevap": "endurance",
+          "aciklama": "2. paragrafta dayanıklılık anlamında 'endurance' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Beginners usually train for about four months before running a marathon.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta yeni başlayanların yaklaşık on altı haftalık (yaklaşık dört ay) bir antrenman planı izlediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Professional runners never take rest days during their training.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Profesyonel koşucuların dinlenme günü alıp almadığı metinde belirtilmiyor; dinlenme günleri yeni başlayanların planında geçiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do new runners start with short distances in the first month?",
+          "secenekler": [
+            "Because marathon shoes are uncomfortable",
+            "So their muscles and joints can adjust safely",
+            "Because races are shorter in winter",
+            "To avoid eating too many carbohydrates"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ilk ay kısa mesafeler koşmalarının nedeninin kasların ve eklemlerin güvenli şekilde uyum sağlaması olduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Besides training runs, what else helps runners prepare well?",
+          "secenekler": [
+            "Running only at night",
+            "Buying the most expensive watch",
+            "Proper nutrition, water, and enough sleep",
+            "Skipping meals before weekend runs"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta iyi beslenme, uyku ve bol su içmenin koşu ayakkabıları kadar önemli olduğu anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-smartwatches",
+      "seviye": "A2",
+      "konu": "Teknoloji",
+      "baslik": "More Than Just Telling Time",
+      "metin": [
+        "A few decades ago, a wristwatch had one main job: to show the time and sometimes the date. Today, millions of people wear smartwatches on their wrists. These small devices connect to a smartphone via Bluetooth and act like a tiny computer that stays with you all day.",
+        "One of the biggest reasons people buy smartwatches is health tracking. Built-in sensors count daily steps, measure heart rate, and even record how deeply a person sleeps at night. When someone sits at a desk for too long, the watch sends a gentle reminder to stand up and stretch.",
+        "Smartwatches are also useful for quick communication. You can read short messages, check the weather forecast, or answer a phone call without taking your phone out of your pocket. However, some users complain that constant notifications can be distracting, so they turn off alerts during work or study hours."
+      ],
+      "kelimeler": [
+        {
+          "en": "device",
+          "tr": "cihaz, aygıt"
+        },
+        {
+          "en": "sensor",
+          "tr": "sensör, algılayıcı"
+        },
+        {
+          "en": "reminder",
+          "tr": "hatırlatıcı"
+        },
+        {
+          "en": "notification",
+          "tr": "bildirim"
+        },
+        {
+          "en": "distracting",
+          "tr": "dikkat dağıtıcı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 3 ('so they turn off alerts') refer to?",
+          "secenekler": [
+            "Notifications",
+            "Some users",
+            "Smartphones",
+            "Built-in sensors"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'they', sürekli bildirimlerin dikkat dağıtıcı olmasından şikâyet eden bazı kullanıcıları (some users) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'a message that helps you remember to do something'.",
+          "cevap": "reminder",
+          "aciklama": "2. paragrafta ayağa kalkıp esnemeyi hatırlatan mesaj anlamında 'reminder' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'taking your attention away from what you are doing'.",
+          "cevap": "distracting",
+          "aciklama": "3. paragrafta dikkat dağıtıcı anlamında 'distracting' kelimesi yer alıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Smartwatches use Bluetooth to connect to smartphones.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta akıllı saatlerin akıllı telefona Bluetooth ile bağlandığı açıkça yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every smartwatch has a battery that lasts for thirty days.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Akıllı saatlerin pil ömrünün ne kadar sürdüğü metinde hiç geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which health feature is NOT mentioned in paragraph 2?",
+          "secenekler": [
+            "Counting daily steps",
+            "Measuring heart rate",
+            "Checking blood sugar levels",
+            "Recording sleep quality"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta adım sayma, nabız ölçme ve uyku kaydı geçiyor; kan şekeri ölçümünden söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do some people turn off alerts on their smartwatches?",
+          "secenekler": [
+            "To save money on internet bills",
+            "Because constant notifications interrupt their focus",
+            "Because Bluetooth stops working at work",
+            "To make the watch lighter"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta sürekli bildirimlerin dikkat dağıtıcı olması nedeniyle bazı kullanıcıların çalışma veya ders saatlerinde uyarıları kapattığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-importance-of-bees",
+      "seviye": "A2",
+      "konu": "Doğa",
+      "baslik": "Why Small Bees Matter",
+      "metin": [
+        "When people see a bee flying around a garden, they sometimes feel scared of getting stung. Yet these tiny insects perform one of the most important jobs in nature. Without bees, many of the fruits, vegetables, and nuts we eat every day would become rare or disappear completely.",
+        "As bees move from flower to flower to collect sweet nectar, yellow dust called pollen sticks to their furry bodies. When they visit the next flower, some of that pollen falls off and helps the plant produce seeds and fruit. Scientists call this natural process pollination, and it keeps forests and farms alive.",
+        "Unfortunately, bee populations are dropping in many parts of the world because of habitat loss, climate change, and harmful farm chemicals. Fortunately, ordinary people can help by planting native flowers on balconies or in gardens, leaving out a shallow dish of clean water, and avoiding chemical sprays."
+      ],
+      "kelimeler": [
+        {
+          "en": "insect",
+          "tr": "böcek"
+        },
+        {
+          "en": "rare",
+          "tr": "nadir, seyrek"
+        },
+        {
+          "en": "produce",
+          "tr": "üretmek"
+        },
+        {
+          "en": "habitat",
+          "tr": "yaşam alanı"
+        },
+        {
+          "en": "harmful",
+          "tr": "zararlı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('When they visit the next flower') refer to?",
+          "secenekler": [
+            "Scientists",
+            "Bees",
+            "Seeds",
+            "Flowers"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'they', bir çiçekten diğerine nektar toplamak için giden arıları (bees) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'not common or very hard to find'.",
+          "cevap": "rare",
+          "aciklama": "1. paragrafta nadirleşmek anlamında 'rare' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'causing damage or injury'.",
+          "cevap": "harmful",
+          "aciklama": "3. paragrafta zararlı tarım kimyasalları ifadesinde 'harmful' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Bees collect pollen because they want to help plants grow seeds.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafa göre arılar tatlı nektar toplamak için çiçeklere gider; polen tüylü vücutlarına yapışır ve bir sonraki çiçeğe taşınır."
+        },
+        {
+          "tur": "dy",
+          "soru": "Planting native flowers on a balcony can help support bees.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta sıradan insanların balkonlara veya bahçelere yerli çiçekler dikerek yardım edebileceği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is pollination according to paragraph 2?",
+          "secenekler": [
+            "Making honey inside a hive",
+            "Moving pollen between flowers so plants can make seeds and fruit",
+            "Protecting gardens from cold winter weather",
+            "Cleaning dust off plant leaves"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta tozlaşmanın (pollination) arıların çiçekten çiçeğe polen taşıyarak bitkilerin tohum ve meyve üretmesine yardım etme süreci olduğu anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why are bee numbers decreasing around the world?",
+          "secenekler": [
+            "Because people are afraid of them",
+            "Because of habitat loss, climate change, and farm chemicals",
+            "Because flowers no longer make nectar",
+            "Because there are too many gardens in cities"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta arı nüfusunun azalma nedenleri yaşam alanı kaybı, iklim değişikliği ve zararlı tarım kimyasalları olarak sıralanıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-night-trains",
+      "seviye": "A2",
+      "konu": "Seyahat",
+      "baslik": "The Return of Night Trains",
+      "metin": [
+        "For many years, short flights seemed like the fastest and easiest way to travel between European cities. Recently, however, night trains have become popular again. Passengers board a train in the evening, sleep in a comfortable cabin, and wake up in the center of another city the next morning.",
+        "One major reason for this change is the environment. Trains produce much less carbon pollution than airplanes, so eco-friendly travelers prefer them for medium distances. In addition, travelers do not need to arrive two hours early for security checks or pay extra for heavy luggage.",
+        "Modern night trains offer different options for every budget, from simple reclining seats to private rooms with a small shower and fresh towels. Looking out the window at quiet villages and dark mountains under the moonlight makes the journey itself feel like a relaxing part of the holiday."
+      ],
+      "kelimeler": [
+        {
+          "en": "passenger",
+          "tr": "yolcu"
+        },
+        {
+          "en": "cabin",
+          "tr": "kabin, kompartıman"
+        },
+        {
+          "en": "pollution",
+          "tr": "kirlilik"
+        },
+        {
+          "en": "luggage",
+          "tr": "bagaj, bavul"
+        },
+        {
+          "en": "budget",
+          "tr": "bütçe"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('eco-friendly travelers prefer them') refer to?",
+          "secenekler": [
+            "Airplanes",
+            "Trains",
+            "Security checks",
+            "European cities"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them', uçaklara göre daha az karbon kirliliği üreten trenleri (trains) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'people traveling in a train, bus, or plane'.",
+          "cevap": "passengers",
+          "aciklama": "1. paragrafta yolcular anlamında 'Passengers' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'the amount of money you have available to spend'.",
+          "cevap": "budget",
+          "aciklama": "3. paragrafta her bütçeye uygun seçenekler ifadesinde 'budget' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Night train passengers must arrive at the station two hours before departure.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yolcuların güvenlik kontrolleri için iki saat erken gelmelerine gerek olmadığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Ticket prices for night trains are always cheaper than flight tickets.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Gece treni biletlerinin uçak biletlerinden her zaman daha ucuz olup olmadığı metinde karşılaştırılmıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do environmentally conscious travelers choose night trains?",
+          "secenekler": [
+            "Because trains are faster than planes",
+            "Because trains create much less carbon pollution",
+            "Because trains only travel during the day",
+            "Because airports are closed at night"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta trenlerin uçaklardan çok daha az karbon kirliliği ürettiği için çevre dostu gezginler tarafından tercih edildiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What kind of seating or sleeping options do modern night trains provide?",
+          "secenekler": [
+            "Only standing areas",
+            "Only luxury rooms with kitchens",
+            "Options from reclining seats to private rooms with a shower",
+            "Only shared beds for large groups"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta basit yatabilen koltuklardan küçük duşlu özel odalara kadar farklı seçenekler sunulduğu anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-world-kitchens",
+      "seviye": "A1",
+      "konu": "Kültür & Yemek",
+      "baslik": "Flavors from Every Kitchen",
+      "metin": [
+        "Food is one of the best ways to learn about a new culture. Every country has special dishes that use local vegetables, spices, and cooking methods passed down through families. In Italy, families often gather around a big wooden table on Sunday afternoon to share fresh pasta with tomato sauce and basil.",
+        "Across the ocean in Mexico, corn and beans are the base of many daily meals. People enjoy warm tortillas filled with grilled meat, avocado, and spicy salsa. Meanwhile, in South Korea, almost every meal comes with kimchi, a traditional dish made from fermented cabbage and chili peppers.",
+        "Today, you do not need to buy a plane ticket to taste these dishes. Large cities around the world have international restaurants, street stalls, and food markets where anyone can try new flavors, meet friendly cooks, and discover different traditions."
+      ],
+      "kelimeler": [
+        {
+          "en": "dish",
+          "tr": "yemek, tabak"
+        },
+        {
+          "en": "local",
+          "tr": "yerel"
+        },
+        {
+          "en": "spice",
+          "tr": "baharat"
+        },
+        {
+          "en": "traditional",
+          "tr": "geleneksel"
+        },
+        {
+          "en": "flavor",
+          "tr": "lezzet, tat"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'these dishes' in paragraph 3 ('to taste these dishes') refer to?",
+          "secenekler": [
+            "Only Italian tomato sauce",
+            "Special foods from different countries like pasta, tortillas, and kimchi",
+            "Fresh vegetables in a garden",
+            "Expensive plane tickets"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'these dishes', önceki paragraflarda sözü edilen makarna, tortilla ve kimchi gibi farklı ülkelere ait özel yemekleri ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'belonging to a particular area or neighborhood'.",
+          "cevap": "local",
+          "aciklama": "1. paragrafta yerel sebzeler ifadesinde 'local' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'to find something for the first time'.",
+          "cevap": "discover",
+          "aciklama": "3. paragrafta farklı gelenekleri keşfetmek anlamında 'discover' kelimesi kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Mexico, corn and beans are common ingredients in everyday cooking.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta Meksika’da mısır ve fasulyenin birçok günlük yemeğin temelini oluşturduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Kimchi is always served as a sweet dessert in South Korea.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta kimchi’nin fermente lahana ve acı biberden yapılan geleneksel bir yemek olduğu ve neredeyse her öğünün yanında geldiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do Italian families often share on Sunday according to paragraph 1?",
+          "secenekler": [
+            "Warm tortillas with avocado",
+            "Fresh pasta with tomato sauce and basil",
+            "Spicy cabbage soup",
+            "Grilled fish and rice"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta İtalya’da ailelerin pazar günleri domates soslu ve fesleğenli taze makarna paylaştığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How can people try world cuisines without traveling abroad?",
+          "secenekler": [
+            "By visiting international restaurants and food markets in big cities",
+            "By growing corn on their roofs",
+            "By watching cooking shows only",
+            "By ordering only local fast food"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta büyük şehirlerdeki uluslararası restoranlar ve yiyecek pazarları sayesinde bu tatların denenebildiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-secondhand-bookshops",
+      "seviye": "A2",
+      "konu": "Kültür",
+      "baslik": "Treasures in Secondhand Bookshops",
+      "metin": [
+        "Walking into a secondhand bookshop feels very different from entering a modern bookstore. The wooden shelves are packed from floor to ceiling with old novels, travel guides, and history books. There is often a warm smell of aged paper and ink in the air.",
+        "Many readers love secondhand shops because the prices are much lower than for new books. Students can buy textbooks for half the usual cost, while collectors search for rare editions that are no longer printed. Sometimes you even find a handwritten note or a forgotten postcard tucked inside the pages.",
+        "Buying used books is also a smart choice for the planet. Instead of throwing old books away, readers give them a second life and save paper at the same time. In a fast digital world, these quiet little shops remind us to slow down and enjoy the simple pleasure of reading."
+      ],
+      "kelimeler": [
+        {
+          "en": "shelf",
+          "tr": "raf"
+        },
+        {
+          "en": "collector",
+          "tr": "koleksiyoncu"
+        },
+        {
+          "en": "edition",
+          "tr": "baskı, basım"
+        },
+        {
+          "en": "handwritten",
+          "tr": "el yazısı"
+        },
+        {
+          "en": "pleasure",
+          "tr": "keyif, zevk"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('give them a second life') refer to?",
+          "secenekler": [
+            "Students",
+            "Old books",
+            "Wooden shelves",
+            "Digital screens"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'them', çöpe atılmak yerine ikinci bir hayat verilen eski kitapları (old books) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'completely filled'.",
+          "cevap": "packed",
+          "aciklama": "1. paragrafta rafların yerden tavana kadar dolu olması 'packed' kelimesiyle anlatılıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'a feeling of enjoyment or happiness'.",
+          "cevap": "pleasure",
+          "aciklama": "3. paragrafta okumanın basit keyfi ifadesinde 'pleasure' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Secondhand bookshops usually sell books at lower prices than new bookstores.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta ikinci el kitapçılarda fiyatların yeni kitaplara göre çok daha düşük olduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most secondhand bookshops stay open until midnight on weekends.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — İkinci el kitapçıların çalışma saatleri metinde belirtilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What unexpected thing might a reader find inside a used book?",
+          "secenekler": [
+            "A free ticket to a movie",
+            "A handwritten note or an old postcard",
+            "A brand-new tablet",
+            "A library membership card"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta sayfaların arasında el yazısıyla bir not veya unutulmuş bir kartpostal bulunabileceği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is buying used books good for the environment?",
+          "secenekler": [
+            "Because old books use less electricity",
+            "Because it stops old books from being thrown away and reuses them",
+            "Because shops do not use wooden shelves",
+            "Because collectors burn rare editions"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta eski kitapları çöpe atmak yerine onlara ikinci bir hayat vermenin gezegen için akıllıca bir seçim olduğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-music-and-walking",
+      "seviye": "A1",
+      "konu": "Spor & Kültür",
+      "baslik": "Walking to the Beat",
+      "metin": [
+        "Every morning, Deniz puts on her comfortable sneakers, places her earphones in her ears, and goes for a thirty-minute walk in her neighborhood. She enjoys looking at the trees and morning sky, and she believes that listening to music makes a simple walk feel much shorter and more enjoyable.",
+        "Fast, cheerful songs give her extra energy when she feels sleepy after waking up. On days when she feels stressed about school or work, she chooses soft piano music instead. The gentle melody helps her breathe deeply, relax her shoulders, and clear her mind before the busy day begins.",
+        "Doctors say that walking every day is great for the heart, lungs, and leg muscles. However, they also advise walkers to keep the music volume at a safe level so they can still hear cars, bicycles, and people around them on busy streets."
+      ],
+      "kelimeler": [
+        {
+          "en": "sneakers",
+          "tr": "spor ayakkabı"
+        },
+        {
+          "en": "neighborhood",
+          "tr": "mahalle, çevre"
+        },
+        {
+          "en": "cheerful",
+          "tr": "neşeli"
+        },
+        {
+          "en": "gentle",
+          "tr": "yumuşak, nazik"
+        },
+        {
+          "en": "volume",
+          "tr": "ses seviyesi"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 3 ('so they can still hear cars') refer to?",
+          "secenekler": [
+            "Doctors",
+            "Walkers",
+            "Cars",
+            "Earphones"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'they', etraftaki arabaları ve bisikletleri duyabilmesi gereken yürüyüşçüleri (walkers) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'happy and positive'.",
+          "cevap": "cheerful",
+          "aciklama": "2. paragrafta neşeli şarkılar ifadesinde 'cheerful' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'to tell someone what you think they should do'.",
+          "cevap": "advise",
+          "aciklama": "3. paragrafta doktorların yürüyüşçülere tavsiyede bulunması 'advise' fiiliyle anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Deniz walks for two hours every single morning.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta Deniz’in her sabah otuz dakikalık bir yürüyüşe çıktığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Deniz sometimes listens to podcasts instead of music.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Deniz’in müzik yerine podcast dinleyip dinlemediği metinde geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What kind of music does Deniz choose when she feels stressed?",
+          "secenekler": [
+            "Loud rock music",
+            "Fast dance songs",
+            "Soft piano music",
+            "No music at all"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta stresli hissettiği günlerde yumuşak piyano müziği seçtiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why should walkers keep their music volume low?",
+          "secenekler": [
+            "To save battery on their phone",
+            "So they can hear traffic and people around them",
+            "Because loud music makes people walk slower",
+            "To help their sneakers last longer"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yürüyüşçülerin arabaları, bisikletleri ve etraftaki insanları duyabilmeleri için ses seviyesini güvenli düzeyde tutmaları gerektiği yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-solar-energy",
+      "seviye": "A2",
+      "konu": "Teknoloji & Doğa",
+      "baslik": "Power from the Sun",
+      "metin": [
+        "Every hour, the sun sends enough light to Earth to power the entire world for a whole year. To capture this clean energy, engineers use special flat devices called solar panels. You can often see these dark blue panels on the roofs of houses, schools, and factories.",
+        "Inside a solar panel, tiny cells turn sunlight directly into electricity without burning coal or oil. This means solar power does not release smoke or harmful gases into the air. Over the past ten years, the cost of solar panels has dropped sharply, making them affordable for many more families.",
+        "Of course, solar energy has one clear challenge: the sun does not shine at night or during heavy storms. To solve this problem, modern systems use large batteries to store extra daytime electricity so homes and schools can keep their lights and computers on after sunset."
+      ],
+      "kelimeler": [
+        {
+          "en": "capture",
+          "tr": "yakalamak, toplamak"
+        },
+        {
+          "en": "entire",
+          "tr": "tüm, bütün"
+        },
+        {
+          "en": "affordable",
+          "tr": "uygun fiyatlı"
+        },
+        {
+          "en": "challenge",
+          "tr": "zorluk"
+        },
+        {
+          "en": "store",
+          "tr": "depolamak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('making them affordable for many more families') refer to?",
+          "secenekler": [
+            "Tiny cells",
+            "Solar panels",
+            "Harmful gases",
+            "Factories"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'them', fiyatı son on yılda düşen ve aileler için uygun hale gelen güneş panellerini (solar panels) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means 'reasonably priced; not too expensive'.",
+          "cevap": "affordable",
+          "aciklama": "2. paragrafta aileler için ulaşılabilir fiyatlı anlamında 'affordable' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'to keep something for future use'.",
+          "cevap": "store",
+          "aciklama": "3. paragrafta gündüz üretilen fazla elektriği depolamak anlamında 'store' fiili kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Solar panels need to burn coal in order to produce electricity.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta güneş panellerinin kömür veya petrol yakmadan güneş ışığını doğrudan elektriğe çevirdiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Germany currently has the largest number of solar panels in Europe.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde Almanya’dan veya Avrupa ülkelerinin güneş paneli sayılarından söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What problem does solar energy face according to paragraph 3?",
+          "secenekler": [
+            "Solar panels are too heavy for roofs.",
+            "The sun does not shine at night or in heavy storms.",
+            "Solar power produces too much smoke.",
+            "Batteries cannot hold electricity for more than an hour."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta güneş enerjisinin açık zorluğunun gece veya şiddetli fırtınalarda güneşin parlamaması olduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do modern solar systems provide power after sunset?",
+          "secenekler": [
+            "They connect to wind turbines.",
+            "They use large batteries to save daytime electricity.",
+            "They turn off all lights automatically.",
+            "They reflect moonlight onto the panels."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta gün batımından sonra evlerin ışıklarını açık tutmak için gündüz üretilen fazla elektriği depolayan büyük piller kullanıldığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-city-parks",
+      "seviye": "A1",
+      "konu": "Doğa & Şehir",
+      "baslik": "Green Spaces in Busy Cities",
+      "metin": [
+        "Big cities are full of tall buildings, busy roads, and noisy traffic. In the middle of all this movement, city parks offer a quiet green space where everyone can relax. Tall trees give cool shade on hot summer days, and colorful flowers brighten up the walking paths.",
+        "People visit parks for many different reasons. Early in the morning, joggers run along the tracks while older neighbors sit on wooden benches to read the newspaper. On weekends, children play on the swings and families spread blankets on the grass for a simple lunch.",
+        "Parks are not only nice places to visit; they also keep cities healthy and cool. Trees clean the air, reduce street noise, and provide safe homes for birds and squirrels. A city with plenty of green parks is a happier and more peaceful place for all its residents."
+      ],
+      "kelimeler": [
+        {
+          "en": "shade",
+          "tr": "gölge"
+        },
+        {
+          "en": "path",
+          "tr": "patika, yürüyüş yolu"
+        },
+        {
+          "en": "bench",
+          "tr": "bank"
+        },
+        {
+          "en": "reduce",
+          "tr": "azaltmak"
+        },
+        {
+          "en": "resident",
+          "tr": "şehir sakini"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 3 ('they also keep cities healthy') refer to?",
+          "secenekler": [
+            "Tall buildings",
+            "Parks",
+            "Birds and squirrels",
+            "Busy roads"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'they', yalnızca ziyaret edilecek güzel yerler olmakla kalmayıp şehirleri sağlıklı tutan parkları (parks) ifade eder."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means 'a cool, dark area where sunlight does not reach'.",
+          "cevap": "shade",
+          "aciklama": "1. paragrafta sıcak yaz günlerinde serin gölge anlamında 'shade' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means 'to make something smaller or less'.",
+          "cevap": "reduce",
+          "aciklama": "3. paragrafta sokak gürültüsünü azaltmak anlamında 'reduce' fiili kullanılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "City parks are only used by children on weekends.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta sabahları koşucuların ve gazete okuyan yaşlı komşuların, hafta sonları ise çocukların ve ailelerin parkı kullandığı anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most city parks have free Wi-Fi for visitors.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Parklarda ücretsiz Wi-Fi olup olmadığı metinde geçmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do trees in city parks help the environment?",
+          "secenekler": [
+            "They make traffic move faster.",
+            "They clean the air, lower noise, and shelter animals.",
+            "They block all the walking paths.",
+            "They replace wooden benches."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta ağaçların havayı temizlediği, sokak gürültüsünü azalttığı ve kuşlar ile sincaplara yuva sağladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do families often do in the park on weekends?",
+          "secenekler": [
+            "Build tall buildings",
+            "Sit on blankets on the grass for a simple lunch",
+            "Read newspapers on the tracks",
+            "Drive cars along the paths"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ailelerin hafta sonları basit bir öğle yemeği için çimlerin üzerine örtü serdiği yazıyor."
+        }
+      ]
     }
   ]
 }
