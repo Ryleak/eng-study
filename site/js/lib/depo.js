@@ -30,6 +30,8 @@ export function bosDurum() {
     },
     // Okuma parçaları ilerlemesi: { [parcaId]: { dogru, toplam, wpm, tarih } }
     okuma: {},
+    // Gramer modülü ilerlemesi: { [konuId]: { okundu, dogru, toplam, enIyi, tarih } }
+    gramer: {},
   };
 }
 
@@ -95,6 +97,9 @@ export function gocEt(ham) {
   }
   if (ham.okuma && typeof ham.okuma === 'object') {
     temel.okuma = { ...ham.okuma };
+  }
+  if (ham.gramer && typeof ham.gramer === 'object') {
+    temel.gramer = { ...ham.gramer };
   }
   return temel;
 }
