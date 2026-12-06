@@ -7544,6 +7544,1060 @@
           "aciklama": "2. paragrafta fener balığının av çekmek için parlayan yem kullandığı, derin deniz kalamarlarının ise yırtıcıları şaşırtıp kaçmak için parlayan sıvı saldığı belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "b1-four-day-workweek",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "The Four-Day Workweek: Working Smarter, Not Longer",
+      "metin": [
+        "For more than a century, the five-day workweek felt like an unbreakable rule of modern life. Henry Ford helped popularize the forty-hour schedule in 1926, arguing that well-rested factory workers produced more and also had time to buy the cars they built. Today, however, many economists and company leaders are questioning whether five days at a desk still make sense in a digital economy. As burnout rises and technology speeds up daily tasks, businesses from Iceland to Japan have begun testing a four-day workweek with no cut in pay.",
+        "In 2022, one of the largest trials took place in the United Kingdom, involving sixty-one companies and nearly three thousand employees. Instead of cramming forty hours into four exhausting days, most firms used the 100-80-100 model: workers kept one hundred percent of their salary while working eighty percent of the hours, provided they maintained full productivity. To achieve this, teams eliminated unnecessary meetings, limited casual chat interruptions, and automated repetitive reports so that focused work could happen faster.",
+        "The results surprised even skeptical managers. Over ninety percent of participating companies decided to continue the shorter schedule after the trial ended, and revenue actually grew slightly on average. Employees reported lower stress, better sleep, and fewer sick days, while turnover dropped sharply. Critics still warn that hospitals, retail stores, and restaurants cannot easily close for three days a week without hiring extra staff. Even so, the experiment has proved that measuring output rather than hours spent in a chair can benefit both workers and employers."
+      ],
+      "kelimeler": [
+        {
+          "en": "burnout",
+          "tr": "tükenmişlik"
+        },
+        {
+          "en": "productivity",
+          "tr": "verimlilik"
+        },
+        {
+          "en": "repetitive",
+          "tr": "tekrarlayıcı, tekdüze"
+        },
+        {
+          "en": "skeptical",
+          "tr": "şüpheci"
+        },
+        {
+          "en": "revenue",
+          "tr": "gelir, ciro"
+        },
+        {
+          "en": "turnover",
+          "tr": "işten ayrılma oranı, personel devri"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('buy the cars they built') refer to?",
+          "secenekler": [
+            "Factory workers",
+            "Company leaders",
+            "Modern economists",
+            "Japanese businesses"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'they' zamiri kendi ürettikleri arabaları satın alacak vakti olan fabrika işçilerini (factory workers) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"extreme physical or mental tiredness caused by overwork\".",
+          "cevap": "burnout",
+          "aciklama": "1. paragrafta 'burnout' (tükenmişlik) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"total income earned by a company\".",
+          "cevap": "revenue",
+          "aciklama": "3. paragrafta 'revenue' (gelir, ciro) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the UK trial, workers had to accept a twenty percent pay cut.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta 100-80-100 modelinde çalışanların maaşlarının yüzde yüzünü koruduğu açıkça belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most participating UK companies were technology startups with fewer than ten staff.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 2. paragrafta 61 şirket ve yaklaşık 3 bin çalışandan söz ediliyor ancak şirketlerin büyüklüğü veya sektörü verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did companies maintain full productivity during the four-day trial?",
+          "secenekler": [
+            "By asking staff to work late every night without breaks",
+            "By cutting unnecessary meetings and automating routine reports",
+            "By closing their offices to customers on Wednesdays",
+            "By replacing senior managers with temporary contractors"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ekiplerin gereksiz toplantıları kaldırdığı, sohbet kesintilerini azalttığı ve tekrarlayıcı raporları otomatikleştirdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why might the four-day model be harder for hospitals and restaurants?",
+          "secenekler": [
+            "Their employees prefer working five or six days a week.",
+            "They cannot easily close for three days without hiring extra staff.",
+            "Technology cannot automate any part of medical care or cooking.",
+            "Governments forbid shorter workweeks in the service sector."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta hastanelerin, mağazaların ve restoranların ek personel almadan haftada üç gün kolayca kapanamayacağı uyarısı yer alıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-minimalist-living",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "Less Stuff, More Space: The Rise of Minimalist Living",
+      "metin": [
+        "Walk into a typical modern home and you will likely find closets packed with unworn jackets, drawers full of forgotten cables, and kitchen shelves crowded with single-use gadgets. Over the past few decades, cheaper manufacturing and one-click online shopping have made buying things effortless. Yet psychologists have noticed an unexpected problem: owning too many possessions often creates daily stress and anxiety rather than comfort. In response, a growing number of people are turning toward minimalism—a lifestyle focused on keeping only what truly adds value, usefulness, or genuine joy to everyday life.",
+        "Minimalism does not mean living in an empty white room with a single chair and one spoon. Instead, it encourages intentional choices before bringing any new item through the front door. Many followers practice simple rules, such as donating one old shirt whenever they buy a new one, or waiting thirty days before purchasing a non-essential product. During that waiting period, the sudden urge to buy often fades away, saving both money and valuable storage space across the entire home.",
+        "Beyond tidier bedrooms and cleaner desks, this mindset frequently improves financial health and mental clarity. People who spend less on impulsive purchases can pay off debt faster, build emergency savings, or redirect their monthly budget toward travel and shared experiences. Studies on consumer well-being consistently show that memories from a concert, a family meal, or a weekend trip bring longer-lasting satisfaction than new clothes or electronics. By owning less, minimalists argue they actually gain more time, freedom, and lasting peace of mind."
+      ],
+      "kelimeler": [
+        {
+          "en": "possessions",
+          "tr": "eşyalar, sahip olunan şeyler"
+        },
+        {
+          "en": "intentional",
+          "tr": "bilinçli, kasıtlı"
+        },
+        {
+          "en": "urge",
+          "tr": "dürtü, güçlü istek"
+        },
+        {
+          "en": "impulsive",
+          "tr": "dürtüsel, düşünmeden yapılan"
+        },
+        {
+          "en": "satisfaction",
+          "tr": "tatmin, memnuniyet"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('Instead, it encourages intentional choices') refer to?",
+          "secenekler": [
+            "An empty white room",
+            "Online shopping",
+            "Minimalism",
+            "Storage space"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'it' zamiri bir önceki cümlede tanımlanan minimalizmi (minimalism) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"requiring no hard work; easy\".",
+          "cevap": "effortless",
+          "aciklama": "1. paragrafta 'effortless' (zahmetsiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"done suddenly without careful thought or planning\".",
+          "cevap": "impulsive",
+          "aciklama": "3. paragrafta 'impulsive' (dürtüsel) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "True minimalists are strictly expected to own only one chair and one spoon.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta minimalizmin tek sandalye ve tek kaşıkla boş beyaz bir odada yaşamak anlamına gelmediği özellikle vurgulanıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Minimalism first became popular in Tokyo during the 1980s.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde minimalizmin köken yılına veya hangi şehirde doğduğuna dair bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main purpose of waiting thirty days before buying a non-essential item?",
+          "secenekler": [
+            "To wait for the store to send a free jacket",
+            "To see if the sudden desire to buy disappears over time",
+            "To collect thirty old shirts for a local charity",
+            "To give delivery trucks time to reach distant towns"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta otuz günlük bekleme süresinde ani satın alma dürtüsünün çoğu zaman kaybolduğu, böylece hem para hem de alan tasarrufu sağlandığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, what brings longer-lasting happiness to consumers?",
+          "secenekler": [
+            "Buying the newest electronics every month",
+            "Filling closets with cheap fashion items",
+            "Shared experiences such as concerts or trips",
+            "Keeping emergency cash hidden in kitchen drawers"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta konser veya hafta sonu gezisi gibi deneyimlerden kalan anıların yeni kıyafet veya elektronikten daha kalıcı tatmin verdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-barter-to-money",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "From Shells to Coins: How Money Replaced Barter",
+      "metin": [
+        "Imagine trying to buy a pair of leather shoes when you only have three heavy baskets of fresh apples to offer. If the shoemaker dislikes apples or already has plenty at home, you leave empty-handed—unless you find a local baker who wants apples and can trade warm bread for shoes. Economists call this awkward challenge the double coincidence of wants. Early human communities managed direct barter among neighbors who trusted one another, yet as towns grew larger and strangers began trading across long distances, simple swapping became painfully slow and unreliable.",
+        "To solve this problem, societies started using commodity money—everyday objects that nearly everyone valued and gladly accepted in exchange. Around the world, people traded salt blocks, cacao beans, tea bricks, and cowrie shells. Cowrie shells were especially popular across Asia and Africa because they were durable, lightweight, hard to fake, and easy to count. However, carrying heavy sacks of grain or hundreds of shells across mountain roads and desert trails remained inconvenient and risky for merchants traveling between distant kingdoms.",
+        "Around 600 BCE, the ancient kingdom of Lydia, located in modern-day western Turkey, introduced a major breakthrough: standardized metal coins made from electrum, a natural mix of gold and silver. Each coin carried an official royal stamp guaranteeing its exact weight and purity, so merchants no longer needed to weigh raw metal at every busy market stall. Coins quickly spread across the Mediterranean world, accelerating daily trade and eventually paving the way for paper banknotes and today’s instant digital payments."
+      ],
+      "kelimeler": [
+        {
+          "en": "awkward",
+          "tr": "zahmetli, elverişsiz"
+        },
+        {
+          "en": "durable",
+          "tr": "dayanıklı"
+        },
+        {
+          "en": "inconvenient",
+          "tr": "zahmetli, kullanışsız"
+        },
+        {
+          "en": "standardized",
+          "tr": "standartlaştırılmış"
+        },
+        {
+          "en": "purity",
+          "tr": "saflık, ayar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('because they were durable') refer to?",
+          "secenekler": [
+            "Salt blocks",
+            "Cacao beans",
+            "Cowrie shells",
+            "Mountain roads"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'they' zamiri Asya ve Afrika'da dayanıklı ve hafif oldukları için yaygın kullanılan deniz kabuklarını (cowrie shells) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"strong enough to last a long time without breaking\".",
+          "cevap": "durable",
+          "aciklama": "2. paragrafta 'durable' (dayanıklı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"an important new discovery or development\".",
+          "cevap": "breakthrough",
+          "aciklama": "3. paragrafta 'breakthrough' (çığır açan yenilik) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Lydia was the first kingdom in history to print paper banknotes.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta Lidya krallığının elektron madeninden standart metal sikkeler çıkardığı, kâğıt banknotların ise daha sonra geldiği anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "A single Lydian electrum coin could usually buy ten sheep.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde Lidya sikkelerinin alım gücüne veya koyun cinsinden değerine dair bir bilgi verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does \"the double coincidence of wants\" describe in paragraph 1?",
+          "secenekler": [
+            "Two bakers competing to sell bread in the same town",
+            "Both traders having to want what the other person is offering",
+            "Merchants stealing apples before reaching a distant market",
+            "Neighbors refusing to trade unless they use gold coins"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta elma sahibinin ayakkabıcıyla doğrudan takas yapabilmesi için ayakkabıcının da elma istemesi gerektiği anlatılarak bu kavram açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Lydian coins speed up trade across the Mediterranean?",
+          "secenekler": [
+            "They could be eaten during long mountain journeys.",
+            "Their royal stamp removed the need to weigh raw metal at each sale.",
+            "They were much lighter than paper banknotes.",
+            "Every king forced merchants to trade only in salt and tea."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta resmi kraliyet damgasının ağırlığı ve saflığı garanti ettiği, böylece tüccarların her tezgâhta ham metal tartmasına gerek kalmadığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-birth-of-credit-cards",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "A Forgotten Wallet: The Surprising Birth of the Credit Card",
+      "metin": [
+        "Today, tapping a plastic card or a smartphone at a checkout counter takes less than two seconds. Yet the modern credit card grew out of an embarrassing dinner in New York City in 1949. According to company history, businessman Frank McNamara invited clients to Major’s Cabin Grill, a popular Manhattan restaurant near the Empire State Building. When the bill arrived at the end of the meal, McNamara reached into his pocket and suddenly realized he had left his wallet in another suit back at home.",
+        "His wife eventually rescued him by driving across town with cash, but McNamara vowed never to face that awkward situation again. Together with his lawyer, Ralph Schneider, he designed a small cardboard card called the Diners Club Card in 1950. At first, only fourteen New York restaurants accepted it, and about two hundred customers—mostly McNamara’s close friends and colleagues—carried the card in their pockets. Every month, members received a single paper statement and had to pay their entire balance in full without delay.",
+        "The idea spread much faster than anyone had expected. Within a single year, tens of thousands of busy travelers were using Diners Club cards at hotels, airlines, and car rental agencies across the entire country. Soon after, major banks noticed the growing opportunity and launched general-purpose plastic cards that allowed customers to borrow money over several months instead of paying everything back at once. From one forgotten wallet came a global payment system that completely reshaped how the modern world shops and borrows."
+      ],
+      "kelimeler": [
+        {
+          "en": "embarrassing",
+          "tr": "utandırıcı, mahcup edici"
+        },
+        {
+          "en": "rescued",
+          "tr": "kurtardı"
+        },
+        {
+          "en": "statement",
+          "tr": "hesap özeti, ekstre"
+        },
+        {
+          "en": "balance",
+          "tr": "bakiye, kalan tutar"
+        },
+        {
+          "en": "reshaped",
+          "tr": "yeniden şekillendirdi"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('only fourteen New York restaurants accepted it') refer to?",
+          "secenekler": [
+            "A paper statement",
+            "The Diners Club Card",
+            "Cash from his wife",
+            "Another suit"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'it' zamiri ilk başta yalnızca on dört New York restoranının kabul ettiği Diners Club Card'ı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"promised seriously to do something\".",
+          "cevap": "vowed",
+          "aciklama": "2. paragrafta 'vowed' (yemin etti, kesin karar verdi) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"started or introduced a new product or service\".",
+          "cevap": "launched",
+          "aciklama": "3. paragrafta 'launched' (piyasaya sürdü, başlattı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The first Diners Club Card allowed members to repay their debt slowly over several years.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta üyelerin her ay tek bir kâğıt ekstre alıp tüm bakiyeyi eksiksiz ödemek zorunda olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Frank McNamara’s restaurant bill in 1949 was more than five hundred dollars.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 1. paragrafta akşam yemeği hesabının geldiği yazıyor ancak tutarı hakkında bilgi verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How was Frank McNamara able to pay for the 1949 dinner?",
+          "secenekler": [
+            "He washed dishes in the restaurant kitchen.",
+            "His lawyer paid with a cardboard card.",
+            "His wife drove across town and brought cash.",
+            "The restaurant owner gave him the meal for free."
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta eşinin şehrin öbür ucundan nakit parayla gelip onu kurtardığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did later bank cards differ from the early Diners Club Card?",
+          "secenekler": [
+            "They were made of wood instead of cardboard.",
+            "They could only be used at fourteen Manhattan restaurants.",
+            "They let users borrow money across several months.",
+            "They required customers to pay in cash before every meal."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta büyük bankaların çıkardığı plastik kartların borcu tek seferde ödemek yerine birkaç aya yayarak borçlanmaya izin verdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-fast-fashion-cost",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "Fifty-Two Seasons a Year: The Hidden Cost of Fast Fashion",
+      "metin": [
+        "Not long ago, clothing stores refreshed their collections four times a year: spring, summer, autumn, and winter. Today, however, many global fashion brands operate on roughly fifty-two micro-seasons, releasing new styles online almost every single week. This rapid business model, known as fast fashion, turns expensive runway trends into cheap garments within days. Shoppers enjoy low prices and endless variety on their phone screens, yet the real price of a ten-dollar shirt rarely appears on its tiny paper price tag.",
+        "Behind those bright store windows lies an enormous environmental footprint that most buyers never witness. Producing a single cotton shirt requires roughly two thousand seven hundred liters of water, enough for one person to drink for more than two years. Meanwhile, inexpensive polyester fabrics are spun from fossil fuels and shed tiny plastic fibers into rivers and oceans every time they are washed. Because trends change so rapidly, millions of tons of barely worn clothes end up burned or buried in huge landfills each year.",
+        "The human cost can be equally troubling for communities around the world. To keep retail prices extremely low, companies often outsource sewing to factories in developing nations where wages remain minimal and safety rules are poorly enforced. Fortunately, consumer awareness is slowly shifting in a healthier direction. A growing movement encourages buyers to repair damaged items, shop at secondhand stores, and choose fewer durable pieces rather than chasing weekly trends. When people wear a garment twice as long, they cut its environmental impact nearly in half."
+      ],
+      "kelimeler": [
+        {
+          "en": "garments",
+          "tr": "giysiler, kıyafetler"
+        },
+        {
+          "en": "footprint",
+          "tr": "ayak izi (çevresel etki)"
+        },
+        {
+          "en": "shed",
+          "tr": "dökmek, salmak"
+        },
+        {
+          "en": "outsource",
+          "tr": "dış kaynak kullanmak, fason yaptırmak"
+        },
+        {
+          "en": "enforced",
+          "tr": "uygulanan, denetlenen"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('every time they are washed') refer to?",
+          "secenekler": [
+            "Bright store windows",
+            "Fossil fuels",
+            "Inexpensive polyester fabrics",
+            "Huge landfills"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'they' zamiri her yıkandığında nehirlere minik plastik lifler salan ucuz polyester kumaşları (inexpensive polyester fabrics) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"pieces of clothing\".",
+          "cevap": "garments",
+          "aciklama": "1. paragrafta 'garments' (giysiler) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"broken, torn, or harmed in some way\".",
+          "cevap": "damaged",
+          "aciklama": "3. paragrafta 'damaged' (hasarlı, yıpranmış) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most fast fashion brands still release new clothing collections only four times a year.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta küresel moda markalarının çoğunun yılda yaklaşık 52 mikro sezonla neredeyse her hafta yeni modeller çıkardığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Secondhand clothing shops are currently banned in several European capitals.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta ikinci el mağazalardan alışverişin teşvik edildiği yazıyor ancak yasaklarla ilgili bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does polyester clothing pollute waterways according to paragraph 2?",
+          "secenekler": [
+            "It absorbs drinking water directly from city rivers.",
+            "It releases tiny plastic fibers during washing.",
+            "It turns into cotton waste inside store windows.",
+            "It blocks sunlight from reaching mountain lakes."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ucuz polyester kumaşların her yıkamada nehirlere küçük plastik lifler saldığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happens when shoppers wear a piece of clothing twice as long?",
+          "secenekler": [
+            "Factory wages automatically double within a month.",
+            "Cotton farms stop needing water for two years.",
+            "The garment’s environmental impact is cut nearly in half.",
+            "Fashion brands stop using paper price tags."
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafın son cümlesinde bir giysinin iki kat daha uzun süre giyilmesinin çevresel etkisini neredeyse yarıya indirdiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-global-food-waste",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "From Farm to Landfill: Why So Much Food Goes to Waste",
+      "metin": [
+        "Around one-third of all food produced for human consumption is never eaten. According to United Nations estimates, roughly one billion tons of edible food are lost or thrown away every single year, even while millions of families around the globe struggle with daily hunger. Strangely, this massive waste does not happen in just one single place. Food disappears along the entire journey from muddy fields to restaurant plates and home kitchens, and the main causes look quite different depending on where you live.",
+        "In lower-income regions, most waste happens early in the supply chain before food ever reaches a local market. Without refrigerated trucks, sealed storage rooms, or smooth paved roads, fresh tomatoes, fish, and milk can spoil quickly in hot weather. In wealthier countries, by contrast, the biggest losses occur inside brightly lit supermarkets and family kitchens. Retailers reject curved cucumbers or slightly bruised apples because shoppers prefer spotless produce, while busy households toss leftovers after misreading confusing \"best before\" date labels.",
+        "Food waste is not merely a lost meal or wasted household money; it is also a hidden climate problem. When rotting vegetables and stale bread sit buried in oxygen-free landfills, they release methane, a dangerous greenhouse gas far more potent than carbon dioxide over short periods. Fortunately, practical solutions are spreading rapidly across major cities. Several countries now require large supermarkets to donate unsold goods to local food banks, while smartphone apps let neighborhood bakeries and cafes sell leftover meals at half price just before closing time."
+      ],
+      "kelimeler": [
+        {
+          "en": "edible",
+          "tr": "yenilebilir"
+        },
+        {
+          "en": "spoil",
+          "tr": "bozulmak, çürümek"
+        },
+        {
+          "en": "spotless",
+          "tr": "lekesiz, kusursuz"
+        },
+        {
+          "en": "potent",
+          "tr": "güçlü, etkili"
+        },
+        {
+          "en": "unsold",
+          "tr": "satılmamış"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 3 ('they release methane') refer to?",
+          "secenekler": [
+            "Food banks",
+            "Rotting vegetables and bread",
+            "Smartphone apps",
+            "Supermarkets"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'they' zamiri oksijensiz çöp sahalarında gömülü kalıp metan salan çürüyen sebze ve ekmekleri (rotting vegetables and bread) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"safe and suitable to eat\".",
+          "cevap": "edible",
+          "aciklama": "1. paragrafta 'edible' (yenilebilir) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"refuse to accept or use something\".",
+          "cevap": "reject",
+          "aciklama": "2. paragrafta 'reject' (reddetmek, kabul etmemek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In wealthier countries, most food is wasted on farms because roads are unpaved.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yol ve soğutma eksikliğinin düşük gelirli bölgelerdeki kayıplara yol açtığı, zengin ülkelerde ise en büyük kaybın süpermarket ve ev mutfaklarında yaşandığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Some mobile apps help cafes sell extra food at lower prices before closing.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta akıllı telefon uygulamalarının fırın ve kafelere kapanıştan hemen önce artan yemekleri yarı fiyatına satma imkânı verdiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do supermarkets in wealthier nations sometimes reject healthy vegetables?",
+          "secenekler": [
+            "They arrive too late at night for workers to unpack.",
+            "Customers prefer produce that looks completely neat and spotless.",
+            "Refrigerated trucks freeze curved cucumbers during transport.",
+            "Food banks pay higher prices for bruised apples."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta perakendecilerin müşterilerin kusursuz görünümlü ürün tercih etmesi nedeniyle eğri salatalıkları veya hafif bereli elmaları reddettiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is wasted food in landfills dangerous for the Earth’s climate?",
+          "secenekler": [
+            "It blocks rainwater from reaching nearby farms.",
+            "It releases methane, a powerful greenhouse gas, as it rots without oxygen.",
+            "It forces bakeries to keep ovens running all night.",
+            "It turns paper date labels into toxic plastic."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta çöp sahalarında oksijensiz çürüyen gıdaların karbondioksitten çok daha etkili bir sera gazı olan metan saldığı açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-return-of-local-shops",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "Neighborhood Corners: Why Small Local Shops Are Returning",
+      "metin": [
+        "For decades, giant shopping malls and overnight online delivery seemed ready to wipe out small neighborhood stores completely. Why walk down to a corner grocer when a huge warehouse miles away can ship toothpaste and snacks straight to your door by morning? Yet in many cities today, independent bakeries, shoe repair shops, and specialty bookstores are quietly making a comeback. Rather than trying to beat huge corporations on price, small owners are winning customers back through personal connection, helpful advice, and local identity.",
+        "Working from home has played a major role in this surprising shift. Millions of people who once commuted daily to distant office towers now spend their weekdays in quiet residential neighborhoods. During a short lunch break, they prefer strolling down the street for fresh sourdough bread or a brief chat with a familiar barista instead of driving to a crowded highway mall. Small shops also adapt quickly to their neighbors’ tastes, stocking local honey or organizing weekend book clubs that online algorithms cannot easily copy.",
+        "Supporting independent businesses creates wider benefits for the local community as well. Economic studies consistently show that money spent at a locally owned store circulates within the neighborhood much longer than money spent at a large national chain, because local owners hire nearby workers and buy fresh supplies from neighboring farms. Of course, high commercial rents and rising energy bills still threaten many small family shops. Even so, shoppers are rediscovering that a lively street full of friendly storefronts makes a city feel truly alive."
+      ],
+      "kelimeler": [
+        {
+          "en": "comeback",
+          "tr": "geri dönüş"
+        },
+        {
+          "en": "commuted",
+          "tr": "işe gidip geldi"
+        },
+        {
+          "en": "residential",
+          "tr": "konut ağırlıklı, yerleşim"
+        },
+        {
+          "en": "circulates",
+          "tr": "dolaşır, döner"
+        },
+        {
+          "en": "storefronts",
+          "tr": "dükkân cepheleri, vitrinler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('they prefer strolling down the street') refer to?",
+          "secenekler": [
+            "Huge corporations",
+            "People working from home",
+            "Familiar baristas",
+            "Neighborhood farms"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'they' zamiri hafta içini yerleşim mahallelerinde geçiren evden çalışan milyonlarca insanı (people working from home) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a return to popularity or success\".",
+          "cevap": "comeback",
+          "aciklama": "1. paragrafta 'comeback' (geri dönüş) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"moves or passes continuously from person to person\".",
+          "cevap": "circulates",
+          "aciklama": "3. paragrafta 'circulates' (dolaşır, el değiştirir) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Small local shops usually defeat large corporations by offering much lower prices.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta küçük işletmelerin dev şirketlerle fiyatta yarışmak yerine kişisel bağ ve yerel kimlikle müşterileri kazandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most independent bookstores earn higher annual profits than major shopping malls.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde bağımsız kitapçıların kârlarının alışveriş merkezlerinden yüksek olup olmadığına dair bir veri paylaşılmıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How has working from home helped neighborhood stores according to paragraph 2?",
+          "secenekler": [
+            "Employees now deliver packages for local bakeries after work.",
+            "People staying in residential areas buy food and coffee nearby during breaks.",
+            "Office towers have been turned into giant indoor malls.",
+            "Online algorithms recommend neighborhood repair shops every hour."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta evden çalışanların öğle arasında mahalledeki fırın ve kafelere yürümeyi tercih ettiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does shopping at a local store help the wider neighborhood economy?",
+          "secenekler": [
+            "Local stores never have to pay rent or energy bills.",
+            "More of the spent money stays in the area through local jobs and supplies.",
+            "National chains donate all of their profits to neighboring farms.",
+            "City governments reduce taxes for anyone who walks to work."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta yerel dükkân sahiplerinin yakın çevreden işçi çalıştırıp komşu çiftliklerden ürün alması sayesinde paranın mahallede daha uzun süre dolaştığı açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-freelance-economy",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "No Fixed Desk: Life Inside the Freelance Economy",
+      "metin": [
+        "Not long ago, leaving university usually meant joining a single company and staying there for many years. Today, a rapidly growing share of graphic designers, translators, software developers, and language tutors work independently as freelancers. Instead of signing a permanent contract with one employer, they sell their skills project by project to clients around the world. High-speed internet, video calls, and online payment platforms have made it possible to run an entire career from a laptop in a quiet bedroom or a sunny neighborhood cafe.",
+        "For many professionals, the biggest attraction of this path is personal freedom. Freelancers choose when to wake up, which projects to accept, and how much to charge for their expertise. A parent can take a two-hour break to pick up children from school and finish an assignment calmly later in the evening. When market demand is strong, skilled independent workers can also earn more per hour than salaried colleagues doing similar tasks inside traditional city offices.",
+        "Yet independence carries hidden pressures that outsiders rarely see or fully appreciate. Without a fixed monthly paycheck, personal income can swing wildly from a busy October to a completely silent January. Freelancers must also handle their own taxes, buy private health insurance, and cover unpaid sick days—vital benefits that regular employees often take for granted. Furthermore, working alone for weeks can feel deeply isolating without coworkers nearby. To succeed long term, independent workers must act not only as talented specialists, but also as careful accountants and disciplined managers of their own time."
+      ],
+      "kelimeler": [
+        {
+          "en": "permanent",
+          "tr": "kalıcı, sürekli"
+        },
+        {
+          "en": "expertise",
+          "tr": "uzmanlık"
+        },
+        {
+          "en": "salaried",
+          "tr": "maaşlı, sabit ücretli"
+        },
+        {
+          "en": "isolating",
+          "tr": "yalnızlaştırıcı, izole edici"
+        },
+        {
+          "en": "disciplined",
+          "tr": "disiplinli"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('they sell their skills project by project') refer to?",
+          "secenekler": [
+            "Traditional employers",
+            "Freelancers",
+            "Online payment platforms",
+            "University professors"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they' zamiri tek bir işverene bağlı kalmadan proje bazlı çalışan serbest çalışanları (freelancers) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"lasting for a long time or without a planned end\".",
+          "cevap": "permanent",
+          "aciklama": "1. paragrafta 'permanent' (kalıcı, süresiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"making a person feel lonely and separated from others\".",
+          "cevap": "isolating",
+          "aciklama": "3. paragrafta 'isolating' (yalnızlaştırıcı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Freelancers receive a guaranteed fixed paycheck every month regardless of client demand.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta sabit aylık maaş olmadığı için gelirin yoğun bir Ekim ile sessiz bir Ocak arasında büyük dalgalanma gösterebileceği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "More than half of all university graduates in Europe now work as translators.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde çevirmenlerin serbest çalışabildiği söyleniyor ancak mezunların yarısından fazlasının çevirmen olduğuna dair bir oran verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is presented in paragraph 2 as a major advantage of freelancing?",
+          "secenekler": [
+            "Receiving free private health insurance from global clients",
+            "Having flexible control over daily hours, fees, and projects",
+            "Never needing to use a laptop or internet connection",
+            "Getting paid automatically during silent winter months"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta serbest çalışanların ne zaman uyanacağını, hangi projeyi seçeceğini ve ne kadar ücret isteyeceğini belirleyebilmesi temel özgürlük olarak anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, what extra responsibilities must successful freelancers manage?",
+          "secenekler": [
+            "Renting sunny cafes for salaried office colleagues",
+            "Handling taxes, insurance, savings, and personal schedules alone",
+            "Writing permanent contracts for university students",
+            "Paying regular employees for unpaid sick days"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta vergileri, özel sağlık sigortasını, hastalık izinlerini ve zaman yönetimini kendi başlarına üstlenmeleri gerektiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-psychology-of-advertising",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "Invisible Nudges: How Advertising Shapes Our Choices",
+      "metin": [
+        "Have you ever entered a supermarket planning to buy only milk and eggs, yet walked out holding a bag of snacks and an expensive new brand of coffee? Retailers and advertisers spend billions of dollars each year studying human psychology to understand why shoppers make those extra decisions. Modern advertising rarely forces people to buy something against their will. Instead, it relies on subtle nudges that quietly guide our attention before our logical brain even notices what is happening.",
+        "One classic trick is the decoy effect, which changes how we judge everyday prices. Imagine a cinema selling a small popcorn for four dollars and a large one for eight. Many customers choose the small size because eight dollars feels rather expensive. However, if the cinema adds a medium cup for seven dollars and fifty cents, the large size suddenly looks like an amazing bargain for only fifty cents more. Even though nobody truly wanted the medium option, its presence pushes people toward the most profitable choice.",
+        "Online stores rely on different mental shortcuts, especially social proof and urgency or scarcity. Phrases like \"Only two rooms left!\" or \"Fourteen people are viewing this item right now\" trigger a mild fear of missing out, encouraging shoppers to click \"buy\" before comparing alternatives. Meanwhile, warm lighting, upbeat music, and sweet bakery smells near store entrances slow down our footsteps and put us in a cheerful mood. Recognizing these invisible strategies helps consumers pause, check their shopping list, and spend money on what they truly need."
+      ],
+      "kelimeler": [
+        {
+          "en": "subtle",
+          "tr": "ince, fark edilmesi zor"
+        },
+        {
+          "en": "decoy",
+          "tr": "yem, tuzak seçenek"
+        },
+        {
+          "en": "bargain",
+          "tr": "kelepir, çok uygun fiyatlı alışveriş"
+        },
+        {
+          "en": "scarcity",
+          "tr": "kıtlık, azlık"
+        },
+        {
+          "en": "alternatives",
+          "tr": "seçenekler, alternatifler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'its' in paragraph 2 ('its presence pushes people') refer to?",
+          "secenekler": [
+            "The small popcorn",
+            "The medium popcorn option",
+            "The cinema ticket",
+            "Fifty cents"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'its' zamiri kimse gerçekten istemese bile varlığıyla insanları en kârlı seçime iten orta boy mısır seçeneğini (the medium option) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not obvious; clever and indirect\".",
+          "cevap": "subtle",
+          "aciklama": "1. paragrafta 'subtle' (ince, dolaylı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"something sold at a very good, low price\".",
+          "cevap": "bargain",
+          "aciklama": "2. paragrafta 'bargain' (uygun fiyatlı fırsat) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The decoy effect works by making the large option appear like a much better deal.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta orta boy fiyatın eklenmesiyle büyük boy mısırın yalnızca 50 sent farkla harika bir fırsat gibi göründüğü anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Supermarkets in most countries are legally forbidden from playing upbeat music near entrances.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta mağaza girişlerindeki neşeli müzikten bahsediliyor ancak bunun yasal durumuna değinilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do websites show alerts like \"Only two rooms left!\" in paragraph 3?",
+          "secenekler": [
+            "To inform tourists that hotel repairs have finished",
+            "To create urgency so buyers act before comparing other choices",
+            "To slow down internet speeds during holiday sales",
+            "To warn customers that the website is about to close"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta bu tür ifadelerin fırsatı kaçırma korkusu uyandırıp alışveriş yapanları alternatifleri karşılaştırmadan satın almaya ittiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What benefit does understanding advertising tricks offer to shoppers?",
+          "secenekler": [
+            "They receive free coffee and snacks from supermarkets.",
+            "They can pause, follow their list, and buy only what they need.",
+            "They can design cinema menus at lower prices.",
+            "They no longer notice sweet bakery smells in malls."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafın sonunda bu görünmez stratejileri tanımanın tüketicilerin durup alışveriş listesini kontrol etmesine ve gerçekten ihtiyaç duyduklarına harcama yapmasına yardım ettiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-subscription-trap",
+      "seviye": "B1",
+      "konu": "Ekonomi & Günlük Hayat",
+      "baslik": "Ten Dollars a Month: Escaping the Subscription Trap",
+      "metin": [
+        "Twenty years ago, buying music albums, office software, or movies meant paying a single price once and owning the item forever. Today, almost everything in daily life comes with a recurring monthly fee. From video streaming and cloud storage to fitness apps and pet food boxes, businesses love the subscription model because it creates predictable, steady income every month. For consumers, however, those small automatic payments can quietly pile up into a serious financial leak over time.",
+        "The trap works largely because of how our brains view small everyday numbers. Paying nine dollars a month feels painless—roughly the cost of two cups of coffee—so we rarely hesitate before clicking \"Start Free Trial.\" Many companies also rely heavily on simple human forgetfulness. Once you enter your bank details for a seven-day free trial, the service automatically begins charging your card unless you cancel on time. To make matters worse, signing up takes two quick clicks, while finding the hidden cancel button can feel like solving a maze.",
+        "Over an entire year, six or seven forgotten subscriptions easily cost hundreds of dollars for services a person barely opens anymore. In response, several countries have passed new consumer laws requiring businesses to make canceling just as easy as joining. Individuals can also protect themselves with simple weekly habits: reviewing bank statements once a month, setting calendar reminders before free trials end, and pausing memberships they have not used for thirty days. Paying only for what you actively enjoy keeps digital convenience from emptying your wallet."
+      ],
+      "kelimeler": [
+        {
+          "en": "predictable",
+          "tr": "öngörülebilir"
+        },
+        {
+          "en": "hesitate",
+          "tr": "tereddüt etmek"
+        },
+        {
+          "en": "automatic",
+          "tr": "otomatik"
+        },
+        {
+          "en": "maze",
+          "tr": "labirent"
+        },
+        {
+          "en": "convenience",
+          "tr": "kolaylık, rahatlık"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('because it creates predictable, steady income') refer to?",
+          "secenekler": [
+            "Pet food",
+            "Cloud storage",
+            "The subscription model",
+            "A single price"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'it' zamiri işletmelere öngörülebilir ve düzenli gelir sağlayan abonelik modelini (the subscription model) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"easy to know or guess in advance\".",
+          "cevap": "predictable",
+          "aciklama": "1. paragrafta 'predictable' (öngörülebilir) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"pause briefly because you are unsure\".",
+          "cevap": "hesitate",
+          "aciklama": "2. paragrafta 'hesitate' (tereddüt etmek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Some companies design their websites so that canceling is harder than signing up.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta üye olmanın iki tık sürdüğü, gizli iptal düğmesini bulmanın ise labirent çözmek gibi zorlaşabildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The average adult in Europe pays for exactly twelve digital subscriptions each year.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde Avrupa’daki ortalama abonelik sayısına dair kesin bir rakam verilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do people quickly agree to start monthly subscriptions in paragraph 2?",
+          "secenekler": [
+            "Free trials never ask users to enter bank details.",
+            "Small monthly amounts feel painless compared to big one-time prices.",
+            "Coffee shops give away free software every month.",
+            "Consumer laws force every buyer to test at least six apps."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta ayda dokuz dolar ödemenin iki kahve parası gibi acısız hissettirdiği ve bu yüzden insanların ücretsiz denemeyi başlatmakta tereddüt etmediği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which habit does paragraph 3 suggest to stop paying for unused services?",
+          "secenekler": [
+            "Checking bank statements monthly and setting trial reminders",
+            "Deleting all banking apps from smartphones forever",
+            "Buying music and movies only inside cinema lobbies",
+            "Waiting one full year before opening a new app"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta ayda bir banka ekstrelerini kontrol etmek, ücretsiz deneme bitmeden takvime hatırlatıcı koymak ve kullanılmayan üyelikleri durdurmak öneriliyor."
+        }
+      ]
     }
   ]
 }
