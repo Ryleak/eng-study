@@ -31,10 +31,25 @@ export function kartlarCiz(kok, baglam) {
   let havuzSecili = new Set();
   let desteAra = '';
   let desteFiltre = 'hepsi'; // 'hepsi' | 'yeni' | 'calisildi' | 'sizinti'
+  let desteSeviye = 'hepsi'; // 'hepsi' | 'A1'..'C2' | 'Örnek' | 'Diğer'
   let desteSayfa = 1;
   let desteSecili = new Set();
   let acikYuz = false;
   const SAYFA_BOYUTU = 25;
+
+  // Havuzdan hızlı seviye eşleme (önceden eklenmiş kartların seviyesini de otomatik bulur)
+  const havuzSeviyeBul = new Map();
+  for (const [sev, arr] of Object.entries(havuzVeri?.seviyeler || {})) {
+    for (const w of arr) {
+      const k = w.en.toLowerCase();
+      if (!havuzSeviyeBul.has(k)) havuzSeviyeBul.set(k, sev);
+    }
+  }
+  const kartSeviyesi = (k) => {
+    if (k.seviye) return k.seviye;
+    if (String(k.id || '').startsWith('ornek-')) return 'Örnek';
+    return havuzSeviyeBul.get(String(k.ifade || '').toLowerCase()) || 'Diğer';
+  };
   let aktifKartId = null;
   let seciliCumleIdx = 0;
   let yazilanTahmin = '';
@@ -127,6 +142,7 @@ export function kartlarCiz(kok, baglam) {
     const havuzdanKart = (w) => kartOlustur({
       ifade: w.en,
       tur: 'kelime',
+      seviye: seciliSeviye,
       tr: w.tr || `(${seciliSeviye} · #${w.sira})`,
       cumleler: w.c1 ? [{ en: w.c1, tr: w.c1tr || '' }] : [],
     });
@@ -621,6 +637,15 @@ export function kartlarCiz(kok, baglam) {
     const yeniSayi = kv.liste.filter((k) => k.durum === 'yeni').length;
     const sizintiSayi = kv.liste.filter((k) => k.sizinti).length;
 
+    const seviyeSirasi = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'Örnek', 'Diğer'];
+    const seviyeSayac = {};
+    for (const k of kv.liste) {
+      const s = kartSeviyesi(k);
+      seviyeSayac[s] = (seviyeSayac[s] || 0) + 1;
+    }
+    const aktifSeviyeler = seviyeSirasi.filter((s) => seviyeSayac[s] > 0);
+    if (desteSeviye !== 'hepsi' && !seviyeSayac[desteSeviye]) desteSeviye = 'hepsi';
+
     const kart = document.createElement('section');
     kart.className = 'kart';
     kart.innerHTML = `
@@ -636,6 +661,14 @@ export function kartlarCiz(kok, baglam) {
           ${kv.liste.length ? '<button type="button" class="btn ince tehlike" id="deste-sifirla">Tümünü temizle</button>' : ''}
         </div>
       </div>
+
+      ${aktifSeviyeler.length ? `
+        <div class="hafta-secici" style="margin-bottom:12px">
+          <button type="button" class="hafta-hap${desteSeviye === 'hepsi' ? ' aktif' : ''}" data-ds="hepsi" style="cursor:pointer">Tümü <span style="opacity:.7;font-weight:500">${kv.liste.length}</span></button>
+          ${aktifSeviyeler.map((s) => `<button type="button" class="hafta-hap${desteSeviye === s ? ' aktif' : ''}" data-ds="${kacir(s)}" style="cursor:pointer">${kacir(s)} <span style="opacity:.7;font-weight:500">${seviyeSayac[s]}</span></button>`).join('')}
+          ${desteSeviye !== 'hepsi' ? `<button type="button" class="btn ince tehlike" id="seviye-sil" style="margin-left:auto">Tüm ${kacir(desteSeviye)} kartlarını sil (${seviyeSayac[desteSeviye]})</button>` : ''}
+        </div>
+      ` : ''}
 
       <div class="kayit-izgara" style="margin-bottom:12px">
         <div class="alan">
@@ -653,6 +686,28 @@ export function kartlarCiz(kok, baglam) {
 
       <div id="deste-tablo"></div>
     `;
+
+    kart.querySelectorAll('[data-ds]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        desteSeviye = btn.dataset.ds;
+        desteSayfa = 1;
+        desteSecili.clear();
+        ciz();
+      });
+    });
+
+    kart.querySelector('#seviye-sil')?.addEventListener('click', () => {
+      const hedef = desteSeviye;
+      const sayi = seviyeSayac[hedef] || 0;
+      if (!confirm(`Destendeki ${sayi} adet "${hedef}" kartı silinecek. Emin misin?`)) return;
+      desteSecili.clear();
+      desteSeviye = 'hepsi';
+      durumDegistir((d) => {
+        d.kartlar.liste = d.kartlar.liste.filter((x) => kartSeviyesi(x) !== hedef);
+      }, false);
+      bildir(`${sayi} adet ${hedef} kartı silindi`);
+      ciz();
+    });
 
     kart.querySelector('#gunluk-yeni').addEventListener('change', (e) => {
       const val = Number(e.target.value);
@@ -689,6 +744,7 @@ export function kartlarCiz(kok, baglam) {
       const q = desteAra.trim().toLowerCase();
       const satirlar = kv.liste.filter((k) => {
         if (q && !k.ifade.toLowerCase().includes(q) && !k.tr.toLowerCase().includes(q)) return false;
+        if (desteSeviye !== 'hepsi' && kartSeviyesi(k) !== desteSeviye) return false;
         if (desteFiltre === 'calisildi') return (k.tekrarSayisi || 0) > 0;
         if (desteFiltre === 'yeni') return k.durum === 'yeni';
         if (desteFiltre === 'sizinti') return !!k.sizinti;
@@ -740,7 +796,7 @@ export function kartlarCiz(kok, baglam) {
                       : '<span class="hap mavi">Yeni</span>';
                 return `<tr class="${calisildi ? 'satir-ok' : ''}">
                   <td><input type="checkbox" class="sec-kutu" data-d-sec="${kacir(k.id)}"${desteSecili.has(k.id) ? ' checked' : ''}></td>
-                  <td><strong>${kacir(k.ifade)}</strong> <span class="hap" style="margin-left:4px">${kacir(k.tur)}</span></td>
+                  <td><strong>${kacir(k.ifade)}</strong> <span class="hap mavi" style="margin-left:4px">${kacir(kartSeviyesi(k))}</span> <span class="hap" style="margin-left:2px">${kacir(k.tur)}</span></td>
                   <td>${kacir(k.tr)}</td>
                   <td>${durumRozet}</td>
                   <td class="kucuk-yazi">${k.sonrakiTarih || 'Bugün'}</td>
