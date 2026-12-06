@@ -14973,6 +14973,1611 @@
           "aciklama": "5. paragrafta toplumlar ve riskler sürekli evrildiği için statik bir formülün yeterli olamayacağı, bu belirsizliğin canlı yurttaş tartışması gerektiren demokratik yaşamın aynası olduğu belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "c1-limits-of-gdp",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Beyond Output: Why Gross Domestic Product Mismeasures Modern Prosperity",
+      "metin": [
+        "Few statistical inventions have shaped modern statecraft as profoundly as Gross Domestic Product. Developed in the 1930s by economist Simon Kuznets to help governments track recovery from the Great Depression and later mobilize wartime production, GDP aggregates the monetary value of all final goods and services produced within a territory over a given period. Remarkably, Kuznets himself cautioned the United States Congress in 1934 that the welfare of a nation can scarcely be inferred from a measurement of national income alone. Despite his explicit caveat, headline growth rates swiftly became the universal shorthand for societal progress across ministries, bond markets, and international development banks.",
+        "The most glaring blind spot of GDP is its indifference to what economists call non-market and negative externalities. Unpaid caregiving—raising children, tending to elderly relatives, volunteering in neighborhood clinics, or maintaining a household—generates immense social value yet registers as zero unless outsourced to paid workers. Conversely, costly disasters such as oil spills, urban traffic congestion, or chronic illness artificially inflate output because cleanup crews, fuel consumption, and emergency medical bills count as fresh economic activity. A society can thus deplete its ecological capital and exhaust its citizens while celebrating brisk expansion.",
+        "Digital abundance complicates conventional accounting even further. Households today enjoy instant access to free encyclopedias, open-source software, video calls, and real-time navigation—services that drastically elevate everyday convenience while generating minimal direct ticket prices. Because GDP relies on market transactions, substituting a paid physical product with a free digital utility can paradoxically appear as economic contraction on paper, concealing genuine gains in consumer surplus and leisure.",
+        "Distribution poses an equally stubborn distortion. Because national output is typically summarized per capita as a simple arithmetic mean, dramatic surges in wealth concentrated at the top of the income ladder raise the national average even when median households experience stagnant wages, insecure employment, and rising housing costs. Aggregating output without examining who captures the proceeds risks masking deep regional stagnation, declining economic mobility, and social polarization behind comforting macroeconomic headlines.",
+        "In response, statistical agencies and international institutions increasingly supplement GDP with multidimensional dashboards rather than discarding it altogether. Frameworks such as the Human Development Index, the Genuine Progress Indicator, and national natural-capital accounts track life expectancy, educational attainment, wealth inequality, and carbon depletion alongside market output. Taken together, these complementary metrics restore GDP to its proper analytical role: a useful gauge of commercial turnover and fiscal capacity, not an all-purpose verdict on human flourishing."
+      ],
+      "kelimeler": [
+        {
+          "en": "statecraft",
+          "tr": "devlet yönetimi sanatı"
+        },
+        {
+          "en": "caveat",
+          "tr": "uyarı, şerh, çekince"
+        },
+        {
+          "en": "externalities",
+          "tr": "dışsallıklar (yan etkiler)"
+        },
+        {
+          "en": "deplete",
+          "tr": "tüketmek, azaltmak"
+        },
+        {
+          "en": "flourishing",
+          "tr": "serpilme, refah içinde gelişme"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'his explicit caveat' in paragraph 1 ('Despite his explicit caveat') refer to?",
+          "secenekler": [
+            "Kuznets’s warning that national income alone cannot measure a nation’s welfare",
+            "The decision to mobilize wartime industrial production in the 1930s",
+            "The mathematical formula used to aggregate final goods and services",
+            "Congress’s refusal to publish annual economic growth figures"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'his explicit caveat' ifadesi, Simon Kuznets'in 1934'te ulusal gelirin tek başına bir ulusun refahını göstermeyeceği yönündeki uyarısına gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"delegated or contracted out to an external provider\".",
+          "cevap": "outsourced",
+          "aciklama": "2. paragrafta ücretli çalışanlara devredilmedikçe sıfır görünen bakım işleri bağlamında 'outsourced' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"showing little or no growth or change\".",
+          "cevap": "stagnant",
+          "aciklama": "4. paragrafta ücretlerin yerinde sayması anlamında 'stagnant' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, emergency cleanup expenses after an oil spill reduce a country’s measured GDP.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta petrol sızıntısı gibi maliyetli felaketlerin temizlik harcamaları nedeniyle ekonomik çıktıyı yapay olarak şişirdiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Genuine Progress Indicator was originally created by Simon Kuznets in the 1940s.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 5. paragrafta Genuine Progress Indicator anılıyor ancak ne zaman ve kim tarafından oluşturulduğu metinde yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why can free digital services make economic output appear smaller on paper according to paragraph 3?",
+          "secenekler": [
+            "Because GDP tracks paid market transactions rather than unpriced consumer convenience",
+            "Because open-source software reduces household leisure time",
+            "Because statistical agencies deliberately exclude technology companies from national accounts",
+            "Because digital firms do not pay electricity or infrastructure costs"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta GSYİH’nin piyasa işlemlerine dayandığı, bu nedenle ücretli bir fiziksel ürünün yerini ücretsiz bir dijital hizmetin almasının kâğıt üzerinde daralma gibi görünebileceği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main conclusion of paragraph 5 regarding GDP?",
+          "secenekler": [
+            "It accurately captures wealth distribution once adjusted for digital services",
+            "It only fails in countries with large natural-capital reserves",
+            "It should be abolished immediately in favor of life expectancy tables",
+            "It remains informative for market activity when paired with broader social and ecological metrics"
+          ],
+          "dogru": 3,
+          "aciklama": "5. paragrafta GSYİH’nin tamamen atılmak yerine çok boyutlu göstergelerle desteklenerek ticari hacmi ölçen bir araç olarak doğru konumuna oturtulduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-demographic-aging-societies",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "The Silver Shift: Institutional Adaptation to Aging Societies",
+      "metin": [
+        "Across much of East Asia, Europe, and increasingly Latin America, rising human longevity and declining fertility are converging to produce an unprecedented demographic inversion. For generations, national budgets and social insurance systems rested on a broad pyramid of young workers supporting a comparatively slender cohort of retirees. As birth rates remain well below replacement level and life expectancy climbs past eighty, that pyramid is steadily flattening into a rectangular column, confronting policymakers with structural pressures no single tax hike or modest budget adjustment can easily resolve.",
+        "The most immediate strain falls on pay-as-you-go pension schemes and acute healthcare budgets. When the old-age dependency ratio rises, fewer working-age contributors fund each pensioner’s benefits, while age-related conditions such as dementia, cardiovascular disease, and mobility loss demand labor-intensive long-term care across years rather than weeks. Left unaddressed, rising fiscal obligations risk crowding out public investment in early childhood education, scientific research, and climate infrastructure, potentially sharpening political friction between younger taxpayers and older voters. In several European capitals, pension reform proposals have already triggered nationwide strikes and polarized electoral debates.",
+        "Yet simplistic warnings of inevitable economic decline overlook powerful avenues of technological and institutional adaptation. Economists emphasize that aggregate output depends not merely on headcount, but on labor productivity, female workforce participation, immigrant integration, and capital deepening. In aging economies where labor grows scarce, firms face stronger incentives to adopt industrial robotics, assistive care technologies, and workplace ergonomics that enable older employees to remain productive in less physically grueling roles. Countries that pair automation with affordable childcare frequently unlock substantial untapped labor supply.",
+        "Equally transformative is the concept of extending working lives voluntarily rather than coercively. Gradual retirement pathways, flexible part-time scheduling, and mid-career retraining recognize that a sixty-five-year-old software architect or nurse differs markedly from an industrial laborer of the early twentieth century. However, raising statutory retirement ages uniformly can be deeply regressive: manual workers typically enter the workforce earlier and experience shorter healthy lifespans than university-educated professionals in sedentary offices.",
+        "Adapting successfully to an aging world therefore requires redesigning institutions for a multi-stage life rather than patching twentieth-century templates. Preventive medicine that compresses late-life illness, barrier-free urban transit, community care networks, and portable lifelong-learning accounts can convert longevity from a fiscal liability into a durable social dividend. Pilot programs in Nordic municipalities already link senior housing directly with transit hubs and neighborhood clinics. Societies that balance intergenerational fairness with flexible career structures are best positioned to thrive in the demographic century ahead."
+      ],
+      "kelimeler": [
+        {
+          "en": "longevity",
+          "tr": "uzun ömürlülük"
+        },
+        {
+          "en": "cohort",
+          "tr": "yaş grubu, kuşak"
+        },
+        {
+          "en": "friction",
+          "tr": "sürtüşme, gerilim"
+        },
+        {
+          "en": "ergonomics",
+          "tr": "ergonomi (insan-iş uyumu)"
+        },
+        {
+          "en": "regressive",
+          "tr": "düşük gelirlilerin aleyhine işleyen"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that pyramid' in paragraph 1 ('that pyramid is steadily flattening') refer to?",
+          "secenekler": [
+            "The declining birth rates in Latin American cities",
+            "The historical age structure where many young workers supported a smaller group of retirees",
+            "The architectural design of modern acute-care hospitals",
+            "A progressive taxation schedule used in East Asia"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'that pyramid' ifadesi, çok sayıda genç çalışanın görece küçük bir emekli kuşağını desteklediği tarihsel nüfus piramidine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"forcefully taking the place or funding of something else\".",
+          "cevap": "crowding",
+          "aciklama": "2. paragrafta 'crowding out' (dışlamak, kamu yatırımlarının payını daraltmak) ifadesinde 'crowding' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"extremely tiring and physically demanding\".",
+          "cevap": "grueling",
+          "aciklama": "3. paragrafta bedensel olarak çok yıpratıcı işler bağlamında 'grueling' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, declining worker-to-retiree ratios can reduce funding available for education and infrastructure.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta artan mali yükümlülüklerin erken çocukluk eğitimi, araştırma ve iklim altyapısı gibi kamu yatırımlarını dışlama riski taşıdığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Uniformly raising the statutory retirement age affects manual laborers and office professionals in exactly the same way.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta beden işçilerinin işe daha erken başlayıp daha kısa sağlıklı yaşam süresine sahip olması nedeniyle tek tip emeklilik yaşı artışının adaletsiz (regressive) olabileceği vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do economists mentioned in paragraph 3 reject fatalistic predictions of demographic collapse?",
+          "secenekler": [
+            "Because automation, higher productivity, and broader workforce participation can offset fewer workers",
+            "Because fertility rates in Europe and East Asia have already returned above replacement level",
+            "Because pension systems no longer rely on contributions from active workers",
+            "Because older employees refuse to use assistive technologies in the workplace"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta çıktının yalnızca kişi sayısına değil verimliliğe, kadınların işgücüne katılımına ve robotik/yardımcı teknolojilere dayandığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What overarching policy shift does paragraph 5 advocate for aging societies?",
+          "secenekler": [
+            "Redesigning health, urban, and learning institutions around multi-stage careers and prevention",
+            "Lowering university enrollment to push younger citizens into care work",
+            "Freezing transit investments until fertility recovers",
+            "Replacing public pensions entirely with private family savings"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta önleyici tıp, yaş dostu ulaşım ve yaşam boyu öğrenme hesapları ile kurumların çok aşamalı yaşam modeline göre yeniden tasarlanması savunuluyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-global-supply-chains",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Fragile Arteries: Efficiency Versus Resilience in Global Supply Chains",
+      "metin": [
+        "Over the past four decades, multinational corporations engineered supply networks that treated geography primarily as an optimization puzzle. Guided by the \"just-in-time\" philosophy pioneered in post-war Japanese and Western manufacturing, firms pared back warehouse inventories, consolidated production in low-cost export hubs, and synchronized component deliveries across continents down to the hour. For consumers and corporate shareholders alike, this relentless pursuit of lean efficiency delivered remarkably affordable electronics, apparel, and year-round groceries across distant retail markets.",
+        "Yet hyper-optimization quietly stripped away the operational slack that absorbs unexpected shocks. When a single region manufactures the vast majority of specialized semiconductor substrates, active pharmaceutical ingredients, or shipping containers, localized disruptions cascade globally with startling speed and severity. Maritime chokepoints—narrow canals, straits, and heavily trafficked ports carrying a disproportionate share of world trade—demonstrated repeatedly how an accident, severe drought, or regional conflict can stall assembly lines thousands of miles away within days.",
+        "Recent pandemics and geopolitical tensions catalyzed a decisive reassessment from \"just-in-time\" efficiency toward \"just-in-case\" resilience. Corporate boards and industrial policymakers began experimenting with dual-sourcing critical components, raising buffer inventories of essential raw materials, and relocating select manufacturing steps closer to end markets—strategies widely termed nearshoring or friend-shoring. Digital twin simulations now allow logistics teams to stress-test complex supplier tiers against sudden port closures, extreme weather, or export restrictions before acute crises strike. At the same time, customs agencies and industry consortia are investing in standardized digital bills of lading to accelerate emergency rerouting.",
+        "Resilience, however, is neither free nor straightforward to achieve in competitive global industries. Duplicating factories across multiple countries sacrifices economies of scale, driving up capital expenditure, compliance overhead, and retail prices during periods of inflationary sensitivity. Moreover, tracing hidden dependencies often exposes an unexpected paradox: a manufacturer may buy final assemblies from two supposedly distinct domestic suppliers, only to discover during a shortage that both subcontractors rely on the identical upstream chemical plant or specialty alloy refiner. Complete self-sufficiency therefore remains economically illusory for complex products.",
+        "Building durable trade networks therefore demands nuanced triage rather than blanket deglobalization or costly autarky. Commodity goods with abundant global substitutes can safely remain optimized for cost, whereas strategic inputs—medical isotopes, high-voltage grid transformers, and advanced microchips—warrant transparent supply-chain mapping, diversified capacity, and public-private stockpiles. Trade agreements increasingly incorporate stress-tested emergency corridors alongside tariff schedules. The enduring challenge of modern industrial strategy lies in calibrating precisely where lean efficiency ends and systemic insurance must begin."
+      ],
+      "kelimeler": [
+        {
+          "en": "slack",
+          "tr": "esneklik payı, yedek kapasite"
+        },
+        {
+          "en": "cascade",
+          "tr": "zincirleme biçimde yayılmak"
+        },
+        {
+          "en": "chokepoints",
+          "tr": "darboğaz noktaları (kritik geçitler)"
+        },
+        {
+          "en": "subcontractors",
+          "tr": "alt yükleniciler, taşeronlar"
+        },
+        {
+          "en": "calibrating",
+          "tr": "ince ayar yapmak, dengelemek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this relentless pursuit of lean efficiency' in paragraph 1 refer to?",
+          "secenekler": [
+            "Raising retail prices to fund local infrastructure projects",
+            "Replacing maritime shipping with regional rail networks",
+            "Cutting warehouse inventories, concentrating production in low-cost hubs, and tightly timing deliveries",
+            "Building duplicate factories in every consumer market"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta bu ifade, firmaların stokları azaltması, üretimi düşük maliyetli merkezlerde toplaması ve kıtalar arası teslimatları saatlik düzeyde senkronize etmesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"stop or bring to a halt temporarily\".",
+          "cevap": "stall",
+          "aciklama": "2. paragrafta montaj hatlarının günler içinde durması anlamında 'stall' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"the sorting of priorities according to urgency or importance\".",
+          "cevap": "triage",
+          "aciklama": "5. paragrafta genel küreselleşme karşıtlığı yerine incelikli bir önceliklendirme yapılması anlamında 'triage' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Dual-sourcing final assemblies guarantees complete independence from single upstream suppliers.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta iki ayrı yerel tedarikçiden alım yapılsa bile ikisinin de aynı üst aşama kimyasal tesisine bağlı çıkabileceği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Digital twin simulations have entirely eliminated port delays in East Asian shipping hubs.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta dijital ikiz simülasyonlarının stres testi için kullanıldığı belirtiliyor ancak Doğu Asya limanlarındaki gecikmeleri tamamen ortadan kaldırdığına dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 4, what is a major economic trade-off of duplicating manufacturing facilities?",
+          "secenekler": [
+            "It lowers capital expenditure for multinational corporations",
+            "It eliminates the need for raw material inventories",
+            "It reduces economies of scale and can push consumer prices upward",
+            "It forces logistics teams to abandon digital monitoring tools"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta fabrikaları birden fazla ülkede çoğaltmanın ölçek ekonomilerini zayıflattığı ve sermaye harcamaları ile perakende fiyatlarını artırabildiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which approach does paragraph 5 recommend for industrial policymakers?",
+          "secenekler": [
+            "Applying strict domestic-only rules to all consumer goods equally",
+            "Distinguishing between substitutable commodities and strategic bottlenecks requiring buffers",
+            "Returning completely to zero-inventory just-in-time logistics",
+            "Banning subcontractors from international trade agreements"
+          ],
+          "dogru": 1,
+          "aciklama": "5. paragrafta ikamesi bol emtialarda maliyet optimizasyonunun korunup stratejik girdilerde çeşitlendirilmiş kapasite ve stok tutulması öneriliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-antimicrobial-resistance-crisis",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "The Post-Antibiotic Horizon: Collective Action Against Drug Resistance",
+      "metin": [
+        "When Alexander Fleming accepted the Nobel Prize in 1945 for discovering penicillin, he issued a prescient warning: careless under-dosing or unnecessary exposure to antibiotics would swiftly train microbes to resist the very compounds designed to eliminate them. For decades, relentless pharmaceutical innovation masked this evolutionary arms race, as chemists repeatedly introduced new classes of drugs whenever older treatments faltered in clinical wards. Today, however, the discovery pipeline has narrowed dramatically while multidrug-resistant bacterial strains spread globally across hospitals, farms, and urban communities.",
+        "The drivers of antimicrobial resistance illustrate a textbook tragedy of the commons. Individually, a clinician prescribing a broad-spectrum antibiotic for an uncertain viral cough, or a patient stopping a prescription early once fever subsides, faces little immediate penalty. Similarly, intensive livestock operations have historically administered low-dose antibiotics routinely to accelerate animal growth and prevent crowding-induced infections. Collectively, though, every unneeded exposure acts as evolutionary selection pressure, wiping out vulnerable bacteria while leaving hardy resistant mutants free to multiply and exchange resistance genes.",
+        "Compounding biological evolution is an acute economic market failure that discourages private research investment. Developing a novel antibiotic requires hundreds of millions of dollars in multi-phase clinical trials, yet public health stewardship rightly demands that any breakthrough drug be held in reserve as a \"last-resort\" therapy to preserve its effectiveness. Unlike daily medications for chronic conditions such as hypertension or diabetes, a curative antibiotic course lasts only days and sells in intentionally restricted volumes, prompting major pharmaceutical companies to abandon the field. Even small biotechnology startups that win regulatory approval frequently struggle to survive commercially.",
+        "Reversing this trajectory requires aligning ecological restraint with redesigned financial incentives under a \"One Health\" framework that treats human, animal, and environmental health as indivisible. Several governments have pioneered subscription-style \"delinked\" payments—paying developers a predictable annual fee for guaranteed access rather than per pill sold—so firms are rewarded for therapeutic readiness rather than high sales volume. Simultaneously, rapid point-of-care diagnostics and wastewater surveillance help clinicians distinguish bacterial from viral infections within minutes before prescribing, curbing empirical guesswork in busy clinics.",
+        "Without sustained international coordination and stricter agricultural standards, routine procedures once taken for granted—hip replacements, cesarean deliveries, organ transplants, and chemotherapy—could regain pre-twentieth-century mortality risks. Public health agencies warn that resistant infections already claim hundreds of thousands of lives annually across continents. Treating microbial susceptibility as a fragile global commons, rather than an inexhaustible medical utility, is essential to ensuring that lifesaving drugs remain potent for future generations."
+      ],
+      "kelimeler": [
+        {
+          "en": "prescient",
+          "tr": "ileri görüşlü, öngörülü"
+        },
+        {
+          "en": "faltered",
+          "tr": "zayıfladı, etkisini yitirdi"
+        },
+        {
+          "en": "stewardship",
+          "tr": "sorumlu yönetim, koruyucu gözetim"
+        },
+        {
+          "en": "delinked",
+          "tr": "satış hacminden bağımsızlaştırılmış"
+        },
+        {
+          "en": "susceptibility",
+          "tr": "duyarlılık (ilaca yanıt verebilirlik)"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this evolutionary arms race' in paragraph 1 refer to?",
+          "secenekler": [
+            "Competition among Nobel laureates in mid-twentieth-century chemistry",
+            "Commercial rivalry between hospitals and community pharmacies",
+            "The growth of intensive livestock farming after 1945",
+            "The ongoing struggle between bacterial adaptation to antibiotics and human development of new drugs"
+          ],
+          "dogru": 3,
+          "aciklama": "1. paragrafta 'this evolutionary arms race' ifadesi, mikropların direnç geliştirmesi ile kimyacıların sürekli yeni ilaç sınıfları üretmesi arasındaki yarışa gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"worsening or making an existing problem more intense\".",
+          "cevap": "compounding",
+          "aciklama": "3. paragrafın başında biyolojik evrimi ağırlaştıran ekonomik piyasa başarısızlığı anlamında 'compounding' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"impossible to separate into independent parts\".",
+          "cevap": "indivisible",
+          "aciklama": "4. paragrafta insan, hayvan ve çevre sağlığının birbirinden ayrılamaz bütünlüğü anlamında 'indivisible' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 3, pharmaceutical companies eagerly invest in new antibiotics because they are taken daily for many years.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta kronik hastalık ilaçlarının aksine antibiyotiklerin yalnızca birkaç gün kullanıldığı ve son çare olarak saklandığı için büyük ilaç şirketlerinin bu alandan çekildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Alexander Fleming’s Nobel lecture directly predicted the invention of rapid diagnostic tests.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 1. paragrafta Fleming’in yanlış kullanım sonucu direnç gelişeceğini öngördüğü yazıyor; hızlı tanı testlerini öngördüğüne dair bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do subscription-style \"delinked\" payments in paragraph 4 address the antibiotic market failure?",
+          "secenekler": [
+            "They allow livestock farms to use last-resort human antibiotics freely",
+            "They eliminate the need for clinical trials before drug approval",
+            "They require patients to pay higher prices for every individual pill",
+            "They reward developers with fixed annual fees for access rather than volume of sales"
+          ],
+          "dogru": 3,
+          "aciklama": "4. paragrafta satış hacminden bağımsız abonelik ödemelerinin geliştiricilere satılan hap başına değil, güvenceli erişim için sabit yıllık ücret ödeyerek aşırı satışı teşvik etmediği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author characterize antimicrobial resistance as a \"tragedy of the commons\" in paragraph 2?",
+          "secenekler": [
+            "Because viral infections always become bacterial if untreated",
+            "Because antibiotic patents expire too quickly for public hospitals",
+            "Because individual convenience produces little immediate harm to one user while eroding shared drug effectiveness",
+            "Because only livestock farms contribute to resistant bacterial mutations"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta tekil hasta, hekim veya çiftlik için küçük görünen gereksiz kullanımların toplamda ortak tedavi gücünü aşındırdığı açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-energy-transition-grid",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Rewiring Civilization: Intermittency, Grids, and the Energy Transition",
+      "metin": [
+        "Over the past decade, solar photovoltaic panels and wind turbines have defied once-skeptical forecasts to become the cheapest sources of bulk electricity across much of the globe. Driven by automated manufacturing scale and iterative engineering, the cost of generating a clean megawatt-hour has plunged well below that of newly built coal or gas plants. Yet celebratory headlines about falling hardware prices often obscure a deeper reality: decarbonizing modern economies is fundamentally an infrastructure and systems-integration challenge rather than a simple swap of power stations.",
+        "Unlike fossil-fuel generators that burn stockpiled coal or gas on command, wind and solar output fluctuates with cloud cover, diurnal cycles, and seasonal weather fronts. Managing this weather-driven intermittency is relatively straightforward when renewables supply a modest share of power, as existing grids absorb small swings easily. Once variable generation climbs past half of annual electricity demand, however, grids confront prolonged windless winter lulls alongside midday surpluses that force operators to curtail clean power simply because wires cannot move it or batteries cannot hold it.",
+        "Modernizing electrical grids therefore requires monumental physical expansion across regions and jurisdictions. High-voltage transmission lines must link sun-drenched deserts and windy offshore basins to distant metropolitan centers, yet permitting disputes and local opposition frequently delay new corridors for a decade or more. Simultaneously, replacing spinning fossil turbines removes mechanical inertia—the physical rotational momentum that naturally steadies grid frequency within fractions of a second—requiring advanced power electronics and grid-forming inverters to maintain system stability.",
+        "Economically, the clean transition shifts society from fuel-intensive to capital-intensive energy architecture. Rather than paying continuously for extracted coal, oil, and gas, nations invest upfront in steel, copper, lithium, rare-earth magnets, and transmission towers that yield low-cost power for decades afterward. While this shift drastically reduces exposure to volatile fuel imports, it introduces new strategic bottlenecks around mineral refining, recycling capacity, and equitable financing for developing economies facing steeper borrowing rates. Addressing these constraints requires transparent supply agreements and concessional green lending.",
+        "Bridging these gaps calls for orchestrating supply, storage, and flexible demand together. Multi-day iron-air batteries, pumped hydro reservoirs, green hydrogen for heavy industry, and smart tariffs that reward electric vehicles or heat pumps for charging during abundant midday hours dramatically cut overall system costs. Regional power pools that share surpluses across time zones further smooth local weather volatility. Ultimately, the speed of decarbonization will depend less on inventing miracle panels than on streamlining permitting, expanding transmission, and coordinating resilient grids at continental scale."
+      ],
+      "kelimeler": [
+        {
+          "en": "intermittency",
+          "tr": "kesintili olma durumu, değişkenlik"
+        },
+        {
+          "en": "curtail",
+          "tr": "kısmak, üretimi zorunlu olarak durdurmak"
+        },
+        {
+          "en": "inertia",
+          "tr": "atalet, eylemsizlik (dönüş momentumu)"
+        },
+        {
+          "en": "volatile",
+          "tr": "oynak, istikrarsız"
+        },
+        {
+          "en": "streamlining",
+          "tr": "sadeleştirip hızlandırma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this weather-driven intermittency' in paragraph 2 refer to?",
+          "secenekler": [
+            "Delays in permitting new offshore wind installations",
+            "Fluctuations in wind and solar electricity output caused by weather and daily cycles",
+            "Changes in metropolitan electricity tariffs across seasons",
+            "Rapid price drops in coal and natural gas imports"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'this weather-driven intermittency' ifadesi güneş ve rüzgâr üretiminin bulutluluk, günlük döngüler ve mevsimsel hava cepheleriyle dalgalanmasına gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"hide or make something difficult to perceive clearly\".",
+          "cevap": "obscure",
+          "aciklama": "1. paragrafta düşen donanım fiyatlarına dair manşetlerin daha derin bir gerçeği gölgelemesi anlamında 'obscure' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"temporary periods of calm or low activity\".",
+          "cevap": "lulls",
+          "aciklama": "2. paragrafta rüzgârsız kış durgunlukları anlamında 'lulls' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 3, removing spinning fossil turbines can alter how grid frequency stays stabilized.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta dönen fosil türbinlerin kaldırılmasının şebeke frekansını doğal olarak dengeleyen mekanik ataleti azalttığı, bunun gelişmiş güç elektroniği gerektirdiği anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "All developing countries already possess sufficient domestic lithium refining plants to avoid import bottlenecks.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta temiz enerji dönüşümünün maden işleme, geri dönüşüm kapasitesi ve gelişmekte olan ekonomiler için yüksek borçlanma maliyetleri gibi yeni darboğazlar yarattığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 4 describe the energy transition as a move from fuel-intensive to capital-intensive systems?",
+          "secenekler": [
+            "Because nations pay large upfront costs for infrastructure and materials instead of ongoing fossil fuel purchases",
+            "Because transmission towers must be rebuilt every three to five years",
+            "Because developing countries spend more on oil imports than on infrastructure",
+            "Because solar panels require continuous shipments of rare-earth fuels to operate"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta sürekli çıkarılan yakıtlara ödeme yapmak yerine uzun yıllar düşük maliyetli enerji üretecek altyapı ve madenlere başlangıçta sermaye yatırıldığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main argument of paragraph 5?",
+          "secenekler": [
+            "Electric vehicles worsen midday grid surpluses by refusing to charge automatically",
+            "Continental grids should disconnect from pumped hydro facilities",
+            "Solar panels remain too expensive without new breakthroughs in photovoltaic chemistry",
+            "Integrating storage, flexible demand, and faster transmission buildout is key to affordable decarbonization"
+          ],
+          "dogru": 3,
+          "aciklama": "5. paragrafta karbonsuzlaşma hızının mucize panellerden ziyade izin süreçlerini hızlandırmaya, iletim hatlarını genişletmeye ve depolama ile esnek talebi birlikte yönetmeye bağlı olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-epistemic-pollution-disinformation",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Epistemic Pollution: Information Disorder in Algorithmic Public Spheres",
+      "metin": [
+        "Public debate over digital misinformation frequently fixates on isolated falsehoods—a fabricated quote, a doctored photograph, or an implausible rumor going viral before corrections catch up. Yet philosophers and media scholars increasingly argue that the deeper hazard is systemic \"epistemic pollution.\" Much as industrial smoke degrades shared air quality regardless of which single chimney emitted it, a relentless flood of low-credibility claims, synthetic outrage, and partisan distortion degrades the shared informational environment citizens need to evaluate evidence collectively and hold institutions accountable.",
+        "Crucially, algorithmic recommendation systems did not invent human credulity, but they selectively amplify cognitive vulnerabilities at industrial scale. Engagement-maximizing feeds observe that content triggering moral indignation, existential fear, or tribal solidarity keeps users scrolling longer than sober technical nuance or careful caveats. Consequently, misleading or hyperbolic posts often outcompete painstaking investigative reporting before human editors even notice them. When falsehoods become economically profitable to produce and emotionally gratifying to share, sheer volume becomes a political weapon.",
+        "One insidious consequence of pervasive information disorder is not gullibility alone, but generalized cynicism across the electorate. Confronted with contradictory narratives, deepfake audio clips, and automated synthetic media, citizens often struggle to distinguish rigorous empirical reporting from coordinated propaganda. Rather than believing every lie, weary audiences frequently retreat into the assumption that \"nothing is true\" and \"every side fabricates equally\"—a stance that shields genuine corruption and public wrongdoing from scrutiny. Authoritarian actors frequently exploit this exhaustion to blur verifiable misconduct into partisan noise.",
+        "Traditional remedies such as post-hoc fact-checking remain necessary yet structurally outmatched in high-velocity media environments. Corrections rarely reach the same audience or evoke the same emotional salience as the original sensational claim, and heavily polarized readers sometimes interpret fact-checks as partisan policing. Recognizing these limits, behavioral researchers advocate \"prebunking\"—brief educational interventions that expose common manipulation tactics, such as false dichotomies, fake experts, or emotional scapegoating, before viewers encounter specific falsehoods online. Field experiments suggest that inoculating users against recurring rhetorical tricks noticeably reduces sharing of misleading posts.",
+        "Protecting a healthy epistemic commons ultimately requires combining cognitive resilience with architectural reform across digital platforms. Cryptographic provenance standards that verify authentic journalism, gentle friction prompts before sharing unverified links, and meaningful algorithmic transparency give citizens breathing room to judge claims carefully. Independent media literacy programs in schools reinforce those technical guardrails over time. Democracy does not require universal consensus, but it cannot function long if the shared baseline of verifiable reality dissolves into background noise."
+      ],
+      "kelimeler": [
+        {
+          "en": "epistemic",
+          "tr": "bilgiye ve doğrulama süreçlerine dair"
+        },
+        {
+          "en": "credulity",
+          "tr": "kolay inanma, saflık"
+        },
+        {
+          "en": "indignation",
+          "tr": "öfke, hiddet"
+        },
+        {
+          "en": "cynicism",
+          "tr": "kuşkuculuk, her şeye güvensizlik"
+        },
+        {
+          "en": "provenance",
+          "tr": "kaynak ve köken geçmişi"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this stance' / 'a stance' in paragraph 3 ('a stance that shields genuine wrongdoing') refer to?",
+          "secenekler": [
+            "Tribal solidarity generated by moral indignation online",
+            "The cynical conclusion that nothing is true and all sides fabricate equally",
+            "The practice of publishing rapid post-hoc corrections in newspapers",
+            "Investigative journalists relying on cryptographic verification"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'a stance' ifadesi, yorgun okurların 'hiçbir şey doğru değil' ve 'herkes aynı ölçüde uyduruyor' şeklindeki sinik tutumuna gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"altered or falsified deceptively\".",
+          "cevap": "doctored",
+          "aciklama": "1. paragrafta sahte ya da üzerinde oynanmış fotoğraf anlamında 'doctored' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"proceeding in a subtle, gradual, and harmful way\".",
+          "cevap": "insidious",
+          "aciklama": "3. paragrafın başında bilgi kirliliğinin sinsi ve zararlı bir sonucu anlamında 'insidious' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, algorithmic feeds created human cognitive vulnerabilities from scratch.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta algoritmik öneri sistemlerinin insan saflığını icat etmediği, mevcut bilişsel kırılganlıkları endüstriyel ölçekte büyüttüğü belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Post-hoc fact-checks typically travel farther and evoke stronger emotion than the original false claims.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta düzeltmelerin nadiren aynı kitleye ulaştığı veya ilk sansasyonel iddia kadar duygusal etki uyandırdığı vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does \"prebunking\" in paragraph 4 differ from conventional fact-checking?",
+          "secenekler": [
+            "It trains audiences to recognize recurring manipulation tactics ahead of time rather than rebutting claims afterward",
+            "It deletes unverified social media posts automatically using cryptographic keys",
+            "It prohibits news outlets from publishing opinion columns",
+            "It waits until polarization declines before issuing public corrections"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta ön-çürütme (prebunking) yönteminin belirli yalanlarla karşılaşmadan önce insanlara yaygın manipülasyon taktiklerini tanıttığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 1 compare widespread misinformation to industrial air pollution?",
+          "secenekler": [
+            "Because cumulative informational clutter degrades the shared public environment for everyone",
+            "Because environmental agencies are now tasked with regulating social media feeds",
+            "Because individual false headlines are completely harmless on their own",
+            "Because server farms consume large amounts of fossil-fuel electricity"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta tekil kaynaklardan bağımsız olarak biriken düşük güvenilirlikli iddiaların yurttaşların ortak kanıt değerlendirme ortamını kirlettiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-longevity-science-healthspan",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Extending Healthspan: Promise and Limits of Modern Longevity Science",
+      "metin": [
+        "Throughout the twentieth century, humanity achieved a historic surge in average life expectancy, largely by conquering infectious diseases, improving urban sanitation, and lowering infant mortality. Yet living longer has not automatically meant living vibrantly until the final years of life. In many wealthy nations, citizens spend a decade or more managing overlapping chronic ailments such as frailty, osteoarthritis, metabolic decline, and neurodegeneration. Modern geroscience therefore pivots from merely stretching maximum lifespan toward extending \"healthspan\"—the years spent in robust physical and cognitive independence.",
+        "Rather than tackling heart disease, cancer, and dementia as wholly disconnected illnesses, longevity biologists investigate the shared cellular \"hallmarks\" of aging itself. Among these processes is cellular senescence: damaged cells that stop dividing yet refuse to die, secreting inflammatory signals that gradually stiffen surrounding tissues and impair organ regeneration. Other teams examine epigenetic clocks—chemical tags on DNA that shift predictably with age—and nutrient-sensing pathways such as mTOR, which regulate how cells balance rapid growth against internal repair.",
+        "Encouraging laboratory results have ignited widespread scientific excitement—and considerable commercial hype around unproven supplements. Compounds that clear senescent cells or modulate metabolic signaling have repeatedly extended healthy life in yeast, roundworms, and laboratory mice. Translating those gains to humans, however, presents formidable hurdles. Mice live roughly two to three years in sterile cages, whereas humans evolve under diverse diets, pathogens, environmental stressors, and genetic backgrounds across eight decades; interventions that boost rodent resilience can produce unintended immune suppression or metabolic side effects in people.",
+        "Even measuring whether a therapy genuinely slows human aging remains surprisingly tricky for clinical researchers. Pharmaceutical trials typically require clear clinical endpoints, yet waiting thirty years to observe mortality differences in healthy middle-aged volunteers is logistically impractical. Researchers increasingly rely on molecular biomarkers as interim proxies, though regulators still debate whether shifts in blood-based epigenetic scores reliably prove reduced organ decline rather than superficial biochemical adjustments. Designing composite endpoints that track grip strength, walking speed, and cognitive resilience offers one practical compromise.",
+        "Beyond laboratory complexity lie urgent ethical and social questions about equitable access. If effective anti-aging therapeutics arrive at prohibitive prices, societies risk compounding existing wealth disparities with stark biological inequality, enabling affluent groups to purchase extra healthy decades while disadvantaged populations remain burdened by preventable illness. Publicly funded clinical trials focused on universal preventive care help counter that drift. Ensuring that longevity research complements—rather than eclipses—proven public-health foundations like nutrition, clean air, and accessible primary care will determine whether longer lives become a shared triumph."
+      ],
+      "kelimeler": [
+        {
+          "en": "frailty",
+          "tr": "kırılganlık, bedensel zayıflık"
+        },
+        {
+          "en": "senescence",
+          "tr": "hücresel yaşlanma"
+        },
+        {
+          "en": "formidable",
+          "tr": "çetin, aşılması zor"
+        },
+        {
+          "en": "proxies",
+          "tr": "temsili göstergeler, vekil ölçütler"
+        },
+        {
+          "en": "prohibitive",
+          "tr": "erişimi engelleyecek kadar yüksek (fiyat)"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those gains' in paragraph 3 ('Translating those gains to humans') refer to?",
+          "secenekler": [
+            "Commercial profits earned from dietary supplements",
+            "Improvements in sterile laboratory cage design",
+            "Extensions of healthy life achieved in yeast, worms, and mice using experimental compounds",
+            "Twentieth-century reductions in infant mortality and infectious diseases"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragrafta 'those gains' ifadesi maya, solucan ve farelerde hücresel yaşlanmayı veya metabolik sinyalleşmeyi hedefleyen bileşiklerle elde edilen sağlıklı ömür artışlarına gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"shift focus or direction toward something new\".",
+          "cevap": "pivots",
+          "aciklama": "1. paragrafta modern yaşlanma biliminin odak noktasını yaşam süresinden sağlıklı yaşam süresine çevirmesi anlamında 'pivots' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"overshadow or make something seem less important\".",
+          "cevap": "eclipses",
+          "aciklama": "5. paragrafta uzun ömür araştırmalarının beslenme ve temel sağlık hizmetlerini gölgede bırakmaması anlamında 'eclipses' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, senescent cells benefit neighboring tissue by halting inflammation.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yaşlanmış (senescent) hücrelerin bölünmeyi durdurup çevredeki dokuları sertleştiren iltihap sinyalleri salgıladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Several countries have already approved senolytic drugs for routine preventive use in healthy adults.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde düzenleyici kurumların biyobelirteçleri hâlâ tartıştığı anlatılıyor ancak sağlıklı yetişkinler için onaylanan bir senolitik ilaçtan söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do regulators approach blood-based epigenetic biomarkers cautiously in paragraph 4?",
+          "secenekler": [
+            "Because blood samples cannot be stored reliably for laboratory testing",
+            "Because measuring DNA methylation is illegal in healthy human volunteers",
+            "Because biomarker changes may not conclusively prove actual preservation of organ function",
+            "Because clinical trials lasting thirty years are already standard for supplements"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta düzenleyicilerin kandaki epigenetik skor değişimlerinin gerçekten organ gerilemesini azalttığını mı yoksa yalnızca yüzeysel biyokimyasal ayarlamaları mı gösterdiğini hâlâ tartıştığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What social risk does paragraph 5 highlight regarding future longevity treatments?",
+          "secenekler": [
+            "They could widen health inequality if high prices restrict access to wealthy populations",
+            "They will eliminate the need for clean air and primary healthcare clinics",
+            "They will automatically double human lifespan within five years",
+            "They are unlikely to ever interest pharmaceutical investors"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta aşırı pahalı yaşlanma karşıtı tedavilerin mevcut servet eşitsizliğini biyolojik eşitsizlikle derinleştirme riskine dikkat çekiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-outer-space-governance",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Law Beyond the Atmosphere: Governing Orbits and Lunar Resources",
+      "metin": [
+        "When the Outer Space Treaty entered into force in 1967, spaceflight was the exclusive domain of two superpowers racing for geopolitical prestige and scientific primacy. Crafted during the height of the Cold War, the treaty established remarkably far-sighted principles: outer space was declared the \"province of all mankind,\" nuclear weapons in orbit were banned, and states were strictly prohibited from claiming territorial sovereignty over the Moon or celestial bodies. For half a century, that spare legal framework kept orbital competition largely peaceful.",
+        "Today, however, orbital space bears little resemblance to the sparse frontier of 1967. Reusable rockets and miniaturized satellites have slashed launch costs dramatically, enabling private firms to deploy vast broadband \"mega-constellations\" numbering tens of thousands of spacecraft. Lower Earth orbit is rapidly growing congested, raising the specter of Kessler syndrome—a self-sustaining cascade of collisions in which shattered satellite fragments multiply exponentially, potentially rendering vital orbital altitudes unusable for navigation, climate monitoring, weather forecasting, and disaster response.",
+        "Equally contentious is the legal gray zone surrounding extraterrestrial resource extraction. While the Outer Space Treaty forbids nations from appropriating the Moon itself, it offers no explicit rules for commercial entities harvesting lunar water ice for rocket propellant or mining near-Earth asteroids for platinum-group metals. Some states have passed domestic laws recognizing private property rights over extracted space resources and joined bilateral frameworks like the Artemis Accords, whereas other nations argue such unilateral interpretations undermine space as a shared global heritage. Resolving this impasse grows urgent as robotic prospectors prepare polar landing missions.",
+        "Enforcement presents a further structural hurdle in crowded skies. Under existing international law, launching states bear liability for damage caused by their registered objects—whether operated by public agencies or private corporations—yet no international traffic-control authority possesses binding power to order evasive maneuvers, penalize irresponsible operators, or mandate end-of-life deorbiting. As satellite operators increasingly rely on automated collision-avoidance software, conflicting maneuvering algorithms between rival commercial fleets heighten operational uncertainty, particularly when debris threatens crewed orbital stations.",
+        "Preventing orbital gridlock and lunar friction will require updating Cold War norms without dismantling their cooperative foundation. Legal scholars propose shared orbital-tracking registries, mandatory deorbit financial bonds for commercial constellations, and multilateral frameworks for coordinating lunar \"safety zones\" transparently. International scientific consortia also urge reserving pristine lunar radio-quiet craters for deep-space astronomy before mining traffic disrupts measurements. Just as maritime law evolved over centuries to balance open navigation with coastal stewardship, outer space governance must adapt decisively before congestion and resource rivalry outpace diplomacy."
+      ],
+      "kelimeler": [
+        {
+          "en": "sovereignty",
+          "tr": "egemenlik"
+        },
+        {
+          "en": "congested",
+          "tr": "aşırı yoğunlaşmış, tıkanık"
+        },
+        {
+          "en": "appropriating",
+          "tr": "sahiplenmek, kendine mal etmek"
+        },
+        {
+          "en": "unilateral",
+          "tr": "tek taraflı"
+        },
+        {
+          "en": "liability",
+          "tr": "hukuki sorumluluk"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that spare legal framework' in paragraph 1 refer to?",
+          "secenekler": [
+            "Domestic property laws enacted for asteroid mining",
+            "Automated collision-avoidance software used by private fleets",
+            "Bilateral safety zones established on the lunar surface",
+            "The 1967 Outer Space Treaty and its core principles"
+          ],
+          "dogru": 3,
+          "aciklama": "1. paragrafta 'that spare legal framework' ifadesi 1967 tarihli Dış Uzay Antlaşması ve onun temel ilkelerine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"greatly reduced or cut sharply\".",
+          "cevap": "slashed",
+          "aciklama": "2. paragrafta yeniden kullanılabilir roketlerin fırlatma maliyetlerini keskin biçimde düşürmesi anlamında 'slashed' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"intended to escape or move out of the way of danger\".",
+          "cevap": "evasive",
+          "aciklama": "4. paragrafta çarpışmadan kaçınma manevraları anlamında 'evasive' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 1, the 1967 Outer Space Treaty permits governments to declare national sovereignty over small asteroids.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta devletlerin Ay veya gök cisimleri üzerinde toprak egemenliği iddia etmesinin kesinlikle yasaklandığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Currently, an international space traffic agency enforces mandatory fines on satellites that fail to deorbit.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta hiçbir uluslararası trafik kontrol otoritesinin kaçınma manevrası emretme, ceza kesme veya yörüngeden çıkış zorunluluğu uygulama yetkisine sahip olmadığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is Kessler syndrome described as a severe threat in paragraph 2?",
+          "secenekler": [
+            "Because it allows nuclear weapons to bypass orbital treaties",
+            "Because it prevents private companies from lowering broadband prices",
+            "Because it could trigger a chain reaction of debris collisions that makes key orbits unusable",
+            "Because it increases rocket fuel prices on Earth by restricting platinum mining"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta Kessler sendromunun parçalanan uydu kalıntılarının katlanarak çarpışmasına yol açıp navigasyon ve hava tahmini için kritik yörüngeleri kullanılamaz hale getirebileceği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What contrast does paragraph 3 draw regarding space resource extraction?",
+          "secenekler": [
+            "Between public scientific agencies that mine asteroids and private companies that ban extraction",
+            "Between nations recognizing private claims over extracted materials and others viewing space as shared heritage",
+            "Between lunar ice mining and solar power generation in Lower Earth orbit",
+            "Between Cold War astronauts and automated maritime vessels"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta çıkarılan kaynaklar üzerinde özel mülkiyeti tanıyan ulusal yasalar/Artemis Anlaşmaları ile uzayı ortak miras gören ülkelerin yaklaşımı karşılaştırılıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-neuroethics-cognitive-privacy",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Reading the Mind’s Signals: Neurotechnology and Cognitive Liberty",
+      "metin": [
+        "For decades, direct interfaces between human brains and machines belonged largely to hospital neurology wards and speculative fiction. Today, rapid advances in biocompatible electrodes and machine-learning decoders have moved neurotechnology swiftly into clinical and commercial reality. Implanted brain-computer interfaces now allow paralyzed patients to move robotic limbs or synthesize natural speech from neural intent, while sleek consumer headbands claim to track workplace focus, sleep architecture, and emotional arousal through noninvasive scalp sensors across home and office settings.",
+        "This convergence of neuroscience and artificial intelligence forces legal systems to confront an unprecedented frontier: mental privacy. Unlike typed search queries or smartphone location logs, neural recordings reflect involuntary physiological activity occurring beneath conscious self-censorship. Even coarse brainwave patterns, when combined with behavioral telemetry and personal histories, can betray fatigue, chronic stress, neurological predispositions, or political reactions that an individual never intended to disclose. Once exported to cloud servers for algorithmic analysis, raw neural data risks becoming just another monetizable commodity traded across poorly regulated data brokers.",
+        "In response, ethicists and legal scholars increasingly advocate codifying \"neurorights\" grounded in the broader ideal of cognitive liberty—the principle that individuals possess sovereignty over their own mental processes. Proposed protections typically span four core pillars: safeguarding mental privacy against unconsented neural harvesting, preserving personal agency when closed-loop stimulation devices alter mood or impulse, maintaining continuity of personal identity, and ensuring equitable access so cognitive enhancements do not stratify society along wealth lines. Clear statutory remedies must accompany these declarations to make rights enforceable.",
+        "Practical tensions quickly surface when neurotechnology enters employment, criminal justice, or insurance underwriting. Consider a logistics firm equipping long-haul drivers with EEG caps to detect dangerous microsleeps: while preventing highway fatalities serves a clear public good, continuous neural monitoring could morph into punitive productivity scoring or covert screening for mental health vulnerabilities. Without stringent purpose-limitation rules and independent oversight, consent signed as a condition of employment rarely qualifies as genuinely free choice. Insurers could similarly demand neural risk scores unless statutory bans draw firm boundaries.",
+        "Recognizing these stakes, jurisdictions such as Chile have pioneered constitutional protections for brain activity, while data-protection authorities examine treating neural signals as ultra-sensitive biometric records. Yet statutes alone cannot substitute for robust technical safeguards such as local on-device signal processing, encrypted storage, and strict data deletion mandates. Protecting the inner sanctuary of thought requires ensuring that tools built to heal damaged neural pathways do not inadvertently compromise human autonomy or democratic dignity."
+      ],
+      "kelimeler": [
+        {
+          "en": "involuntary",
+          "tr": "istemsiz, bilinç dışı"
+        },
+        {
+          "en": "telemetry",
+          "tr": "uzaktan ölçüm ve veri aktarımı"
+        },
+        {
+          "en": "stratify",
+          "tr": "tabakalara ayırmak, sınıfsallaştırmak"
+        },
+        {
+          "en": "punitive",
+          "tr": "cezalandırıcı"
+        },
+        {
+          "en": "sanctuary",
+          "tr": "dokunulmaz alan, sığınak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'This convergence' in paragraph 2 ('This convergence of neuroscience') refer to?",
+          "secenekler": [
+            "The combination of brain-signal recording technologies and machine-learning decoding",
+            "The shift from hospital neurology wards to highway logistics firms",
+            "Constitutional amendments passed in Chile for biometric passports",
+            "Commercial competition between invasive implants and sleep apps"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'This convergence' ifadesi, 1. paragrafta anlatılan nörobilim/beyin arayüzleri ile makine öğrenmesi çözücülerinin birleşmesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"capable of being turned into money or commercial profit\".",
+          "cevap": "monetizable",
+          "aciklama": "2. paragrafın sonunda ham nöral verilerin ticari kâr aracına dönüşmesi bağlamında 'monetizable' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"without intending to; accidentally\".",
+          "cevap": "inadvertently",
+          "aciklama": "5. paragrafta iyileştirici araçların istemeden insan özerkliğini zedelememesi bağlamında 'inadvertently' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, neural recordings are easily filtered through conscious self-censorship before being captured.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta nöral kayıtların bilinçli öz-sansürün altında gerçekleşen istemsiz fizyolojik etkinlikleri yansıttığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every European country has already banned EEG monitoring caps in commercial transport.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde Şili’nin anayasal adımından ve veri otoritelerinin incelemelerinden söz ediliyor; Avrupa ülkelerinin EEG başlıklarını yasakladığına dair bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 4 question employee consent in workplace neural monitoring?",
+          "secenekler": [
+            "Because EEG caps cannot detect microsleeps accurately during night shifts",
+            "Because drivers prefer punitive productivity scores over safety warnings",
+            "Because insurance companies refuse to cover highway accidents",
+            "Because workers may feel pressured to agree when monitoring is tied to keeping their jobs"
+          ],
+          "dogru": 3,
+          "aciklama": "4. paragrafta istihdam şartı olarak imzalanan rızanın, katı amaç sınırlaması kuralları olmadığında gerçekten özgür bir seçim sayılmayacağı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What combination of measures does paragraph 5 propose to protect cognitive privacy?",
+          "secenekler": [
+            "Allowing cloud servers to retain raw brainwave data indefinitely for medical research",
+            "Replacing biometric laws with voluntary corporate pledges",
+            "Banning all clinical brain-computer interfaces outside universities",
+            "Pairing legal protections with technical designs like local on-device processing and data deletion"
+          ],
+          "dogru": 3,
+          "aciklama": "5. paragrafta yasal düzenlemelerin tek başına yetmeyeceği, cihaz içi sinyal işleme ve sıkı veri silme zorunlulukları gibi teknik güvencelerle birleştirilmesi gerektiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-behavioral-economics-nudges",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Choice Architecture Under Scrutiny: Promise and Limits of Behavioral Nudges",
+      "metin": [
+        "Classical economic models long assumed an idealized \"rational actor\" who weighs every available option exhaustively, updates beliefs accurately, and maximizes long-term self-interest. Beginning in the 1970s, psychologists Daniel Kahneman and Amos Tversky dismantled that tidy portrait by documenting systematic cognitive shortcuts—loss aversion, present bias, and framing effects—that govern everyday human judgment under uncertainty. Out of this empirical revolution grew behavioral economics, which soon captivated national governments eager for low-cost, scientifically grounded policy tools.",
+        "Its signature instrument, popularized by Richard Thaler and Cass Sunstein under the label \"libertarian paternalism,\" is the nudge: altering how choices are presented without forbidding alternatives or changing financial incentives markedly. Switching retirement savings from opt-in to automatic opt-out enrollment, placing fresh fruit at eye level in school cafeterias, or sending timely tax-deadline text reminders exemplify choice architecture. Because citizens retain formal freedom to decline, nudges promised measurable policy gains without heavy-handed coercion.",
+        "After more than a decade of large-scale field trials, however, behavioral scientists themselves have subjected nudges to sobering empirical scrutiny. Meta-analyses reveal that while default rules work powerfully in administrative routines like pension enrollment, many informational or framing nudges produce modest, short-lived effects—or fail entirely when tested across diverse socioeconomic populations. Placing calorie labels on restaurant menus or adding green-energy reminders on utility bills cannot single-handedly offset entrenched market pricing, time poverty, or inadequate public infrastructure. Publication bias in early studies also initially overstated how reliably subtle cues alter behavior at national scale.",
+        "Critics Nick Chater and George Loewenstein frame this limitation as an overreliance on \"i-frame\" (individual-focused) interventions at the expense of \"s-frame\" (systemic) reform. Encouraging consumers to shrink their personal carbon footprint via colorful home-energy comparison reports can inadvertently relieve political pressure on regulators to enact carbon pricing, building codes, or clean-grid mandates. Focusing exclusively on tweaking individual psychology risks misdiagnosing structural policy failures as mere lapses in personal willpower. Worse still, incumbent industries often champion narrow behavioral campaigns precisely to forestall binding taxation or product regulation.",
+        "Even ethical defenders of behavioral policy emphasize open transparency over covert manipulation. Proponents of \"boosting\" argue that instead of exploiting subconscious habits silently, public institutions should build durable citizen competence—for instance, teaching simple financial rules of thumb, clarifying medical risk statistics, or redesigning confusing contract disclosures. Behavioral insights remain invaluable when integrated into sound lawmaking, provided policymakers treat choice architecture as a modest complement to structural economic reform rather than a convenient political substitute for it."
+      ],
+      "kelimeler": [
+        {
+          "en": "exhaustively",
+          "tr": "en ince ayrıntısına kadar, eksiksizce"
+        },
+        {
+          "en": "coercion",
+          "tr": "zorlama, baskı"
+        },
+        {
+          "en": "entrenched",
+          "tr": "kökleşmiş, yerleşik"
+        },
+        {
+          "en": "covert",
+          "tr": "gizli, örtük"
+        },
+        {
+          "en": "disclosures",
+          "tr": "bilgilendirme metinleri, açıklamalar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that tidy portrait' in paragraph 1 refer to?",
+          "secenekler": [
+            "The statistical method used in large-scale cafeteria field trials",
+            "The classical economic image of an idealized rational actor making optimal choices",
+            "A psychological experiment testing framing effects in retirement plans",
+            "Modern behavioral economics textbooks used by government ministries"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'that tidy portrait' ifadesi klasik iktisadın seçenekleri eksiksiz tartan ve uzun vadeli çıkarını azamileştiren 'rasyonel aktör' portresine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"causing serious reflection; tempering optimism\".",
+          "cevap": "sobering",
+          "aciklama": "3. paragrafta dürtme politikalarının iyimser beklentileri dengeleyen ciddi bir incelemeye tabi tutulması anlamında 'sobering' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"minor temporary failures or slips\".",
+          "cevap": "lapses",
+          "aciklama": "4. paragrafta yapısal sorunların kişisel irade zayıflığı/aksaklığı gibi yanlış teşhis edilmesi anlamında 'lapses' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, nudges ban undesirable options so citizens cannot make poor decisions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta dürtmenin alternatifleri yasaklamadan veya maddi teşvikleri belirgin biçimde değiştirmeden seçim sunumunu düzenlediği, vatandaşların reddetme özgürlüğünü koruduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Automatic pension enrollment has consistently produced weaker results than menu calorie labels.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta varsayılan (default) kuralların emeklilik kaydı gibi idari rutinlerde güçlü çalıştığı, oysa menü kalori etiketleri gibi bilgilendirici dürtmelerin mütevazı veya kısa ömürlü kaldığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the core concern behind the \"i-frame\" versus \"s-frame\" critique in paragraph 4?",
+          "secenekler": [
+            "Individual nudges may distract from and delay deeper systemic policy reforms",
+            "Systemic reforms cost less than sending text reminders to taxpayers",
+            "Behavioral economists refuse to study environmental policy",
+            "Home-energy comparison reports permanently raise carbon emissions"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta birey odaklı (i-frame) müdahalelere aşırı yaslanmanın düzenleyiciler üzerindeki sistemik reform (karbon fiyatlaması vb.) baskısını azaltabileceği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does \"boosting\" in paragraph 5 differ from subtle behavioral nudging?",
+          "secenekler": [
+            "It relies exclusively on hidden defaults in commercial contracts",
+            "It replaces all consumer protection laws with educational brochures",
+            "It assumes citizens already behave like classical rational actors",
+            "It openly equips people with practical skills and clearer information rather than relying on subconscious habits"
+          ],
+          "dogru": 3,
+          "aciklama": "5. paragrafta \"boosting\" yaklaşımının bilinçaltı alışkanlıkları sessizce kullanmak yerine pratik kurallar öğretmek veya sözleşmeleri netleştirmek yoluyla kalıcı yetkinlik kazandırmayı hedeflediği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-urban-sociology-public-space",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "The Privatized Commons: Public Space and Civic Cohesion in Modern Cities",
+      "metin": [
+        "Great cities have historically functioned as arenas of unscripted encounter, where strangers from disparate economic backgrounds share sidewalks, plazas, and transit stops. Urban theorist Jane Jacobs celebrated this lively street choreography—informal \"eyes on the street\" sustained by small shopkeepers, pedestrians, and bench-sitters—as the bedrock of urban safety and mutual trust. Sociologist Ray Oldenburg similarly highlighted \"third places\" such as neighborhood cafes, public libraries, and parks that anchor everyday civic life outside home and formal employment.",
+        "In many rapidly redeveloping metropolises, however, genuine civic commons have quietly yielded to privately owned public spaces, commonly known as POPS. Under zoning bargains, real-estate developers gain permission to build taller office towers in exchange for maintaining ground-level plazas or indoor atriums nominally open to pedestrians. While often manicured and gleaming, these hybrid spaces operate under private security patrols and selective house rules that prohibit political leafleting, photography, loitering, or sitting without purchasing coffee.",
+        "Subtler exclusions are etched directly into street furniture through \"defensive\" or hostile architecture. Benches divided by metal armrests to prevent lying down, sloped bus-shelter ledges, anti-skate studs, and timed nocturnal sprinklers communicate tacitly which bodies are welcome and which are suspect. Rather than resolving homelessness or urban poverty, such design merely displaces vulnerable residents into less visible alleys while signaling to everyone else that public presence is conditional on continuous consumption. Even elderly pedestrians or pregnant commuters often find themselves deprived of basic resting places.",
+        "The steady erosion of inclusive public space carries measurable social costs that extend well beyond aesthetics. Sociological surveys consistently link accessible neighborhood parks and non-commercial gathering spots with lower social isolation, stronger civic participation, and higher cross-class empathy. When urban landscapes sort residents into gated residential compounds, private fitness clubs, and commercial malls, citizens lose everyday familiarity with neighbors whose incomes, ages, or cultural backgrounds differ from their own, reinforcing mutual distrust and social fragmentation. Over time, diminished shared experience weakens political willingness to fund universal municipal services.",
+        "Reclaiming the urban commons does not mean abandoning maintenance or physical safety; it requires aligning spatial design with clear democratic accountability. Cities from Medellín to Vienna have shown that well-lit neighborhood libraries, shaded pedestrian corridors, public drinking fountains, accessible restrooms, and flexible outdoor seating invite diverse uses from morning tai chi to evening community meetings. When streets and public squares remain genuinely open without an admission price, civic architecture becomes an engine of social solidarity rather than quiet exclusion."
+      ],
+      "kelimeler": [
+        {
+          "en": "disparate",
+          "tr": "birbirinden çok farklı, çeşitli"
+        },
+        {
+          "en": "manicured",
+          "tr": "bakımlı, özenle düzenlenmiş"
+        },
+        {
+          "en": "loitering",
+          "tr": "amaçsızca oyalanma, bekleme"
+        },
+        {
+          "en": "tacitly",
+          "tr": "örtük biçimde, sözsüz olarak"
+        },
+        {
+          "en": "fragmentation",
+          "tr": "parçalanma, kopukluk"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'these hybrid spaces' in paragraph 2 ('these hybrid spaces operate under') refer to?",
+          "secenekler": [
+            "Subway stations equipped with sloped bus-shelter ledges",
+            "Gated residential compounds in suburban districts",
+            "Privately owned public spaces (POPS) such as developer-maintained plazas and atriums",
+            "Traditional neighborhood cafes and public libraries described by Ray Oldenburg"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'these hybrid spaces' ifadesi imar anlaşmalarıyla müteahhitler tarafından işletilen özel mülkiyetteki kamusal alanlara (POPS) gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not planned or rehearsed in advance\".",
+          "cevap": "unscripted",
+          "aciklama": "1. paragrafta büyük şehirlerin farklı kesimlerden yabancıların önceden planlanmamış karşılaşma alanları olması anlamında 'unscripted' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"forces someone or something to move away from its usual place\".",
+          "cevap": "displaces",
+          "aciklama": "3. paragrafta savunmacı mimarinin yoksulluğu çözmeyip savunmasız kişileri başka yerlere sürmesi anlamında 'displaces' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, privately owned public spaces always grant citizens unrestricted rights to hand out political leaflets.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta POPS alanlarının özel güvenlik ve kurallarla siyasi broşür dağıtımını, fotoğraf çekimini veya oyalanmayı yasaklayabildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Medellín and Vienna banned all private shopping malls in order to fund public libraries.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 5. paragrafta Medellín ve Viyana’nın iyi aydınlatılmış kütüphaneler, gölgeli yaya yolları ve esnek oturma alanlarıyla örnek oluşturduğu yazıyor; alışveriş merkezlerini yasakladıklarına dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What social consequence of commercialized and gated urban spaces is emphasized in paragraph 4?",
+          "secenekler": [
+            "Cross-class empathy rises because private clubs offer shared memberships",
+            "Residents become less familiar with people from different socioeconomic groups, deepening fragmentation",
+            "Urban property taxes fall sharply due to declining retail rents",
+            "Small shopkeepers gain stronger informal oversight of residential alleys"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta kentlerin kapalı sitelere ve ticari merkezlere bölünmesinin farklı gelir ve yaş gruplarıyla gündelik aşinalığı azaltarak toplumsal parçalanmayı güçlendirdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 3 criticize \"defensive\" street furniture?",
+          "secenekler": [
+            "It relies on expensive materials that rust rapidly in public parks",
+            "It hides social hardship by pushing marginalized people out of sight while making public life conditional on spending",
+            "It prevents city maintenance crews from cleaning bus shelters",
+            "It encourages skateboarders to gather near residential towers"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta savunmacı tasarımın evsizlik veya yoksulluğu çözmek yerine savunmasız kişileri görünmez arka sokaklara ittiği ve kamusal varlığı tüketime bağladığı eleştiriliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-art-and-automation",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Authorship in the Age of Synthesis: Generative Automation and Artistic Value",
+      "metin": [
+        "Whenever a new mechanical medium enters the studio, artists and critics ask whether craft itself is nearing obsolescence. When photography matured in the mid-nineteenth century, portrait painters feared total displacement by chemical plates that captured exact likenesses in seconds. Instead of extinguishing painting, however, cameras liberated visual artists from literal transcription, catalyzing impressionism, cubism, and abstract expressionism—influential movements rooted in subjective human perception and emotional resonance rather than strict optical fidelity.",
+        "Generative artificial intelligence revives that historic anxiety on a far broader creative canvas. Trained on billions of existing images, musical recordings, and literary passages, modern synthesis models generate polished illustrations, ambient soundtracks, and plausible prose within seconds from brief text prompts. Yet unlike the camera, which captures physical light bouncing off a real scene chosen by a photographer, generative software interpolates statistical patterns extracted from vast archives of prior human expression.",
+        "This distinction exposes acute tensions around authorship and creative labor across cultural industries. When a commercial studio uses an AI model to produce concept art or stock music in minutes, entry-level illustrators, session musicians, and translators confront shrinking commissions—even as their earlier published work may have trained the very systems undercutting their fees. Meanwhile, courts and copyright offices grapple with whether prompt engineering exhibits enough human authorship to merit legal protection, or whether purely synthetic outputs belong in the public domain. Cultural guilds increasingly demand disclosure clauses and consent registries for commercial training corpora.",
+        "Beyond economics lies a philosophical puzzle about why human audiences value art in the first place. A computer can render a technically flawless violin concerto or photorealistic oil portrait, yet listeners and viewers routinely care deeply about provenance—the lived intention, personal risk, and communicative struggle behind a work. Just as a championship chess match between grandmasters retains high drama long after silicon engines surpassed human calculation, art matters partly as an encounter between human minds. Audiences rarely celebrate a melody simply for acoustic symmetry; they respond to the vulnerability of lived experience.",
+        "The most plausible future is therefore neither pure replacement nor wholesale rejection of algorithmic tools. Sculptors, filmmakers, and composers have always absorbed technological instruments—from mechanical printing presses and analog synthesizers to digital editing suites—into purposeful creative workflows. Establishing fair licensing for training datasets, collective bargaining standards, and transparent provenance labels can protect working artists while allowing human creators to treat computational synthesis as a versatile creative instrument rather than an autonomous author."
+      ],
+      "kelimeler": [
+        {
+          "en": "obsolescence",
+          "tr": "geçerliliğini yitirme, eskime"
+        },
+        {
+          "en": "transcription",
+          "tr": "birebir aktarım, kopyalama"
+        },
+        {
+          "en": "interpolates",
+          "tr": "veriler arası ara değer üretir / harmanlar"
+        },
+        {
+          "en": "undercutting",
+          "tr": "fiyatını kırarak işini baltalama"
+        },
+        {
+          "en": "wholesale",
+          "tr": "toptan, bütünüyle"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'This distinction' in paragraph 3 ('This distinction exposes acute tensions') refer to?",
+          "secenekler": [
+            "The contrast between abstract expressionism and nineteenth-century portrait painting",
+            "The gap between session musicians and film directors in Hollywood",
+            "The difference between digital editing suites and mechanical printing presses",
+            "The difference between photography capturing physical light and AI interpolating patterns from prior human works"
+          ],
+          "dogru": 3,
+          "aciklama": "3. paragrafta 'This distinction' ifadesi, 2. paragraftaki fotoğrafın fiziksel sahneyi yakalaması ile üretken yapay zekânın geçmiş insan eserlerinin istatistiksel örüntülerini harmanlaması arasındaki farka gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"exact accuracy in reproducing reality\".",
+          "cevap": "fidelity",
+          "aciklama": "1. paragrafta fotoğraf sonrası resmin optik birebirlikten (optical fidelity) uzaklaşması bağlamında 'fidelity' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"struggle with or try hard to resolve a difficult issue\".",
+          "cevap": "grapple",
+          "aciklama": "3. paragrafta mahkemelerin ve telif ofislerinin insan yazarlığı sınırını çözmekle boğuşması anlamında 'grapple' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 1, photography caused European painters to abandon abstract styles in favor of strict realism.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta fotoğrafın ressamları birebir aktarım zorunluluğundan kurtararak izlenimcilik, kübizm ve soyut dışavurumculuğu tetiklediği anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most international courts have already reached identical copyright rules for AI-prompted illustrations.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta mahkemelerin ve telif ofislerinin istem mühendisliğinin yasal koruma için yeterli insan yazarlığı içerip içermediği konusunda hâlâ boğuştuğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 4 compare art appreciation to watching human chess grandmasters?",
+          "secenekler": [
+            "To suggest that artists should compete in timed technical tournaments",
+            "To demonstrate that computers cannot yet render photorealistic portraits",
+            "To show that audiences still value human intention and struggle even when machines outperform technical calculation",
+            "To argue that chess engines generate higher revenues than classical violin concertos"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta bilgisayarlar hesaplamada insanı geçse de satranç ustalarının maçlarının dramını koruması gibi sanatın da insan zihinleri arasındaki bir karşılaşma olarak değer taşıdığı vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What policy and practice combination does paragraph 5 endorse?",
+          "secenekler": [
+            "Eliminating copyright offices in favor of automated prompt registries",
+            "Banning digital synthesizers and algorithmic software from film studios",
+            "Fair dataset licensing and clear provenance labeling so AI serves as a tool for human creators",
+            "Placing all human-made illustrations into the public domain automatically"
+          ],
+          "dogru": 2,
+          "aciklama": "5. paragrafta eğitim veri setleri için adil lisanslama ve şeffaf köken etiketlerinin çalışan sanatçıları korurken yapay zekâyı yazar değil araç konumunda tutacağı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-economics-of-human-attention",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "The Scarce Currency: Political Economy of the Attention Market",
+      "metin": [
+        "In 1971, Nobel-winning economist and computer scientist Herbert Simon articulated a paradox that defines modern digital capitalism: a wealth of information creates a poverty of attention. When news, entertainment, and social updates were scarce, consumers paid directly for access to print newspapers or scheduled broadcasts. In an era of near-zero marginal distribution costs and endless content streams, human waking hours—the twenty-four-hour biological ceiling on conscious thought—emerged as the modern digital economy’s ultimate scarcity bottleneck.",
+        "To monetize that scarce resource, dominant internet platforms perfected an ad-financed bargain: users receive frictionless search, video, and social networking at zero cash price, while platforms auction fractions of user attention to commercial advertisers. Crucially, revenue rises not merely with the number of visitors, but with dwell time and behavioral predictability. Algorithms trained on billions of clicks therefore optimize relentlessly for engagement, turning quiet curiosity into continuous scrolling and heightened emotional arousal. Infinite-scroll layouts and variable reward notifications borrow mechanics long studied in behavioral psychology.",
+        "Economists increasingly recognize that zero-price attention markets generate steep negative externalities off the corporate balance sheet. Just as nineteenth-century factories treated clean rivers as free waste sinks, engagement-driven feeds treat cognitive bandwidth, adolescent sleep, and workplace concentration as unpriced inputs. Empirical studies associate constant notification switching with measurable productivity losses—sometimes requiring over twenty minutes to regain deep analytical focus after a brief interruption—while civic deliberation suffers when nuanced policy debates lose out to polarizing outrage. Public health agencies increasingly examine youth mental health trends through this economic lens.",
+        "Yet escaping the attention trap proves surprisingly difficult because of powerful network effects and behavioral lock-in. An individual worker who deletes a messaging platform risks professional isolation, while a single media outlet that abandons sensational headlines may forfeit algorithmic visibility to less scrupulous rivals. When entire communication ecosystems depend financially on capturing eyeballs, personal willpower or digital-detox apps offer only limited relief against deeply entrenched market incentives. Even well-intentioned product designers face quarterly engagement targets that penalize slower, calmer interfaces.",
+        "Rebalancing this political economy calls for diversifying both business models and legal duties across core digital infrastructure. Paid subscription journalism, public-interest digital commons, and open interoperable technical protocols allow users to switch interfaces without losing their social connections, followers, or personal archives. Alongside fiduciary-style duties limiting manipulative design patterns—particularly for minors and vulnerable users—structural competition in how feeds are curated could restore human attention from a mined resource to an autonomous civic good."
+      ],
+      "kelimeler": [
+        {
+          "en": "marginal",
+          "tr": "marjinal, ek birim başına düşen"
+        },
+        {
+          "en": "dwell",
+          "tr": "ekranda kalma / oyalanma (süresi)"
+        },
+        {
+          "en": "forfeit",
+          "tr": "kaybetmek, elden çıkarmak"
+        },
+        {
+          "en": "scrupulous",
+          "tr": "ilkeli, dürüst, titiz"
+        },
+        {
+          "en": "interoperable",
+          "tr": "birlikte çalışabilir, sistemler arası uyumlu"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that scarce resource' in paragraph 2 ('To monetize that scarce resource') refer to?",
+          "secenekler": [
+            "Human attention and finite waking hours",
+            "Zero-cost digital distribution software",
+            "Print newspapers and broadcast licenses",
+            "Ad-financed video production budgets"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'that scarce resource' ifadesi 1. paragrafın sonunda temel darboğaz olarak tanımlanan insan dikkati ve sınırlı uyanık kalma saatlerine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"expressed clearly and coherently in words\".",
+          "cevap": "articulated",
+          "aciklama": "1. paragrafta Herbert Simon'ın 1971'de bilgi bolluğunun dikkat yoksulluğu yarattığı paradoksu açıkça dile getirmesi anlamında 'articulated' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"extracted or exploited purely as a raw material\".",
+          "cevap": "mined",
+          "aciklama": "5. paragrafın sonunda insan dikkatinin sömürülen/kazılan bir kaynak olmaktan çıkarılması bağlamında 'mined' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 1, increasing the supply of free information automatically expands human waking hours.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta yirmi dört saatlik biyolojik bilinç tavanının aşılamayan temel darboğaz olduğu ve bilgi bolluğunun dikkat yoksulluğu yarattığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Herbert Simon published a follow-up book in 1995 specifically analyzing mobile smartphone notifications.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde Simon’ın 1971 tarihli tespitinden söz ediliyor ancak 1995’te akıllı telefon bildirimleri hakkında bir kitap yayımladığına dair hiçbir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 3 compare attention-driven platforms to nineteenth-century factories?",
+          "secenekler": [
+            "Because digital platforms employ mostly manual industrial laborers",
+            "Because software companies consume more river water than steel mills",
+            "Because factories originally invented subscription pricing models",
+            "Because both impose hidden costs—on cognitive bandwidth or rivers—that do not appear on corporate balance sheets"
+          ],
+          "dogru": 3,
+          "aciklama": "3. paragrafta fabrikaların temiz nehirleri ücretsiz atık alanı sayması gibi etkileşim odaklı akışların da bilişsel kapasiteyi, uykuyu ve odaklanmayı bilançoya yansımayan bedelsiz girdiler gibi kullandığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 4, why do individual digital-detox efforts often fall short?",
+          "secenekler": [
+            "Because network protocols already force every platform to share users evenly",
+            "Because advertisers refuse to pay for high dwell times",
+            "Because professional obligations and network effects lock users and media outlets into attention markets",
+            "Because smartphones do not allow users to turn off notifications"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta ağ etkileri, mesleki yalnızlaşma riski ve algoritmik görünürlük baskısı nedeniyle kişisel irade veya detoks uygulamalarının sistemik teşvikler karşısında sınırlı kaldığı açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-educational-assessment-validity",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Measuring What Matters: Validity, Fairness, and Campbell’s Law in Education",
+      "metin": [
+        "Every education system faces an unavoidable tension between comparability and instructional depth. Large-scale standardized examinations allow ministries and universities to evaluate hundreds of thousands of learners against uniform criteria, helping identify underserved schools or allocate scarce scholarships transparently across distant regions. Yet critics argue that timed paper-and-pencil tests inevitably flatten rich intellectual growth—intellectual curiosity, collaborative problem-solving, and ethical judgment—into narrow scores that mistake speed of recall for genuine conceptual mastery.",
+        "Psychometricians frame this gap through the vital distinction between reliability and validity. Reliability measures scoring consistency: if a student retakes an exam on Tuesday and Thursday, or has an essay graded by two examiners, will the resulting scores match? Multiple-choice tests excel at reliability because machines score them identically. Validity, by contrast, asks whether a test actually measures the real-world capability it claims to represent; a driving test consisting solely of traffic-sign memorization would be highly reliable yet woefully invalid.",
+        "When high stakes—school funding, teacher bonuses, or selective university admissions—attach to a single metric, systems frequently fall prey to Campbell’s Law. Formulated by social scientist Donald Campbell in 1976, the principle warns that the more any quantitative social indicator is used for high-stakes decision-making, the more vulnerable it becomes to corruption and strategic distortion. Under intense score pressure, schools routinely narrow curricula by trimming art, laboratory inquiry, and civics to drill predictable test formats. In extreme scandals, administrators have even manipulated attendance rosters or reclassified struggling pupils to inflate institutional averages.",
+        "Over-reliance on standardized snapshots can also amplify socioeconomic inequities under a comforting illusion of meritocracy. Families with substantial disposable income purchase specialized test-preparation coaching, commercial practice materials, and formal accommodations, boosting scores without necessarily deepening foundational understanding. Meanwhile, underfunded public classrooms spend precious instructional weeks rehearsing test-taking tricks rather than nurturing analytical writing, civic debate, or experimental reasoning, turning an intended diagnostic tool into an unnecessary barrier. Students whose strengths lie in oral synthesis or hands-on craftsmanship frequently appear less capable on paper than they truly are.",
+        "Reforming assessment therefore requires shifting from isolated high-stakes verdicts toward balanced portfolios of authentic student evidence. Combining concise standardized benchmarks with longitudinal project work, structured oral defenses, peer critiques, and formative teacher feedback captures complex cognitive skills no bubble sheet can ever detect. When educational evaluation genuinely serves student learning rather than merely sorting young people across rigid tiers, measurement ceases to distort the classroom and begins illuminating how learners actually think."
+      ],
+      "kelimeler": [
+        {
+          "en": "uniform",
+          "tr": "tek tip, standartlaştırılmış"
+        },
+        {
+          "en": "woefully",
+          "tr": "esef verici derecede, son derece"
+        },
+        {
+          "en": "trimming",
+          "tr": "kırpma, ders saatlerini kısma"
+        },
+        {
+          "en": "meritocracy",
+          "tr": "liyakat sistemi"
+        },
+        {
+          "en": "formative",
+          "tr": "geliştirici, öğrenme sürecini besleyen"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this gap' in paragraph 2 ('Psychometricians frame this gap') refer to?",
+          "secenekler": [
+            "The funding shortfall between public and private laboratories",
+            "The disconnect between uniform test scores and deep, complex intellectual capacities",
+            "The scoring difference between Tuesday and Thursday driving tests",
+            "The income gap between university admissions officers and school teachers"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'this gap' ifadesi 1. paragrafta belirtilen standart sınavların karşılaştırılabilirliği ile derin entelektüel gelişim arasındaki boşluğa gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"distinguish or distribute resources for a specific purpose\".",
+          "cevap": "allocate",
+          "aciklama": "1. paragrafta sınırlı bursların şeffaf biçimde paylaştırılması anlamında 'allocate' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"tracked or developed over an extended period of time\".",
+          "cevap": "longitudinal",
+          "aciklama": "5. paragrafta tek seferlik sınav yerine zaman içine yayılan proje çalışmaları anlamında 'longitudinal' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, high reliability automatically guarantees that an examination possesses high validity.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yalnızca trafik işaretlerini ezberlemeye dayalı bir sürücü sınavının çok güvenilir (reliable) ama geçersiz (invalid) olacağı örneğiyle bu ikisinin aynı şey olmadığı gösteriliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Donald Campbell originally developed his 1976 law while working as a high-school mathematics teacher.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta Donald Campbell’ın 1976’da bu ilkeyi formüle eden bir sosyal bilimci olduğu yazıyor; lise matematik öğretmeni olduğuna dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What classroom effect does Campbell’s Law produce according to paragraph 3?",
+          "secenekler": [
+            "Schools cut broader subjects like art and laboratory science to drill narrow test formats",
+            "Examiners refuse to grade essays consistently across different days",
+            "Universities eliminate standardized admissions tests altogether",
+            "Students collaborate more deeply on unstructured civic projects"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta yüksek riskli puan baskısı altında okulların sanat, laboratuvar ve yurttaşlık derslerini kırparak öngörülebilir test kalıplarına odaklandığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does paragraph 4 explain the link between high-stakes testing and inequality?",
+          "secenekler": [
+            "Multiple-choice machines malfunction more frequently in rural districts",
+            "Scholarships are awarded solely by random lottery rather than scores",
+            "Experimental reasoning is easier to coach than basic test formats",
+            "Affluent families can afford test coaching while underfunded schools spend teaching time on test tricks"
+          ],
+          "dogru": 3,
+          "aciklama": "4. paragrafta varlıklı ailelerin özel sınav koçluğu satın alabildiği, yetersiz bütçeli sınıfların ise analitik yazma yerine test tekniklerine haftalar harcadığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-regenerative-sustainable-agriculture",
+      "seviye": "C1",
+      "konu": "İleri Akademik Sentez",
+      "baslik": "Rebuilding Living Soil: Ecological Trade-offs in Sustainable Agriculture",
+      "metin": [
+        "Mid-twentieth-century breakthroughs in synthetic nitrogen fertilizers, mechanized irrigation, and high-yielding crop varieties—celebrated globally as the Green Revolution—averted catastrophic famines across rapidly growing populations in Asia and Latin America. Yet that triumph carried quiet ecological debts that have compounded over time. Decades of intensive monoculture, deep mechanical plowing, and heavy chemical applications have stripped topsoils of organic matter, compacted underground root structures, and washed excess nutrients into rivers and coastal \"dead zones.\" Today, feeding nearly ten billion people mid-century requires confronting a dual imperative: sustaining high harvests while regenerating living soil.",
+        "Proponents of regenerative agriculture treat the farm not as an inert chemical factory, but as an integrated biological ecosystem. Practices such as cover cropping—planting clover, winter rye, or legumes between commercial harvests—shield bare earth from wind and water erosion while feeding beneficial soil microbes and fungi. Reducing mechanical tillage preserves delicate underground fungal networks and earthworm channels that naturally aerate fields, while multi-species crop rotations disrupt pest lifecycles without blanket pesticide sprays.",
+        "Beyond local fertility, healthier living soils substantially improve climate resilience on working farmland. Every modest percentage gain in soil organic carbon acts like an underground sponge, enabling fields to absorb intense downpours and retain moisture longer through prolonged seasonal droughts. Integrating deep-rooted trees into pastures and crop alleys—a technique known as agroforestry—further buffers livestock against extreme summer heat and diversifies farm income through timber, nuts, or fruit. Watershed managers also observe dramatically lower sediment runoff downstream when neighboring farms maintain year-round root cover.",
+        "Serious agronomists, however, warn against romanticizing regenerative methods as effortless silver bullets. During the initial three-to-five-year transition away from synthetic inputs, crop yields can dip temporarily while soil microbial communities rebuild, straining smallholders operating on razor-thin credit margins. Furthermore, critics raise the \"land-sparing versus land-sharing\" dilemma: if an ecologically gentler farm produces twenty percent less grain per hectare, meeting global food demand could inadvertently require clearing additional tropical forests elsewhere. Climate zones, soil clay content, and regional rainfall patterns also dictate which biological techniques actually scale effectively.",
+        "Resolving these difficult trade-offs demands pragmatic hybridization rather than rigid ideological purity. Precision satellite sensors and targeted drip fertigation can slash chemical runoff on high-yield agricultural plains without forfeiting productivity, while transition crop insurance, public agronomic extension services, and secure long-term land leases help farmers weather early yield dips safely. Sustainable agriculture ultimately succeeds when ecological restoration and realistic global food-security arithmetic actively reinforce one another across diverse climates."
+      ],
+      "kelimeler": [
+        {
+          "en": "averted",
+          "tr": "önledi, bertaraf etti"
+        },
+        {
+          "en": "inert",
+          "tr": "cansız, tepkisiz, edilgen"
+        },
+        {
+          "en": "aerate",
+          "tr": "havalandırmak"
+        },
+        {
+          "en": "smallholders",
+          "tr": "küçük ölçekli çiftçiler"
+        },
+        {
+          "en": "hybridization",
+          "tr": "melezleştirme, yöntemleri birleştirme"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that triumph' in paragraph 1 ('Yet that triumph carried quiet ecological debts') refer to?",
+          "secenekler": [
+            "Deep mechanical plowing techniques invented in the nineteenth century",
+            "Efforts to feed ten billion people exclusively with agroforestry",
+            "The Green Revolution’s success in preventing famines through high-yielding crops, irrigation, and synthetic fertilizers",
+            "Coastal dead zones formed by nutrient runoff in rivers"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'that triumph' ifadesi sentetik gübre, sulama ve yüksek verimli çeşitlerle kıtlıkları önleyen Yeşil Devrim başarısına gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"pressed tightly together, losing pore space\".",
+          "cevap": "compacted",
+          "aciklama": "1. paragrafta toprak altı kök yapısının sıkışması anlamında 'compacted' kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"shields or cushions something against extreme conditions\".",
+          "cevap": "buffers",
+          "aciklama": "3. paragrafta tarımsal ormancılığın (agroforestry) hayvanları aşırı sıcaklara karşı koruması anlamında 'buffers' kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, reducing mechanical tillage helps preserve beneficial fungal networks underground.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta mekanik toprak işlemenin azaltılmasının yeraltı mantar ağlarını ve solucan kanallarını koruduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Transitioning away from synthetic fertilizers immediately increases grain yields during the very first harvest year.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta sentetik girdilerden çıkışın ilk üç ila beş yıllık geçiş döneminde toprak mikrobiyal toplulukları yeniden kurulurken verimin geçici olarak düşebileceği vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 4 mention the \"land-sparing versus land-sharing\" dilemma?",
+          "secenekler": [
+            "To demonstrate that synthetic nitrogen has zero effect on river ecosystems",
+            "To point out that lower yields per hectare on gentler farms could pressure farmers to clear forests elsewhere",
+            "To argue that agroforestry trees consume too much groundwater during droughts",
+            "To show that smallholders prefer tropical plantations over local grain crops"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta hektar başına yüzde yirmi daha az tahıl üreten bir çiftliğin küresel gıda talebini karşılamak için başka bölgelerde tropik ormanların açılmasına yol açabileceği ikilemi açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What solution does paragraph 5 propose to bridge ecological goals and food production?",
+          "secenekler": [
+            "Replacing all irrigation systems with unassisted rainfall farming",
+            "Combining precision technology like drip fertigation with financial transition support for farmers",
+            "Banning long-term land leases in high-yield agricultural plains",
+            "Prohibiting cover crops in favor of deep annual plowing"
+          ],
+          "dogru": 1,
+          "aciklama": "5. paragrafta uydu sensörleri ve damla gübreleme gibi hassas teknolojilerin geçiş sigortası ve tarımsal yayım desteğiyle birleştirilerek verim ve ekolojik onarımın birlikte sağlanması öneriliyor."
+        }
+      ]
     }
   ]
 }
