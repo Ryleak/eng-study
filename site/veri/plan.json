@@ -1,0 +1,300 @@
+{
+  "_not": "Sitenin sabit verisi. Kaynaklar: docs/metot/01-oturum-ve-hafta.md (görevler, gün planı, kapanış formu), 04-uretim.md (kayıtlar), 05-olcme.md §6 (can-do ölçeği), 06-takvim-telafi.md. Haftaların içeriği site/veri/haftalar.json'dadır (üretilir).",
+  "surum": 1,
+  "pilot": {
+    "takmaAd": "öğrenci-1",
+    "hafta0Pazartesi": "2026-12-14",
+    "baslangicNotu": "Geçici tarih. Site bitince kesinleşir (karar 2026-12-06: pilot fiilen başlamadı, Hafta 0'dan başlanır).",
+    "sonHafta": 12,
+    "kaymalar": []
+  },
+  "gunAdlari": ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"],
+  "gunKisa": ["Paz", "Pzt", "Sal", "Çar", "Per", "Cum", "Cmt"],
+  "kollar": {
+    "G": "Anlam odaklı girdi",
+    "Ç": "Anlam odaklı çıktı",
+    "D": "Dil odaklı öğrenme",
+    "A": "Akıcılık"
+  },
+  "taban": [
+    {
+      "id": "anki",
+      "ad": "Anki",
+      "aciklama": "O günün tekrarları ve yeni kartlar (~10 dk). Kapanış günü dahil her gün.",
+      "ilkHafta": 1
+    },
+    {
+      "id": "temas",
+      "ad": "İngilizce temas",
+      "aciklama": "Bugün bir görev yaptıysan tamam. Yapmadıysan ~10 dk girdi: dizinin bir parçası, paketteki ses ya da metin.",
+      "ilkHafta": 0
+    }
+  ],
+  "gorevler": [
+    {
+      "id": 1, "ad": "Haftanın yapısı", "kol": "D", "dk": 15, "gun": 1,
+      "kisa": "Kısa Türkçe açıklama, alıştırmalar, cümle birleştirme, 3 kendi cümlen; cümleleri sesli de söyle.",
+      "adimlar": [
+        "Paketteki 2–3 dk'lık Türkçe karşılaştırmalı açıklamayı oku.",
+        "Kontrollü alıştırmaları yap, cevap anahtarıyla kontrol et.",
+        "Cümle birleştirme maddelerini yap (haftanın bağlaçlarıyla).",
+        "Yapıyla kendi 3 cümleni yaz ve sesli söyle."
+      ],
+      "sira": { "ilk": true }
+    },
+    {
+      "id": 2, "ad": "Okuma", "kol": "G", "dk": 25, "gun": 1,
+      "kisa": "Paketteki metni oku, soruları cevapla.",
+      "adimlar": ["Metni bir kez baştan sona oku.", "Soruları cevapla, cevap anahtarıyla kontrol et.", "Bilmediğin 3–5 kelimenin altını çiz."]
+    },
+    {
+      "id": 3, "ad": "Yazı görevi", "kol": "Ç", "dk": 30, "gun": 2,
+      "kisa": "Haftanın türünde yazı; yapı ve bağlaçla, iskeletten.",
+      "adimlar": [
+        "Plan (3 dk): iskeletteki paragraf planını İngilizce anahtar kelimelerle doldur.",
+        "Yaz (~22 dk): kelime sınırına uy. Sözlük serbest, çeviri aracı yok.",
+        "Kontrol (2 dk): yapı en az 3 kez mi? Haftanın 2 bağlacı + önceki haftadan 1 bağlaç var mı? Kelime sayısı aralıkta mı?",
+        "Yazının ilk halini aşağıdaki kutuya yapıştır."
+      ],
+      "sira": { "sonra": [1] }
+    },
+    {
+      "id": 4, "ad": "Gemini geri bildirimi ve yeniden yazma", "kol": "D", "dk": 10, "gun": 2,
+      "kisa": "Prompt 1 ile 1–3 hata türü, metni kendin baştan yaz, Prompt 1b ile kontrol.",
+      "adimlar": [
+        "Gemini'de yeni sohbet aç, paketteki doldurulmuş Prompt 1'i yapıştır, altına yazını ekle.",
+        "İpuçlarını oku. Metnin tamamını kendin baştan yeniden yaz.",
+        "Aynı sohbete Prompt 1b ile yeni metni yapıştır.",
+        "Yeni metni ve HATA DEFTERİ bloğunu aşağıya yapıştır."
+      ],
+      "sira": { "sonra": [3] }
+    },
+    {
+      "id": 5, "ad": "Dizi bölümü 1 + özet", "kol": "G", "dk": 35, "gun": 3,
+      "kisa": "İngilizce ses ve altyazı; 3–5 cümle özet yaz, 3–5 kalıp seç.",
+      "adimlar": ["İzlemeden önce paketteki anahtar kelimelere bak.", "Bölümü İngilizce ses + İngilizce altyazıyla izle.", "3–5 cümle İngilizce özet yaz, 3–5 kalıp seç."]
+    },
+    {
+      "id": 6, "ad": "4/3/2", "kol": "A", "dk": 15, "gun": 5,
+      "kisa": "Görev 11'in özetini sesli 4, 3, 2 dakikada anlat.",
+      "adimlar": [
+        "Paketteki 3 maddelik plan çerçevesine bak.",
+        "Aynı içeriği 4 dk, sonra 3 dk, sonra 2 dk anlat (turlar arası en çok 1 dk).",
+        "Yalnız 2 dk'lık son turu Sesli Notlar'la kaydet; dökümdeki kelime sayısını aşağıya yaz. Ses telefonda kalır."
+      ],
+      "sira": { "sonra": [11] }
+    },
+    {
+      "id": 7, "ad": "Senaryolu sesli konuşma", "kol": "Ç", "dk": 35, "gun": 4,
+      "kisa": "Model dersi izle ve planla, Claude'la sesli senaryo, metni yapıştır ve düzelt.",
+      "adimlar": [
+        "Model dersi izle (~5 dk), 3 maddelik plana notunu ekle, kalıpları bir kez sesli oku.",
+        "iOS Claude'da yeni sohbet aç, paketteki konuşma prompt'unu yapıştır, sesli moda geç (~15–20 dk). Bitirmek için: \"Let's finish\".",
+        "Konuşma metnini Gemini Prompt 2'ye ver; işaretli 3 cümleyi kendin düzelt, Prompt 2b ile kontrol ettir.",
+        "Konuşma metnini, düzelttiğin 3 cümleyi ve HATA DEFTERİ bloğunu aşağıya yapıştır. Gerçek adını söyleme."
+      ],
+      "sira": { "sonra": [1] }
+    },
+    {
+      "id": 8, "ad": "Konuşma tekrarı", "kol": "Ç", "dk": 20, "gun": 6,
+      "kisa": "Aynı senaryo, en az bir gün sonra, plana bakmadan.",
+      "adimlar": ["Aynı prompt'u \"Tekrar turu\" satırıyla yapıştır.", "Plana bakmadan konuş.", "Metni aşağıya yapıştır (Gemini'ye verilmez)."],
+      "sira": { "sonra": [7], "araGun": 1 }
+    },
+    {
+      "id": 9, "ad": "Hızlı okuma (sesli)", "kol": "A", "dk": 15, "gun": 3,
+      "kisa": "Görev 2'nin metnini iki kez yüksek sesle, akıcı oku.",
+      "adimlar": ["Metni bir kez yüksek sesle oku.", "İkinci okumada süre tut.", "Kelime/dakika değerini aşağıya yaz (kelime sayısı ÷ dakika)."],
+      "sira": { "sonra": [2], "araGun": 1 }
+    },
+    {
+      "id": 10, "ad": "Shadowing", "kol": "A", "dk": 10, "gun": 2,
+      "kisa": "Paketteki 30–90 sn'lik parça: dinle, metinle dinle, birlikte oku, arkasından tekrar et.",
+      "adimlar": ["Metne bakmadan dinle (1 dk).", "Metne bakarak dinle, bilmediğini işaretle (1–2 dk).", "Metne bakarak sesle aynı anda oku (2–3 dk).", "Metne bakmadan sesin hemen arkasından tekrar et, 2–3 tur (4–5 dk)."]
+    },
+    {
+      "id": 11, "ad": "Dizi bölümü 2 + özet", "kol": "G", "dk": 40, "gun": 5,
+      "kisa": "İkinci bölüm; özet yazılı ya da sesli.",
+      "adimlar": ["Anahtar kelimelere bak.", "Bölümü İngilizce ses + altyazıyla izle.", "Özetini yaz ya da sesli anlat; yazdıysan aşağıya yapıştır."]
+    },
+    {
+      "id": 12, "ad": "Serbest yazma", "kol": "A", "dk": 10, "gun": 1,
+      "kisa": "Paketteki 2 konu, her biri 5 dk, durmadan; düzeltme yok.",
+      "adimlar": ["1. konu: 5 dk durmadan yaz. Silme, sözlük yok.", "Kelime sayısını yaz.", "2. konu için aynısı."]
+    }
+  ],
+  "gunPlani": {
+    "1": [1, 2, 12],
+    "2": [3, 4, 10],
+    "3": [5, 9],
+    "4": [7],
+    "5": [11, 6],
+    "6": [8],
+    "0": []
+  },
+  "kayitlar": {
+    "1": [],
+    "2": [],
+    "3": [{ "id": "yaziIlk", "ad": "Yazı (ilk hali)", "tur": "metin" }],
+    "4": [
+      { "id": "yaziYeni", "ad": "Yazı (yeniden yazılmış)", "tur": "metin" },
+      { "id": "hataYazi", "ad": "HATA DEFTERİ bloğu (Prompt 1b)", "tur": "metin" }
+    ],
+    "5": [
+      { "id": "dizi1Bolum", "ad": "İzlediğin bölüm", "tur": "kisa", "ornek": "S01E01" },
+      { "id": "dizi1Ozet", "ad": "Özet (3–5 cümle) ve seçtiğin kalıplar", "tur": "metin" }
+    ],
+    "6": [{ "id": "dortUcIki", "ad": "2 dk turunda kelime sayısı", "tur": "sayi" }],
+    "7": [
+      { "id": "konusmaMetni", "ad": "Konuşma metni", "tur": "metin" },
+      { "id": "duzelt3", "ad": "Düzelttiğim 3 cümle", "tur": "metin" },
+      { "id": "hataKonusma", "ad": "HATA DEFTERİ bloğu (Prompt 2b)", "tur": "metin" }
+    ],
+    "8": [{ "id": "tekrarMetni", "ad": "Konuşma tekrarı metni", "tur": "metin" }],
+    "9": [{ "id": "hizliOkuma", "ad": "Sesli okuma hızı (kelime/dk)", "tur": "sayi" }],
+    "10": [],
+    "11": [
+      { "id": "dizi2Bolum", "ad": "İzlediğin bölüm", "tur": "kisa", "ornek": "S01E02" },
+      { "id": "dizi2Ozet", "ad": "Özet", "tur": "metin" }
+    ],
+    "12": [
+      { "id": "serbest1", "ad": "1. tur kelime sayısı", "tur": "sayi" },
+      { "id": "serbest2", "ad": "2. tur kelime sayısı", "tur": "sayi" }
+    ]
+  },
+  "kapanisFormu": [
+    { "id": "zorlandigim", "ad": "En çok zorlandığın yer", "tur": "metin" },
+    { "id": "engel", "ad": "Gelecek hafta bilinen engel (yoksa \"yok\")", "tur": "kisa" },
+    { "id": "ankiOrt", "ad": "Anki günlük ortalama tekrar sayısı (İstatistik → Reviews, son 1 hafta)", "tur": "sayi" },
+    { "id": "cd", "ad": "Can-do öz değerlendirmesi", "tur": "cando" },
+    { "id": "not", "ad": "Eklemek istediğin not", "tur": "metin" }
+  ],
+  "candoOlcek": {
+    "1": "henüz yapamam",
+    "2": "yardımla, kısa yapabilirim",
+    "3": "kendi başıma yapabilirim ama zorlanırım",
+    "4": "rahat yapabilirim"
+  },
+  "hafta0": {
+    "baslik": "Başlangıç ölçümü ve kurulum",
+    "gorevler": [
+      {
+        "id": "h0-baslangic", "ad": "Siteyi tanı ve kur", "kol": "-", "dk": 15, "gun": 1,
+        "kisa": "Siteyi telefonun ana ekranına ekle, Rehber'i oku.",
+        "adimlar": [
+          "Telefonda bu siteyi Safari'de aç, Paylaş → Ana Ekrana Ekle.",
+          "Daha → Rehber ve sözlük bölümünü oku (5 dk).",
+          "Bilgisayarda da siteyi aç ve yer imlerine ekle."
+        ]
+      },
+      {
+        "id": "h0-efset", "ad": "EF SET seviye testi", "kol": "-", "dk": 50, "gun": 2,
+        "kisa": "Ücretsiz 50 dk test: 25 dk okuma, 25 dk dinleme.",
+        "adimlar": [
+          "Bilgisayarda efset.org/ef-set-50 adresini aç ve testi başlat.",
+          "Kulaklık tak. Sözlük, çeviri ve yapay zekâ kapalı; telefon sessizde.",
+          "Ara vermeden bitir. Bilmediğin soruda en mantıklısını seç.",
+          "Sonuç ekranındaki puanları aşağıya yaz. Hesap e-postanı yazma."
+        ],
+        "baglanti": { "ad": "EF SET 50", "url": "https://efset.org/ef-set-50" }
+      },
+      {
+        "id": "h0-tarama1", "ad": "Kelime taraması: Blok 1–5", "kol": "-", "dk": 20, "gun": 3,
+        "kisa": "En sık 500 kelimeden İngilizcesini 3 saniyede söyleyemediklerini işaretle.",
+        "adimlar": ["Daha → Kelime taraması'nı aç.", "Blok 1'den 5'e kadar yap.", "Emin değilsen \"bilemedim\" işaretle. İyimser olma."],
+        "arac": "tarama"
+      },
+      {
+        "id": "h0-tarama2", "ad": "Kelime taraması: Blok 6–10 + örneklem", "kol": "-", "dk": 25, "gun": 4,
+        "kisa": "501–1.000 ve 1.001–2.000 örneklemi.",
+        "adimlar": ["Blok 6'dan 10'a kadar yap.", "Sonra B bölümündeki 10 örneklemi yap."],
+        "arac": "tarama"
+      },
+      {
+        "id": "h0-anlati", "ad": "Çekirdek anlatı: yazı ve konuşma", "kol": "-", "dk": 35, "gun": 5,
+        "kisa": "Önceden bilmediğin bir konuda 120–150 kelime yazı (25 dk) ve 2 dk konuşma. Yardım yok, tek deneme.",
+        "adimlar": [
+          "Claude'a \"hafta 0 ölçüm konusu\" yaz; konuyu aşağıya yapıştır.",
+          "25 dk zamanlayıcı kur. Sözlük, çeviri, yapay zekâ ve yazım düzeltme kapalı. 120–150 kelime yaz.",
+          "Süre bitince dur, düzeltme yapma. Kelime sayısını yaz.",
+          "1 dk hazırlan (yalnız tek kelimelik notlar), Sesli Notlar'da 2 dk konuş, dökümü olduğu gibi yapıştır. Ses telefonda kalır.",
+          "Can-do öz değerlendirmesini doldur."
+        ]
+      },
+      {
+        "id": "h0-anki", "ad": "Anki kurulumu", "kol": "-", "dk": 30, "gun": 6,
+        "kisa": "Anki'yi kur, AnkiWeb hesabı aç, desteyi, kart tipini ve ayarları yap.",
+        "adimlar": ["Bu günün paketindeki adımları sırayla izle.", "Bulamadığın ya da hata veren adımı aşağıya yaz."]
+      }
+    ],
+    "kayitlar": {
+      "h0-efset": [
+        { "id": "efToplam", "ad": "Toplam puan (100 üzerinden)", "tur": "sayi" },
+        { "id": "efOkuma", "ad": "Okuma puanı", "tur": "sayi" },
+        { "id": "efDinleme", "ad": "Dinleme puanı", "tur": "sayi" },
+        { "id": "efSeviye", "ad": "Seviye (CEFR)", "tur": "kisa", "ornek": "B1" },
+        { "id": "efNot", "ad": "Not (kesinti, sorun)", "tur": "kisa" }
+      ],
+      "h0-anlati": [
+        { "id": "anlatiKonu", "ad": "Konu", "tur": "kisa" },
+        { "id": "anlatiYazi", "ad": "Yazı (ilk hali)", "tur": "metin" },
+        { "id": "anlatiKelime", "ad": "Kelime sayısı", "tur": "sayi" },
+        { "id": "anlatiDokum", "ad": "Konuşma dökümü", "tur": "metin" },
+        { "id": "anlatiKural", "ad": "Kural bozuldu mu? (süre aştı, sözlüğe baktım vb.)", "tur": "kisa" },
+        { "id": "cd", "ad": "Can-do öz değerlendirmesi", "tur": "cando" }
+      ],
+      "h0-anki": [
+        { "id": "ankiTamam", "ad": "Kurulum tamam mı?", "tur": "kisa" },
+        { "id": "ankiSorun", "ad": "Bulamadığım ya da hata veren adım", "tur": "metin" }
+      ]
+    },
+    "kapanisFormu": [
+      { "id": "zorlandigim", "ad": "En çok zorlandığın yer", "tur": "metin" },
+      { "id": "engel", "ad": "Gelecek hafta bilinen engel (yoksa \"yok\")", "tur": "kisa" },
+      { "id": "not", "ad": "Eklemek istediğin not", "tur": "metin" }
+    ]
+  },
+  "olcumGorevleri": {
+    "6": { "3": "Ölçüm yazısı: anlatı (CD1) + kısa e-posta (CD3). İskeletsiz, yardımsız, süreli.", "7": "Ölçüm konuşması: 2 dk anlatı + 2 dk plan (CD4). Model verilmez." },
+    "12": { "3": "Ölçüm yazısı: görüş (CD2) + yarı resmî e-posta (CD3) + anlatı (CD1). İskeletsiz.", "7": "Ölçüm konuşması: anlatı (CD1), görüş tartışması (CD2), hedeflerim (CD4)." }
+  },
+  "araclar": [
+    { "ad": "Anki", "ne": "Kelime kartı programı. Kartı unutmak üzereyken tekrar gösterir.", "url": "https://apps.ankiweb.net" },
+    { "ad": "AnkiWeb", "ne": "Anki'nin bulut hesabı; telefonda tarayıcıdan tekrar.", "url": "https://ankiweb.net" },
+    { "ad": "Gemini", "ne": "Yazı ve konuşma geri bildirimi; hazır prompt yapıştırılır.", "url": "https://gemini.google.com" },
+    { "ad": "Claude (telefon)", "ne": "Sesli senaryolu konuşma pratiği (iOS uygulaması, ses düğmesi).", "url": "https://claude.ai" },
+    { "ad": "Netflix", "ne": "Dizi: The Good Place, İngilizce ses + İngilizce altyazı.", "url": "https://www.netflix.com/tr/title/80113701" },
+    { "ad": "VOA Learning English", "ne": "Model dersler ve shadowing metinleri.", "url": "https://learningenglish.voanews.com" },
+    { "ad": "Write & Improve", "ne": "Ölçüm yazısı için dış puan (ücretsiz, kayıtsız).", "url": "https://writeandimprove.com" },
+    { "ad": "EF SET", "ne": "Ücretsiz 50 dk seviye testi (0., 6. ve 12. hafta).", "url": "https://efset.org/ef-set-50" }
+  ],
+  "sozluk": [
+    ["CEFR / A1–C2", "Avrupa'nın dil seviye ölçeği. A1 en başlangıç, C2 ana dil gibi. İlk hedef B1."],
+    ["NGSL", "İngilizcede en sık kullanılan ~2.800 kelimenin açık lisanslı listesi. Kartlar buradan seçilir."],
+    ["Kelime taraması", "NGSL'deki kelimelerden hangilerini İngilizce söyleyebildiğini bulma. Bildiğine kart yapılmaz."],
+    ["Blok", "Taramadaki 100'lük grup. Blok 1 = en sık 1–100. kelimeler."],
+    ["Can-do", "\"Şunu yapabilirim\" cümlesi. Seviyeyi yapabildiğin işle ölçer (CD1–CD4)."],
+    ["Çekirdek anlatı", "Ölçüm günü verilen konuda kısa yazı + 2 dk konuşma. 0., 6. ve 12. haftada tekrarlanır."],
+    ["Pilot", "Metodu önce kendinde denediğin 12 hafta."],
+    ["Paket", "O haftanın her şeyi: gün gün görevler, metinler, bağlantılar, prompt'lar."],
+    ["Görev (1–12)", "Her hafta tekrarlanan 12 iş. Her birinin varsayılan günü var."],
+    ["Taban", "Her gün, kötü günde bile yapılan en az iş: Anki + 10 dk İngilizce."],
+    ["Yapı", "Haftanın dil bilgisi konusu (ör. past simple)."],
+    ["Bağlama adımı", "Haftanın bağlaçları (and, but, because…); cümle birleştirmede ve yazıda kullanılır."],
+    ["Model ders", "Konuşma pratiğinden önce izlediğin VOA dersi. Kalıpları duyarsın."],
+    ["Senaryo", "Konuşma pratiğindeki durum (ör. \"yeni biriyle tanışıyorsun\")."],
+    ["Shadowing", "Kısa bir ses parçasını konuşanın hemen arkasından tekrar etmek. Telaffuz ve akıcılık için."],
+    ["4/3/2", "Aynı şeyi önce 4, sonra 3, sonra 2 dakikada anlatmak. Her turda daha akıcı."],
+    ["Serbest yazma", "5 dk durmadan yazmak; hataya bakılmaz, hız önemli."],
+    ["Hızlı okuma", "Önceden okuduğun metni yüksek sesle, akıcı okumak."],
+    ["Prompt", "Yapay zekâya (Gemini, Claude) yapıştırdığın talimat metni."],
+    ["Recast", "Konuşmada karşı tarafın hatalı cümleni akışı bozmadan doğru haliyle tekrar etmesi."],
+    ["Hata defteri", "Sık yaptığın hataların kodlu listesi. Hatalar karta ve alıştırmaya dönüşür."],
+    ["Odak hata", "O hafta özellikle dikkat ettiğin tek hata türü."],
+    ["Kapanış", "Pazar günkü haftalık değerlendirme (~20 dk): rapor, düzeltme, yeni paket."],
+    ["Yetişme günü", "Cumartesi. Hafta içinde kalan işi yaparsın."],
+    ["Telafi", "Kaçırılan işi sonraki günlere yayma kuralı. Bir günde en çok 2 günlük iş."],
+    ["Kayma", "Hafta kötü geçerse (12 görevden 6'dan azı) plan bir hafta kayar; içerik sıkıştırılmaz."],
+    ["FSRS", "Anki'nin tekrar zamanlama algoritması. Hedef hatırlama 0,90."]
+  ]
+}

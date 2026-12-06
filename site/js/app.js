@@ -1,0 +1,250 @@
+// Ana uygulama kabuğu: veri yükleme, yönlendirme, durum yönetimi, tema ve kopyalama.
+
+import { bugun, konum } from './lib/takvim.js';
+import { durumYukle, durumKaydet, haftaAnahtari, haftaDurumuAl } from './lib/depo.js';
+import { bugunCiz } from './sayfalar/bugun.js';
+import { haftaCiz } from './sayfalar/hafta.js';
+import { yolCiz } from './sayfalar/yol.js';
+import { kartlarCiz } from './sayfalar/kartlar.js';
+import {
+  dahaCiz,
+  taramaCiz,
+  promptlarCiz,
+  kaynaklarCiz,
+  rehberCiz,
+  ilerlemeCiz,
+  ayarlarCiz,
+} from './sayfalar/daha.js';
+
+const icerikEl = document.getElementById('icerik');
+const ustBaslikEl = document.getElementById('ust-baslik');
+const ustHaftaEl = document.getElementById('ust-hafta-hap');
+const yanDurumEl = document.getElementById('yan-durum');
+const bildirimEl = document.getElementById('bildirim');
+
+const TEMA_SIRA = ['sistem', 'acik', 'koyu'];
+const TEMA_AD = { sistem: 'Sistem', acik: 'Açık', koyu: 'Koyu' };
+
+let bildirimZamanlayici = null;
+
+export function bildir(mesaj) {
+  bildirimEl.textContent = mesaj;
+  bildirimEl.hidden = false;
+  clearTimeout(bildirimZamanlayici);
+  bildirimZamanlayici = setTimeout(() => {
+    bildirimEl.hidden = true;
+  }, 2400);
+}
+
+export async function panoyaKopyala(metin, mesaj = 'Kopyalandı') {
+  try {
+    await navigator.clipboard.writeText(metin);
+    bildir(mesaj);
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = metin;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    bildir(mesaj);
+  }
+}
+
+const paketOnbellek = new Map();
+
+export async function paketGetir(planHaftasi) {
+  const anahtar = String(planHaftasi).padStart(2, '0');
+  if (paketOnbellek.has(anahtar)) return paketOnbellek.get(anahtar);
+  try {
+    const r = await fetch(`./icerik/hafta-${anahtar}.md`);
+    if (!r.ok) {
+      paketOnbellek.set(anahtar, null);
+      return null;
+    }
+    const metin = await r.text();
+    paketOnbellek.set(anahtar, metin);
+    return metin;
+  } catch {
+    return null;
+  }
+}
+
+function temaUygula(tema) {
+  const root = document.documentElement;
+  if (tema === 'sistem') root.removeAttribute('data-tema');
+  else root.setAttribute('data-tema', tema);
+  const btnYan = document.getElementById('tema-btn-yan');
+  if (btnYan) btnYan.textContent = `Tema: ${TEMA_AD[tema] || 'Sistem'}`;
+}
+
+async function baslat() {
+  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri] = await Promise.all([
+    fetch('./veri/plan.json').then((r) => r.json()),
+    fetch('./veri/haftalar.json').then((r) => r.json()),
+    fetch('./veri/tarama.json').then((r) => r.json()),
+    fetch('./veri/promptlar.json').then((r) => r.json()),
+    fetch('./veri/havuz.json').then((r) => r.json()),
+  ]);
+
+  let durum = durumYukle();
+  temaUygula(durum.ayar.tema);
+
+  const kaydet = () => {
+    durumKaydet(durum);
+  };
+
+  const durumDegistir = (fn, yenidenCiz = true) => {
+    fn(durum);
+    kaydet();
+    if (yenidenCiz) rotaCiz();
+  };
+
+  const haftaYaz = (takvimHaftasi, fn, yenidenCiz = true) => {
+    durumDegistir((d) => {
+      const k = haftaAnahtari(takvimHaftasi);
+      if (!d.haftalar[k]) d.haftalar[k] = haftaDurumuAl(d, takvimHaftasi);
+      fn(d.haftalar[k]);
+    }, yenidenCiz);
+  };
+
+  const baglam = {
+    plan,
+    haftalarVeri,
+    taramaVeri,
+    promptlarVeri,
+    havuzVeri,
+    get durum() {
+      return durum;
+    },
+    durumYenile(yeni) {
+      durum = yeni;
+      temaUygula(durum.ayar.tema);
+      kaydet();
+      rotaCiz();
+    },
+    durumDegistir,
+    haftaYaz,
+    paketGetir,
+    bildir,
+    panoyaKopyala,
+    bugunTarih: () => bugun(),
+  };
+
+  function temaCevir() {
+    const idx = TEMA_SIRA.indexOf(durum.ayar.tema);
+    const sonraki = TEMA_SIRA[(idx + 1) % TEMA_SIRA.length];
+    durumDegistir((d) => {
+      d.ayar.tema = sonraki;
+    }, false);
+    temaUygula(sonraki);
+    bildir(`Tema: ${TEMA_AD[sonraki]}`);
+  }
+
+  const kabukEl = document.getElementById('kabuk');
+  const perdeEl = document.getElementById('menu-perde');
+  const mobilMi = () => window.innerWidth < 900;
+
+  function menuKapatMobil() {
+    kabukEl.classList.remove('menu-acik');
+    perdeEl.hidden = true;
+  }
+
+  document.getElementById('menu-ac')?.addEventListener('click', () => {
+    if (mobilMi()) {
+      const ac = !kabukEl.classList.contains('menu-acik');
+      kabukEl.classList.toggle('menu-acik', ac);
+      perdeEl.hidden = !ac;
+    } else {
+      kabukEl.classList.toggle('menu-kapali');
+    }
+  });
+  document.getElementById('menu-kapat')?.addEventListener('click', menuKapatMobil);
+  perdeEl?.addEventListener('click', menuKapatMobil);
+  document.getElementById('yan-menu')?.addEventListener('click', (e) => {
+    if (e.target.closest('a') && mobilMi()) menuKapatMobil();
+  });
+
+  document.getElementById('tema-btn-ust')?.addEventListener('click', temaCevir);
+  document.getElementById('tema-btn-yan')?.addEventListener('click', temaCevir);
+
+  // Kod kutularındaki kopyala düğmeleri için tek genel dinleyici
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-kopyala]');
+    if (!btn) return;
+    const pre = btn.closest('.kod-kutu')?.querySelector('pre');
+    if (pre) panoyaKopyala(pre.textContent, 'Kod kopyalandı');
+  });
+
+  const SAYFA_BASLIK = {
+    bugun: 'Dashboard',
+    hafta: 'Haftalar',
+    yol: 'Yol haritası',
+    daha: 'Daha',
+    tarama: 'Kelime taraması',
+    kartlar: 'Kelime kartları',
+    promptlar: 'Promptlar',
+    kaynaklar: 'Kaynaklar',
+    rehber: 'Rehber ve sözlük',
+    ilerleme: 'İlerleme',
+    ayarlar: 'Ayarlar',
+  };
+
+  const DAHA_ALT = new Set(['tarama', 'kartlar', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+
+  function ustBilgiGuncelle(sayfa) {
+    const k = konum(plan, baglam.bugunTarih(), durum.ayar);
+    const hapMetin = k.durum === 'once'
+      ? `${k.kalanGun} gün kaldı`
+      : k.durum === 'bitti'
+        ? 'Pilot bitti'
+        : `Hafta ${String(k.planHaftasi).padStart(2, '0')}`;
+    ustHaftaEl.textContent = hapMetin;
+    yanDurumEl.textContent = k.durum === 'aktif'
+      ? `Hafta ${String(k.planHaftasi).padStart(2, '0')} · ${plan.gunAdlari[k.gun]}`
+      : hapMetin;
+    ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'eng-study';
+
+    document.querySelectorAll('[data-sekme]').forEach((el) => {
+      const s = el.dataset.sekme;
+      const aktif = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
+      el.classList.toggle('aktif', aktif);
+      if (aktif) el.setAttribute('aria-current', 'page');
+      else el.removeAttribute('aria-current');
+    });
+  }
+
+  function rotaCiz() {
+    const ham = (location.hash || '#bugun').replace(/^#/, '');
+    const [sayfaRaw, param] = ham.split('/');
+    const sayfa = SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun';
+    ustBilgiGuncelle(sayfa);
+
+    icerikEl.innerHTML = '';
+    if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
+    else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);
+    else if (sayfa === 'yol') yolCiz(icerikEl, baglam);
+    else if (sayfa === 'daha') dahaCiz(icerikEl, baglam);
+    else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam);
+    else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam);
+    else if (sayfa === 'promptlar') promptlarCiz(icerikEl, baglam);
+    else if (sayfa === 'kaynaklar') kaynaklarCiz(icerikEl, baglam);
+    else if (sayfa === 'rehber') rehberCiz(icerikEl, baglam);
+    else if (sayfa === 'ilerleme') ilerlemeCiz(icerikEl, baglam);
+    else if (sayfa === 'ayarlar') ayarlarCiz(icerikEl, baglam);
+  }
+
+  window.addEventListener('hashchange', rotaCiz);
+  rotaCiz();
+
+  // PWA Service Worker kaydı
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+}
+
+baslat().catch((err) => {
+  icerikEl.innerHTML = `<div class="kart"><h2>Yükleme hatası</h2><p class="alt-yazi">${err.message}</p></div>`;
+});

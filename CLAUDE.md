@@ -49,7 +49,9 @@ Henüz yok. Bu aşamada çıktılar Markdown dokümanıdır. Uygulama yığını
 
 ## 5. Komutlar
 
-Henüz derleme ya da test komutu yok.
+- `node scripts/plan-uret.mjs`: md kaynaklarından `site/veri/*.json` dosyalarını üretir.
+- `node scripts/dogrula.mjs`: veri güncelliği, birim testleri (`node --test test/`) ve gizlilik denetimini çalıştırır.
+- `node scripts/sunucu.mjs`: `site/` klasörünü yerelde önizlemek için (`http://127.0.0.1:4173`).
 
 Proje skill'leri:
 - `/kaldigim-yerden`: DURUM ve PLAN dosyalarını okur, sıradaki adımı önerir.
@@ -62,10 +64,10 @@ Proje skill'leri:
 - Faz geçişi, metodun ilkeleri ve takvim değişikliği kullanıcı onayı ister. Önce seçenekler ve öneri sunulur.
 - Araştırma ajanlarının raporu kontrol edilmeden "doğrulandı" denmez.
 
-## 7. Öğrenciye giden materyal (kullanıcı kuralı, 2026-11-24)
+## 7. Öğrenciye giden materyal (ADR-0014, 2026-12-06)
 
-- **Her şey bulutta, yönetim Drive'dan.** Öğrencinin okuyacağı, kullanacağı ya da ürettiği her şey Google Drive'daki `eng-study` klasöründe Google Doc olarak durur. Telefon ya da bilgisayar ayrımı yapılmaz. Öğrenciden repodaki bir `.md` dosyasını açması istenmez. Drive belgeleri Google Docs bağlayıcısıyla yerinde düzenlenir (bağlantı adresi değişmez). Metot dokümanları, ADR'ler ve takma adlı kayıtlar (puan, hata defteri, döküm) repoda kalır ve GitHub'a push'lanır; Claude Pazar kapanışında Drive'dan okuyup repoya işler.
-- **Drive düzeni:** `00 · Başla buradan` (rehber, haftalık program, kaynaklar, Gemini prompt'ları), `01 · İlerleme` (Claude her Pazar günceller), `Hafta NN · tarih` klasörleri (00–12). Hafta klasöründe: `Hafta NN paketi` (Claude), `Hafta NN · Çalışmalarım` (öğrenci: yazılar, konuşma dökümleri, Gemini cevapları, kapanış formu) ve `Ses kayıtları` alt klasörü. Renk: içinde bulunulan hafta yeşil, ölçüm haftaları (06, 12) pembe, biten haftalar varsayılan renk.
-- **Ses:** Claude ses dosyasını dinleyemez. Ses, öğrencinin kendi arşividir (0/6/12 karşılaştırması); puanlama ve düzeltme dökümden yapılır. Ses repoya girmez (değişmez 8).
-- **Açıklayıcı ve adım adım.** Öğrenci bir şeyi önceden biliyor varsayılmaz. Her terim (NGSL, EF SET, Anki, shadowing, 4/3/2, can-do, blok vb.) ilk geçtiği yerde bir cümleyle açıklanır. Her görev "ne, neden, nerede, nasıl, kaç dakika, bitince ne yapacaksın" sırasıyla, numaralı adımlarla yazılır. Hangi program ya da site açılacak, nereye tıklanacak, sonuç nereye yazılacak açıkça söylenir.
-- Öğrenci "ne demek bu" diye sormak zorunda kalmamalı. Kalırsa eksik materyaldedir; o belge düzeltilir.
+- **Tek adres: pilot takip web sitesi (GitHub Pages).** Google Drive yerine tüm günlük takip, görev işaretleme, kaynak bağlantıları, etkileşimli NGSL kelime taraması, prompt kopyalama ve Pazar kapanış raporu `site/` altındaki statik PWA web sitesinden yürür. Drive salt arşiv olarak kalır.
+- **Tek doğru kaynak:** Sabit plan ve kaynaklar md dosyalarında kalır; `node scripts/plan-uret.mjs` bunları `site/veri/*.json`'a dönüştürür. Haftalık paketler `site/icerik/hafta-NN.md` olarak eklenir ve GitHub'a push'lanınca GitHub Actions (`pages.yml`) testleri geçirip siteyi otomatik yayımlar.
+- **Gizlilik ve kayıt:** İşaretler, yazılar, konuşma dökümleri ve tarama sonuçları yalnız kullanıcının tarayıcısında (`localStorage`) tutulur; repoya gerçek ad, e-posta, ses dosyası veya ham öğrenci yazıları girmez. Cihazlar arası taşıma Ayarlar'daki JSON yedeğiyle, Pazar kapanışı ise Hafta sayfasındaki **Kapanış raporunu kopyala** düğmesiyle yapılır.
+- **Ses:** Ses kayıtları telefonunda kalır (0/6/12 karşılaştırması); puanlama ve düzeltme dökümden yapılır. Ses repoya girmez (değişmez 8).
+- **Açıklayıcı ve adım adım.** Her terim Rehber/sözlükte açıklanır; her görev tıklanabilir adımlar ve doğrudan bağlantılarla sunulur.

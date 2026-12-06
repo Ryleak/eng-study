@@ -1,0 +1,122 @@
+// Pazar kapanış raporu üreticisi (01 §4, 04 §6, 05 §6).
+// Tek tıkla kopyalanıp Claude/Antigravity oturumuna yapıştırılır.
+
+import { haftaGunleri, haftaGorevleri, haftaGunu, bitmeDurumu, tabanYapildi } from './takvim.js';
+import { haftaDurumuAl } from './depo.js';
+
+/**
+ * Kapanış raporunu düz Markdown olarak üretir.
+ * girdi: { plan, haftalarVeri, taramaVeri, durum, takvimHaftasi, planHaftasi }
+ */
+export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvimHaftasi, planHaftasi }) {
+  const hd = haftaDurumuAl(durum, takvimHaftasi);
+  const gunler = haftaGunleri(plan, takvimHaftasi, durum.ayar);
+  const gorevler = haftaGorevleri(plan, planHaftasi);
+  const bitme = bitmeDurumu(plan, planHaftasi, hd.yapilan);
+  const haftaBilgi = planHaftasi === 0
+    ? { yapi: plan.hafta0.baslik, candoMetin: 'Başlangıç' }
+    : haftalarVeri.haftalar.find((h) => h.no === planHaftasi) || { yapi: '', candoMetin: '' };
+
+  const satirlar = [];
+  satirlar.push(`# Kapanış Raporu — Hafta ${String(planHaftasi).padStart(2, '0')} (${gunler[0]} – ${gunler[6]})`);
+  satirlar.push(`- Takma ad: ${plan.pilot.takmaAd}`);
+  satirlar.push(`- Konu: ${haftaBilgi.yapi}`);
+  satirlar.push(`- Biten görev: ${bitme.biten}/${bitme.toplam} (iskelet kararı: ${bitme.karar})`);
+  satirlar.push('');
+
+  // Gün gün taban ve yapılan görevler
+  satirlar.push('## Gün gün özet');
+  for (const t of gunler) {
+    const gNo = haftaGunu(t);
+    const gAd = plan.gunKisa[gNo];
+    const gk = hd.gun[t] || {};
+    const oGunBiten = gorevler.filter((g) => hd.yapilan[g.id] === t).map((g) => g.id);
+    const tabanOk = tabanYapildi(gk, oGunBiten.length > 0, planHaftasi >= 1);
+    const bayraklar = [];
+    if (planHaftasi >= 1) bayraklar.push(`Anki:${gk.anki ? 'evet' : 'hayır'}`);
+    bayraklar.push(`Temas:${gk.temas || oGunBiten.length > 0 ? 'evet' : 'hayır'}`);
+    if (gk.kotuGun) bayraklar.push('kötü gün');
+    const gorevMetin = oGunBiten.length ? `görevler: ${oGunBiten.join(', ')}` : 'görev yok';
+    satirlar.push(`- ${gAd} ${t} [${tabanOk ? '✓' : '—'}]: ${bayraklar.join(', ')} | ${gorevMetin}`);
+  }
+  satirlar.push('');
+
+  // Yapılmayan görevler
+  const yapilmayan = gorevler.filter((g) => !hd.yapilan[g.id]);
+  satirlar.push('## Yapılmayan görevler');
+  if (yapilmayan.length === 0) {
+    satirlar.push('- Yok (hepsi tamam)');
+  } else {
+    for (const g of yapilmayan) satirlar.push(`- ${g.id}: ${g.ad}`);
+  }
+  satirlar.push('');
+
+  // Kapanış formu
+  satirlar.push('## Kapanış formu');
+  const formAlanlari = planHaftasi === 0 ? plan.hafta0.kapanisFormu : plan.kapanisFormu;
+  for (const a of formAlanlari) {
+    if (a.tur === 'cando') {
+      const cdSatir = (haftalarVeri.cando || [])
+        .map((c) => `${c.kod}=${hd.cando[c.kod] ?? '—'}`)
+        .join(' · ');
+      satirlar.push(`- Can-do (1–4): ${cdSatir}`);
+    } else {
+      const val = hd.kapanis[a.id];
+      satirlar.push(`- ${a.ad}: ${val !== undefined && String(val).trim() !== '' ? String(val).trim() : '—'}`);
+    }
+  }
+  if (planHaftasi >= 1 && hd.kayit.dortUcIki) {
+    satirlar.push(`- Cuma 4/3/2 (2 dk turu kelime sayısı): ${hd.kayit.dortUcIki}`);
+  }
+  satirlar.push('');
+
+  // Haftalık kayıtlar (yazılar, dökümler, hata defterleri)
+  const kayitTanim = planHaftasi === 0 ? plan.hafta0.kayitlar : plan.kayitlar;
+  const doluKayitlar = [];
+  for (const g of gorevler) {
+    const alanlar = kayitTanim[String(g.id)] || [];
+    const parcalar = [];
+    for (const a of alanlar) {
+      if (a.tur === 'cando') {
+        const cdSatir = (haftalarVeri.cando || [])
+          .map((c) => `${c.kod}=${hd.cando[c.kod] ?? '—'}`)
+          .join(' · ');
+        if (Object.keys(hd.cando).length) parcalar.push(`Can-do: ${cdSatir}`);
+        continue;
+      }
+      const val = hd.kayit[a.id];
+      if (val !== undefined && String(val).trim() !== '') {
+        parcalar.push(`**${a.ad}:**\n${String(val).trim()}`);
+      }
+    }
+    if (parcalar.length) {
+      doluKayitlar.push(`### ${g.id} · ${g.ad}\n${parcalar.join('\n\n')}`);
+    }
+  }
+
+  if (doluKayitlar.length) {
+    satirlar.push('## Kayıtlarım');
+    satirlar.push(doluKayitlar.join('\n\n'));
+    satirlar.push('');
+  }
+
+  // Hafta 0 ise NGSL tarama özeti
+  if (planHaftasi === 0 && taramaVeri && durum.tarama) {
+    const bilm = durum.tarama.bilmediklerim || {};
+    const sayilar = Object.keys(bilm).filter((k) => bilm[k]).map(Number).sort((a, b) => a - b);
+    if (sayilar.length || Object.keys(durum.tarama.tamamlananBloklar || {}).length) {
+      satirlar.push('## NGSL kelime taraması (H listesi)');
+      satirlar.push(`Toplam bilemediğim (H): ${sayilar.length}`);
+      for (const blok of taramaVeri.bloklar) {
+        const blokH = blok.maddeler.filter((m) => bilm[m.no]).map((m) => m.no);
+        const bitti = durum.tarama.tamamlananBloklar?.[blok.ad] ? ' ✓' : '';
+        if (blokH.length || bitti) {
+          satirlar.push(`- ${blok.ad}${bitti}: H(${blokH.length}) = ${blokH.length ? blokH.join(', ') : 'yok'}`);
+        }
+      }
+      satirlar.push('');
+    }
+  }
+
+  return satirlar.join('\n').trim() + '\n';
+}

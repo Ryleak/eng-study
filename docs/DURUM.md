@@ -2,10 +2,17 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-11-24
+**Son güncelleme:** 2026-12-06
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-12-06 (Faz 2, pilot takip web sitesi — ADR-0014):
+  - Google Drive belgelerinin yerine statik, bağımlılıksız, mobil öncelikli PWA takip web sitesi (`site/`) kuruldu; GitHub Pages üzerinden ücretsiz yayımlanacak (`.github/workflows/pages.yml`).
+  - Tek doğru kaynak: `scripts/plan-uret.mjs`, `02-mufredat.md`, `ogrenci/kaynaklar.md`, `ogrenci/kelime-tarama.md` ve `docs/metot/promptlar/` dosyalarından `site/veri/{haftalar,tarama,promptlar}.json` üretir; `scripts/dogrula.mjs` güncelliği ve 36 birim/gizlilik testini denetler.
+  - Özellikler: Bugün (taban, kötü gün, otomatik birleştirme/telafi önerisi), Hafta (7 gün şeridi, görev kartları, kayıt kutuları, paket görüntüleyici, Pazar kapanış raporu kopyalama), Yol haritası (Hafta 0–12), etkileşimli NGSL kelime taraması (1.200 kelime), haftaya göre otomatik dolan Prompt şablonları, Kaynak havuzu, aranabilir Rehber/sözlük, 0/6/12 İlerleme tablosu, Ayarlar ve cihazlar arası JSON yedekleme.
+  - Pilot fiilen başlamadığı için Hafta 0 paketi (`site/icerik/hafta-00.md`) siteye eklendi; başlangıç tarihi Ayarlar'dan tek tıkla değiştirilebilir.
+  - `ADR-0014`, `CLAUDE.md` §5 & §7, `docs/tehdit-modeli.md` ve `/haftalik-paket` §9 güncellendi; git geçmişi kişisel veri ve ses dosyası için tarandı (temiz).
 
 - 2026-11-24 (Faz 2, Drive kopyası):
   - Öğrenci materyali telefondan okumak istedi. Google Drive'da `eng-study` klasörü açıldı. İçinde üç Google Doc var: `1 · Haftalık program` (hafta 0, gün gün plan, kurallar, kapanış formu, 12 haftalık takvim), `2 · Kaynaklar` (dizi, model ders ve shadowing bağlantıları) ve `3 · Gemini promptları` (hata kodları yerleştirilmiş). Asıl kopya repoda kalır; Drive salt okuma kopyasıdır.

@@ -1,0 +1,210 @@
+// A1: veri modeli testleri. Site verisi metot dosyalarıyla tutarlı mı?
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { bolum, tablolar, nesneler, sade, hucreler } from '../site/js/lib/mdtablo.js';
+import { uret, taramaUret, havuzUret } from '../scripts/plan-uret.mjs';
+
+const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
+const oku = (y) => readFileSync(join(KOK, y), 'utf8');
+const plan = JSON.parse(oku('site/veri/plan.json'));
+const haftalar = JSON.parse(oku('site/veri/haftalar.json'));
+
+test('mdtablo: hücreler kaçışlı boru işaretini korur', () => {
+  assert.deepEqual(hucreler('| a | b \\| c | d |'), ['a', 'b | c', 'd']);
+});
+
+test('mdtablo: sade işaretleri kaldırır', () => {
+  assert.equal(sade('**Kalın** ve `kod` ve *italik*'), 'Kalın ve kod ve italik');
+});
+
+test('haftalar.json md kaynaklarıyla güncel (node scripts/plan-uret.mjs)', () => {
+  assert.deepEqual(haftalar, JSON.parse(JSON.stringify(uret())));
+});
+
+test('12 hafta var, numaralar 1..12', () => {
+  assert.deepEqual(haftalar.haftalar.map((h) => h.no), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+});
+
+test('her haftada zorunlu alanlar dolu', () => {
+  for (const h of haftalar.haftalar) {
+    for (const alan of ['yapi', 'yazi', 'senaryo', 'okuma']) {
+      assert.ok(h[alan] && h[alan].length > 3, `hafta ${h.no}: ${alan} boş`);
+    }
+    assert.ok(h.yeniKart >= 5 && h.yeniKart <= 15, `hafta ${h.no}: yeni kart ${h.yeniKart} 5–15 dışında`);
+    assert.match(h.dizi.gorev5, /^S\d\dE\d\d$/);
+    assert.match(h.dizi.gorev11, /^S\d\dE\d\d$/);
+    assert.ok(h.shadowing, `hafta ${h.no}: shadowing yok`);
+  }
+});
+
+test('ölçüm haftalarında (6, 12) model ders yok, diğerlerinde var', () => {
+  for (const h of haftalar.haftalar) {
+    if (h.no === 6 || h.no === 12) assert.equal(h.model, null);
+    else assert.ok(h.model && h.model.url, `hafta ${h.no}: model yok`);
+  }
+});
+
+test('ölçüm takvimi: 4 ve 8 hafif kontrol, 6 ara ölçüm, 12 pilot sonu', () => {
+  const o = Object.fromEntries(haftalar.haftalar.filter((h) => h.olcum).map((h) => [h.no, h.olcum.tur]));
+  assert.deepEqual(o, { 4: 'Hafif kontrol', 6: 'Ara ölçüm', 8: 'Hafif kontrol', 12: 'Pilot sonu' });
+});
+
+test('dizi bölümleri sırayla ve tekrarsız', () => {
+  const hepsi = haftalar.haftalar.flatMap((h) => [h.dizi.gorev5, h.dizi.gorev11]);
+  assert.equal(new Set(hepsi).size, 24);
+  assert.equal(hepsi[0], 'S01E01');
+});
+
+test('bütün bağlantılar https', () => {
+  const metin = JSON.stringify(haftalar) + JSON.stringify(plan);
+  const urller = metin.match(/"url":\s*"([^"]+)"/g) || [];
+  assert.ok(urller.length > 20);
+  for (const u of urller) assert.match(u, /"url":\s*"https:\/\//, u);
+});
+
+// ---- Kelime taraması ----
+const tarama = JSON.parse(oku('site/veri/tarama.json'));
+
+test('tarama.json güncel', () => {
+  assert.deepEqual(tarama, JSON.parse(JSON.stringify(taramaUret())));
+});
+
+test('tarama: 10 blok × 100 + 10 örneklem × 20 = 1.200 madde, hepsinin cevabı var', () => {
+  const A = tarama.bloklar.filter((b) => b.kisim === 'A');
+  const B = tarama.bloklar.filter((b) => b.kisim === 'B');
+  assert.equal(A.length, 10);
+  assert.equal(B.length, 10);
+  for (const b of A) assert.equal(b.maddeler.length, 100, b.ad);
+  for (const b of B) assert.equal(b.maddeler.length, 20, b.ad);
+  const hepsi = tarama.bloklar.flatMap((b) => b.maddeler);
+  assert.equal(hepsi.length, 1200);
+  for (const m of hepsi) assert.ok(m.en && m.tr && m.ipucu, `madde ${m.no}`);
+  assert.equal(new Set(hepsi.map((m) => m.no)).size, 1200);
+});
+
+test('tarama: cevaplar veri/ngsl-tr-tarama.tsv ile aynı sırada', () => {
+  const tsv = oku('veri/ngsl-tr-tarama.tsv').replace(/\r/g, '').trim().split('\n').map((s) => s.split('\t'));
+  const hepsi = tarama.bloklar.flatMap((b) => b.maddeler);
+  hepsi.forEach((m, i) => {
+    assert.equal(m.en, tsv[i][0], `madde ${m.no}`);
+    assert.equal(m.tr, tsv[i][1], `madde ${m.no} Türkçe`);
+  });
+  for (const m of hepsi) assert.equal(m.ipucu[0].toLowerCase(), m.en[0].toLowerCase(), `ipucu ${m.no}`);
+});
+
+// ---- Seviye Havuzu (A1–C2) ----
+const havuz = JSON.parse(oku('site/veri/havuz.json'));
+
+test('havuz.json güncel ve A1–C2 seviyelerinin hepsi dolu', () => {
+  assert.deepEqual(havuz, JSON.parse(JSON.stringify(havuzUret())));
+  for (const s of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+    assert.ok(havuz.seviyeler[s].length >= 40, `${s} seviyesi eksik`);
+  }
+  assert.equal(
+    havuz.seviyeler.A1.length + havuz.seviyeler.A2.length + havuz.seviyeler.B1.length + havuz.seviyeler.B2.length,
+    2809
+  );
+});
+
+// ---- plan.json ↔ 01-oturum-ve-hafta.md ----
+const md01 = oku('docs/metot/01-oturum-ve-hafta.md');
+const gorevTablosu = nesneler(tablolar(bolum(md01, /^3\. Haftalık çekirdek görevler/))[0]);
+const gunTablosu = nesneler(tablolar(bolum(md01, /^Varsayılan gün planı/))[0]);
+
+test('12 çekirdek görev; kol ve süre 01 §3 ile aynı', () => {
+  assert.equal(plan.gorevler.length, 12);
+  for (const r of gorevTablosu) {
+    const id = Number(r['#']);
+    const g = plan.gorevler.find((x) => x.id === id);
+    assert.ok(g, `görev ${id} yok`);
+    const dk = r['~dk'].split('+').reduce((a, b) => a + Number(b.trim()), 0);
+    assert.equal(g.dk, dk, `görev ${id} süre`);
+    assert.ok(r['Kol'].includes(g.kol), `görev ${id} kol ${g.kol} ∉ ${r['Kol']}`);
+  }
+});
+
+test('gün planı 01 §3 tablosuyla aynı', () => {
+  const gunNo = { Pzt: 1, Sal: 2, Çar: 3, Per: 4, Cum: 5, Cmt: 6, Paz: 0 };
+  for (const r of gunTablosu) {
+    const gun = gunNo[r['Gün']];
+    const beklenen = sade(r['Görevler'])
+      .split('·')
+      .map((p) => /^\s*(\d+)\s/.exec(p))
+      .filter(Boolean)
+      .map((m) => Number(m[1]));
+    assert.deepEqual(plan.gunPlani[String(gun)], beklenen, `${r['Gün']}`);
+  }
+});
+
+test('her görev gün planında tam bir kez ve kendi gününde', () => {
+  const sayac = {};
+  for (const [gun, ids] of Object.entries(plan.gunPlani)) {
+    for (const id of ids) {
+      sayac[id] = (sayac[id] || 0) + 1;
+      assert.equal(plan.gorevler.find((g) => g.id === id).gun, Number(gun), `görev ${id}`);
+    }
+  }
+  for (const g of plan.gorevler) assert.equal(sayac[g.id], 1, `görev ${g.id}`);
+});
+
+test('sıra kuralları varsayılan planda bozulmuyor', () => {
+  const sira = (gun) => (gun === 0 ? 7 : gun); // Pazar haftanın sonu
+  for (const g of plan.gorevler) {
+    for (const once of g.sira?.sonra || []) {
+      const o = plan.gorevler.find((x) => x.id === once);
+      const ara = sira(g.gun) - sira(o.gun);
+      assert.ok(ara >= (g.sira.araGun || 0), `görev ${g.id}, ${once}'den ${g.sira.araGun || 0} gün sonra olmalı`);
+      if (ara === 0) {
+        const liste = plan.gunPlani[String(g.gun)];
+        assert.ok(liste.indexOf(once) < liste.indexOf(g.id), `görev ${g.id} aynı gün ${once}'den sonra gelmeli`);
+      }
+    }
+  }
+});
+
+test('kayıt alanları: kimlikler benzersiz, türler geçerli', () => {
+  const turler = new Set(['metin', 'kisa', 'sayi', 'cando']);
+  const idler = [];
+  const hepsi = [
+    ...Object.values(plan.kayitlar).flat(),
+    ...Object.values(plan.hafta0.kayitlar).flat().filter((a) => a.id !== 'cd'),
+  ];
+  for (const a of hepsi) {
+    assert.ok(turler.has(a.tur), `${a.id}: ${a.tur}`);
+    idler.push(a.id);
+  }
+  assert.equal(new Set(idler).size, idler.length, 'tekrarlanan kayıt kimliği');
+  for (const id of Object.keys(plan.kayitlar)) assert.ok(plan.gorevler.some((g) => String(g.id) === id));
+});
+
+test('hafta 0: her gün en çok bir görev, Pazar kapanış', () => {
+  const gunler = plan.hafta0.gorevler.map((g) => g.gun);
+  assert.equal(new Set(gunler).size, gunler.length);
+  assert.ok(!gunler.includes(0));
+  for (const id of Object.keys(plan.hafta0.kayitlar)) assert.ok(plan.hafta0.gorevler.some((g) => g.id === id));
+});
+
+test('başlangıç tarihi bir Pazartesi', () => {
+  const d = new Date(plan.pilot.hafta0Pazartesi + 'T12:00:00');
+  assert.equal(d.getDay(), 1);
+});
+
+// ---- Gizlilik (değişmez 8) ----
+function dosyalar(klasor) {
+  const tam = join(KOK, klasor);
+  if (!existsSync(tam)) return [];
+  return readdirSync(tam, { recursive: true, withFileTypes: true })
+    .filter((d) => d.isFile() && /\.(md|json|html|js|css|txt)$/.test(d.name))
+    .map((d) => join(d.parentPath ?? d.path, d.name));
+}
+
+test('gizlilik: site ve paketlerde e-posta adresi yok', () => {
+  const eposta = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+  for (const f of [...dosyalar('site'), ...dosyalar('ogrenci/paket')]) {
+    const m = eposta.exec(readFileSync(f, 'utf8'));
+    assert.equal(m, null, `${f}: ${m && m[0]}`);
+  }
+});
