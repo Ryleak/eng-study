@@ -27,6 +27,7 @@ import {
 } from '../site/js/lib/depo.js';
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
+import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil } from '../site/js/lib/bulut.js';
 
 const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
 const plan = JSON.parse(readFileSync(join(KOK, 'site/veri/plan.json'), 'utf8'));
@@ -248,4 +249,28 @@ test('mdToHtml: XSS kaçar, başlık/tablo/liste/kod bloğu çevrilir', () => {
   assert.match(html, /href="#"/); // javascript: engellendi
   assert.match(html, /data-kopyala/);
   assert.match(html, /<table>/);
+});
+
+// ---- Bulut senkronizasyonu (GitHub Gist) ----
+test('bulut: hangisiYeni zaman damgalarını doğru karşılaştırır', () => {
+  assert.equal(hangisiYeni(null, '2026-12-06T10:00:00Z'), 'bulut');
+  assert.equal(hangisiYeni('2026-12-06T10:00:00Z', null), 'yerel');
+  assert.equal(hangisiYeni('2026-12-06T10:00:00Z', '2026-12-06T11:00:00Z'), 'bulut');
+  assert.equal(hangisiYeni('2026-12-06T12:00:00Z', '2026-12-06T11:00:00Z'), 'yerel');
+  assert.equal(hangisiYeni('2026-12-06T11:00:00Z', '2026-12-06T11:00:00Z'), 'ayni');
+});
+
+test('bulut: ayarlar ayrı anahtarda saklanır ve JSON yedeğine girmez', () => {
+  const bellek = new Map();
+  const s = {
+    getItem: (k) => bellek.get(k) ?? null,
+    setItem: (k, v) => bellek.set(k, v),
+    removeItem: (k) => bellek.delete(k),
+  };
+  bulutAyarKaydet({ token: 'ghp_test', gistId: 'abc123' }, s);
+  assert.deepEqual(bulutAyarYukle(s), { token: 'ghp_test', gistId: 'abc123' });
+  const yedek = yedekDisaAktar(bosDurum());
+  assert.ok(!yedek.includes('ghp_test'));
+  bulutAyarSil(s);
+  assert.deepEqual(bulutAyarYukle(s), { token: '', gistId: '' });
 });
