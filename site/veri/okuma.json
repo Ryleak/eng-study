@@ -8598,6 +8598,1066 @@
           "aciklama": "3. paragrafta ayda bir banka ekstrelerini kontrol etmek, ücretsiz deneme bitmeden takvime hatırlatıcı koymak ve kullanılmayan üyelikleri durdurmak öneriliyor."
         }
       ]
+    },
+    {
+      "id": "b1-memory-palace",
+      "seviye": "B1",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Walking Through Your Mind: The Memory Palace",
+      "metin": [
+        "Imagine you have to give a long speech without looking at any notes, or remember twenty random grocery items on your way home. Most people try to repeat a list silently until it sticks, yet those words often fade within minutes. More than two thousand years ago, ancient Greek and Roman speakers solved this problem with a clever technique called the method of loci, better known today as the memory palace.",
+        "The technique works because human brains are remarkably good at remembering physical spaces and unusual images. To build a memory palace, you picture a place you know deeply, such as your childhood apartment or the walk from your front door to a bus stop. Next, you mentally walk along a fixed path inside that space and place each piece of information in a specific spot. If you need to buy milk, eggs, and apples, you might imagine a giant carton of milk sleeping on your sofa and bright red apples juggling themselves on the kitchen table.",
+        "Making the mental pictures strange, colorful, or funny is the secret that makes them unforgettable. Ordinary images blend together, whereas absurd scenes immediately catch the brain's attention. When it is time to recall the items, you simply close your eyes and walk through the same familiar rooms in order. Each corner triggers the next picture, turning abstract facts into a vivid journey.",
+        "Modern memory champions still rely on this ancient strategy to memorize the order of hundreds of playing cards in just a few minutes. Brain scans of these competitors show extra activity in regions linked to spatial navigation rather than unusual intelligence. With a little daily practice, anyone can build a mental palace and store useful knowledge inside rooms that never run out of space."
+      ],
+      "kelimeler": [
+        {
+          "en": "technique",
+          "tr": "teknik, yöntem"
+        },
+        {
+          "en": "remarkably",
+          "tr": "dikkat çekici biçimde"
+        },
+        {
+          "en": "absurd",
+          "tr": "saçma, tuhaf"
+        },
+        {
+          "en": "recall",
+          "tr": "hatırlamak, geri çağırmak"
+        },
+        {
+          "en": "navigation",
+          "tr": "yön bulma, gezinme"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those words' in paragraph 1 ('yet those words often fade within minutes') refer to?",
+          "secenekler": [
+            "Notes written on a piece of paper",
+            "Items repeated silently from a list",
+            "Speeches given in ancient Greece",
+            "Names of familiar rooms at home"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'those words' ifadesi, insanların akılda tutmak için sessizce tekrar ettiği listedeki kelimeleri işaret ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"gradually disappear or become weaker\".",
+          "cevap": "fade",
+          "aciklama": "1. paragrafta 'fade' (yavaşça silinmek, zayıflamak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"clear, detailed, and bright in the mind\".",
+          "cevap": "vivid",
+          "aciklama": "3. paragrafta 'vivid' (canlı, zihinde net) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "You must invent a completely imaginary building that you have never seen before to use a memory palace.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta çocukluk eviniz veya otobüs durağına giden yol gibi çok iyi bildiğiniz bir mekânı hayal etmeniz gerektiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Ancient Roman speakers originally invented the memory palace to win card games.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta yöntemin antik Yunan ve Roma konuşmacıları tarafından notlara bakmadan konuşma yapmak gibi amaçlarla kullanıldığı, kart oyunlarının ise 4. paragrafta modern hafıza şampiyonları için geçtiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author advise creating strange or funny mental images in paragraph 3?",
+          "secenekler": [
+            "Because unusual scenes attract attention and stay distinct in memory",
+            "Because normal objects cannot be imagined inside a kitchen",
+            "Because funny pictures help people fall asleep much faster",
+            "Because ancient speakers were required to tell jokes in speeches"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta sıradan imgelerin birbirine karıştığı, tuhaf ve komik sahnelerin ise beynin dikkatini hemen çektiği için unutulmaz olduğu açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do brain scans of modern memory champions suggest in paragraph 4?",
+          "secenekler": [
+            "Only people born with rare intelligence can memorize playing cards.",
+            "The skill depends on spatial navigation areas rather than innate genius.",
+            "Playing cards activate different brain regions than grocery lists.",
+            "Daily practice shrinks the regions connected to navigation."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta hafıza şampiyonlarının beyin taramalarının sıra dışı bir zekâdan ziyade mekânsal yön bulma bölgelerinde ek etkinlik gösterdiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-dunning-kruger-effect",
+      "seviye": "B2",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Why Beginners Often Feel Like Experts: The Dunning-Kruger Effect",
+      "metin": [
+        "Have you ever noticed how someone who just started learning a complex skill often speaks with absolute certainty, while a seasoned specialist hesitates and mentions exceptions? In 1999, psychologists David Dunning and Justin Kruger investigated this puzzling pattern at Cornell University after reading about a bank robber who rubbed lemon juice on his face, mistakenly believing it would make him invisible to security cameras. Their subsequent experiments revealed a cognitive bias in which people with limited competence in a domain consistently overestimate their own ability, simply because they lack the knowledge required to recognize their mistakes.",
+        "To test this idea systematically, Dunning and Kruger asked university students to complete tests in grammar, logical reasoning, and humor, and then estimate how well they had performed compared with their peers. Students who scored in the bottom quarter predicted that their results were solidly above average, often placing themselves around the sixtieth percentile. Paradoxically, the top-performing students tended to slightly underestimate their standing, assuming that tasks they found straightforward were equally easy for everyone else around them.",
+        "The researchers explained that evaluating performance requires the very same skills needed to produce good performance in the first place. A novice chess player, for example, sees only a few obvious moves on the board and feels satisfied with a weak strategy because the deeper tactical traps remain completely invisible. Once that learner studies seriously and encounters stronger opponents, confidence frequently drops—a sobering phase where growing awareness exposes how much remains to be mastered and why genuine progress demands patience.",
+        "Recognizing the Dunning-Kruger effect does not mean we should mock beginners or doubt every confident voice in a meeting. Instead, it serves as a practical reminder to seek external feedback, stay curious, and test our assumptions against measurable results. True expertise rarely sounds loud; it usually reveals itself through careful questions, clear awareness of personal limits, and a steady willingness to revise earlier beliefs when better evidence arrives."
+      ],
+      "kelimeler": [
+        {
+          "en": "competence",
+          "tr": "yetkinlik, yeterlilik"
+        },
+        {
+          "en": "overestimate",
+          "tr": "gereğinden fazla tahmin etmek / abartmak"
+        },
+        {
+          "en": "paradoxically",
+          "tr": "çelişkili bir şekilde"
+        },
+        {
+          "en": "novice",
+          "tr": "acemi, yeni başlayan"
+        },
+        {
+          "en": "assumptions",
+          "tr": "varsayımlar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this puzzling pattern' in paragraph 1 ('investigated this puzzling pattern') refer to?",
+          "secenekler": [
+            "Specialists teaching beginners at Cornell University",
+            "Beginners sounding very certain while experts show caution",
+            "Psychologists avoiding grammar and logic tests",
+            "People refusing to speak about complex subjects"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'this puzzling pattern' ifadesi, yeni başlayanların kesin bir özgüvenle konuşurken deneyimli uzmanların tereddüt edip istisnalardan söz etmesini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"simple and easy to understand or do\".",
+          "cevap": "straightforward",
+          "aciklama": "2. paragrafta 'straightforward' (basit, anlaşılır) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"reveals or uncovers something hidden\".",
+          "cevap": "exposes",
+          "aciklama": "3. paragrafta 'exposes' (açığa çıkarır, gözler önüne serer) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the 1999 study, the highest-scoring students accurately predicted their exact rank in every test.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta en yüksek puanı alan öğrencilerin başarılarını biraz küçümseme eğiliminde olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Dunning and Kruger conducted follow-up experiments with professional chess grandmasters.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 3. paragrafta satranç örneği açıklayıcı bir benzetme olarak veriliyor; araştırmacıların büyükustalarla deney yaptığına dair bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does a beginner's confidence often fall after studying a subject more deeply, according to paragraph 3?",
+          "secenekler": [
+            "Teachers punish students who ask too many questions.",
+            "Greater knowledge makes hidden mistakes and complexity visible.",
+            "Tests in logic and grammar become harder over time.",
+            "Stronger opponents refuse to share useful feedback."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta kişi ciddi şekilde çalıştıkça ve güçlü rakiplerle karşılaştıkça artan farkındalığın henüz öğrenilmesi gereken ne kadar çok şey olduğunu gösterdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main takeaway of paragraph 4?",
+          "secenekler": [
+            "Confident people are always wrong and should be ignored.",
+            "Expertise is mainly measured by how loudly someone argues.",
+            "Seeking feedback and checking beliefs against evidence helps counter overconfidence.",
+            "Beginners should avoid learning difficult skills until they feel certain."
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta dışarıdan geri bildirim almanın, meraklı kalmanın ve varsayımları ölçülebilir sonuçlarla sınamanın önemi vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-zeigarnik-effect",
+      "seviye": "B1",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "The Unfinished Task: Understanding the Zeigarnik Effect",
+      "metin": [
+        "In the late 1920s, a young psychologist named Bluma Zeigarnik sat in a busy Vienna cafe with her professor and fellow students. While watching the waiters work, she noticed something surprising. One waiter could remember dozens of complicated food and drink orders without writing anything down—as long as the table had not paid yet. However, the moment a customer settled the bill, the waiter forgot the entire order almost instantly.",
+        "Curious about this observation, Zeigarnik ran memory experiments back in her laboratory in Berlin. She gave participants around twenty short tasks, such as solving puzzles, threading beads, or folding paper boxes. Crucially, she interrupted the volunteers halfway through half of the tasks while allowing them to finish the rest. Later, when she asked everyone to list what they had worked on, participants remembered the interrupted tasks nearly twice as well as the completed ones.",
+        "Psychologists call this mental habit the Zeigarnik effect. When we start an activity, the brain creates a mild feeling of tension that keeps relevant details active in short-term memory. Finishing the task releases that tension and lets the mind move on. Leaving it incomplete, on the other hand, keeps an invisible mental tab open, reminding us repeatedly that something still needs attention.",
+        "This explains why cliffhangers at the end of television episodes make viewers eager to watch the next part, and why an unfinished email can bother you late at night. Fortunately, you can turn the effect to your advantage. Instead of forcing yourself to finish a huge project in one exhausting sitting, simply start working on it for ten minutes. Once the task is open, your mind naturally wants to return and close the loop—and if you need rest, writing down a clear next step on paper helps quiet the mental noise."
+      ],
+      "kelimeler": [
+        {
+          "en": "observation",
+          "tr": "gözlem"
+        },
+        {
+          "en": "crucially",
+          "tr": "kritik biçimde, en önemlisi"
+        },
+        {
+          "en": "tension",
+          "tr": "gerginlik, zihinsel gerilim"
+        },
+        {
+          "en": "exhausting",
+          "tr": "yorucu, tüketici"
+        },
+        {
+          "en": "loop",
+          "tr": "döngü"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this mental habit' in paragraph 3 ('Psychologists call this mental habit') refer to?",
+          "secenekler": [
+            "Forgetting food orders before customers arrive",
+            "Remembering interrupted tasks much better than completed ones",
+            "Folding paper boxes faster than solving puzzles",
+            "Writing down short notes in a busy cafe"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'this mental habit' ifadesi, 2. paragrafta anlatılan yarım kalmış görevlerin tamamlanmış olanlara göre neredeyse iki kat daha iyi hatırlanmasını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"paid the money owed for a meal or service\".",
+          "cevap": "settled",
+          "aciklama": "1. paragrafta 'settled' (hesabı ödedi/kapattı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"very enthusiastic or impatient to do something\".",
+          "cevap": "eager",
+          "aciklama": "4. paragrafta 'eager' (hevesli, sabırsız) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Zeigarnik's Berlin experiment, volunteers remembered completed tasks better than interrupted ones.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta katılımcıların yarıda kesilen görevleri tamamlananlara kıyasla neredeyse iki kat daha iyi hatırladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Bluma Zeigarnik later wrote a popular book about television storytelling techniques.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — Metinde dizilerdeki merak uyandıran sonlar örnek olarak verilse de Zeigarnik'in televizyon üzerine kitap yazdığına dair bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did the waiter in Vienna forget orders right after customers paid?",
+          "secenekler": [
+            "The cafe became too noisy after lunch hours.",
+            "Completing the payment released the brain's task-related tension.",
+            "Other waiters took over his tables every ten minutes.",
+            "He threw away his written notes once the bill arrived."
+          ],
+          "dogru": 1,
+          "aciklama": "1. ve 3. paragraflar birleştirildiğinde, görev tamamlanıp hesap ödendikten sonra beynin ilgili gerginliği serbest bırakıp bilgiyi sildiği anlaşılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What practical advice does paragraph 4 offer for overcoming procrastination on a big project?",
+          "secenekler": [
+            "Wait until you have an entire free weekend before starting.",
+            "Avoid writing anything down so your brain stays worried.",
+            "Begin the project for just ten minutes to activate natural motivation.",
+            "Watch a television series before opening your emails."
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta büyük bir projeyi tek seferde bitirmeye çalışmak yerine yalnızca on dakika başlamanın zihni görevi tamamlamaya yönlendirdiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-confirmation-bias",
+      "seviye": "B2",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Seeing What We Expect: The Trap of Confirmation Bias",
+      "metin": [
+        "When two people with opposing political views read the exact same news report, they often walk away convinced that the article supports their own side. Rather than examining evidence like neutral judges weighing every detail carefully, human beings frequently act like defense lawyers searching for arguments that protect an existing verdict. Psychologists describe this powerful tendency as confirmation bias—our habit of seeking, interpreting, and remembering information in ways that reinforce what we already believe.",
+        "This bias operates quietly across three distinct stages of everyday thinking. First, when gathering new information, we naturally click on headlines, follow commentators, and ask leading questions that lean toward our preferred conclusion. Second, when we encounter ambiguous data, we interpret unclear details generously if they favor our view and harshly if they challenge it. Third, weeks or months later, our memory preserves supportive examples in sharp focus while quietly discarding inconvenient facts that contradicted our original expectations.",
+        "In evolutionary terms, defending quick judgments may once have saved valuable mental energy in dangerous environments where hesitation carried high physical costs. In modern life, however, confirmation bias creates serious blind spots across everyday decisions. Investors hold onto losing stocks because they notice only optimistic forecasts, doctors can overlook symptoms that do not fit an initial diagnosis, and online recommendation engines amplify the effect by feeding users an endless stream of agreeable content tailored to their recent clicks.",
+        "Eliminating confirmation bias completely is impossible, yet deliberate daily habits can significantly reduce its grip on our choices. One effective strategy is the practice of \"steel-manning\"—trying to formulate the strongest, fairest version of an opposing argument before criticizing it in detail. Another is appointing someone in a team meeting to act as a respectful critic whose sole job is to test shared assumptions and ask what concrete evidence would prove the group wrong. By treating disagreement as useful data rather than a personal threat, we make room for clearer judgment."
+      ],
+      "kelimeler": [
+        {
+          "en": "reinforce",
+          "tr": "pekiştirmek, güçlendirmek"
+        },
+        {
+          "en": "ambiguous",
+          "tr": "belirsiz, muğlak"
+        },
+        {
+          "en": "discarding",
+          "tr": "bir kenara atma, göz ardı etme"
+        },
+        {
+          "en": "amplify",
+          "tr": "büyütmek, şiddetlendirmek"
+        },
+        {
+          "en": "deliberate",
+          "tr": "kasıtlı, bilinçli"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'its grip' in paragraph 4 ('reduce its grip') refer to?",
+          "secenekler": [
+            "The grip of social media algorithms on stocks",
+            "The influence of confirmation bias on thinking",
+            "The pressure felt by doctors in emergencies",
+            "The role of a critic during team meetings"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta 'its grip' ifadesi, cümlenin başındaki doğrulama yanlılığının (confirmation bias) düşünce üzerindeki etkisini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"not supporting either side; impartial\".",
+          "cevap": "neutral",
+          "aciklama": "1. paragrafta 'neutral' (tarafsız) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"unwanted or causing trouble or difficulty\".",
+          "cevap": "inconvenient",
+          "aciklama": "2. paragrafta 'inconvenient' (rahatsız edici, işine gelmeyen) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Confirmation bias only affects how people search for news online, not how they remember past events.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta doğrulama yanlılığının bilgi toplama, belirsiz veriyi yorumlama ve geçmiş bilgileri hatırlama olmak üzere üç aşamada işlediği anlatılıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Online platforms sometimes worsen confirmation bias by showing users content they already agree with.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta çevrimiçi öneri motorlarının kullanıcılara sürekli katıldıkları içerikler sunarak bu etkiyi büyüttüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author compare human thinkers to defense lawyers in paragraph 1?",
+          "secenekler": [
+            "Because most people study law before reading news reports",
+            "Because people often look for evidence to defend a conclusion they already hold",
+            "Because courtroom judges are completely immune to cognitive biases",
+            "Because opposing political groups rarely read the same articles"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta insanların tarafsız yargıçlar gibi kanıt incelemek yerine mevcut hükmü koruyacak argümanlar arayan savunma avukatları gibi davrandığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the purpose of \"steel-manning\" described in paragraph 4?",
+          "secenekler": [
+            "To attack the weakest point of an opponent's claim quickly",
+            "To build the strongest fair version of an opposing view before judging it",
+            "To stop team meetings from lasting longer than planned",
+            "To avoid discussing controversial evidence in groups"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta \"steel-manning\" yönteminin karşıt görüşü eleştirmeden önce onun en güçlü ve adil biçimini kurmaya çalışmak olduğu açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-framing-effect",
+      "seviye": "B2",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Words That Shape Choices: The Framing Effect",
+      "metin": [
+        "Imagine standing in a crowded supermarket aisle comparing two packages of plain yogurt. One label proudly announces \"90% fat-free\" in bold green letters, while the other states \"contains 10% fat\" in small print. Mathematically, both products are identical, yet shoppers consistently reach for the first container without pausing to calculate. This striking shift in preference illustrates the framing effect—a psychological phenomenon in which identical facts lead to different decisions depending solely on how the information is presented.",
+        "Psychologists Amos Tversky and Daniel Kahneman demonstrated this principle powerfully in a classic 1981 experiment. Participants were asked to choose between two public-health programs designed to fight an imaginary disease threatening six hundred people. When the options were framed in terms of lives saved—Option A guaranteeing two hundred survivors and Option B offering a one-in-three chance of saving everyone—most volunteers picked the safe guarantee. Yet when the exact same mathematical outcomes were rewritten in terms of deaths—four hundred people dying for certain versus a gamble on zero deaths—the majority suddenly chose the risky option.",
+        "The reason behind this dramatic reversal lies in loss aversion: the human brain feels the emotional pain of a loss roughly twice as strongly as the pleasure of an equal gain. When a choice emphasizes potential gains, people protect what they can keep and behave cautiously. When the identical situation highlights painful losses instead, people often become willing to take surprisingly big risks just to avoid accepting a sure defeat.",
+        "Marketing teams, news editors, and policymakers use framing every single day, often without audiences noticing the subtle shift. A surgery described as having a 95 percent survival rate sounds reassuring to anxious patients, whereas warning of a 5 percent mortality rate triggers immediate fear even though the numbers are identical. Training ourselves to reframe everyday choices—translating \"90% fat-free\" into \"10% fat\" or asking what a guarantee looks like from the opposite angle—gives us a simple shield against hidden persuasion."
+      ],
+      "kelimeler": [
+        {
+          "en": "striking",
+          "tr": "çarpıcı, dikkat çekici"
+        },
+        {
+          "en": "solely",
+          "tr": "yalnızca, sadece"
+        },
+        {
+          "en": "reversal",
+          "tr": "tersine dönme, yön değişimi"
+        },
+        {
+          "en": "reassuring",
+          "tr": "güven verici, rahatlatıcı"
+        },
+        {
+          "en": "persuasion",
+          "tr": "ikna, yönlendirme"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this principle' in paragraph 2 ('demonstrated this principle powerfully') refer to?",
+          "secenekler": [
+            "The rule that supermarkets should label fat percentages",
+            "The idea that presentation alters choices even when facts match",
+            "The belief that math skills prevent people from buying yogurt",
+            "The habit of choosing healthy food over risky options"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'this principle' ifadesi, 1. paragrafta açıklanan aynı gerçeklerin sunuluş biçimine göre farklı kararlar doğurması ilkesini (çerçeveleme etkisi) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"exactly the same\".",
+          "cevap": "identical",
+          "aciklama": "1. paragrafta 'identical' (birebir aynı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"carefully avoiding danger or unnecessary risk\".",
+          "cevap": "cautiously",
+          "aciklama": "3. paragrafta 'cautiously' (temkinli biçimde) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Tversky and Kahneman's 1981 experiment, Option A and Option B had different mathematical probabilities in the two versions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta iki senaryodaki matematiksel sonuçların birebir aynı olduğu, yalnızca \"kurtarılan hayat\" ve \"ölüm\" ifadeleriyle yeniden yazıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Humans generally react more strongly to a potential loss than to a gain of the same size.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta insan beyninin bir kaybın acısını eşit büyüklükteki bir kazancın verdiği hazdan kabaca iki kat daha güçlü hissettiği açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What caused participants in paragraph 2 to switch toward the risky option?",
+          "secenekler": [
+            "They misunderstood how fractions worked on paper.",
+            "The outcomes were presented as certain deaths rather than lives saved.",
+            "They wanted to finish the medical study more quickly.",
+            "Researchers told them that Option A was unpopular."
+          ],
+          "dogru": 1,
+          "aciklama": "2. ve 3. paragraflara göre sonuçlar kesin kayıplar (400 kişinin ölmesi) olarak çerçevelendiğinde katılımcılar kesin yenilgiden kaçınmak için riskli seçeneğe yöneldi."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does paragraph 4 suggest people can protect themselves from framing tricks?",
+          "secenekler": [
+            "By ignoring all percentage numbers in advertisements and clinics",
+            "By translating a statement into its opposite framing to compare clearly",
+            "By trusting news headlines more than medical statistics",
+            "By choosing the cheapest package on every supermarket shelf"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta \"%90 yağsız\" ifadesini \"%10 yağlı\"ya çevirmek gibi bilgileri ters açıdan yeniden çerçevelemenin gizli iknaya karşı bir kalkan sağladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-flow-state",
+      "seviye": "B1",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Lost in the Moment: The Psychology of Flow",
+      "metin": [
+        "Think about a time when you were painting, playing a sport, coding, or cooking a favorite dish, and suddenly realized two hours had passed like ten minutes. During that stretch, you did not worry about tomorrow's emails or check your phone every few seconds. Psychologist Mihaly Csikszentmihalyi spent decades studying this deeply focused state and named it \"flow.\"",
+        "Flow happens when a person becomes completely absorbed in an activity that feels rewarding on its own. According to Csikszentmihalyi's research, three key conditions help trigger this state. First, the task must have clear goals so you always know what to do next. Second, you need immediate feedback, like a musician hearing whether a note sounds right or a climber testing whether a rock holds firm. Third, and most importantly, there must be a delicate balance between challenge and skill.",
+        "If a task is far too easy for your current ability, your mind quickly grows bored and begins to wander. On the other hand, if the challenge is much harder than your skills allow, you feel anxious and frustrated. Flow sits right inside the narrow channel between boredom and anxiety—a sweet spot where the work pushes you slightly beyond your comfort zone without overwhelming you.",
+        "Interestingly, people often report feeling happier during demanding flow activities than while passively watching television on a sofa. Regular moments of flow build confidence, sharpen skills, and reduce everyday stress. You do not need to climb a mountain to experience it; turning off notifications, choosing a single meaningful task, and working at the edge of your abilities can invite flow into an ordinary afternoon."
+      ],
+      "kelimeler": [
+        {
+          "en": "absorbed",
+          "tr": "kendini kaptırmış, dalmış"
+        },
+        {
+          "en": "rewarding",
+          "tr": "tatmin edici, ödüllendirici"
+        },
+        {
+          "en": "delicate",
+          "tr": "hassas, ince"
+        },
+        {
+          "en": "frustrated",
+          "tr": "bunalmış, hayal kırıklığına uğramış"
+        },
+        {
+          "en": "passively",
+          "tr": "pasif biçimde, edilgen olarak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that stretch' in paragraph 1 ('During that stretch, you did not worry') refer to?",
+          "secenekler": [
+            "The two hours spent deeply engaged in an activity",
+            "Checking emails on a smartphone screen",
+            "Decades of psychology research at universities",
+            "Stretching muscles before playing a sport"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'that stretch' ifadesi, kişinin bir işe dalıp iki saatin on dakika gibi geçtiğini fark ettiği zaman aralığını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"start to drift away or lose focus\".",
+          "cevap": "wander",
+          "aciklama": "3. paragrafta 'wander' (dalıp gitmek, odağı kaybetmek) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"requiring a lot of effort, skill, or attention\".",
+          "cevap": "demanding",
+          "aciklama": "4. paragrafta 'demanding' (emek ve dikkat gerektiren, zorlayıcı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, immediate feedback prevents people from entering a flow state.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta anlık geri bildirimin akış (flow) hâlini tetikleyen üç temel koşuldan biri olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People frequently feel happier during challenging flow activities than while watching TV passively.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta insanların kanepede pasif şekilde televizyon izlerken olduğundan daha sık zorlayıcı akış etkinlikleri sırasında mutlu hissettikleri yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Where does the flow state appear in paragraph 3?",
+          "secenekler": [
+            "Only when a task requires zero mental effort",
+            "In the balance zone between boredom and anxiety",
+            "Whenever someone checks notifications while working",
+            "When a job is completely impossible for any beginner"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta akışın can sıkıntısı ile kaygı arasındaki ince kanalda, yeteneği bunaltmadan hafifçe zorlayan noktada oluştuğu anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main message of paragraph 4?",
+          "secenekler": [
+            "Only extreme mountain sports can create true psychological flow.",
+            "Simple daily choices like silencing alerts can invite flow into normal life.",
+            "Watching television is the best way to lower stress after work.",
+            "Skills improve only when people avoid difficult tasks."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta bildirimleri kapatmak ve yetenek sınırında tek bir anlamlı işe odaklanmak gibi basit adımlarla sıradan bir günde bile akış yaşanabileceği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-habit-loop",
+      "seviye": "B1",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Cue, Routine, Reward: How Habits Run on Autopilot",
+      "metin": [
+        "Every morning, millions of people brush their teeth, put on their shoes, and brew coffee almost without thinking. Psychologists estimate that roughly forty percent of our daily actions are not deliberate choices at all, but automatic habits. By turning repeated behaviors into autopilot routines, the brain saves valuable mental energy for harder problems later in the day.",
+        "Researchers at the Massachusetts Institute of Technology discovered that every habit follows a simple three-part loop: cue, routine, and reward. First comes the cue, a trigger that tells the brain to switch into automatic mode. A cue might be a time of day, a location, an emotional feeling like boredom, or a sound such as a phone alert. Next comes the routine, which is the physical or mental action you perform, like grabbing a sweet snack or scrolling through social media. Finally, there is the reward—a small burst of comfort or relief that teaches the brain, \"Remember this loop for next time.\"",
+        "Over weeks of repetition, the brain stops waiting for the reward before getting excited; simply seeing the cue creates a craving. That is why walking past a bakery can suddenly make you hungry even right after lunch, or why hearing a message chime makes your hand reach automatically for your pocket.",
+        "Understanding this loop makes changing bad habits far more realistic. Rather than relying only on willpower to delete a habit completely, behavioral scientists recommend keeping the same cue and reward while swapping the middle routine. If afternoon tiredness triggers a sugary snack break, taking a brisk five-minute walk or chatting with a colleague can satisfy the same need for energy and relief without the extra sugar."
+      ],
+      "kelimeler": [
+        {
+          "en": "estimate",
+          "tr": "tahmin etmek"
+        },
+        {
+          "en": "trigger",
+          "tr": "tetikleyici"
+        },
+        {
+          "en": "craving",
+          "tr": "güçlü istek, aşerme"
+        },
+        {
+          "en": "willpower",
+          "tr": "irade gücü"
+        },
+        {
+          "en": "swapping",
+          "tr": "değiştirme, yerine koyma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this loop' in paragraph 4 ('Understanding this loop') refer to?",
+          "secenekler": [
+            "The three-part cycle of cue, routine, and reward",
+            "Walking past a bakery after eating lunch",
+            "Checking a phone pocket every five minutes",
+            "Making coffee before leaving home"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta 'this loop' ifadesi, 2. paragrafta açıklanan işaret (cue), rutin ve ödül döngüsünü ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"done intentionally after careful thought\".",
+          "cevap": "deliberate",
+          "aciklama": "1. paragrafta 'deliberate' (bilinçli, kasıtlı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"quick, energetic, and lively\".",
+          "cevap": "brisk",
+          "aciklama": "4. paragrafta 'brisk' (tempolu, canlı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 1, habits help the brain save energy for more demanding decisions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta tekrarlanan davranışları otomatiğe bağlayarak beynin günün ilerleyen saatlerindeki zor sorunlar için zihinsel enerji tasarrufu yaptığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Scientists say the best way to break a bad habit is to eliminate the cue, routine, and reward all at once.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta sadece iradeyle alışkanlığı tamamen silmek yerine aynı işaret ve ödülü koruyup ortadaki rutini değiştirmenin önerildiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does seeing a bakery window sometimes make people crave pastry right after a full lunch?",
+          "secenekler": [
+            "Because lunch meals rarely provide enough nutrients",
+            "Because repeated loops teach the brain to feel desire as soon as the cue appears",
+            "Because bakeries use special lighting to confuse human eyesight",
+            "Because people forget they already ate twenty minutes earlier"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta haftalarca süren tekrarın ardından yalnızca işareti (cue) görmenin bile beyinde ödülü beklemeden güçlü bir istek uyandırdığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which example matches the habit-change strategy in paragraph 4?",
+          "secenekler": [
+            "Replacing an afternoon candy bar with a short walk when you feel tired",
+            "Throwing away your desk chair so you never sit down at work",
+            "Refusing to talk to colleagues during work breaks",
+            "Skipping breakfast to increase your daily willpower"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta öğleden sonra yorgunluğu (işaret) geldiğinde şekerli atıştırmalık yerine kısa bir tempolu yürüyüş koyarak aynı enerji/rahatlama ihtiyacının karşılanabileceği örneği veriliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-impostor-syndrome",
+      "seviye": "B2",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Waiting to Be Found Out: Understanding Impostor Syndrome",
+      "metin": [
+        "On the outside, Maya looks completely accomplished: she graduated with academic honors, leads complex engineering projects, and regularly receives praise from senior managers. Privately, however, she worries that her colleagues will soon discover she is not nearly as smart as they assume. Whenever a project succeeds, she attributes the result to luck, helpful teammates, or simple timing; whenever a small mistake occurs, she treats it as proof that she does not truly belong. Psychologists Pauline Clance and Suzanne Imes identified this widespread pattern in 1978 and named it the impostor phenomenon, now commonly called impostor syndrome.",
+        "Unlike temporary self-doubt before a tough exam or public presentation, impostor syndrome persists despite clear, objective evidence of genuine competence. Interestingly, it frequently strikes high-achieving individuals rather than people who perform poorly. Entering a competitive university, earning a sudden promotion, or switching into an unfamiliar field often intensifies the feeling because each new environment raises standards and introduces talented peers whose strengths appear effortless from the outside.",
+        "Left unchecked, this mindset traps capable people in two exhausting cycles. Some respond by overpreparing for routine meetings—working late into the night just to prove they deserve their seat at the table—which eventually leads to severe burnout. Others fall into the opposite trap of procrastination, delaying work until the last minute so that any possible flaw can be blamed on lack of time rather than lack of ability. In both cases, genuine achievements bring brief relief rather than lasting pride.",
+        "Overcoming impostor feelings rarely comes from waiting passively until fear disappears; instead, it begins with separating subjective emotion from recorded facts. Writing down past successes, accepting compliments with a simple \"thank you\" rather than deflecting them, and speaking openly with trusted mentors help break the quiet illusion of being alone. Once people realize that even seasoned leaders occasionally doubt themselves, self-doubt stops looking like a secret flaw and starts looking like a normal companion of professional growth."
+      ],
+      "kelimeler": [
+        {
+          "en": "accomplished",
+          "tr": "başarılı, yetkin"
+        },
+        {
+          "en": "attributes",
+          "tr": "atfeder, bağlar"
+        },
+        {
+          "en": "persists",
+          "tr": "sürer, devam eder"
+        },
+        {
+          "en": "burnout",
+          "tr": "tükenmişlik"
+        },
+        {
+          "en": "deflecting",
+          "tr": "geçiştirme, savuşturma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this mindset' in paragraph 3 ('Left unchecked, this mindset traps people') refer to?",
+          "secenekler": [
+            "The habit of graduating from competitive universities",
+            "Impostor syndrome and doubting one's own earned success",
+            "Working late with helpful engineering teammates",
+            "Receiving frequent praise from senior managers"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'this mindset' ifadesi, 1. ve 2. paragraflarda anlatılan sahtekâr sendromu ve açık kanıtlara rağmen kendini yetersiz görme düşünce yapısını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"based on real facts rather than personal feelings\".",
+          "cevap": "objective",
+          "aciklama": "2. paragrafta 'objective' (nesnel, gerçeklere dayalı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"experienced and having spent a long time in a job or field\".",
+          "cevap": "seasoned",
+          "aciklama": "4. paragrafta 'seasoned' (deneyimli, tecrübeli) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Impostor syndrome mostly affects people who have little success and poor performance records.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta bu durumun düşük performans gösterenlerden ziyade sıklıkla yüksek başarı elde eden kişileri etkilediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Pauline Clance and Suzanne Imes first described this pattern in 1978.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta psikologlar Pauline Clance ve Suzanne Imes'ın bu örüntüyü 1978'de tanımladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do some people with impostor syndrome delay starting tasks until the last minute in paragraph 3?",
+          "secenekler": [
+            "Because they hope managers will cancel the assignment",
+            "So that any imperfection can be blamed on rushing rather than low ability",
+            "Because they forget deadlines when working with mentors",
+            "So they can spend extra evenings resting before busy weeks"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta erteleme döngüsüne girenlerin olası bir hatayı yetenek eksikliği yerine zaman darlığına bağlayabilmek için işi son ana bıraktığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does paragraph 4 recommend for dealing with impostor feelings?",
+          "secenekler": [
+            "Avoiding promotions until all self-doubt completely vanishes",
+            "Comparing daily work habits only with top executives",
+            "Keeping a record of achievements and discussing doubts with mentors",
+            "Refusing compliments politely so expectations stay low"
+          ],
+          "dogru": 2,
+          "aciklama": "4. paragrafta geçmiş başarıları yazmanın, övgüleri savuşturmadan kabul etmenin ve güvenilir mentorlarla açıkça konuşmanın yardımcı olduğu anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-selective-attention",
+      "seviye": "B1",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "The Invisible Gorilla: How Attention Filters the World",
+      "metin": [
+        "In 1999, psychologists Christopher Chabris and Daniel Simons filmed a short video that surprised millions of viewers around the world. In the clip, six students—three wearing white shirts and three wearing black shirts—passed two basketballs back and forth. Viewers were given one clear instruction: count carefully how many times the players in white shirts passed the ball.",
+        "Halfway through the forty-five-second video, something bizarre happened. A person dressed in a full black gorilla suit walked calmly into the middle of the players, stopped to thump its chest, and strolled off the other side. The gorilla remained on screen for nine full seconds. Yet when the video ended, roughly half of the viewers had no idea a gorilla had ever appeared.",
+        "This famous experiment reveals a powerful truth about human vision called inattentional blindness. Our eyes capture far more detail than our brains can process at once, so attention acts like a narrow spotlight. When we focus intensely on counting white shirts and flying basketballs, the brain filters out unexpected events—even something as huge and unusual as a gorilla standing right in front of us.",
+        "Selective attention is actually useful in daily life; without it, every passing car and background conversation would overwhelm our minds. Still, the gorilla lesson carries a serious warning. Drivers talking on the phone, for instance, often look straight ahead yet fail to notice a cyclist crossing the street because their mental spotlight is elsewhere. Knowing how easily our focus narrows reminds us to slow down, avoid multitasking during risky tasks, and never trust our eyes blindly."
+      ],
+      "kelimeler": [
+        {
+          "en": "bizarre",
+          "tr": "tuhaf, akıl almaz"
+        },
+        {
+          "en": "strolled",
+          "tr": "ağır ağır yürüdü"
+        },
+        {
+          "en": "capture",
+          "tr": "yakalamak, kaydetmek"
+        },
+        {
+          "en": "intensely",
+          "tr": "yoğun bir şekilde"
+        },
+        {
+          "en": "multitasking",
+          "tr": "aynı anda birden fazla iş yapma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'without it' in paragraph 4 ('without it, every passing car') refer to?",
+          "secenekler": [
+            "A phone conversation inside a car",
+            "Selective attention filtering out extra details",
+            "A basketball game with six students",
+            "Counting white shirts on a screen"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta 'without it' ifadesi, cümlenin başında geçen ve gereksiz uyaranları süzen seçici dikkati (selective attention) işaret ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"hit firmly with a heavy, dull sound\".",
+          "cevap": "thump",
+          "aciklama": "2. paragrafta 'thump' (güm diye vurmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"handle or deal with information in the brain\".",
+          "cevap": "process",
+          "aciklama": "3. paragrafta 'process' (bilgiyi işlemek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the 1999 video, the gorilla stayed on screen for less than two seconds.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta gorilin ekranda dokuz tam saniye boyunca kaldığı açıkça yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Approximately half of the people watching the video failed to notice the gorilla.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta izleyicilerin kabaca yarısının gorilin ekrana çıktığından haberi olmadığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did so many viewers miss the gorilla in paragraph 3?",
+          "secenekler": [
+            "The video screen was too dark to show black clothes.",
+            "Focusing hard on counting passes caused their brains to filter out the unexpected figure.",
+            "The gorilla walked behind a wall where the camera could not record it.",
+            "Most participants closed their eyes while counting aloud."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta beyaz tişörtlülerin paslarını saymaya yoğun odaklanmanın beynin beklenmedik olayları filtrelemesine yol açtığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What real-world warning does paragraph 4 draw from the gorilla experiment?",
+          "secenekler": [
+            "People should never visit zoos before driving a car.",
+            "Drivers distracted by phones can miss hazards directly in front of them.",
+            "Selective attention should be eliminated so brains see everything at once.",
+            "Cyclists should wear white shirts to stay visible at night."
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta telefonda konuşan sürücülerin dümdüz ileri baksalar bile zihinsel spot ışıkları başka yerde olduğu için yoldaki bir bisikletliyi fark edemeyebilecekleri vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-sleep-and-creativity",
+      "seviye": "B2",
+      "konu": "Psikoloji & Zihin",
+      "baslik": "Why Answers Arrive at Dawn: Sleep and Creativity",
+      "metin": [
+        "Across history, artists, scientists, and inventors have claimed that stubborn problems suddenly unraveled after a good night's sleep. Chemist Dmitri Mendeleev famously reported seeing the structure of the periodic table in a dream after days of fruitless effort, while songwriter Paul McCartney woke up humming the melody that became \"Yesterday.\" Far from being mere folklore or lucky coincidence, modern neuroscience shows that a sleeping brain is anything but idle: it actively reorganizes recent memories and builds unexpected connections.",
+        "During the night, the brain cycles smoothly through distinct stages, with deep slow-wave sleep and Rapid Eye Movement (REM) sleep playing complementary roles. Slow-wave sleep stabilizes recent facts and clears out unnecessary noise, much like filing important documents neatly at the end of a busy workday. REM sleep—the phase when vivid dreams most often occur—takes a much freer approach. As logical control centers in the prefrontal cortex quiet down, distant ideas that would normally stay separated in waking thought begin linking together in fresh, surprising combinations.",
+        "In a well-known 2004 experiment at the University of Lübeck, researchers gave volunteers a math puzzle containing a hidden shortcut that made the task dramatically faster once discovered. Only about a fifth of the participants who stayed awake during an eight-hour break spotted the secret rule. By contrast, nearly sixty percent of those allowed to sleep for eight hours discovered the shortcut soon after waking, clearly demonstrating that sleep helped restructure the problem silently overnight.",
+        "Even shorter rest periods during the day can spark creative insight. Thomas Edison and Salvador Dalí reportedly used brief \"micro-naps\" while holding a heavy key or spoon over a metal plate: the instant sleep deepened and the object clattered to the floor, they woke up immediately and recorded the half-dream images still floating in their minds. Whether through a full eight-hour night or a twenty-minute afternoon nap, stepping away from a puzzle and letting the sleeping brain work often proves far wiser than staring endlessly at a blank page."
+      ],
+      "kelimeler": [
+        {
+          "en": "unraveled",
+          "tr": "çözüldü, aydınlandı"
+        },
+        {
+          "en": "complementary",
+          "tr": "tamamlayıcı"
+        },
+        {
+          "en": "shortcut",
+          "tr": "kestirme yol"
+        },
+        {
+          "en": "restructure",
+          "tr": "yeniden yapılandırmak"
+        },
+        {
+          "en": "insight",
+          "tr": "içgörü, ani kavrayış"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'those' in paragraph 3 ('nearly sixty percent of those allowed to sleep') refer to?",
+          "secenekler": [
+            "The math researchers at the University of Lübeck",
+            "The volunteers who participated in the puzzle study",
+            "The secret shortcuts hidden inside math textbooks",
+            "Eight-hour breaks taken without resting"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'those' zamiri, deneyde sekiz saat uyumasına izin verilen gönüllü katılımcıları ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"producing no useful results; unsuccessful\".",
+          "cevap": "fruitless",
+          "aciklama": "1. paragrafta 'fruitless' (sonuçsuz, verimsiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"made a loud, sharp noise by hitting a hard surface\".",
+          "cevap": "clattered",
+          "aciklama": "4. paragrafta 'clattered' (tangırtıyla düştü/çarptı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "During REM sleep, the brain's prefrontal control centers become more active than during waking hours.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta REM uykusu sırasında prefrontal korteksteki mantıksal kontrol merkezlerinin sakinleştiği/yavaşladığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the 2004 University of Lübeck study, volunteers who slept found the hidden shortcut roughly three times as often as those who stayed awake.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta uyanık kalanların yaklaşık beşte birinin (%20), uyuyanların ise yaklaşık %60'ının gizli kuralı keşfettiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do slow-wave sleep and REM sleep differ in paragraph 2?",
+          "secenekler": [
+            "Slow-wave sleep produces vivid dreams, while REM sleep erases recent facts.",
+            "Slow-wave sleep organizes recent facts, while REM sleep links distant ideas freely.",
+            "Only slow-wave sleep occurs in healthy adults during an eight-hour night.",
+            "REM sleep prevents distant memories from connecting with each other."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yavaş dalga uykusunun güncel bilgileri sabitleyip gürültüyü temizlediği, REM uykusunun ise uzak fikirleri yeni kombinasyonlarla birleştirdiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Edison and Dalí hold an object over a metal plate while napping in paragraph 4?",
+          "secenekler": [
+            "To measure exactly how many hours they slept each afternoon",
+            "To wake up at the border of sleep and capture early dream-like ideas",
+            "To keep their hands warm during long nights in the studio",
+            "To prevent anyone else from entering their workroom quietly"
+          ],
+          "dogru": 1,
+          "aciklama": "4. paragrafta uyku derinleşip ellerindeki nesne ses çıkararak düştüğünde uyanıp zihinlerinde dolaşan yarı rüya imgelerini kaydettikleri anlatılıyor."
+        }
+      ]
     }
   ]
 }
