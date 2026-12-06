@@ -13903,6 +13903,1076 @@
           "aciklama": "5. paragrafta mülakatçıların ses tarzını içerikten ayırmak üzere eğitilmesi, kör iş örnekleri kullanılması ve çeşitli küresel aksanlara aşinalık kazandırılması öneriliyor."
         }
       ]
+    },
+    {
+      "id": "c1-copyright-and-ai",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Authorship Without an Author: Generative AI and the Future of Copyright",
+      "metin": [
+        "Traditional copyright law rests on a relatively straightforward premise: when a human creator invests original skill and judgment into a tangible expression—whether a novel, a symphony, or a software program—society grants temporary exclusive rights to encourage further cultural production. Yet the rapid ascent of generative artificial intelligence has unsettled this legal architecture from two opposite directions. On the input side, foundation models are trained on vast corpora scraped from the open internet, absorbing millions of copyrighted books, photographs, and musical recordings without explicit licensing. On the output side, these systems produce fluent essays, photorealistic illustrations, and intricate code at the click of a prompt.",
+        "Legal scholars and courts are sharply divided over whether ingesting protected works to train machine-learning algorithms constitutes unlawful copying or permissible \"fair use.\" Technology firms argue that training models resembles human learning: just as an aspiring painter studies Renaissance masterpieces to grasp perspective and color harmony without infringing anyone’s rights, a neural network extracts abstract statistical patterns rather than storing verbatim copies. Publishers, visual artists, and journalists counter that this analogy obscures a profound economic disparity. Unlike a human apprentice, an industrial-scale model can digest an entire library in days and immediately compete in the very commercial markets that sustain the original authors.",
+        "Equally contentious is the question of whether machine-generated outputs deserve any copyright protection at all. In the United States, the Copyright Office has repeatedly maintained that human authorship is an indispensable prerequisite for legal registration. When an applicant uses a text-to-image generator, merely typing descriptive prompts—even dozens of iterative refinements—does not make the user the legal author of the resulting picture, much as a patron commissioning a mural is not its painter. However, if a human artist significantly edits, arranges, or integrates AI-generated elements into a broader creative work, those human-authored modifications may qualify for partial protection.",
+        "Beneath these doctrinal puzzles lies a deeper philosophical tension between two competing justifications for intellectual property. Under the utilitarian model dominant in Anglo-American law, copyright exists primarily as an economic incentive: if creators cannot monetize their labor, fewer valuable works will be produced. Under the European \"moral rights\" tradition, by contrast, a work is viewed as an extension of the author’s personality and dignity. Generative models strain both frameworks simultaneously, because software algorithms require no financial incentive to keep generating content, nor do they possess personal dignity to defend.",
+        "To bridge this widening gap between eighteenth-century legal concepts and twenty-first-century computation, lawmakers are weighing hybrid solutions. Proposals include mandatory transparency registries disclosing training datasets, collective licensing pools that distribute royalties proportionally to creators, and explicit opt-out mechanisms backed by verifiable technical standards. Whichever regulatory path prevails, defining fair attribution and compensation in an automated creative economy will remain one of the defining legal challenges of our era."
+      ],
+      "kelimeler": [
+        {
+          "en": "premise",
+          "tr": "ön kabul, temel varsayım"
+        },
+        {
+          "en": "corpora",
+          "tr": "derlemler, metin/veri bütünleri"
+        },
+        {
+          "en": "verbatim",
+          "tr": "kelimesi kelimesine, birebir"
+        },
+        {
+          "en": "indispensable",
+          "tr": "vazgeçilmez, olmazsa olmaz"
+        },
+        {
+          "en": "royalties",
+          "tr": "telif ücretleri"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this analogy' in paragraph 2 ('this analogy obscures a profound economic disparity') refer to?",
+          "secenekler": [
+            "Comparing AI model training to a human artist studying past works",
+            "Granting temporary exclusive rights to software programmers",
+            "Distinguishing between European moral rights and utilitarian law",
+            "Commissioning a mural from a professional painter"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'this analogy' ifadesi teknoloji şirketlerinin yapay zekâ eğitimini bir ressamın eski başyapıtları incelemesine benzetmesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"hides, covers up, or makes difficult to understand clearly\".",
+          "cevap": "obscures",
+          "aciklama": "2. paragrafta 'obscures' (gölgeleyen, belirsizleştiren) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"an essential condition that must exist before something else can happen\".",
+          "cevap": "prerequisite",
+          "aciklama": "3. paragrafta 'prerequisite' (ön koşul) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to the US Copyright Office, writing detailed iterative prompts is enough to make a user the legal author of an AI image.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta onlarca yinelemeli komut yazmanın bile kullanıcıyı görselin yasal yazarı yapmadığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The European Union has already enacted a single global royalty pool for all generative AI companies.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — 5. paragrafta toplu lisanslama havuzlarının yalnızca önerilen çözümler arasında olduğu söyleniyor; AB’nin bunu yürürlüğe koyduğuna dair bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do critics reject the comparison between AI training and human learning in paragraph 2?",
+          "secenekler": [
+            "Because neural networks cannot process visual art or music",
+            "Because AI models absorb works at massive speed and directly undercut human creators in the market",
+            "Because human artists never study historical masterpieces",
+            "Because fair use laws apply exclusively to printed books"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta eleştirmenlerin endüstriyel ölçekteki bir modelin günler içinde tüm bir kütüphaneyi sindirip özgün yazarların ticari pazarında doğrudan rekabet etmesini vurguladığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main point of paragraph 4 regarding philosophical justifications for copyright?",
+          "secenekler": [
+            "Neither economic incentives nor personal dignity neatly apply to algorithmic generators",
+            "The utilitarian model was recently invented to regulate machine learning",
+            "European courts protect software algorithms as extensions of human personality",
+            "Financial incentives have always failed to motivate human authors"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta hem faydacı (ekonomik teşvik) hem de Avrupa manevi haklar (kişilik uzantısı) yaklaşımının algoritmalar söz konusu olduğunda zorlandığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-trolley-problem-ethics",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Tracks, Switches, and Moral Intuition: Inside the Trolley Problem",
+      "metin": [
+        "Few thought experiments in modern moral philosophy have captured the public imagination as enduringly as the trolley problem. Introduced by British philosopher Philippa Foot in 1967 and later refined by Judith Jarvis Thomson, the classic scenario begins starkly: a runaway streetcar is hurtling down a track toward five unsuspecting workers. You stand beside a lever that can divert the vehicle onto a sidetrack, where only one worker stands. Pulling the lever saves five lives at the deliberate cost of one; doing nothing leaves five dead. For most respondents across cultures, flipping the switch feels tragic yet morally defensible.",
+        "The puzzle deepens dramatically, however, when Thomson introduces a subtle variation known as the footbridge dilemma. Once again, a runaway trolley threatens five workers, and only one person’s sacrifice can halt it. This time, there is no lever; instead, you stand on a bridge above the tracks next to a large stranger. Pushing that stranger off the bridge will stop the train and rescue the five below, yet kill the stranger instantly. Mathematically, the arithmetic remains identical—five lives traded for one—yet the vast majority of people recoil at the prospect of pushing the bystander.",
+        "Explaining why identical numerical outcomes provoke opposite moral verdicts has become a central quest for both ethicists and cognitive neuroscientists. Philosophers point to the distinction between utilitarianism, which evaluates actions solely by their aggregate consequences, and deontology, associated with Immanuel Kant, which forbids treating any human being merely as an instrument for another’s benefit. In the switch case, the lone worker’s death is an unintended side effect of redirecting the threat; in the footbridge case, the stranger’s body is used directly as a physical barrier to save others.",
+        "Neuroimaging studies add a fascinating empirical layer to this philosophical divide. When volunteers contemplate impersonal switch scenarios, brain regions linked to abstract reasoning and cost-benefit calculation show heightened activity. Conversely, when participants imagine physically shoving someone off a bridge, emotional centers associated with aversion to personal violence light up immediately, overriding cold utilitarian arithmetic. Moral judgment, it appears, emerges from an uneasy dialogue between rapid affective instincts and slower deliberative reflection.",
+        "Critics sometimes dismiss trolley dilemmas as artificial cartoons far removed from real-world complexity, where consequences are uncertain and hidden options exist. Yet the core tension they expose surfaces constantly in public policy—from pandemic triage protocols allocating scarce ventilators to programming collision algorithms in autonomous vehicles. By isolating conflicting moral principles in stark relief, the trolley problem forces societies to articulate which duties they refuse to compromise, even when numbers appear to demand otherwise."
+      ],
+      "kelimeler": [
+        {
+          "en": "starkly",
+          "tr": "keskin ve açık bir biçimde"
+        },
+        {
+          "en": "recoil",
+          "tr": "irkilmek, geri çekilmek"
+        },
+        {
+          "en": "aggregate",
+          "tr": "toplam, bütüncül"
+        },
+        {
+          "en": "aversion",
+          "tr": "tiksinme, güçlü kaçınma duygusu"
+        },
+        {
+          "en": "triage",
+          "tr": "öncelik sırasına göre ayırma (triyaj)"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 5 ('the core tension they expose') refer to?",
+          "secenekler": [
+            "Trolley dilemmas",
+            "Autonomous vehicles",
+            "Pandemic ventilators",
+            "Neuroimaging researchers"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta 'they' zamiri önceki cümlede anılan 'trolley dilemmas' (tramvay ikilemleri) ifadesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"continuing to exist or have influence for a long time\".",
+          "cevap": "enduringly",
+          "aciklama": "1. paragrafta 'enduringly' (kalıcı biçimde, uzun süre) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"based on observation or experiment rather than pure theory\".",
+          "cevap": "empirical",
+          "aciklama": "4. paragrafta 'empirical' (deneysel/gözleme dayalı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most people react similarly to both the lever scenario and the footbridge scenario because the death toll is the same.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. ve 2. paragraflarda sayısal sonuç aynı olsa da çoğu kişinin kolu çekmeyi savunabilir bulurken köprüden birini itmekten irkildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Philippa Foot originally designed the trolley problem to program self-driving cars.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta Philippa Foot’un deneyi 1967’de felsefi bir düşünce deneyi olarak ortaya attığı, otonom araçların ise 5. paragrafta günümüzdeki çağdaş uygulama alanlarından biri olarak anıldığı görülüyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, how do deontologists distinguish the switch case from the footbridge case?",
+          "secenekler": [
+            "The footbridge case directly uses a person as a tool to stop the danger, violating Kantian duty",
+            "The switch case saves more workers than the footbridge case",
+            "Utilitarianism forbids pulling the lever in every circumstance",
+            "Deontology prioritizes emotional brain activity over human rights"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta köprü senaryosunda yabancının bedeninin doğrudan fiziksel bir engel (araç) olarak kullanıldığı, kol senaryosunda ise ölümün yan etki olduğu açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does paragraph 5 defend the value of trolley dilemmas despite criticism?",
+          "secenekler": [
+            "Because real-world medical and technological policies face the same underlying ethical trade-offs",
+            "Because neuroimaging proves abstract reasoning is always superior to emotion",
+            "Because every emergency has only two possible outcomes",
+            "Because critics have stopped debating utilitarianism"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta yapay görünseler de salgın triyajı ve otonom araç algoritmaları gibi gerçek politikalarda aynı temel ahlaki gerilimin ortaya çıktığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-right-to-be-forgotten",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Memory and Erasure: The Legal Clash Over the Right to Be Forgotten",
+      "metin": [
+        "For most of human history, forgetting was the effortless default of social life. Embarrassing mistakes, minor debts, or youthful indiscretions gradually faded from collective memory as paper records yellowed in distant archives. Digital search engines reversed that equilibrium overnight. Today, a single query can resurrect an obscure twenty-year-old newspaper notice alongside current professional achievements, locking individuals into a permanent digital amber. Out of this tension arose a novel legal doctrine known as the \"right to be forgotten,\" or more precisely, the right to erasure.",
+        "The principle gained landmark legal force in 2014 when the Court of Justice of the European Union ruled in favor of Mario Costeja González, a Spanish citizen whose 1998 property auction notice still surfaced atop search results whenever his name was typed. Crucially, the court did not order the original newspaper to delete its historical archive; instead, it required the search engine to delist links to that specific page under searches for the individual’s name. In the judges’ view, privacy rights could outweigh the public’s commercial or casual interest in effortlessly retrieving outdated personal information.",
+        "Now codified under Article 17 of Europe’s General Data Protection Regulation, the right to erasure is far from absolute. Requests are evaluated through a delicate balancing test weighing personal privacy against freedom of expression and the public’s legitimate right to know. When a minor past offense involves an ordinary private citizen whose life has since stabilized, delisting is frequently granted. Conversely, when a sitting politician, corporate executive, or convicted public official seeks to scrub credible reporting on financial misconduct, courts routinely reject the petition to safeguard democratic accountability.",
+        "Beyond European borders, however, the doctrine encounters fierce philosophical and constitutional resistance. In the United States, where First Amendment protections treat truthful publication and indexing as core free-speech activities, critics warn that empowering private corporations or regulators to hide lawful records invites quiet historical revisionism. Search providers also worry about jurisdictional fragmentation: if a European court orders global delisting, a regional privacy standard effectively dictates what citizens in Tokyo, São Paulo, or Chicago are allowed to find online.",
+        "At its heart, the debate over the right to be forgotten asks how a society balances human capacity for moral renewal against the integrity of the historical record. Without some mechanism for digital forgiveness, past errors risk becoming lifelong stigmas that undermine rehabilitation. Yet without strict guardrails, erasure rules can become a shield for the powerful to sanitize inconvenient truths. Designing transparent, narrowly tailored appeals remains essential so that privacy protects ordinary people without rewriting shared history."
+      ],
+      "kelimeler": [
+        {
+          "en": "indiscretions",
+          "tr": "patavatsızlıklar, gençlik hataları"
+        },
+        {
+          "en": "resurrect",
+          "tr": "yeniden diriltmek, tekrar gündeme getirmek"
+        },
+        {
+          "en": "codified",
+          "tr": "yasalaştırılmış, kanun metnine geçirilmiş"
+        },
+        {
+          "en": "fragmentation",
+          "tr": "parçalanma, bölünme"
+        },
+        {
+          "en": "sanitize",
+          "tr": "aklamak, sakıncalı kısımlarını temizlemek"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that equilibrium' in paragraph 1 ('reversed that equilibrium overnight') refer to?",
+          "secenekler": [
+            "The historical norm in which forgetting happened naturally over time",
+            "The regulation of print newspapers by European courts",
+            "The economic balance between search engines and publishers",
+            "The process of indexing current professional achievements"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'that equilibrium' ifadesi unutmanın toplumsal yaşamın zahmetsiz varsayılanı olduğu eski dengeye gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"remove an entry or website from an index or official list\".",
+          "cevap": "delist",
+          "aciklama": "2. paragrafta 'delist' (arama dizininden/listeden çıkarmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"marks of disgrace or shame associated with a particular circumstance\".",
+          "cevap": "stigmas",
+          "aciklama": "5. paragrafta 'stigmas' (damgalar, yüz karası izleri) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In the 2014 Costeja González case, the European court forced the Spanish newspaper to erase its original archive.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta mahkemenin gazeteye arşivini silme emri vermediği, yalnızca arama motorunun o kişinin adıyla yapılan aramalarda bağlantıyı listeden çıkarmasını istediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Under GDPR Article 17, politicians can automatically erase any news article covering their past financial scandals.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta siyasetçilerin veya kamu görevlilerinin mali usulsüzlük haberlerini sildirme taleplerinin demokratik hesap verebilirlik adına rutin olarak reddedildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do many American legal scholars oppose global delisting orders described in paragraph 4?",
+          "secenekler": [
+            "They view hiding lawful public records as a threat to free speech and fear one region controlling global search access",
+            "They believe European citizens do not use internet search engines",
+            "They argue that newspapers should never store digital archives",
+            "They think First Amendment protections apply only to printed books"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta ABD hukukunda doğru kayıtların gizlenmesinin ifade özgürlüğüne aykırı görüldüğü ve küresel kaldırma kararlarının tek bir bölgenin tüm dünyaya standart dayatması endişesi yarattığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What central balance does the final paragraph argue the right to be forgotten must achieve?",
+          "secenekler": [
+            "Allowing ordinary individuals a chance at rehabilitation without letting powerful figures erase historical accountability",
+            "Eliminating all paper archives while keeping digital records forever",
+            "Replacing judicial appeals with fully automated search engine filters",
+            "Forbidding search engines from indexing any personal names"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta sıradan insanların dijital bağışlanma ve rehabilitasyon hakkı korunurken güçlü kişilerin rahatsız edici gerçekleri temizlemesini engelleyecek sıkı güvencelerin gerekliliği savunuluyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-data-ownership-rights",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Who Owns Your Digital Footprint? Rethinking Data as Property",
+      "metin": [
+        "Every swipe on a smartphone, wearable heart-rate reading, and commuter transit tap leaves behind a granular trail of behavioral data. Over the past two decades, technology platforms and data brokers have transformed these seemingly trivial exhaust signals into extraordinarily lucrative predictive profiles sold to advertisers, insurers, and political campaigns. As citizens grow increasingly uneasy about opaque digital surveillance and targeted behavioral manipulation, reformers frequently propose an appealing remedy: declare personal data the formal legal property of the individual who generates it, allowing people to own, license, or sell their information much like land or physical goods.",
+        "At first glance, framing personal data through classical property rights seems both intuitive and empowering. Seventeenth-century philosopher John Locke famously argued that individuals acquire ownership over natural resources by mixing them with their own labor; by extension, why shouldn’t users own the digital traces produced by their daily attention, search queries, and consumer choices? Proponents suggest that formal data property markets could even pay households modest annual dividends when tech giants or biomedical researchers analyze their anonymized records, turning passive internet users into compensated economic stakeholders.",
+        "Yet many legal theorists warn that treating personal information like conventional real estate collapses under closer scrutiny. Unlike a bicycle or an acre of farmland, data is inherently \"non-rivalrous\": dozens of companies can copy and analyze the exact same shopping history simultaneously without depleting it. Moreover, personal data is deeply relational rather than purely individual. When you upload a family photograph, share a contact list, or submit a genetic test, you simultaneously reveal sensitive traits about relatives and friends who never consented to the transaction.",
+        "Critics also highlight a troubling economic paradox embedded in data-as-property proposals. If personal information becomes a tradable commodity, low-income individuals facing financial pressure would disproportionately sell their privacy for small cash discounts, while wealthier citizens could afford to purchase \"privacy-protected\" tiers. In effect, converting a fundamental human dignity—privacy—into a marketable asset risks turning confidentiality into a luxury good rather than a universal baseline protection.",
+        "Consequently, a growing coalition of scholars favors governing data through collective stewardship and fiduciary duties rather than pure individual ownership. Under a fiduciary framework, institutions that hold sensitive health, financial, or location records would bear strict legal obligations to act solely in users’ best interests, analogous to doctors or lawyers handling confidential client files. By shifting the focus from selling personal fragments to constraining how powerful intermediaries collect and exploit them, societies may build fairer digital ecosystems."
+      ],
+      "kelimeler": [
+        {
+          "en": "granular",
+          "tr": "ayrıntılı, ince taneli"
+        },
+        {
+          "en": "lucrative",
+          "tr": "kârlı, kazançlı"
+        },
+        {
+          "en": "depleting",
+          "tr": "tüketerek, azaltarak"
+        },
+        {
+          "en": "relational",
+          "tr": "ilişkisel, başkalarıyla bağlantılı"
+        },
+        {
+          "en": "fiduciary",
+          "tr": "emanetçi, güvene dayalı yükümlülük taşıyan"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 5 ('how powerful intermediaries collect and exploit them') refer to?",
+          "secenekler": [
+            "Personal fragments (personal data)",
+            "Doctors and lawyers",
+            "Confidential client files",
+            "Financial pressures"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta 'them' zamiri aynı cümledeki 'personal fragments' (kişisel veri parçaları) ifadesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"difficult to understand or see through; lacking transparency\".",
+          "cevap": "opaque",
+          "aciklama": "1. paragrafta 'opaque' (şeffaf olmayan, belirsiz) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"to an extent that is out of proportion; unevenly\".",
+          "cevap": "disproportionately",
+          "aciklama": "4. paragrafta 'disproportionately' (orantısız bir biçimde) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Personal data resembles physical farmland because once one company uses a dataset, no other firm can access it.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta verinin \"rakipsiz\" (non-rivalrous) olduğu, yani tükenmeden onlarca şirket tarafından aynı anda kopyalanıp analiz edilebildiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Sharing genetic data can expose information about relatives who never agreed to share their details.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta genetik test veya kişi listesi paylaşmanın hiç onay vermemiş akraba ve arkadaşların hassas özelliklerini de açığa çıkardığı ifade ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What inequality risk does paragraph 4 identify in turning personal data into a tradable asset?",
+          "secenekler": [
+            "Wealthier people could buy privacy while financially strained citizens might feel forced to sell theirs",
+            "Medical researchers would lose access to all anonymized health records",
+            "Technology companies would stop collecting commuter transit data",
+            "Low-income households would earn larger dividends than wealthy investors"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta maddi baskı altındaki düşük gelirli bireylerin gizliliklerini küçük indirimler karşılığında satabileceği, zenginlerin ise gizlilik satın alabileceği bir eşitsizlik riskinden söz ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How would a fiduciary model described in paragraph 5 protect users differently from property rights?",
+          "secenekler": [
+            "It obligates data-holding institutions to act loyally in users’ best interests, similar to doctors or lawyers",
+            "It auctions every individual’s medical file to the highest corporate bidder",
+            "It abolishes all digital platforms and wearable sensors",
+            "It relies solely on John Locke’s theory of agricultural labor"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta emanetçi (fiduciary) modelin veri tutan kurumlara doktor veya avukatlar gibi kullanıcıların en iyi çıkarına göre hareket etme yükümlülüğü getirdiği açıklanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-replication-crisis-science",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "When Results Vanish: Confronting Science’s Replication Crisis",
+      "metin": [
+        "A foundational pillar of the scientific method is reproducibility: an empirical finding should not depend on who performs the experiment or which laboratory hosts it. If a clinical trial or behavioral study uncovers a genuine causal mechanism, independent teams following the exact same experimental protocol ought to observe broadly similar outcomes. Over the past fifteen years, however, sweeping verification efforts across psychology, biomedicine, and empirical economics have delivered a sobering shock to the academic community. Large-scale international collaborations attempting to repeat landmark peer-reviewed studies found that a disturbingly high share—sometimes more than half—failed to reproduce the original published results.",
+        "How did rigorous academic disciplines accumulate so many fragile empirical claims? Methodologists point less to outright fraud—which remains relatively rare according to misconduct investigations—than to subtle structural incentives baked into modern university research careers. Academic prestige, competitive grants, and permanent tenure depend heavily on publishing striking, statistically significant breakthroughs in prestigious journals. Negative findings showing that an experimental intervention had no measurable effect are routinely rejected by editors or left unpublished in desk drawers in what researchers call the \"file-drawer problem,\" steadily distorting the public scientific record toward false positives.",
+        "Under intense professional pressure to produce clean p-values below the conventional 0.05 threshold, researchers can unintentionally drift into questionable analytical habits. Practices known as \"p-hacking\"—testing dozens of variables after data collection, excluding inconvenient statistical outliers post hoc, or stopping an experiment the moment interim numbers look promising—dramatically inflate the odds that pure random noise masquerades as genuine discovery. Similarly, \"HARKing,\" or hypothesizing after results are known, presents unexpected exploratory coincidences in journal articles as if they had been confidently predicted from the outset.",
+        "Rather than signaling that science itself is broken, the replication crisis demonstrates the discipline’s capacity for painful self-correction. Reformers have championed \"preregistration,\" requiring scientists to publicly lock in their hypotheses, sample sizes, and statistical tests before collecting a single observation. Leading journals have also introduced \"registered reports,\" evaluating and conditionally accepting studies based on the soundness of their experimental design before anyone knows how the numbers will turn out.",
+        "Equally transformative is the open-science movement’s push for shared raw datasets and executable analysis code. When independent analysts can inspect exact spreadsheets and re-run statistical scripts, hidden analytical choices become transparent rather than mysterious. Although slower and less glamorous than chasing headline-grabbing surprises, cultivating a culture that rewards careful verification and honest null results ultimately strengthens public trust in genuine scientific knowledge."
+      ],
+      "kelimeler": [
+        {
+          "en": "sobering",
+          "tr": "ayıltıcı, düşündürücü"
+        },
+        {
+          "en": "tenure",
+          "tr": "akademik kadro güvencesi"
+        },
+        {
+          "en": "outliers",
+          "tr": "aykırı değerler, uç veriler"
+        },
+        {
+          "en": "masquerades",
+          "tr": "kılığına bürünür, gibi görünür"
+        },
+        {
+          "en": "executable",
+          "tr": "çalıştırılabilir, yürütülebilir"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('which laboratory hosts it') refer to?",
+          "secenekler": [
+            "The experiment",
+            "The peer-reviewed journal",
+            "A structural incentive",
+            "Public scientific trust"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'it' zamiri hemen öncesinde geçen 'the experiment' (deney) kelimesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"deliberate deception or cheating to gain an unfair advantage\".",
+          "cevap": "fraud",
+          "aciklama": "2. paragrafta 'fraud' (sahtekârlık, hile) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"the very beginning or start of something\".",
+          "cevap": "outset",
+          "aciklama": "3. paragrafta 'outset' (başlangıç) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, intentional fabrication of data is the primary cause of the replication crisis.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta açık sahtekârlığın görece nadir olduğu, asıl sorunun yayın teşvikleri ve dosya çekmecesi sorunu gibi yapısal etkenler olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In a registered report, a journal evaluates a study’s experimental design before the final statistical results are known.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta kayıtlı raporlarda dergilerin sayıların nasıl çıkacağı bilinmeden önce deney tasarımının sağlamlığına bakarak çalışmaları koşullu kabul ettiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does the \"file-drawer problem\" mentioned in paragraph 2 cause?",
+          "secenekler": [
+            "An overrepresentation of positive, apparently successful findings in published journals",
+            "The loss of physical laboratory equipment during university moves",
+            "Journals rejecting every study with a p-value below 0.05",
+            "Scientists sharing too much raw code online"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta olumsuz veya etkisiz sonuçların yayımlanmayıp çekmecede kalmasının kamusal bilim kaydını yanlış pozitifler yönünde çarpıttığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does preregistration help curb practices like p-hacking and HARKing?",
+          "secenekler": [
+            "It forces researchers to commit publicly to their hypotheses and analysis methods before gathering data",
+            "It guarantees that every experiment will achieve statistical significance",
+            "It eliminates the need for peer review in biomedicine",
+            "It automatically removes inconvenient outliers from spreadsheets"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta ön kayıt (preregistration) yönteminin bilim insanlarını tek bir gözlem toplamadan önce hipotezlerini, örneklem büyüklüğünü ve testlerini kamuya açık biçimde sabitlemeye zorladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-eyewitness-memory-justice",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Fragile Witnesses: Memory Science and the Right to a Fair Trial",
+      "metin": [
+        "In a courtroom, few forms of evidence feel more persuasive to a jury than a confident eyewitness pointing across the room and declaring, \"I will never forget that face.\" For centuries, legal systems operated under the common-sense assumption that human memory functions much like a high-definition video recorder: an event happens, the brain stores an objective recording, and a sincere witness later plays back that file on the stand. Yet decades of experimental psychology have dismantled this comforting metaphor, revealing memory as an active, reconstructive process prone to subtle distortion.",
+        "Groundbreaking studies led by cognitive psychologist Elizabeth Loftus demonstrated just how malleable eyewitness recall can be. When participants watch a film of a traffic collision and are asked how fast the cars were going when they \"smashed\" into each other, they estimate higher speeds—and even falsely remember broken glass—than viewers asked how fast the cars \"hit.\" Crucially, such post-event misinformation does not require malice or dishonesty; sincere witnesses genuinely incorporate suggestive hints, leading questions, or co-witness gossip into their recalled narrative without noticing the contamination.",
+        "Even the procedures police use to identify suspects can inadvertently manufacture false certainty. Traditional lineups, in which an officer who already knows the suspect’s identity presents several faces together, risk subtle nonverbal cues—a pause, an encouraging nod, or remarking \"good job\" afterward—that artificially inflate a witness’s confidence. Once a witness receives confirming feedback, their memory crystallizes around that choice, making them appear unshakeably certain by the time a trial convenes months later, even when the identification was mistaken.",
+        "The human cost of misplaced faith in eyewitness testimony is documented starkly in modern exoneration archives. According to DNA innocence projects across North America and Europe, mistaken eyewitness identification has played a leading role in roughly two-thirds of wrongful criminal convictions later overturned by forensic genetics. These tragic miscarriages of justice harm society twice over: an innocent person loses years or decades of liberty in prison while the true perpetrator remains free to commit additional offenses.",
+        "Recognizing that human memory behaves more like trace evidence at a crime scene than an unalterable recording, judicial reformers have introduced evidence-based safeguards. Double-blind lineups—where the administering officer does not know which photo depicts the suspect—prevent inadvertent signaling, while standardized instructions explicitly remind witnesses that the perpetrator may not be present at all. Coupled with mandatory video recording of initial interviews and expert jury instructions on memory limits, these reforms honor both empirical truth and the fundamental right to a fair trial."
+      ],
+      "kelimeler": [
+        {
+          "en": "reconstructive",
+          "tr": "yeniden kurgulayıcı, inşa edici"
+        },
+        {
+          "en": "malleable",
+          "tr": "şekillendirilebilir, kolay etkilenir"
+        },
+        {
+          "en": "contamination",
+          "tr": "bulaşma, bozulma"
+        },
+        {
+          "en": "exoneration",
+          "tr": "aklanma, suçsuzluğunun kanıtlanması"
+        },
+        {
+          "en": "perpetrator",
+          "tr": "fail, suçu işleyen kişi"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this comforting metaphor' in paragraph 1 ('dismantled this comforting metaphor') refer to?",
+          "secenekler": [
+            "The belief that human memory operates like an objective video recorder",
+            "The practice of juries listening to DNA experts",
+            "A witness pointing across a courtroom",
+            "The concept of double-blind police lineups"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'this comforting metaphor' ifadesi insan hafızasının yüksek çözünürlüklü bir video kayıt cihazı gibi çalıştığı varsayımına gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"without intending to; accidentally\".",
+          "cevap": "inadvertently",
+          "aciklama": "3. paragrafta 'inadvertently' (farkında olmadan, istemeden) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 5 that means \"impossible to change or modify\".",
+          "cevap": "unalterable",
+          "aciklama": "5. paragrafta 'unalterable' (değiştirilemez) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 2, post-event misinformation only distorts memory when witnesses intentionally lie.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta bunun kötülük veya sahtekârlık gerektirmediği, dürüst tanıkların bile yönlendirici ipuçlarını fark etmeden anılarına kattığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "DNA exoneration projects show that mistaken eyewitness identifications contributed to around two-thirds of overturned wrongful convictions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta adli genetikle bozulan haksız mahkûmiyetlerin yaklaşık üçte ikisinde hatalı görgü tanığı teşhisinin başlıca rol oynadığı ifade ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does confirming feedback after a police lineup pose a danger at trial according to paragraph 3?",
+          "secenekler": [
+            "It artificially boosts a witness’s confidence, making even a wrong choice seem completely certain to a jury",
+            "It forces police officers to replace all eyewitnesses with DNA tests",
+            "It makes witnesses forget what the suspect’s voice sounded like",
+            "It shortens the time between the arrest and the courtroom hearing"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta onaylayıcı geri bildirimin tanığın güvenini yapay biçimde yükselttiği ve aylar sonraki duruşmada hatalı teşhisin bile sarsılmaz bir kesinlik gibi görünmesine yol açtığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main purpose of a double-blind lineup described in paragraph 5?",
+          "secenekler": [
+            "To ensure the officer conducting the lineup cannot accidentally cue the witness toward a specific photo",
+            "To conceal the witness’s face from the defense attorney",
+            "To allow two witnesses to discuss the suspect together",
+            "To speed up courtroom sentencing after a confession"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta çift kör teşhislerde işlemi yürüten memurun hangi fotoğrafın şüpheliye ait olduğunu bilmediği, böylece istemeden ipucu vermesinin önlendiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-climate-justice-equity",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Unequal Skies: The Moral Arithmetic of Climate Justice",
+      "metin": [
+        "Although greenhouse gases mingle indiscriminately in Earth’s upper atmosphere, their human consequences are distributed with striking unfairness. A persistent moral asymmetry defines global climate change: the industrialized nations that burned the overwhelming majority of fossil fuels since the nineteenth century possess the financial buffers, seawalls, and insured infrastructure to weather moderate shocks. Meanwhile, low-lying island states, tropical farming communities, and arid pastoral regions—whose historical emissions account for a tiny fraction of the global total—already endure crop failures, deadly heatwaves, and disappearing coastlines.",
+        "Framing global warming through the lens of \"climate justice\" shifts the conversation from purely technical emissions targets to ethical obligations of fairness and redress. Philosophers distinguish between two main dimensions of this challenge. Distributive justice asks how the remaining global \"carbon budget\"—the finite volume of emissions humanity can release before breaching dangerous warming thresholds—should be shared among wealthy and developing economies. Corrective or compensatory justice, by contrast, examines who owes financial support to communities suffering unavoidable \"loss and damage\" from storms and sea-level rise.",
+        "To determine who should shoulder the heaviest burden, ethicists often debate three competing normative principles. The \"polluter pays\" rule holds that industrial states should contribute in proportion to their cumulative historical emissions, much as private factories must clean up toxic waste they dumped into a shared river. Critics counter that earlier generations did not fully understand climate science until recent decades. An alternative \"ability to pay\" standard assigns primary responsibility to affluent nations simply because they possess greater economic capacity to fund green transitions without plunging vulnerable citizens into deep poverty.",
+        "Equally pressing is the dimension of intergenerational justice, which concerns moral duties owed to human beings not yet born. Because carbon dioxide lingers in the atmosphere for centuries, short-term energy convenience today can lock in severe ecological instability for citizens living in the twenty-second century. In a growing wave of constitutional lawsuits, youth plaintiffs from Germany to Montana have argued successfully that failing to curb national emissions violates the fundamental constitutional rights of future generations to a stable, livable environment.",
+        "Translating these moral principles into binding international law remains extraordinarily difficult, as sovereign states guard their economic competitiveness fiercely. Yet institutions like the UN’s Loss and Damage Fund signal a widening consensus that climate policy cannot rely on engineering alone. Without fair financing for adaptation and a just transition for vulnerable workers, technical decarbonization risks deepening global resentment rather than forging lasting planetary cooperation."
+      ],
+      "kelimeler": [
+        {
+          "en": "asymmetry",
+          "tr": "asimetri, orantısızlık"
+        },
+        {
+          "en": "redress",
+          "tr": "telafi, zararın giderilmesi"
+        },
+        {
+          "en": "cumulative",
+          "tr": "birikimli, kümülatif"
+        },
+        {
+          "en": "affluent",
+          "tr": "varlıklı, müreffeh"
+        },
+        {
+          "en": "plaintiffs",
+          "tr": "davacılar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'their' in paragraph 1 ('their human consequences') refer to?",
+          "secenekler": [
+            "Greenhouse gases",
+            "Industrialized nations",
+            "Tropical farming communities",
+            "Historical emissions"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'their' zamiri aynı cümlenin başındaki 'greenhouse gases' (sera gazları) ifadesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"limited in size, amount, or extent\".",
+          "cevap": "finite",
+          "aciklama": "2. paragrafta 'finite' (sınırlı, sonlu) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"remains in a place longer than expected or takes a long time to disappear\".",
+          "cevap": "lingers",
+          "aciklama": "4. paragrafta 'lingers' (uzun süre kalır, varlığını sürdürür) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Low-lying island states and arid farming regions have produced the majority of historical greenhouse gas emissions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta bu bölgelerin tarihsel emisyonlarının küresel toplamın yalnızca küçük bir kısmını oluşturduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Youth plaintiffs have brought constitutional climate lawsuits arguing that unchecked emissions threaten the rights of future generations.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta Almanya’dan Montana’ya kadar genç davacıların emisyonları azaltmamanın gelecek kuşakların yaşanabilir çevre hakkını ihlal ettiğini savunduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the \"ability to pay\" principle in paragraph 3 differ from the \"polluter pays\" principle?",
+          "secenekler": [
+            "It bases responsibility on current economic wealth rather than past cumulative emissions",
+            "It requires developing nations to pay the same share as industrial giants",
+            "It exempts wealthy countries from funding clean-energy transitions",
+            "It assigns blame solely to individual consumers rather than states"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta \"ödeyebilme gücü\" ilkesinin sorumluluğu geçmiş emisyonlardan ziyade varlıklı ülkelerin mevcut ekonomik kapasitesine dayandırdığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What warning does paragraph 5 conclude with?",
+          "secenekler": [
+            "Technical decarbonization alone will fail to build global cooperation if adaptation fairness and vulnerable workers are ignored",
+            "The UN Loss and Damage Fund has already solved international climate disputes",
+            "Sovereign states should abandon renewable engineering altogether",
+            "Youth lawsuits have replaced international climate treaties"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta adil uyum finansmanı ve kırılgan işçiler için adil geçiş olmadan yalnızca teknik karbonsuzlaştırmanın küresel iş birliği yerine kızgınlığı artırabileceği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-bioethics-modern-medicine",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Healing and Boundaries: How Bioethics Shapes Modern Medicine",
+      "metin": [
+        "For most of antiquity and the early modern period, medical ethics largely meant physician etiquette: solemn oaths pledging doctors to heal patients and avoid obvious harm. During the twentieth century, however, explosive technological advances and chilling historical abuses shattered that narrow professional consensus. Revelations of coerced human experimentation under totalitarian regimes, alongside controversial domestic clinical trials such as the Tuskegee syphilis study in the United States, forced society to confront an urgent moral truth: scientific curiosity and medical authority cannot regulate themselves without explicit, enforceable ethical guardrails.",
+        "In response, philosophers, clinicians, and legal scholars forged the modern discipline of bioethics, anchored around four widely cited principles articulated by Tom Beauchamp and James Childress. The first, autonomy, affirms that competent adult patients hold the moral right to make informed decisions about their own bodies—including the right to refuse life-extending treatment. Beneficence requires clinicians to act actively for the patient’s welfare, while non-maleficence codifies the ancient Hippocratic duty to avoid inflicting needless injury. Finally, justice demands fair, equitable allocation of scarce therapies, donor organs, and clinical trials across diverse populations.",
+        "While these four pillars sound harmonious in textbooks, clinical reality routinely pits them against one another in painful ways. Consider an elderly patient with advanced respiratory failure who calmly refuses mechanical ventilation despite doctors’ firm belief that temporary intubation could extend life by several months. Here, honoring patient autonomy collides directly with the physician’s deep-rooted instinct toward beneficence. Similarly, during acute public health emergencies, allocating an expensive experimental drug solely to the sickest individuals may satisfy immediate beneficence while conflicting sharply with distributive justice if preventive doses could save ten times as many lives elsewhere.",
+        "Rapid breakthroughs in biotechnology continually stretch established bioethical frameworks into uncharted moral territory. CRISPR gene-editing tools capable of altering human embryos raise profound questions about whether modifying heritable DNA crosses the threshold from curing devastating genetic disease into engineering biological enhancement. Meanwhile, sophisticated life-support machines that sustain heartbeat and respiration long after irreversible brain injury have compelled legislatures, courts, and hospitals to redefine the very legal boundary between biological life and death.",
+        "Ultimately, bioethics does not offer neat mathematical formulas that magically dissolve agonizing human choices. Instead, it establishes transparent, accountable procedures—from independent institutional review boards rigorously vetting research protocols to hospital ethics committees mediating difficult family disagreements. By insisting on genuine informed consent, intellectual humility, and public accountability, bioethics ensures that modern medical progress remains a faithful servant of human dignity rather than an unchecked pursuit of technical possibility."
+      ],
+      "kelimeler": [
+        {
+          "en": "coerced",
+          "tr": "zorla yaptırılmış, baskı altındaki"
+        },
+        {
+          "en": "autonomy",
+          "tr": "özerklik, kendi kaderini tayin hakkı"
+        },
+        {
+          "en": "beneficence",
+          "tr": "iyilik yapma / yararlılık ilkesi"
+        },
+        {
+          "en": "heritable",
+          "tr": "kalıtsal, nesilden nesile aktarılabilen"
+        },
+        {
+          "en": "vetting",
+          "tr": "titizlikle inceleme, denetleme"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('pits them against one another') refer to?",
+          "secenekler": [
+            "The four principles of bioethics",
+            "Hospital ethics committees",
+            "Experimental drugs and ventilators",
+            "Legislatures and hospitals"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 'them' zamiri önceki cümledeki 'these four pillars' (biyoetiğin dört temel ilkesi) ifadesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"the act of making something publicly known that was previously secret\".",
+          "cevap": "revelations",
+          "aciklama": "1. paragrafta 'revelations' (ifşaatlar, ortaya çıkan gerçekler) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"impossible to undo or return to a previous state\".",
+          "cevap": "irreversible",
+          "aciklama": "4. paragrafta 'irreversible' (geri döndürülemez) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Before the twentieth century, medical ethics was primarily concerned with physician etiquette and avoiding obvious harm.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta antik çağdan erken modern döneme kadar tıp etiğinin büyük ölçüde hekim görgü kuralları ve açık zarardan kaçınma yemini anlamına geldiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Under the principle of autonomy, doctors must always override a patient’s refusal if treatment will prolong life.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta özerklik ilkesinin ehliyetli hastaların tedaviyi reddetme hakkını da kapsadığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do the clinical examples in paragraph 3 illustrate?",
+          "secenekler": [
+            "Real-world medical decisions often force trade-offs among equally valid ethical principles",
+            "Non-maleficence is always more important than justice in hospitals",
+            "Doctors rarely disagree with families over mechanical ventilation",
+            "Experimental drugs are never distributed during public health crises"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragraftaki entübasyon reddi ve deneysel ilaç dağıtımı örnekleri, dört ilkenin pratikte birbiriyle çatışabildiğini göstermek için veriliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 5, how does bioethics contribute most practically to society?",
+          "secenekler": [
+            "By creating transparent review and mediation processes anchored in informed consent and accountability",
+            "By providing exact mathematical equations to eliminate moral uncertainty",
+            "By banning all gene-editing research on human cells",
+            "By giving individual researchers complete authority over clinical trials"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta biyoetiğin sihirli formüller sunmak yerine etik kurullar, arabuluculuk süreçleri ve aydınlatılmış onam gibi şeffaf prosedürler kurduğu belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-censorship-free-expression",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "Drawing the Line: Free Expression, Harm, and Modern Censorship",
+      "metin": [
+        "Few political ideals command such near-universal admiration in theory yet spark such bitter conflict in practice as freedom of expression. Constitutional charters across democratic societies celebrate open debate as the lifeblood of self-governance and scientific inquiry. In his classic 1859 essay On Liberty, philosopher John Stuart Mill offered a sweeping defense of dissenting speech: silencing an opinion, he argued, robs humanity even if the suppressed view happens to be false, because truth itself grows hollow and dogmatic unless tested constantly against vigorous challenge.",
+        "Yet almost no legal tradition treats speech as wholly limitless. Mill himself articulated the influential \"harm principle,\" maintaining that state power may legitimately restrict individual liberty only to prevent tangible harm to others. In modern jurisprudence, this boundary explains why classic free-speech protections do not shield deliberate perjury, fraudulent financial claims, direct incitement to imminent violence, or credible threats against another person’s life. The enduring difficulty lies not in agreeing that limits exist, but in deciding precisely where mere offense ends and genuine harm begins.",
+        "Historically, censorship operated through visible state apparatus—royal licensing boards, postal bans, and criminal sedition statutes enforced by courts. In the twenty-first century, however, the primary bottlenecks of public discourse are privately owned digital platforms whose automated moderation engines and corporate terms of service govern billions of daily utterances. When a social network algorithmically demotes politically sensitive commentary or suspends an account for hate speech, critics debate whether private content moderation represents responsible community stewardship or unaccountable privatization of speech governance.",
+        "Equally subtle is the phenomenon of \"chilling effects,\" whereby vague or unpredictably enforced speech restrictions deter citizens from speaking candidly even when their remarks would ultimately prove lawful. Journalists facing ruinous defamation lawsuits from wealthy litigants, or scholars hesitating to teach controversial historical texts out of fear of administrative sanction, frequently engage in quiet self-censorship. Because silence leaves no court docket behind, chilling effects erode public debate invisibly without a single formal banning order.",
+        "Navigating the border between healthy pluralism and genuine harm therefore demands careful procedural precision rather than sweeping political slogans. Legal scholars increasingly advocate clear, narrowly drawn statutory definitions for unlawful incitement, alongside independent external oversight and meaningful appeals when digital platforms remove user speech. Protecting open inquiry does not require tolerating violent intimidation or fraud, nor does curbing online abuse require surrendering public debate to opaque corporate arbiters; durable democratic freedom rests on transparent rules applied evenly to political allies and adversaries alike."
+      ],
+      "kelimeler": [
+        {
+          "en": "dissenting",
+          "tr": "muhalif, karşıt görüşlü"
+        },
+        {
+          "en": "jurisprudence",
+          "tr": "hukuk felsefesi / içtihat bilimi"
+        },
+        {
+          "en": "incitement",
+          "tr": "kışkırtma, tahrik"
+        },
+        {
+          "en": "defamation",
+          "tr": "hakaret, itibar zedeleme (iftira)"
+        },
+        {
+          "en": "adversaries",
+          "tr": "rakipler, hasımlar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this boundary' in paragraph 2 ('this boundary explains why') refer to?",
+          "secenekler": [
+            "Mill’s harm principle limiting state restriction to preventing tangible harm to others",
+            "The distinction between private platforms and postal bans",
+            "The definition of defamation in academic publishing",
+            "The 1859 publication date of On Liberty"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'this boundary' ifadesi John Stuart Mill'in başkalarına somut zarar verilmesini önlemek için özgürlüğün sınırlandırılabileceğini belirten 'zarar ilkesine' (harm principle) gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"asserting opinions arrogantly without questioning or evidence\".",
+          "cevap": "dogmatic",
+          "aciklama": "1. paragrafta 'dogmatic' (dogmatik, sorgulanamaz hale gelmiş) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"openly, honestly, and without holding back\".",
+          "cevap": "candidly",
+          "aciklama": "4. paragrafta 'candidly' (açıkça, dürüstçe) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "John Stuart Mill believed that suppressing false opinions helps society preserve the truth more effectively.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta Mill’in yanlış olsa bile bir görüşü susturmanın insanlığı zarara uğrattığını, çünkü doğrunun ancak güçlü itirazlarla sınandığında canlı kaldığını savunduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Vague speech rules can discourage lawful commentary through self-censorship even when no official ban is issued.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 4. paragrafta \"caydırıcı etkilerin\" (chilling effects) tek bir resmi yasaklama kararı olmadan da insanları otosansüre iterek kamusal tartışmayı aşındırdığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How has modern speech governance changed compared to historical censorship according to paragraph 3?",
+          "secenekler": [
+            "Control has shifted significantly from state licensing boards to private digital platforms and their algorithms",
+            "Criminal sedition laws now regulate every private text message globally",
+            "Social networks have completely eliminated automated content moderation",
+            "Courts no longer recognize differences between hate speech and political debate"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta tarihsel sansürün devlet kurumlarıyla işlediği, günümüzde ise kamusal söylemin başlıca darboğazlarının özel dijital platformlar ve algoritmik denetim motorları olduğu vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What approach does paragraph 5 recommend for balancing free expression and protection against harm?",
+          "secenekler": [
+            "Narrowly defined legal rules, independent oversight, and consistent appeals applied equally to all sides",
+            "Allowing corporate executives to remove political speech without explanation",
+            "Removing all legal restrictions on perjury and violent threats",
+            "Replacing judicial courts entirely with automated platform filters"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta dar ve açık yasal tanımlar, bağımsız denetim, itiraz mekanizmaları ve kuralların dost-düşman ayrımı yapılmaksızın eşit uygulanması öneriliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-concept-of-public-interest",
+      "seviye": "C1",
+      "konu": "Hukuk, Etik & Felsefe",
+      "baslik": "The Elusive Common Good: Defining the Public Interest in Law and Policy",
+      "metin": [
+        "Politicians, regulators, and judges invoke \"the public interest\" almost daily to justify far-reaching decisions—from approving a high-speed rail corridor through private farmland to mandating nutritional labels or granting emergency patent waivers. Despite its ubiquity in democratic rhetoric, the phrase remains notoriously slippery. Unlike a measurable fiscal deficit or highway speed limit, the public interest has no single objective gauge; rather, it functions as a contested normative ideal summarizing what promotes the collective well-being of a political community.",
+        "Political theorists traditionally identify three rival ways of defining this elusive concept. Under the \"aggregative\" view, popularized by early utilitarians, the public interest is simply the sum of individual preferences—whatever maximizes overall satisfaction across the largest number of citizens. Yet critics warn that simple majority aggregation can trample minority rights or ignore long-term ecological stability if short-term consumer desires prevail. A second, \"unitary\" tradition rooted in classical civic republicanism holds that there exist shared objective goods—such as clean water, public literacy, and the rule of law—that remain valuable even when temporarily unpopular.",
+        "A third school, known as proceduralism, despairs of agreeing on substantive outcomes in deeply pluralistic societies. Instead, proceduralists define the public interest through the fairness of the democratic process itself: open deliberation, transparent evidence, equal voting rights, and strict safeguards against corruption. Even if citizens passionately disagree about whether a new urban congestion charge is wise, the policy reflects the public interest insofar as elected officials debated it openly, weighed empirical data, and remained accountable to voters afterward.",
+        "In administrative law and journalism, the public interest also serves as an indispensable tie-breaker when competing duties collide. A whistleblower who discloses classified documents exposing illegal domestic surveillance, or a regulator who overrides a pharmaceutical merger to preserve affordable generics, appeals explicitly to an overarching civic good that outweighs narrow commercial secrecy. Crucially, legal commentators distinguish what is genuinely \"in the public interest\" from what merely happens to \"interest the public\"—reminding editors and officials that viral curiosity about a celebrity’s private life rarely constitutes civic necessity.",
+        "Ultimately, the ambiguity of the public interest is not a flaw to be eliminated, but a mirror of democratic life itself. Because societies evolve and new risks emerge—from algorithmic bias to pandemic preparedness—no static formula can settle the common good once and for all. Keeping the concept vibrant requires institutional transparency and lively civic debate so that \"the public interest\" never decays into a convenient slogan masking private or partisan advantage."
+      ],
+      "kelimeler": [
+        {
+          "en": "ubiquity",
+          "tr": "her yerde bulunma, yaygınlık"
+        },
+        {
+          "en": "contested",
+          "tr": "tartışmalı, üzerinde uzlaşılmamış"
+        },
+        {
+          "en": "substantive",
+          "tr": "öze ilişkin, içeriksel"
+        },
+        {
+          "en": "whistleblower",
+          "tr": "bilgi sızdıran / usulsüzlüğü ihbar eden kişi"
+        },
+        {
+          "en": "partisan",
+          "tr": "partizanca, taraflı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 3 ('elected officials debated it openly') refer to?",
+          "secenekler": [
+            "The policy (such as a new urban congestion charge)",
+            "A pluralistic society",
+            "Substantive outcomes",
+            "Corruption safeguards"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 'it' zamiri aynı cümlenin başındaki 'the policy' (örneğin yeni kent içi trafik yoğunluğu ücreti politikası) ifadesine gönderme yapıyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"crush or disregard something carelessly or cruelly\".",
+          "cevap": "trample",
+          "aciklama": "2. paragrafta 'trample' (çiğnemek, hiçe saymak) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"all-encompassing or most important, affecting everything else\".",
+          "cevap": "overarching",
+          "aciklama": "4. paragrafta 'overarching' (kapsayıcı, her şeyin üstünde yer alan) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "According to paragraph 1, the public interest can be measured with the same objective precision as a fiscal deficit.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta ölçülebilir bir bütçe açığı veya hız sınırının aksine kamu yararının tek bir nesnel ölçütünün bulunmadığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Legal commentators treat topics that attract viral public curiosity as automatically serving the public interest.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta hukuk yorumcularının gerçekten \"kamu yararına olan\" ile yalnızca \"kamunun ilgisini çeken\" (örneğin ünlülerin özel hayatına dair merak) arasında kesin bir ayrım yaptığı vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How does the proceduralist view in paragraph 3 differ from the aggregative and unitary traditions?",
+          "secenekler": [
+            "It judges the public interest by the transparency and fairness of democratic decision-making rather than a fixed outcome",
+            "It argues that clean water and public literacy are unimportant in democracies",
+            "It requires every citizen to agree unanimously before a law is passed",
+            "It rejects open deliberation in favor of expert-only committees"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta usulcü (proceduralist) yaklaşımın somut çıktılar üzerinde uzlaşmak yerine açık müzakere, şeffaf kanıt ve hesap verebilirlik gibi demokratik sürecin adilliğine odaklandığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why does the author call the ambiguity of the public interest a strength rather than a flaw in paragraph 5?",
+          "secenekler": [
+            "Because societies and risks constantly change, requiring ongoing democratic debate rather than a rigid formula",
+            "Because it allows officials to hide partisan agendas behind vague language",
+            "Because constitutional courts have stopped using the term in administrative law",
+            "Because algorithmic bias has already eliminated the need for civic debate"
+          ],
+          "dogru": 0,
+          "aciklama": "5. paragrafta toplumlar ve riskler sürekli evrildiği için statik bir formülün yeterli olamayacağı, bu belirsizliğin canlı yurttaş tartışması gerektiren demokratik yaşamın aynası olduğu belirtiliyor."
+        }
+      ]
     }
   ]
 }
