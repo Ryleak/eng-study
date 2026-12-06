@@ -1,6 +1,6 @@
 # Okuma Kütüphanesi Üretim Planı (Hedef: 150 Özgün Parça, A1–C1)
 
-> **Durum:** 145 / 150 parça hazır (Paket 14 tamam).
+> **Durum:** 160 / 160 parça hazır (Paket 15 tamam — tüm paketler tamam).
 > **Amaç:** Yeni bir sohbette (hafif/hızlı bir ajanla) az token harcayarak her seferinde **1 paket (10 parça)** üretip `site/veri/okuma.json` dosyasına eklemek, otomatik testten geçirmek ve yayına almak.
 
 ---
@@ -103,7 +103,7 @@ docs/okuma-uretim-plani.md dosyasını oku. Sıradaki ilk boş [ ] paketteki 10 
 | [x] | **Paket 12** | 10 | **B2** | Toplum, Şehir & Mimarlık (15 dakikalık şehir, bisiklet altyapısı/Kopenhag, toplu taşıma tasarımı, yalnızlık salgını, kütüphanelerin yeni rolü, yeşil binalar, gürültü kirliliği, sokak sanatı, tarihi dokuyu korumak, mikro evler) |
 | [x] | **Paket 13** | 10 | **B2–C1** | Dil, İletişim & Kültür (tehlike altındaki diller, iki dilliliğin beyne etkisi, çevrilemeyen kelimeler, beden dili evrenselliği, hikâye anlatıcılığının evrimi, yapay diller/Esperanto, mizah ve kültür, yazılı dilden emojiye, diplomasi dili, aksan önyargısı) |
 | [x] | **Paket 14** | 10 | **C1** | Hukuk, Etik & Felsefe (telif hakkı ve yapay zekâ, tramvay ikilemi, unutulma hakkı, veri mülkiyeti, bilimsel tekrarlanabilirlik krizi, adil yargılanma ve görgü tanığı hafızası, iklim adaleti, biyoetik, sansür ve ifade özgürlüğü, kamu yararı) |
-| [ ] | **Paket 15** | 15 | **C1** | İleri Akademik Sentez (ekonomik göstergeler/GSYİH sınırları, demografik yaşlanma, küresel tedarik zincirleri, antibiyotik direnci, enerji dönüşümü, bilgi kirliliği/dezenformasyon, uzun ömür araştırmaları, uzay hukuku, nöroetik, davranışsal iktisat, kent sosyolojisi, sanat ve otomasyon, dikkat ekonomisi, eğitimde ölçme, sürdürülebilir tarım) |
+| [x] | **Paket 15** | 15/15 | **C1** | İleri Akademik Sentez (ekonomik göstergeler/GSYİH sınırları, demografik yaşlanma, küresel tedarik zincirleri, antibiyotik direnci, enerji dönüşümü, bilgi kirliliği/dezenformasyon, uzun ömür araştırmaları, uzay hukuku, nöroetik, davranışsal iktisat, kent sosyolojisi, sanat ve otomasyon, dikkat ekonomisi, eğitimde ölçme, sürdürülebilir tarım) |
 
 ---
 
