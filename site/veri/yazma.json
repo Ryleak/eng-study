@@ -1,0 +1,952 @@
+{
+  "_not": "Ulter Yazma Stüdyosu veri havuzu (%100 özgün içerik, ADR-0003). 12 haftalık pilot görevi + 20 ek konu (6 tam Essay/IELTS deseni dahil), 6 yazma sanatı rehberi, bağlaç/kalıp bankası ve 16 cümle yükseltme dönüşümü.",
+  "haftalik": [
+    {
+      "id": "h01-rutin",
+      "hafta": 1,
+      "seviye": "A2",
+      "tur": "Günlük & Tanıtım",
+      "baslik": "Introduce Yourself and Your Typical Day",
+      "trBaslik": "Kendini ve Sıradan Bir Gününü Anlat",
+      "aciklama": "İşini/uğraşını, sabah-akşam rutinini ve hafta sonu alışkanlıklarını anlatan kısa bir paragraf yaz.",
+      "kelimeMin": 80,
+      "kelimeMax": 110,
+      "hedefYapi": "Present simple (olumlu/olumsuz/soru) + sıklık zarfları (always, usually, rarely)",
+      "baglaclar": ["and", "but", "or"],
+      "iskelet": [
+        "1. Kısa tanışma: Kimsin, ne yapıyorsun, nerede yaşıyorsun?",
+        "2. Sabah rutini: Saat kaçta kalkarsın, işe/derse nasıl başlarsın?",
+        "3. Akşam ve boş zaman: Genellikle ne yaparsın, ne yapmazsın?",
+        "4. Kapanış: Günün en sevdiğin zamanı hangisi ve neden?"
+      ],
+      "baslangiclar": [
+        "My name is ..., and I work as / study ...",
+        "On weekdays, I usually wake up at ..., but ...",
+        "I don't often ..., because ...",
+        "In the evening, I either ... or ..."
+      ],
+      "kaliplar": ["on weekdays", "usually wake up", "commute to work", "in my free time", "doesn't take long"],
+      "model": "I live in a busy city, and I work in an office five days a week. On weekdays, I usually wake up at seven o'clock, drink a cup of coffee, and check my messages. I don't eat a big breakfast, but I always have a healthy lunch around noon. My job is sometimes tiring, or it gets very noisy in the afternoon. After work, I usually go for a short walk and cook dinner at home. I rarely watch TV on weeknights, and I always try to read for twenty minutes before bed."
+    },
+    {
+      "id": "h02-haftasonu",
+      "hafta": 2,
+      "seviye": "A2",
+      "tur": "Anlatı (CD1)",
+      "baslik": "What Did You Do Last Weekend?",
+      "trBaslik": "Geçen Hafta Sonunu Sırayla Anlat",
+      "aciklama": "Geçen hafta sonu yaptıklarını kronolojik sırayla, geçmiş zaman (Past Simple) ve sıralama bağlaçlarıyla yaz.",
+      "kelimeMin": 90,
+      "kelimeMax": 120,
+      "hedefYapi": "Past simple (düzenli -ed ve düzensiz fiiller, didn't + V1)",
+      "baglaclar": ["first", "then", "after that", "finally"],
+      "iskelet": [
+        "1. Giriş: Hafta sonu genel olarak nasıldı (dinlendirici, yoğun, sürprizli)?",
+        "2. Cumartesi: İlk ne yaptın, sonra nereye gittin?",
+        "3. Pazar: Ardından ne oldu, yapmayı planlayıp yapmadığın bir şey oldu mu?",
+        "4. Kapanış: Nasıl hissettin?"
+      ],
+      "baslangiclar": [
+        "Last weekend was really ... for me.",
+        "First, on Saturday morning, I ...",
+        "Then, I met / went / decided to ...",
+        "After that, we ..., and finally I ..."
+      ],
+      "kaliplar": ["last weekend", "slept in", "met up with", "didn't expect", "had a great time"],
+      "model": "Last weekend was relaxing and fun. First, I slept late on Saturday morning because I was tired from work. Then, I made a big breakfast and cleaned my apartment. After that, I met two close friends at a small cafe near the park. We talked for hours and walked along the river, but we didn't stay out too late. On Sunday, I visited my family and helped my father fix a shelf. Finally, I watched a movie at home and went to bed early. I felt refreshed and ready for Monday."
+    },
+    {
+      "id": "h03-ani",
+      "hafta": 3,
+      "seviye": "A2",
+      "tur": "Anı (CD1)",
+      "baslik": "A Day I Will Never Forget",
+      "trBaslik": "Unutamadığım Bir Gün",
+      "aciklama": "Hayatında iz bırakan bir günü (güzel, komik veya öğretici) zaman bağlaçları ve a/an/the kullanımına dikkat ederek anlat.",
+      "kelimeMin": 110,
+      "kelimeMax": 140,
+      "hedefYapi": "Past simple + zaman cümlecikleri + artikel (a / an / the)",
+      "baglaclar": ["when", "before", "after"],
+      "iskelet": [
+        "1. Sahne: Bu gün ne zamandı ve neredeydin?",
+        "2. Gelişme: Olay başlamadan önce ne oldu? Asıl olay ne zaman gerçekleşti?",
+        "3. Dönüm noktası: Olaydan sonra ne yaptın?",
+        "4. Sonuç: O gün sana ne hissettirdi, neden unutmuyorsun?"
+      ],
+      "baslangiclar": [
+        "One day I will never forget happened ...",
+        "Before we left the house, ...",
+        "When I arrived at the ..., I realized ...",
+        "After everything ended, I felt ..."
+      ],
+      "kaliplar": ["a few years ago", "at first", "as a result", "turned out to be", "never forget"],
+      "model": "One day I will never forget happened three summers ago during a trip to a small coastal town. Before I left the hotel that morning, I forgot to check the weather forecast. When I reached the beach, the sky was bright blue and the sea looked completely calm. However, after I walked to a quiet hill for a better view, dark clouds suddenly appeared. A strong wind started blowing, and a heavy rain fell for thirty minutes. I waited inside an old bakery with a friendly local owner who offered me hot tea. After the storm passed, we saw a huge rainbow over the harbor."
+    },
+    {
+      "id": "h04-eposta-deneyim",
+      "hafta": 4,
+      "seviye": "A2+",
+      "tur": "Kişisel E-posta (CD1, CD3)",
+      "baslik": "Catch-Up Email to a Friend",
+      "trBaslik": "Arkadaşına E-posta: Son Zamanlarda Neler Yaptın?",
+      "aciklama": "Uzun süredir görüşmediğin bir arkadaşına son dönemdeki deneyimlerini (Present Perfect) ve belirli bir anıyı (Past Simple) anlatan samimi bir e-posta yaz.",
+      "kelimeMin": 110,
+      "kelimeMax": 140,
+      "hedefYapi": "Present perfect (ever/never/recently) vs Past simple",
+      "baglaclar": ["because", "so", "recently"],
+      "iskelet": [
+        "1. Selam ve giriş: Hal hatır sor, neden şimdi yazdığını söyle.",
+        "2. Yeni deneyimler (Present Perfect): Son zamanlarda ne denedin / neye başladın?",
+        "3. Belirli bir olay (Past Simple): Geçen hafta/ay yaşadığın tek bir örneği anlat.",
+        "4. Kapanış ve soru: Onun haberlerini sor, vedalaş."
+      ],
+      "baslangiclar": [
+        "Hi ..., I hope you're doing well!",
+        "I've been quite busy lately because ...",
+        "Have you ever tried ...? Last week I ...",
+        "Write back soon and tell me ..."
+      ],
+      "kaliplar": ["hope you're doing well", "lately", "have never tried", "decided to", "looking forward to hearing from you"],
+      "model": "Hi Alex,\n\nI hope you are doing well! Sorry I haven't written for a while, because work has been really busy this month.\n\nI have started learning how to cook Thai food recently, so my kitchen smells amazing every evening. I have already tried three new recipes, and I have never enjoyed cooking this much before. Last Saturday, I invited my sister over and made green curry for the first time. It was a bit too spicy, so we drank two bottles of water, but we laughed a lot.\n\nHave you been to any interesting places lately? Write back soon and tell me all your news.\n\nBest,\nDeniz"
+    },
+    {
+      "id": "h05-davet",
+      "hafta": 5,
+      "seviye": "A2+",
+      "tur": "Davet E-postası (CD3, CD4)",
+      "baslik": "Weekend Plan Invitation Email",
+      "trBaslik": "Davet E-postası: Plan, Saat, Yer ve Neden",
+      "aciklama": "Bir arkadaşını hafta sonu etkinliğine (yemek, yürüyüş, sergi veya film) davet eden bir e-posta yaz. Planları going to / Present Continuous / will ayrımıyla kur.",
+      "kelimeMin": 110,
+      "kelimeMax": 140,
+      "hedefYapi": "going to (plan) / Present continuous (ayarlanmış) / will (anlık karar/söz)",
+      "baglaclar": ["so", "because", "also"],
+      "iskelet": [
+        "1. Selam ve amaç: Neye davet ediyorsun?",
+        "2. Kesin detaylar: Ne zaman, nerede, kimler geliyor (Present Continuous / going to)?",
+        "3. Neden gelmeli: Ne yapacaksınız, neden güzel olacak?",
+        "4. Kapanış: Cevap iste, yardım/teklif sun (I'll bring / I'll book...)."
+      ],
+      "baslangiclar": [
+        "Hey ..., are you free this Saturday?",
+        "I'm meeting ... at ... and we're going to ...",
+        "I think you'll really enjoy it because ...",
+        "Let me know by Friday, and I'll ..."
+      ],
+      "kaliplar": ["are you free", "we're meeting at", "going to try", "let me know", "I'll pick you up"],
+      "model": "Hey Sam,\n\nAre you free this Saturday afternoon? A few friends and I are going to visit the new photography exhibition downtown, and I'd love for you to join us.\n\nWe are meeting at the main square at 2:00 p.m., because the museum gets crowded later in the day. After the exhibition, we're going to have dinner at that small Italian place nearby, so you don't need to cook at home. I think it will be a great chance to relax and catch up.\n\nLet me know by Thursday night, and I'll book a table for all of us. Hope you can make it!\n\nSee you,\nDeniz"
+    },
+    {
+      "id": "h06-ara-olcum",
+      "hafta": 6,
+      "seviye": "A2+",
+      "tur": "Ara Ölçüm (CD1, CD3)",
+      "baslik": "Mid-Pilot Check: Narrative + Short Email",
+      "trBaslik": "6. Hafta Ara Ölçüm Yazısı (İskeletsiz)",
+      "aciklama": "Ölçüm haftası: sözlük ve yapay zekâ yardımı olmadan 1) yakın zamanda yaşadığın bir deneyimi, 2) bir arkadaşına hafta sonu planı için kısa e-postayı yaz.",
+      "kelimeMin": 130,
+      "kelimeMax": 170,
+      "hedefYapi": "Past simple + Present perfect + Gelecek zamanlar (karışık)",
+      "baglaclar": ["when", "because", "so", "after that"],
+      "iskelet": [
+        "Bu bir ölçüm haftasıdır: önce yardımsız ve şablonsuz yaz.",
+        "Bölüm A (~80 kelime): Son 1 ayda seni şaşırtan bir gün veya olay.",
+        "Bölüm B (~60 kelime): Bir arkadaşına gelecek hafta için kısa buluşma e-postası."
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["last month", "I've recently", "we're going to", "let me know"],
+      "model": "Ölçüm haftasında model metin yerine kendi doğal üretimin esastır. Bitirdikten sonra metnini Prompt 5 (Ölçüm puanlaması) ve Write & Improve ile değerlendirebilirsin."
+    },
+    {
+      "id": "h07-yer-kisi",
+      "hafta": 7,
+      "seviye": "B1",
+      "tur": "Tanıtım & Tarif (CD1)",
+      "baslik": "Describe a Place or Person That Inspires You",
+      "trBaslik": "Sevdiğin Bir Mekânı veya Kişiyi Tanıt",
+      "aciklama": "Sana ilham veren veya sık gittiğin bir yeri (ya da tanıdığın bir kişiyi) who, which, that, where ilgi cümlecikleriyle canlı biçimde anlat.",
+      "kelimeMin": 120,
+      "kelimeMax": 150,
+      "hedefYapi": "Defining Relative Clauses (who, which, that, where)",
+      "baglaclar": ["who", "which", "that", "where"],
+      "iskelet": [
+        "1. Giriş: Bu yer/kişi neresi veya kim? İlk ne zaman tanıdın?",
+        "2. Özellikler (Relative clauses): Onu özel yapan detaylar neler?",
+        "3. Kişisel bağ: Orada / onunla ne yapmayı seversin?",
+        "4. Kapanış: Başkalarına neden önerirsin?"
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["a place where", "someone who", "the thing that I love most", "atmosphere which makes"],
+      "model": "One of my favorite places in the city is a quiet neighborhood library where I often go on Sunday mornings. It is an old stone building that used to be a train station fifty years ago. Inside, there is a bright reading room which has tall windows overlooking a garden. The librarian, who has worked there for almost twenty years, always recommends interesting books to regular visitors. What I appreciate most is the peaceful atmosphere that helps me focus without checking my phone. Whenever I feel stressed from a long week, it is the place where I can slow down and think clearly."
+    },
+    {
+      "id": "h08-karsilastirma",
+      "hafta": 8,
+      "seviye": "B1",
+      "tur": "Karşılaştırma & Görüş (CD2)",
+      "baslik": "Comparing Two Options: Which Is Better?",
+      "trBaslik": "İki Seçeneği Karşılaştır (Örn: Uzaktan vs Ofis, Şehir vs Kasaba)",
+      "aciklama": "İki seçeneği (evden çalışma vs ofis, büyük şehir vs küçük şehir veya toplu taşıma vs araba) karşılaştırıp kendi görüşünü gerekçelendir.",
+      "kelimeMin": 120,
+      "kelimeMax": 150,
+      "hedefYapi": "Comparatives / superlatives + should / have to",
+      "baglaclar": ["I think", "in my opinion", "for example", "than"],
+      "iskelet": [
+        "1. Giriş ve görüş: Hangi iki seçeneği kıyaslıyorsun, hangisini tercih edersin?",
+        "2. Birinci gerekçe + örnek: Neden daha avantajlı (comparative)?",
+        "3. İkinci seçenekten farkı: Diğerinin zorluğu veya eksik yanı ne?",
+        "4. Tavsiye/sonuç: İnsanlar ne yapmalı (should / have to)?"
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["in my opinion", "much more convenient than", "for example", "the biggest advantage", "people should consider"],
+      "model": "In my opinion, working in a hybrid model is much better than working only in an office or only from home. On home days, life is quieter and more flexible, because you do not have to spend two hours in traffic. For example, I can finish my hardest tasks faster in the morning and still have time to exercise. On the other hand, office days are easier for teamwork and quick questions. I think companies should give employees at least two remote days each week, because a balanced routine makes people happier and more productive than a strict five-day office schedule."
+    },
+    {
+      "id": "h09-gorus-karsi",
+      "hafta": 9,
+      "seviye": "B1",
+      "tur": "Görüş & Tartışma (CD2)",
+      "baslik": "Opinion Paragraph with Counter-Argument",
+      "trBaslik": "Görüş + Gerekçe + Karşı Görüş (Örn: Yapay Zekâ, Sosyal Medya, 4 Gün İş)",
+      "aciklama": "Bir konuda fikrini savun, olası sonuçları First Conditional (if + present, will) ile göster ve karşı görüşü although / however ile ele al.",
+      "kelimeMin": 140,
+      "kelimeMax": 170,
+      "hedefYapi": "First conditional (if + present, will) + zıtlık bağlaçları",
+      "baglaclar": ["although", "however", "on the other hand", "if"],
+      "iskelet": [
+        "1. Konu ve net duruşun: Bu konuda ne düşünüyorsun?",
+        "2. Ana gerekçe + koşul cümlesi (If..., ...will...): Bu gerçekleşirse ne olur?",
+        "3. Karşı görüş (Although / On the other hand): Karşı çıkanlar ne diyor?",
+        "4. Kendi cevabın ve sonuç (However): Yine de neden senin fikrin ağır basıyor?"
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["although some people argue", "on the other hand", "however", "if we continue to", "in the long run"],
+      "model": "I believe cities should turn more central streets into car-free zones. If local governments reduce traffic in city centers, the air will become cleaner and streets will feel much safer for pedestrians and cyclists. Moreover, small shops and cafes often attract more visitors when people can walk comfortably without noise. On the other hand, some drivers argue that car-free areas create parking problems and make daily commutes longer. Although this concern is understandable, better public transport can easily solve it. However, if cities wait too long to change, traffic and pollution will only get worse."
+    },
+    {
+      "id": "h10-hikaye",
+      "hafta": 10,
+      "seviye": "B1",
+      "tur": "Hikâye (CD1)",
+      "baslik": "An Unexpected Moment",
+      "trBaslik": "Başına Gelen Beklenmedik Bir Olay",
+      "aciklama": "Arka planı Past Continuous (was/were + -ing), aniden gerçekleşen olayı Past Simple ile anlatarak canlı bir kısa hikâye kur.",
+      "kelimeMin": 140,
+      "kelimeMax": 170,
+      "hedefYapi": "Past continuous + Past simple (arka plan + kesen olay)",
+      "baglaclar": ["while", "as soon as", "when"],
+      "iskelet": [
+        "1. Sahneyi kur (Past Continuous): O an ne yapıyordun, etrafta ne oluyordu?",
+        "2. Beklenmedik olay (Past Simple): Birden ne oldu?",
+        "3. Tepki (As soon as / When): O an ne yaptın, sorun nasıl gelişti?",
+        "4. Çözüm ve ders: Nasıl bitti, o andan ne öğrendin?"
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["while I was", "all of a sudden", "as soon as I noticed", "luckily", "looking back now"],
+      "model": "Last winter, something completely unexpected happened while I was traveling home by train. It was snowing heavily outside, and I was listening to a podcast with my eyes closed. Suddenly, the train slowed down and stopped in the middle of a dark forest. At first, nobody knew what was happening, so passengers started looking around nervously. As soon as the conductor announced a power problem on the line, a woman sitting across from me shared her snacks and started a friendly conversation. While we were waiting for the repair team, our whole carriage turned into a warm social club. Two hours later, when the train finally moved again, I realized that a frustrating delay had become the best part of my trip."
+    },
+    {
+      "id": "h11-resmi-eposta",
+      "hafta": 11,
+      "seviye": "B1",
+      "tur": "Yarı Resmî E-posta (CD3)",
+      "baslik": "Polite Request or Complaint Email",
+      "trBaslik": "Yarı Resmî E-posta: Kibar İstek veya Şikâyet",
+      "aciklama": "Bir otel, kargo şirketi veya kurs merkezine yaşadığın bir sorunu kibar kalıplarla (could, would like, I'd appreciate) ileten ve çözüm isteyen bir e-posta yaz.",
+      "kelimeMin": 140,
+      "kelimeMax": 170,
+      "hedefYapi": "Polite requests (could, would, would like) + amaç bağlaçları",
+      "baglaclar": ["so that", "in order to", "could", "would like"],
+      "iskelet": [
+        "1. Resmî hitap ve yazma nedeni: Neden yazıyorsun (sipariş/rezervasyon bilgisi)?",
+        "2. Sorunun net özeti: Ne oldu, ne bekliyordun?",
+        "3. Kibar çözüm talebi (Could you / I would like): Ne yapılmasını istiyorsun ve ne amaçla (so that / in order to)?",
+        "4. Kibar kapanış: Teşekkür ve yanıt beklentisi."
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["Dear Customer Support,", "I am writing regarding", "I would like to request", "Could you please let me know", "in order to resolve this"],
+      "model": "Dear Customer Support,\n\nI am writing regarding my recent online order (#4821), which arrived yesterday afternoon. I ordered a wireless keyboard in order to replace my broken one before a work deadline.\n\nUnfortunately, when I opened the box, I noticed that the package contained the wrong model and two keys were already loose. I would like to exchange this item for the correct keyboard as soon as possible, so that I do not fall behind on my project.\n\nCould you please send me a return label and let me know when the replacement would arrive? I would really appreciate your quick help in order to resolve this smoothly.\n\nKind regards,\nDeniz Kaya"
+    },
+    {
+      "id": "h12-final",
+      "hafta": 12,
+      "seviye": "B1",
+      "tur": "Final Ölçümü (CD1, CD2, CD3)",
+      "baslik": "Week 12 Final Writing Portfolio",
+      "trBaslik": "12. Hafta Pilot Final Yazısı (İskeletsiz)",
+      "aciklama": "Pilot kapanış ölçümü: sözlük/AI yardımı olmadan kendi başına 1) görüş yazısı (CD2), 2) yarı resmî e-posta (CD3) veya 3) deneyim anlatısı (CD1) yaz ve 0. haftayla kıyasla.",
+      "kelimeMin": 150,
+      "kelimeMax": 200,
+      "hedefYapi": "Tüm zamanlar, bağlaçlar ve hedefler (want to / hope to / plan to)",
+      "baglaclar": ["although", "however", "because", "while", "so that"],
+      "iskelet": [
+        "Ölçüm koşulu: 25 dk süre tut, sözlük ve AI kapalı, tek deneme.",
+        "Seçtiğin görevi yazıp 0. haftadaki ilk yazınla cümle uzunluğu, bağlaç çeşitliliği ve akıcılık açısından kıyasla."
+      ],
+      "baslangiclar": [],
+      "kaliplar": ["in my view", "looking ahead", "I plan to", "I hope to"],
+      "model": "Ölçüm haftasında model metin verilmez. Metnini bitirdikten sonra Prompt 5 ve Write & Improve ile puanlayıp İlerleme sayfasına kaydet."
+    }
+  ],
+  "ekKonular": [
+    {
+      "id": "ek-a1-favori-yemek",
+      "seviye": "A1",
+      "tur": "Günlük Hayat",
+      "baslik": "My Favorite Meal",
+      "trBaslik": "En Sevdiğim Yemek",
+      "aciklama": "En sevdiğin yemeği, içinde neler olduğunu, ne zaman ve kiminle yediğini basit cümlelerle anlat.",
+      "kelimeMin": 60,
+      "kelimeMax": 90,
+      "hedefYapi": "Present simple + there is / there are",
+      "baglaclar": ["and", "but", "because"],
+      "iskelet": ["Yemeğin adı ne?", "İçinde hangi malzemeler var?", "Genellikle nerede / ne zaman yersin?", "Neden seviyorsun?"],
+      "baslangiclar": ["My favorite meal is ...", "It has ... and ...", "I usually eat it when ...", "I love it because ..."],
+      "kaliplar": ["delicious", "homemade", "with my family", "easy to make"]
+    },
+    {
+      "id": "ek-a1-evim",
+      "seviye": "A1",
+      "tur": "Günlük Hayat",
+      "baslik": "My Room or Favorite Corner",
+      "trBaslik": "Odam veya Evdeki Favori Köşem",
+      "aciklama": "Evinde vakit geçirmeyi en çok sevdiğin odayı veya köşeyi tarif et.",
+      "kelimeMin": 60,
+      "kelimeMax": 90,
+      "hedefYapi": "There is / there are + yer edatları (on, next to, near)",
+      "baglaclar": ["and", "also", "because"],
+      "iskelet": ["Hangi oda?", "İçinde neler var, nerede duruyor?", "Orada ne yaparsın?", "Neden rahat hissediyorsun?"],
+      "baslangiclar": ["My favorite place at home is ...", "Next to the window, there is ...", "I spend a lot of time there because ..."],
+      "kaliplar": ["next to the window", "comfortable chair", "bright and quiet", "at the end of the day"]
+    },
+    {
+      "id": "ek-a2-sabah-gece",
+      "seviye": "A2",
+      "tur": "Karşılaştırma",
+      "baslik": "Morning Person or Night Owl?",
+      "trBaslik": "Sabah İnsanı mısın, Gece Kuşu mu?",
+      "aciklama": "Günün hangi saatinde daha verimli olduğunu ve nedenini örneklerle anlat.",
+      "kelimeMin": 90,
+      "kelimeMax": 120,
+      "hedefYapi": "Present simple + comparatives + because / so",
+      "baglaclar": ["because", "so", "but", "however"],
+      "iskelet": ["Hangisisin?", "O saatlerde kendini nasıl hissedersin?", "Diğer zaman diliminde ne zor gelir?", "İdeal gün düzenin nasıl olurdu?"],
+      "baslangiclar": ["I am definitely a ...", "In the morning / late at night, I feel ...", "However, it is difficult when ..."],
+      "kaliplar": ["feel more energetic", "stay up late", "wake up early", "get things done"]
+    },
+    {
+      "id": "ek-a2-telefon-olmadan",
+      "seviye": "A2",
+      "tur": "Deneyim & Yorum",
+      "baslik": "A Full Day Without My Phone",
+      "trBaslik": "Telefonsuz Bir Gün Nasıl Geçerdi?",
+      "aciklama": "Bir günlüğüne telefonunu kapatsan ne yapardın, neleri özlerdin, neleri severdin?",
+      "kelimeMin": 90,
+      "kelimeMax": 130,
+      "hedefYapi": "would / could + future / modals",
+      "baglaclar": ["first", "then", "but", "finally"],
+      "iskelet": ["Sabah ilk ne zor olurdu?", "Gün içinde telefon yerine ne yapardın?", "En çok neyi özlerdin?", "Akşam nasıl hissederdin?"],
+      "baslangiclar": ["Spending a whole day without my phone would be ...", "At first, I would probably miss ...", "Instead of scrolling, I could ..."],
+      "kaliplar": ["check notifications", "spend time", "feel calmer", "instead of"]
+    },
+    {
+      "id": "ek-a2-yeni-beceri",
+      "seviye": "A2",
+      "tur": "Hedefler (CD4)",
+      "baslik": "A Skill I Want to Learn This Year",
+      "trBaslik": "Bu Yıl Öğrenmek İstediğim Bir Beceri",
+      "aciklama": "İngilizce dışında öğrenmek istediğin bir beceriyi (müzik, spor, yemek, yazılım vb.) ve nasıl başlayacağını anlat.",
+      "kelimeMin": 100,
+      "kelimeMax": 130,
+      "hedefYapi": "want to / going to / hope to",
+      "baglaclar": ["because", "so", "first", "also"],
+      "iskelet": ["Hangi beceri?", "Neden ilgini çekiyor?", "Öğrenmek için nasıl bir plan yapacaksın?", "Başardığında ne değişecek?"],
+      "baslangiclar": ["This year, I really want to learn ...", "I'm going to start by ...", "I hope to ... within six months."],
+      "kaliplar": ["step by step", "practice regularly", "takes patience", "worth the effort"]
+    },
+    {
+      "id": "ek-a2-film-inceleme",
+      "seviye": "A2",
+      "tur": "İnceleme",
+      "baslik": "A Short Review of a Series or Movie",
+      "trBaslik": "İzlediğin Bir Dizi veya Filmi İncele",
+      "aciklama": "Yakın zamanda izlediğin bir dizi/filmin konusunu (spoiler vermeden), beğendiğin yanlarını ve kime önerdiğini yaz.",
+      "kelimeMin": 100,
+      "kelimeMax": 130,
+      "hedefYapi": "Present simple (konu anlatımı) + Past simple (izleme deneyimi)",
+      "baglaclar": ["and", "but", "because", "although"],
+      "iskelet": ["Adı ve türü ne?", "Kısaca konusu ne?", "En beğendiğin ve zayıf bulduğun yanları neler?", "Kime önerirsin?"],
+      "baslangiclar": ["Recently, I watched ...", "The story is about ...", "What I liked most was ...", "I would recommend it to ..."],
+      "kaliplar": ["main character", "plot twist", "well-written", "worth watching"]
+    },
+    {
+      "id": "ek-b1-yapay-zeka-is",
+      "seviye": "B1",
+      "tur": "Görüş & Tartışma",
+      "baslik": "How Is AI Changing the Way We Work and Learn?",
+      "trBaslik": "Yapay Zekâ Çalışma ve Öğrenme Şeklimizi Nasıl Değiştiriyor?",
+      "aciklama": "Yapay zekânın günlük iş veya öğrenme hayatına getirdiği bir faydayı ve bir riski dengeli şekilde yaz.",
+      "kelimeMin": 130,
+      "kelimeMax": 170,
+      "hedefYapi": "Present continuous (değişimler) + although / however",
+      "baglaclar": ["although", "however", "for example", "therefore"],
+      "iskelet": ["Giriş: Yapay zekâ hayatımıza nasıl girdi?", "Faydası + somut örnek.", "Riski veya sınırı.", "Sonuç: Nasıl dengeli kullanmalıyız?"],
+      "baslangiclar": ["Artificial intelligence is rapidly changing ...", "On the positive side, ...", "However, there is a risk that ...", "In conclusion, ..."],
+      "kaliplar": ["save time", "rely too heavily on", "critical thinking", "useful tool"]
+    },
+    {
+      "id": "ek-b1-iyi-aliskanlik",
+      "seviye": "B1",
+      "tur": "Kişisel Deneyim",
+      "baslik": "A Small Habit That Improved My Life",
+      "trBaslik": "Hayatımı İyileştiren Küçük Bir Alışkanlık",
+      "aciklama": "Küçük görünse de sana büyük fayda sağlayan bir alışkanlığını nasıl başlattığını ve sonuçlarını anlat.",
+      "kelimeMin": 130,
+      "kelimeMax": 160,
+      "hedefYapi": "Used to / Present perfect / Past simple",
+      "baglaclar": ["at first", "however", "as a result", "since"],
+      "iskelet": ["Eskiden nasıldı (used to)?", "Bu alışkanlığa ne zaman ve neden başladın?", "Başta ne zorladı?", "Şimdi ne fark görüyorsun?"],
+      "baslangiclar": ["A few months ago, I used to ...", "Since I started ..., I have noticed ...", "At first, it was hard to stay consistent, however ..."],
+      "kaliplar": ["stay consistent", "make a noticeable difference", "small step", "over time"]
+    },
+    {
+      "id": "ek-b1-seyahat-hatasi",
+      "seviye": "B1",
+      "tur": "Hikâye",
+      "baslik": "A Trip That Did Not Go as Planned",
+      "trBaslik": "Planlandığı Gibi Gitmeyen Bir Yolculuk",
+      "aciklama": "Aksilik yaşanan ama sonunda unutulmaz olan bir yolculuk veya geziyi anlat.",
+      "kelimeMin": 130,
+      "kelimeMax": 170,
+      "hedefYapi": "Past continuous + Past simple + time linkers",
+      "baglaclar": ["while", "suddenly", "although", "in the end"],
+      "iskelet": ["Plan neydi?", "Ne ters gitti?", "Nasıl çözüm buldun?", "Sonunda ne oldu?"],
+      "baslangiclar": ["Everything seemed fine until ...", "While we were trying to ..., ...", "In the end, it taught me that ..."],
+      "kaliplar": ["missed the connection", "ran out of time", "turned into an adventure", "stay calm"]
+    },
+    {
+      "id": "ek-b1-is-basvurusu",
+      "seviye": "B1",
+      "tur": "Yarı Resmî E-posta",
+      "baslik": "Email Asking for Information About a Course or Event",
+      "trBaslik": "Bir Kurs veya Etkinlik Hakkında Bilgi İsteme E-postası",
+      "aciklama": "Katılmak istediğin bir atölye, konferans veya yabancı dil kursu hakkında tarih, ücret ve içerik soran profesyonel bir e-posta yaz.",
+      "kelimeMin": 120,
+      "kelimeMax": 150,
+      "hedefYapi": "Indirect polite questions (Could you tell me if / I would like to know whether)",
+      "baglaclar": ["in order to", "also", "so that"],
+      "iskelet": ["Hitap ve nerede gördüğün.", "Neden ilgilendiğin.", "2–3 net soru (dolaylı kibar soru kalıbıyla).", "Teşekkür ve kapanış."],
+      "baslangiclar": ["Dear Organizer,", "I am writing to inquire about ...", "Could you please let me know whether ...", "I look forward to your reply."],
+      "kaliplar": ["inquire about", "registration deadline", "available seats", "thank you in advance"]
+    },
+    {
+      "id": "ek-b2-dort-gun-is",
+      "seviye": "B2",
+      "tur": "Görüş & Argüman",
+      "baslik": "Should the Four-Day Workweek Become Standard?",
+      "trBaslik": "4 Günlük Çalışma Haftası Standart Olmalı mı?",
+      "aciklama": "4 günlük çalışma haftasının çalışanlar, şirketler ve ekonomi üzerindeki olası etkilerini iki yönlü tartış.",
+      "kelimeMin": 160,
+      "kelimeMax": 220,
+      "hedefYapi": "Second conditional + passive voice + linking contrasts",
+      "baglaclar": ["whereas", "nevertheless", "consequently", "even if"],
+      "iskelet": ["Tez: Konunun önemi ve kendi pozisyonun.", "Gerekçe 1: Verimlilik ve tükenmişlik.", "Karşı argüman: Her sektöre uygun mu (sağlık, perakende)?", "Dengeli sonuç."],
+      "baslangiclar": ["In recent years, the idea of a four-day workweek has gained serious attention.", "Proponents argue that ...", "Nevertheless, critics point out that ..."],
+      "kaliplar": ["work-life balance", "prevent burnout", "feasible across all sectors", "in the long term"]
+    },
+    {
+      "id": "ek-b2-dijital-dikkat",
+      "seviye": "B2",
+      "tur": "Analiz & Deneme",
+      "baslik": "Are Short Videos Hurting Deep Focus?",
+      "trBaslik": "Kısa Videolar Derin Odaklanmayı Zayıflatıyor mu?",
+      "aciklama": "Kısa formatlı içeriklerin (Reels/Shorts/TikTok) okuma, öğrenme ve dikkat süresine etkisini incele.",
+      "kelimeMin": 160,
+      "kelimeMax": 220,
+      "hedefYapi": "Complex sentences + hedging (tend to, appear to, may)",
+      "baglaclar": ["furthermore", "despite", "as a consequence", "while"],
+      "iskelet": ["Giriş: Kısa video kültürünün yükselişi.", "Dikkat ve sabır üzerindeki etki.", "Faydalı yönleri (hızlı öğrenme, erişim).", "Bireysel çözüm önerisi."],
+      "baslangiclar": ["Short-form video platforms have reshaped how people consume information.", "Despite their educational potential, ...", "To protect deep focus, individuals may need to ..."],
+      "kaliplar": ["attention span", "instant gratification", "deep work", "mindful consumption"]
+    },
+    {
+      "id": "ek-b2-sehir-tasarimi",
+      "seviye": "B2",
+      "tur": "Problem & Çözüm",
+      "baslik": "What Makes a City Truly Livable?",
+      "trBaslik": "Bir Şehri Gerçekten Yaşanabilir Kılan Nedir?",
+      "aciklama": "Büyük şehirlerdeki bir temel sorunu (trafik, kira, yeşil alan, gürültü) seçip uygulanabilir iki çözüm öner.",
+      "kelimeMin": 160,
+      "kelimeMax": 220,
+      "hedefYapi": "Problem-solution structure + modals of recommendation",
+      "baglaclar": ["not only ... but also", "in addition", "unless", "therefore"],
+      "iskelet": ["Sorunun tanımı ve günlük hayata etkisi.", "1. Çözüm ve beklenen etki.", "2. Çözüm ve olası engel.", "Kısa sonuç."],
+      "baslangiclar": ["A truly livable city is defined not only by economic opportunity, but also by ...", "One practical step would be to ...", "Unless urban planners prioritize ..."],
+      "kaliplar": ["public green spaces", "affordable housing", "quality of life", "long-term investment"]
+    },
+    {
+      "id": "ek-c1-algoritmalar",
+      "seviye": "C1",
+      "tur": "İleri Deneme",
+      "baslik": "Convenience vs. Privacy in the Age of Algorithms",
+      "trBaslik": "Algoritmalar Çağında Kolaylık mı, Mahremiyet mi?",
+      "aciklama": "Kişiselleştirilmiş dijital hizmetlerin sunduğu konfor ile veri mahremiyeti arasındaki gerilimi eleştirel biçimde tartış.",
+      "kelimeMin": 200,
+      "kelimeMax": 260,
+      "hedefYapi": "Participle clauses, inversion, nuanced hedging",
+      "baglaclar": ["notwithstanding", "conversely", "by contrast", "provided that"],
+      "iskelet": ["Giriş: Görünmez takas (ücretsiz hizmet ↔ kişisel veri).", "Konfor argümanı ve toplumsal kazanımlar.", "Mahremiyet ve özerklik riski.", "Sentez: Regülasyon ve şeffaf tasarım."],
+      "baslangiclar": ["Rarely do users pause to consider the true cost of seamless digital convenience.", "Having grown accustomed to personalized feeds, ...", "By contrast, advocates of stricter privacy argue that ..."],
+      "kaliplar": ["implicit trade-off", "informed consent", "algorithmic curation", "erosion of privacy"]
+    },
+    {
+      "id": "ek-c1-dil-dusunce",
+      "seviye": "C1",
+      "tur": "İleri Deneme",
+      "baslik": "Does Learning a Second Language Change How You Think?",
+      "trBaslik": "İkinci Bir Dil Öğrenmek Düşünme Biçimini Değiştirir mi?",
+      "aciklama": "Yeni bir dil öğrenmenin yalnızca iletişim aracı mı yoksa dünyaya bakışı dönüştüren bir mercek mi olduğunu kendi deneyimlerinle tartış.",
+      "kelimeMin": 200,
+      "kelimeMax": 260,
+      "hedefYapi": "Cleft sentences, nominalization, academic cohesion",
+      "baglaclar": ["moreover", "nonetheless", "in other words", "ultimately"],
+      "iskelet": ["Giriş: Dil ve düşünce ilişkisine bakış.", "Kültürel nüans ve ifade biçimleri.", "Bilişsel esneklik ve ikinci kişilik hissi.", "Sonuç."],
+      "baslangiclar": ["What makes learning a foreign language transformative is not merely vocabulary, but ...", "In other words, switching languages often shifts ...", "Ultimately, bilingualism invites us to ..."],
+      "kaliplar": ["cognitive flexibility", "cultural nuance", "frame of reference", "beyond literal translation"]
+    },
+    {
+      "id": "ek-essay-opinion-online-egitim",
+      "seviye": "B2",
+      "tur": "Essay · Görüş (Opinion)",
+      "baslik": "Should Universities Offer Fully Online Degrees?",
+      "trBaslik": "Üniversiteler Tamamen Online Diploma Programları Sunmalı mı?",
+      "aciklama": "IELTS/Akademik görüş (Agree/Disagree) formatında net bir tez (thesis) kur, iki PEEL gövde paragrafıyla savun ve güçlü bir sonuçla bitir.",
+      "kelimeMin": 220,
+      "kelimeMax": 280,
+      "hedefYapi": "Thesis statement + PEEL body paragraphs + concession (Although...)",
+      "baglaclar": ["although", "furthermore", "for instance", "consequently", "in conclusion"],
+      "iskelet": [
+        "1. Giriş (Hook + Bağlam + Net Tez): Online eğitimin yükselişi ve net duruşun.",
+        "2. Gövde 1 (PEEL): Erişilebilirlik, maliyet ve çalışan yetişkinlere esneklik + somut örnek.",
+        "3. Gövde 2 (PEEL): Karşı argümanı (sosyal etkileşim eksikliği) kabul et ama hibrit/canlı çözümlerle yanıtla.",
+        "4. Sonuç: Tezi farklı kelimelerle özetle ve geleceğe yönelik tek cümlelik çıkarım bırak."
+      ],
+      "baslangiclar": [
+        "In recent years, higher education has undergone a dramatic digital shift.",
+        "While traditional campuses offer valuable face-to-face networking, I firmly believe that ...",
+        "A primary advantage of online degrees is that ...",
+        "In conclusion, provided that universities maintain rigorous standards, ..."
+      ],
+      "kaliplar": ["broaden access", "geographical barriers", "self-paced learning", "academic rigor"],
+      "model": "In recent years, digital technology has reshaped nearly every aspect of higher education. While traditional campuses undoubtedly provide valuable face-to-face networking, I strongly believe that universities should expand fully online degree programs because they broaden access and reflect modern career realities.\n\nThe primary reason to support online degrees is accessibility. Many capable learners cannot afford to relocate or leave full-time jobs to attend lectures in person. For instance, working parents or students living in rural towns can earn accredited qualifications online without pausing their income. Consequently, removing geographical barriers makes higher education far more inclusive and socially equitable.\n\nCritics often argue that virtual classrooms lack spontaneous peer interaction and mentorship. Although this concern is valid, modern learning platforms now incorporate live seminars, breakout rooms, and collaborative projects that closely mirror remote workplaces. Furthermore, graduates who master digital communication during university are often better prepared for global, hybrid teams.\n\nIn conclusion, online degrees should not replace physical campuses entirely, yet offering them alongside traditional programs is a necessary step forward. Provided that institutions maintain strong academic standards, virtual education can unlock opportunities for millions of motivated students."
+    },
+    {
+      "id": "ek-essay-both-views-ai",
+      "seviye": "B2",
+      "tur": "Essay · İki Görüş (Both Views)",
+      "baslik": "Artificial Intelligence at Work: Job Threat or Productivity Partner?",
+      "trBaslik": "İş Yerinde Yapay Zekâ: İstihdam Tehdidi mi, Verimlilik Ortağı mı?",
+      "aciklama": "Her iki bakış açısını dengeli biçimde inceleyip (Discuss both views) son paragrafta kendi dengeli görüşünü gerekçelendir.",
+      "kelimeMin": 220,
+      "kelimeMax": 280,
+      "hedefYapi": "Balanced essay structure + hedging (tend to, arguably) + contrast",
+      "baglaclar": ["on the one hand", "on the other hand", "however", "for example", "ultimately"],
+      "iskelet": [
+        "1. Giriş: Konuyu kendi kelimelerinle yeniden ifade et + iki görüşe değineceğini belirt.",
+        "2. Gövde 1 (1. Görüş): Otomasyonun rutin işleri azaltması ve yeniden beceri kazanma baskısı.",
+        "3. Gövde 2 (2. Görüş): Tekrarlayan işlerin azalmasıyla yaratıcılık ve stratejiye açılan alan.",
+        "4. Sonuç + Kendi Görüşün: Tehdit değil dönüşüm; eğitim politikaları belirleyici."
+      ],
+      "baslangiclar": [
+        "The rapid adoption of artificial intelligence in the workplace has sparked intense debate.",
+        "On the one hand, skeptics warn that automation could displace ...",
+        "On the other hand, proponents highlight that AI tools free employees from ...",
+        "Ultimately, I believe the outcome depends less on the technology itself and more on ..."
+      ],
+      "kaliplar": ["repetitive tasks", "reskilling programs", "human judgment", "augment rather than replace"],
+      "model": "The rapid integration of artificial intelligence into everyday workplaces has sparked intense debate. While some observers fear widespread job losses, others view AI as a powerful partner that boosts human productivity. Both perspectives carry weight, though I believe AI will transform jobs rather than eliminate human work altogether.\n\nOn the one hand, concerns about employment disruption are grounded in reality. Algorithms can already draft routine reports, summarize data, and answer standard customer inquiries far faster than entry-level staff. For example, companies that once hired large administrative teams can now automate scheduling and invoicing with a fraction of the headcount. Without timely retraining, workers in repetitive roles face genuine economic insecurity.\n\nOn the other hand, proponents argue that automating mechanical work frees people to focus on higher-value tasks. Doctors can spend more time listening to patients when software handles clinical notes, and engineers can test twice as many prototypes in half the time. Moreover, AI still struggles with empathy, ethical accountability, and nuanced negotiation—skills that remain distinctly human.\n\nUltimately, the impact of artificial intelligence depends on how societies respond. If employers and governments invest seriously in continuous reskilling, AI is far more likely to augment human capability than render workers obsolete."
+    },
+    {
+      "id": "ek-essay-adv-disadv-nakitsiz",
+      "seviye": "B1+",
+      "tur": "Essay · Artı & Eksi",
+      "baslik": "Advantages and Disadvantages of a Cashless Society",
+      "trBaslik": "Nakitsiz Toplumun Avantajları ve Dezavantajları",
+      "aciklama": "Kart ve mobil ödemelerin nakit paranın yerini almasının hem faydalarını hem risklerini PEEL paragraflarıyla değerlendir.",
+      "kelimeMin": 200,
+      "kelimeMax": 260,
+      "hedefYapi": "Advantages/disadvantages balance + cause/effect clauses",
+      "baglaclar": ["firstly", "in addition", "however", "as a result", "overall"],
+      "iskelet": [
+        "1. Giriş: Nakitsiz ödemelerin yaygınlaşması + genel değerlendirme.",
+        "2. Gövde 1 (Avantajlar): Hız, hijyen, harcama takibi ve kayıt dışı ekonominin azalması.",
+        "3. Gövde 2 (Dezavantajlar): Teknik kesinti riski, veri mahremiyeti, yaşlıların/bankasızların dışlanması.",
+        "4. Sonuç: Avantajlar ağır bassa da nakit seçeneğinin tamamen kalkmaması gerektiği."
+      ],
+      "baslangiclar": [
+        "In many cities today, contactless cards and mobile wallets have largely replaced paper money.",
+        "The most obvious benefit of a cashless system is convenience and speed.",
+        "However, relying exclusively on digital payments introduces serious vulnerabilities.",
+        "Overall, while digital transactions offer clear efficiency, ..."
+      ],
+      "kaliplar": ["contactless payments", "digital footprint", "system outage", "financial inclusion"],
+      "model": "In many cities around the world, contactless cards and smartphone wallets have largely replaced physical cash. Although this shift brings undeniable speed and convenience, eliminating cash entirely also creates significant risks that deserve careful attention.\n\nFirstly, digital payments make everyday transactions faster and easier to track. Shoppers no longer need to carry coins or wait for change, and automatic bank statements help households monitor monthly budgets more accurately. In addition, electronic records reduce tax evasion and make businesses less vulnerable to physical theft.\n\nHowever, a purely cashless society carries clear drawbacks. When power grids or banking networks experience an outage, citizens cannot purchase even basic groceries. Furthermore, every digital transaction leaves a permanent data trail, raising legitimate privacy concerns. As a result, elderly residents or low-income groups without reliable smartphone access risk being excluded from everyday commerce.\n\nOverall, the benefits of digital payments outweigh the downsides only if cash remains available as a backup. A hybrid approach protects both modern efficiency and financial inclusion."
+    },
+    {
+      "id": "ek-essay-problem-solution-plastik",
+      "seviye": "B1+",
+      "tur": "Essay · Problem & Çözüm",
+      "baslik": "Single-Use Plastic Waste: Causes and Practical Solutions",
+      "trBaslik": "Tek Kullanımlık Plastik Atığı: Nedenleri ve Uygulanabilir Çözümler",
+      "aciklama": "Günlük hayatta plastik atıkların neden arttığını ve hem bireylerin hem yönetimlerin alabileceği 2 somut çözümü yaz.",
+      "kelimeMin": 200,
+      "kelimeMax": 260,
+      "hedefYapi": "Problem-solution structure + conditionals + recommendation modals",
+      "baglaclar": ["due to", "consequently", "one effective solution", "moreover", "to sum up"],
+      "iskelet": [
+        "1. Giriş: Tek kullanımlık plastik sorununun kapsamı ve çözümün iki ayaklı (yönetim + tüketici) olduğu.",
+        "2. Gövde 1 (Sorun/Nedenler): Paket servis, ucuz ambalaj ve yetersiz geri dönüşüm altyapısı.",
+        "3. Gövde 2 (Çözümler): Depozito/iade sistemleri + sürdürülebilir ambalaj zorunluluğu + bireysel alışkanlık.",
+        "4. Sonuç: Küçük bireysel adımlar + güçlü kurallar birleşirse kalıcı değişim."
+      ],
+      "baslangiclar": [
+        "Single-use plastics have become one of the most visible environmental challenges of modern life.",
+        "This growing waste problem stems largely from ...",
+        "One effective solution would be for governments to ...",
+        "To sum up, curbing plastic pollution requires both policy reform and everyday habit shifts."
+      ],
+      "kaliplar": ["single-use packaging", "deposit-return scheme", "biodegradable alternatives", "shared responsibility"],
+      "model": "Single-use plastics have become one of the most visible environmental challenges of modern urban life. Because disposable packaging is cheap and convenient, millions of tons of bottles, bags, and food containers end up in landfills and oceans every year. Addressing this crisis requires practical action from both governments and consumers.\n\nThe root of the problem lies in fast-paced consumption habits and low production costs. Due to busy schedules, urban residents frequently order takeaway meals and bottled drinks without considering the packaging left behind. Consequently, municipal recycling centers are often overwhelmed, and a large share of plastic waste is never actually recycled.\n\nOne effective solution is introducing nationwide deposit-return schemes for plastic bottles and stricter rules on unnecessary supermarket packaging. Countries that add a small refundable fee to bottles routinely achieve recycling rates above eighty percent. Moreover, consumers can make a measurable difference by carrying reusable bottles and fabric bags, signaling to brands that sustainable options are in demand.\n\nTo sum up, blaming individuals alone will not solve plastic pollution. When smart government incentives are paired with consistent daily habits, communities can dramatically reduce waste."
+    },
+    {
+      "id": "ek-essay-cause-effect-uyku",
+      "seviye": "B2",
+      "tur": "Essay · Neden & Sonuç",
+      "baslik": "Why Are Modern Adults Sleeping Less, and What Are the Effects?",
+      "trBaslik": "Modern Yetişkinler Neden Daha Az Uyuyor ve Bunun Etkileri Neler?",
+      "aciklama": "Kronik uykusuzluğun temel nedenlerini (ekran, iş stresi) ve sağlık/verimlilik üzerindeki sonuçlarını neden-sonuç bağlaçlarıyla incele.",
+      "kelimeMin": 200,
+      "kelimeMax": 260,
+      "hedefYapi": "Cause-and-effect connectors (stem from, lead to, result in)",
+      "baglaclar": ["primarily because", "in addition", "as a consequence", "therefore", "in short"],
+      "iskelet": [
+        "1. Giriş: Uyku süresindeki düşüşün küresel bir sağlık eğilimine dönüşmesi.",
+        "2. Gövde 1 (Nedenler): Gece ekran maruziyeti, mesai sonrası e-postalar ve geç saat kültürü.",
+        "3. Gövde 2 (Sonuçlar): Odak kaybı, ruh hâli dalgalanması, uzun vadeli kalp/metabolizma riskleri.",
+        "4. Sonuç: Uykunun lüks değil performansın temeli olduğu."
+      ],
+      "baslangiclar": [
+        "Despite widespread awareness of its benefits, quality sleep has become increasingly rare among working adults.",
+        "This decline occurs primarily because ...",
+        "As a consequence of chronic sleep deprivation, ...",
+        "In short, treating rest as a core pillar of health rather than wasted time is essential."
+      ],
+      "kaliplar": ["sleep deprivation", "blue light exposure", "blurred work boundaries", "cognitive performance"]
+    },
+    {
+      "id": "ek-essay-compare-startup-kurumsal",
+      "seviye": "B1+",
+      "tur": "Essay · Karşılaştırma",
+      "baslik": "Working at a Startup vs. a Large Corporation",
+      "trBaslik": "Startup'ta Çalışmak mı, Büyük Kurumsal Şirkette Çalışmak mı?",
+      "aciklama": "İki çalışma ortamını öğrenme hızı, iş güvencesi, rol çeşitliliği ve kariyer hedefleri açısından karşılaştır.",
+      "kelimeMin": 180,
+      "kelimeMax": 240,
+      "hedefYapi": "Comparison & contrast structures (whereas, while, in contrast, similarly)",
+      "baglaclar": ["whereas", "while", "in contrast", "similarly", "ultimately"],
+      "iskelet": [
+        "1. Giriş: Kariyerin farklı dönemlerinde iki seçeneğin de cazibesi.",
+        "2. Gövde 1 (Startup): Hızlı öğrenme, geniş sorumluluk, belirsizlik riski.",
+        "3. Gövde 2 (Kurumsal): Yapılandırılmış eğitim, istikrar, daha dar uzmanlık ve yavaş süreçler.",
+        "4. Sonuç: En iyi seçim kişinin mevcut kariyer aşamasına ve risk iştahına bağlıdır."
+      ],
+      "baslangiclar": [
+        "Choosing between a fast-growing startup and an established corporation is a classic career dilemma.",
+        "Whereas startups offer rapid autonomy and variety, large companies typically provide ...",
+        "In contrast, corporate environments excel at ...",
+        "Ultimately, neither path is universally superior; the right fit depends on ..."
+      ],
+      "kaliplar": ["wear many hats", "job security", "structured mentorship", "risk tolerance"]
+    }
+  ],
+  "rehber": [
+    {
+      "id": "yazma-sureci",
+      "sira": 1,
+      "ikon": "🧭",
+      "baslik": "4 Adımlı Yazma Süreci (İlk Seferde Mükemmel Yazmaya Çalışma!)",
+      "ozet": "İyi yazarlar ilk taslakta hatasız yazmaz; düşünme, yazma ve düzeltme adımlarını birbirinden ayırır.",
+      "adimlar": [
+        { "baslik": "1. Ön Hazırlık (Prewriting — 3 dk)", "aciklama": "Hemen cümle kurmaya atlama. Önce 3–4 ana fikir ve 2 somut örnek not al (liste veya kısa maddeler)." },
+        { "baslik": "2. İlk Taslak (First Draft — 10–15 dk)", "aciklama": "İçindeki eleştirmeni sustur. Gramer veya mükemmel kelime için durma; akışı kesmeden taslağı bitir." },
+        { "baslik": "3. İçerik Revizesi (Revising — 4 dk)", "aciklama": "Büyük resme bak: Ana fikrim net mi? Her paragraf tek bir fikri mi anlatıyor? Örneklerim yeterince somut mu?" },
+        { "baslik": "4. Dil & Noktalama Kontrolü (Editing — 3 dk)", "aciklama": "Son olarak mikro hatalara bak: Zaman uyumu, tekil/çoğul (-s), virgül hataları (comma splice) ve gereksiz kelime tekrarları." }
+      ],
+      "ipucu": "En büyük tıkanma sebebi 2. adım (yazma) ile 4. adımı (düzeltme) aynı anda yapmaya çalışmaktır. Önce kaba taslağı çıkar, sonra parlat!"
+    },
+    {
+      "id": "peel-paragraf",
+      "sira": 2,
+      "ikon": "🧱",
+      "baslik": "Kusursuz Paragraf Formülü: PEEL & 4 Temel İlke",
+      "ozet": "Her iyi İngilizce paragraf tek bir net fikirle başlar, somut kanıtla desteklenir ve akıcı biçimde bağlanır.",
+      "adimlar": [
+        { "baslik": "P — Point (Konu Cümlesi / Topic Sentence)", "aciklama": "Paragrafın ilk cümlesi okuyucuya tek bakışta ne anlatacağını söyler. Örn: 'Remote work significantly improves daily productivity for focused tasks.'" },
+        { "baslik": "E — Evidence / Example (Somut Kanıt veya Örnek)", "aciklama": "Genel lafta kalma; istatistik, gözlem veya somut bir durum ver. Örn: 'For instance, employees save an average of one hour per day by skipping peak-hour commutes.'" },
+        { "baslik": "E — Explain (Açıkla: Neden / Nasıl?)", "aciklama": "Örneğin ana fikri NASIL kanıtladığını açıkla. Örn: 'Without travel fatigue and constant desk interruptions, workers can complete deep tasks more accurately.'" },
+        { "baslik": "L — Link (Bağla / Özetle)", "aciklama": "Paragrafı ana teze bağla veya sonraki paragrafa köprü kur. Örn: 'As a result, flexible schedules often benefit both employee well-being and company output.'" }
+      ],
+      "ipucu": "4 Revize Testi (Four Bases): (1) Unity — konu dışı cümle yok, (2) Support — somut örnek var, (3) Coherence — bağlaçlarla akıyor, (4) Sentence Skills — cümle ve noktalama temiz."
+    },
+    {
+      "id": "essay-mimarisi",
+      "sira": 3,
+      "ikon": "🏛️",
+      "baslik": "Essay Mimarisi ve 5 Temel Soru Tipi (IELTS / Akademik)",
+      "ozet": "250 kelimelik bir deneme (4 paragraf) rastgele yazılmaz; giriş-gövde-sonuç oranları nettir.",
+      "adimlar": [
+        { "baslik": "Giriş (~40–50 kelime)", "aciklama": "1) Konuyu kendi kelimelerinle yeniden ifade et (Paraphrase) + 2) Net tez cümlesi (Thesis Statement: duruşun ve yol haritan)." },
+        { "baslik": "Gövde Paragraf 1 & 2 (her biri ~85–100 kelime)", "aciklama": "Her gövde paragrafı 1 ana argümanı PEEL yapısıyla derinleştirir. 5 yüzeysel fikir yerine 2 iyi geliştirilmiş fikir çok daha yüksek puan getirir." },
+        { "baslik": "Sonuç (~35–45 kelime)", "aciklama": "Tezini farklı kelimelerle yeniden söyle ve ana noktaları 1 cümlede özetle. Sonuçta ASLA yepyeni bir argüman açma!" },
+        { "baslik": "5 Soru Tipi: Opinion · Both Views · Adv/Disadv · Problem/Solution · Cause/Effect", "aciklama": "Soruyu iki kez oku: 'Discuss both views AND give your opinion' diyorsa sadece tek tarafı yazmak puanı ciddi düşürür." }
+      ],
+      "ipucu": "Soru kökündeki kelimeleri girişte birebir kopyalama (paraphrase et): 'many people think' → 'it is widely argued that'."
+    },
+    {
+      "id": "paragraf-desenleri",
+      "sira": 4,
+      "ikon": "🧩",
+      "baslik": "Fikrini Geliştirecek 6 Pratik Paragraf Deseni",
+      "ozet": "'Ne yazacağımı bulamıyorum' dediğinde fikrini şu 6 kalıptan biriyle anında genişletebilirsin:",
+      "adimlar": [
+        { "baslik": "Örnekleme (Exemplification)", "aciklama": "Genel bir iddiayı 2–3 somut örnekle kanıtla: 'For example...', 'A striking illustration of this is...'" },
+        { "baslik": "Neden–Sonuç (Cause & Effect)", "aciklama": "Bir olayın kök sebebini veya zincirleme sonucunu göster: 'This stems from...', 'Consequently, ...'" },
+        { "baslik": "Karşılaştırma & Zıtlık (Compare / Contrast)", "aciklama": "İki seçeneği (online vs yüz yüze, şehir vs kasaba) yan yana koy: 'Whereas X..., Y...'" },
+        { "baslik": "Süreç / Adım Adım (Process)", "aciklama": "Bir şeyin nasıl yapıldığını sırayla anlat: 'First...', 'Next...', 'Once that is complete, ...'" },
+        { "baslik": "Problem & Çözüm (Problem–Solution)", "aciklama": "Önce sorunun gerçek etkisini çiz, ardından uygulanabilir 2 çözüm öner: 'One practical remedy is to...'" },
+        { "baslik": "Argüman & Karşı Görüş Çürütme (Argument)", "aciklama": "Karşı tarafın en güçlü itirazını kabul et ('Admittedly...'), sonra neden kendi görüşünün ağır bastığını göster ('Nevertheless...')." }
+      ],
+      "ipucu": "Karşı görüşü kabul edip yanıtlamak (Concession: 'While it is true that..., ...') yazını bir anda B1'den B2–C1 olgunluğuna taşır."
+    },
+    {
+      "id": "noktalama-rehberi",
+      "sira": 5,
+      "ikon": "✏️",
+      "baslik": "Noktalama ve Cümle Bütünlüğü Rehberi",
+      "ozet": "İngilizce yazıda en çok puan kıran 4 teknik hata: virgül yapıştırması (comma splice), yarım cümle (fragment), apostrof ve aşırı uzun cümleler.",
+      "adimlar": [
+        { "baslik": "Comma Splice Yapma!", "aciklama": "İki tam cümleyi SADECE virgülle bağlayamazsın. ✗ 'I was tired, I went home.' → ✓ 'I was tired, so I went home.' veya 'I was tired; I went home.' veya nokta koy." },
+        { "baslik": "Giriş İfadesinden Sonra Virgül Koy", "aciklama": "Cümle bağlaç veya zaman ifadesiyle başlıyorsa virgül koy: 'However, ...', 'In recent years, ...', 'Although it rained, we still went out.'" },
+        { "baslik": "Fragment (Yarım Cümle) Bırakma", "aciklama": "✗ 'Because I wanted to learn faster.' tek başına tam cümle değildir! Ana cümleye bağla: ✓ 'I practiced daily because I wanted to learn faster.'" },
+        { "baslik": "its vs. it's ve Noktalı Virgül (;)", "aciklama": "'it's' = it is / it has. 'its' = onun (iyelik). Noktalı virgül (;) yakından ilişkili iki tam cümleyi zarifçe birleştirir." }
+      ],
+      "ipucu": "Bir cümle 25–30 kelimeyi geçiyorsa durup kontrol et: Muhtemelen iki net cümleye bölmek anlamı çok daha berrak yapar."
+    },
+    {
+      "id": "turkce-tuzaklar",
+      "sira": 6,
+      "ikon": "⚠️",
+      "baslik": "Türkçeden İngilizce Yazarken En Sık 6 Tuzak",
+      "ozet": "Türkçe düşünme alışkanlığından kaynaklanan bu 6 hatayı temizlemek yazını anında doğal hâle getirir:",
+      "adimlar": [
+        { "baslik": "1. Çift Bağlaç Hatası (Although ... but)", "aciklama": "Türkçede '...mesine rağmen ama...' gibi duyulsa da İngilizcede ikisi aynı cümlede olmaz! ✗ 'Although it was hard, but I finished.' → ✓ 'Although it was hard, I finished.'" },
+        { "baslik": "2. 'According to me' Tuzağı", "aciklama": "'According to' başkaları/kaynaklar için kullanılır ('According to a study'). Kendi fikrin için ✓ 'In my view / In my opinion / From my perspective' de." },
+        { "baslik": "3. Özne Unutmak (It / There)", "aciklama": "İngilizcede öznesiz cümle olmaz. ✗ 'Is very important to read.' → ✓ 'It is very important to read.'" },
+        { "baslik": "4. 'Very + Sıfat' Aşırı Kullanımı", "aciklama": "'very big', 'very good', 'very bad' yerine tek güçlü kelime seç: 'significant', 'beneficial', 'detrimental'." },
+        { "baslik": "5. Because vs. Because of", "aciklama": "'because' + tam cümle ('because it rained'); 'because of' / 'due to' + isim ('because of the rain')." },
+        { "baslik": "6. Tekil/Çoğul Sayılamayan İsimler", "aciklama": "✗ 'informations, advices, equipments, homeworks' → ✓ 'information, advice, equipment, homework' (çoğul -s almaz!)." }
+      ],
+      "ipucu": "Yazını bitirince 60 saniye boyunca sadece bu 6 madde için metnini taramak hatalarının yarısını tek başına yakalar."
+    }
+  ],
+  "baglacBankasi": [
+    {
+      "kategori": "Giriş & Tez Kurma",
+      "ogeler": [
+        { "en": "In recent years, ... has become a widely debated issue.", "tr": "Son yıllarda ... geniş çapta tartışılan bir konu hâline geldi.", "not": "Essay açılış cümlesi (Hook)" },
+        { "en": "While some argue that X, I firmly believe that Y.", "tr": "Bazıları X'i savunsa da ben kesinlikle Y'ye inanıyorum.", "not": "Net tez cümlesi (Thesis)" },
+        { "en": "This essay will examine both perspectives before presenting a balanced conclusion.", "tr": "Bu deneme dengeli bir sonuca varmadan önce her iki bakış açısını inceleyecektir.", "not": "Both Views girişi" }
+      ]
+    },
+    {
+      "kategori": "Ekleme & Geliştirme",
+      "ogeler": [
+        { "en": "Furthermore, / Moreover,", "tr": "Dahası / Üstelik", "not": "Cümle başında virgülle; ikinci güçlü argümanı ekler" },
+        { "en": "In addition to [noun/V-ing], ...", "tr": "...'ya ek olarak", "not": "İsim veya -ing alır: 'In addition to saving time, ...'" },
+        { "en": "Not only does X ..., but it also ...", "tr": "X yalnızca ... yapmakla kalmaz, aynı zamanda ...", "not": "B2–C1 devrik vurgu yapısı" }
+      ]
+    },
+    {
+      "kategori": "Zıtlık & Karşı Görüş",
+      "ogeler": [
+        { "en": "However, / Nevertheless,", "tr": "Ancak / Yine de", "not": "Yeni cümle başında virgülle kullanılır" },
+        { "en": "Although / Even though + [cümle], ...", "tr": "... olmasına rağmen", "not": "Aynı cümlede 'but' KULLANMA!" },
+        { "en": "Despite / In spite of + [isim / V-ing], ...", "tr": "...'ya rağmen", "not": "Örn: 'Despite the high cost, ...'" },
+        { "en": "On the one hand, ... / On the other hand, ...", "tr": "Bir yandan ... / Diğer yandan ...", "not": "İki yönlü tartışmada mükemmel çift" },
+        { "en": "Whereas / While X ..., Y ...", "tr": "X ... iken, Y ...", "not": "İki durumu tek cümlede karşılaştırır" }
+      ]
+    },
+    {
+      "kategori": "Neden & Sonuç",
+      "ogeler": [
+        { "en": "Consequently, / Therefore, / As a result,", "tr": "Sonuç olarak / Bu nedenle", "not": "Önceki cümlenin sonucunu bağlar" },
+        { "en": "Due to / Owing to + [isim], ...", "tr": "... nedeniyle / yüzünden", "not": "Resmî yazıda 'because of' alternatifi" },
+        { "en": "This stems from ... / This leads to ...", "tr": "Bu ...'dan kaynaklanır / Bu ...'ya yol açar", "not": "Bağlaç tekrarı olmadan fiille neden-sonuç kurar" }
+      ]
+    },
+    {
+      "kategori": "Örnekleme & Kanıt",
+      "ogeler": [
+        { "en": "For instance, / For example,", "tr": "Örneğin", "not": "PEEL'in 2. adımı (Evidence)" },
+        { "en": "A clear illustration of this is ...", "tr": "Bunun net bir örneği ...", "not": "'For example' tekrarını kırar" },
+        { "en": "Specifically, / In particular,", "tr": "Özellikle / Somut olarak", "not": "Genel fikri daraltıp somutlaştırır" }
+      ]
+    },
+    {
+      "kategori": "Yumuşatma (Hedging — Akademik Ton)",
+      "ogeler": [
+        { "en": "tend to / are likely to", "tr": "... eğilimindedir / ... olasılığı yüksektir", "not": "'Always / everyone' gibi abartılı genellemelerden kaçınmanı sağlar" },
+        { "en": "To a large extent, / To some extent,", "tr": "Büyük ölçüde / Bir ölçüde", "not": "Nüanslı ve olgun görüş belirtir" },
+        { "en": "Arguably, / It appears that ...", "tr": "Tartışılabilir biçimde / Görünüşe göre ...", "not": "B2–C1 akademik ton" }
+      ]
+    },
+    {
+      "kategori": "Sonuç & Kapanış",
+      "ogeler": [
+        { "en": "In conclusion, / To sum up,", "tr": "Sonuç olarak / Özetlemek gerekirse", "not": "Son paragraf açılışı" },
+        { "en": "Ultimately, / All things considered,", "tr": "Nihayetinde / Her şey göz önüne alındığında", "not": "Doğal ve akıcı kapanış" },
+        { "en": "Provided that ..., ... will ...", "tr": "... olması koşuluyla, ... olacaktır", "not": "Koşullu güçlü kapanış cümlesi" }
+      ]
+    }
+  ],
+  "cumleGelistirme": [
+    {
+      "id": "cg-01",
+      "beceri": "Gereksiz Kelime Temizleme",
+      "zayif": "There are many people in the world today who think that remote work is very good.",
+      "guclu": "Many people today view remote work as highly beneficial.",
+      "neden": "'There are many people who...' gibi boş dolgu kelimelerini atmak cümleyi yarı yarıya kısaltır ve çok daha güçlü kılar.",
+      "ipucu": "'There are X who...' yerine doğrudan özneyle başla + 'very good' yerine 'beneficial'."
+    },
+    {
+      "id": "cg-02",
+      "beceri": "Hata Düzeltme (Comma Splice)",
+      "zayif": "Public transport is cheaper, it also reduces air pollution in big cities.",
+      "guclu": "Public transport is not only cheaper, but it also reduces urban air pollution.",
+      "neden": "İki tam cümle yalnızca virgülle birleştirilemez (comma splice). 'Not only... but also' hem hatayı çözer hem B2 seviyesi kazandırır.",
+      "ipucu": "İki olumlu özelliği tek güçlü yapıda birleştir."
+    },
+    {
+      "id": "cg-03",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "Although learning a language takes time, but it opens many doors.",
+      "guclu": "Although learning a language takes time, it opens numerous doors.",
+      "neden": "İngilizcede 'although' ve 'but' aynı cümlede birlikte kullanılmaz; biri yeterlidir.",
+      "ipucu": "Çift bağlaçtan birini çıkar."
+    },
+    {
+      "id": "cg-04",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "Technology is changing fast. Schools must update their programs. Students need modern skills.",
+      "guclu": "Because technology is evolving rapidly, schools must update their curricula to equip students with modern skills.",
+      "neden": "Art arda gelen 3 kısa ve kopuk cümle (choppy sentences) neden-sonuç ve amaç ('to equip...') ilişkisiyle akıcı bir cümleye dönüştü.",
+      "ipucu": "3 ayrı cümleyi 'Because ... to ...' ile bağla."
+    },
+    {
+      "id": "cg-05",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "Social media has a very big bad effect on young people's sleep.",
+      "guclu": "Excessive social media use has a detrimental impact on adolescents' sleep quality.",
+      "neden": "'very big bad effect' → 'detrimental impact' ve 'young people' → 'adolescents' çok daha keskin ve profesyoneldir.",
+      "ipucu": "'very + sıfat' yerine tek bir güçlü sıfat seç."
+    },
+    {
+      "id": "cg-06",
+      "beceri": "Gereksiz Kelime Temizleme",
+      "zayif": "The government needs to make an improvement to the healthcare system.",
+      "guclu": "The government needs to improve the healthcare system.",
+      "neden": "'make an improvement to' → 'improve', 'give an explanation' → 'explain', 'do an analysis of' → 'analyze'. Doğrudan fiil her zaman daha nettir.",
+      "ipucu": "İsimleşmiş ağır kalıbı tek güçlü fiile çevir."
+    },
+    {
+      "id": "cg-07",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "According to me, cities need more parks and less traffic.",
+      "guclu": "In my view, cities need more green spaces and less congestion.",
+      "neden": "'According to me' İngilizcede doğal değildir; kendi görüşün için 'In my view / In my opinion' kullan.",
+      "ipucu": "'According to' yerine kendi görüş kalıbı kullan."
+    },
+    {
+      "id": "cg-08",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "Working out every day is good for your body and makes you feel less stressed.",
+      "guclu": "Daily exercise boosts physical health while significantly alleviating stress.",
+      "neden": "'is good for' ve 'makes you feel' yerine 'boosts' ve 'alleviates' gibi yüksek değerlikli fiiller kullanıldı.",
+      "ipucu": "'good for' yerine 'boost / enhance / strengthen' dene."
+    },
+    {
+      "id": "cg-09",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "He read the instructions carefully. Then he assembled the desk in twenty minutes.",
+      "guclu": "Having read the instructions carefully, he assembled the desk in twenty minutes.",
+      "neden": "Participle clause ('Having + V3') kronolojik iki eylemi C1 düzeyinde zarifçe birleştirir.",
+      "ipucu": "'Having + V3' yapısıyla tek cümlede akıcı bağla."
+    },
+    {
+      "id": "cg-10",
+      "beceri": "Yumuşatma (Hedging)",
+      "zayif": "Everyone who uses smartphones gets addicted and stops reading books.",
+      "guclu": "Heavy smartphone users often struggle to maintain deep reading habits.",
+      "neden": "'Everyone' gibi aşırı kesin genellemeler akademik ve iş yazısında inandırıcılığı düşürür; 'often / tend to' ile nüans kat.",
+      "ipucu": "'Everyone / always' yerine 'often / many / tend to' kullan."
+    },
+    {
+      "id": "cg-11",
+      "beceri": "Hata Düzeltme (Fragment)",
+      "zayif": "Many startups fail in their first year. Because they run out of cash too quickly.",
+      "guclu": "Many startups fail in their first year because they run out of cash too quickly.",
+      "neden": "'Because...' ile başlayan yan cümle tek başına cümle (fragment) olarak bırakılmamalıdır.",
+      "ipucu": "Noktayı kaldırıp neden cümlesini ana cümleye bağla."
+    },
+    {
+      "id": "cg-12",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "There are a lot of things that cause climate change.",
+      "guclu": "Several key factors accelerate climate change.",
+      "neden": "'a lot of things' fazla belirsiz ve konuşma dilidir; 'several key factors' çok daha net ve keskindir.",
+      "ipucu": "'things' yerine 'factors / aspects / challenges / issues' kullan."
+    },
+    {
+      "id": "cg-13",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "The new policy is expensive. However, it will save energy in the long term.",
+      "guclu": "Despite its high upfront cost, the new policy will conserve energy in the long run.",
+      "neden": "'Despite + isim öbeği' zıtlığı çok daha yoğun ve akıcı ifade eder.",
+      "ipucu": "'Despite + noun phrase' yapısını kullan."
+    },
+    {
+      "id": "cg-14",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "She gave me many useful advices and informations before my interview.",
+      "guclu": "She gave me plenty of useful advice and information before my interview.",
+      "neden": "'advice' ve 'information' sayılamayan isimlerdir; çoğul -s ve 'many' almazlar ('a piece of advice' veya 'some/plenty of advice').",
+      "ipucu": "Sayılamayan isimlerden -s ve 'many' kaldır."
+    },
+    {
+      "id": "cg-15",
+      "beceri": "Gereksiz Kelime Temizleme",
+      "zayif": "In today's modern society in which we currently live, people are very busy.",
+      "guclu": "In modern society, people lead increasingly hectic lives.",
+      "neden": "'today's + modern + currently live' aynı anlamı 3 kez tekrarlıyor (redundancy). Gereksiz tekrarları kes!",
+      "ipucu": "Aynı anlama gelen tekrarlı ifadeleri tek temiz ifadeye indir."
+    },
+    {
+      "id": "cg-16",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "People rarely think about how much water is used to produce a pair of jeans.",
+      "guclu": "Rarely do consumers consider how much water is required to produce a single pair of jeans.",
+      "neden": "Olumsuz zarfla başa çekilen devrik yapı ('Rarely do...') giriş veya vurgu cümlelerine güçlü bir C1 etkisi katar.",
+      "ipucu": "'Rarely' kelimesini cümle başına alıp devrik yapı kur."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "_not": "Ulter Phrasal Verbs & Günlük Kalıplar veri havuzu (%100 özgün cümle ve açıklamalar, ADR-0003). Yüksek sıklıklı konuşma phrasal verb'leri (PHaVE List / Garnier & Schmitt 2015 yaklaşımıyla) + sık kullanılan eşdizimler ve günlük deyimler.",
+  "phrasalVerbs": [
+    { "id": "pv-figure-out", "ifade": "figure out", "kok": "diğer", "seviye": "A2", "tema": "Sorun Çözme", "ayrilabilir": true, "tr": "çözmek, anlamak, mantığını kavramak", "esAnlam": "understand / solve", "ornekler": [
+      { "en": "I can't figure out why my laptop won't connect to Wi-Fi.", "tr": "Laptopumun neden Wi-Fi'a bağlanmadığını bir türlü çözemiyorum." },
+      { "en": "Don't worry, we'll figure it out together.", "tr": "Merak etme, bunu birlikte halledeceğiz." }
+    ]},
+    { "id": "pv-find-out", "ifade": "find out", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": true, "tr": "öğrenmek, bilgi edinmek, ortaya çıkarmak", "esAnlam": "discover / learn", "ornekler": [
+      { "en": "I just found out that the train leaves ten minutes earlier.", "tr": "Trenin on dakika erken kalktığını yeni öğrendim." },
+      { "en": "Can you find out what time the museum closes?", "tr": "Müzenin saat kaçta kapandığını öğrenebilir misin?" }
+    ]},
+    { "id": "pv-come-up-with", "ifade": "come up with", "kok": "come", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "(fikir/çözüm) üretmek, aklına gelmek", "esAnlam": "think of / invent", "ornekler": [
+      { "en": "She came up with a brilliant idea for the weekend trip.", "tr": "Hafta sonu gezisi için harika bir fikir buldu." },
+      { "en": "We need to come up with a backup plan just in case.", "tr": "Her ihtimale karşı bir yedek plan üretmemiz gerekiyor." }
+    ]},
+    { "id": "pv-come-across", "ifade": "come across", "kok": "come", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "tesadüfen karşılaşmak, denk gelmek", "esAnlam": "find by chance", "ornekler": [
+      { "en": "I came across a great podcast about habit building yesterday.", "tr": "Dün alışkanlık oluşturma üzerine harika bir podcast'e denk geldim." },
+      { "en": "While cleaning my desk, I came across my old student ID.", "tr": "Masamı temizlerken eski öğrenci kimliğime rastladım." }
+    ]},
+    { "id": "pv-come-up", "ifade": "come up", "kok": "come", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "ortaya çıkmak, gündeme gelmek, beklenmedik iş çıkmak", "esAnlam": "arise / happen unexpectedly", "ornekler": [
+      { "en": "Sorry I have to cancel — something urgent came up at work.", "tr": "İptal etmek zorundayım kusura bakma — işte acil bir şey çıktı." },
+      { "en": "Your name came up during our meeting this morning.", "tr": "Bu sabahki toplantıda senin adın geçti." }
+    ]},
+    { "id": "pv-get-along-with", "ifade": "get along with", "kok": "get", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "iyi geçinmek, anlaşmak", "esAnlam": "have a good relationship", "ornekler": [
+      { "en": "I'm lucky because I get along really well with my coworkers.", "tr": "Şanslıyım çünkü iş arkadaşlarımla çok iyi anlaşıyorum." },
+      { "en": "Do you get along with your neighbors?", "tr": "Komşularınla aran iyi mi?" }
+    ]},
+    { "id": "pv-get-over", "ifade": "get over", "kok": "get", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "atlatmak (hastalık, üzüntü, şok)", "esAnlam": "recover from", "ornekler": [
+      { "en": "It took me almost a week to get over that cold.", "tr": "O soğuk algınlığını atlatmam neredeyse bir hafta sürdü." },
+      { "en": "She was disappointed at first, but she got over it quickly.", "tr": "Başta hayal kırıklığına uğradı ama çabuk atlattı." }
+    ]},
+    { "id": "pv-get-back-to", "ifade": "get back to", "kok": "get", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "geri dönüş yapmak (telefon/e-posta)", "esAnlam": "reply later", "ornekler": [
+      { "en": "Let me check my calendar and get back to you this afternoon.", "tr": "Takvimime bakıp bu öğleden sonra sana geri döneyim." },
+      { "en": "Sorry it took me so long to get back to you.", "tr": "Sana geri dönmem bu kadar uzun sürdüğü için kusura bakma." }
+    ]},
+    { "id": "pv-get-into", "ifade": "get into", "kok": "get", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "merak sarmak, ilgi duymaya başlamak", "esAnlam": "become interested in", "ornekler": [
+      { "en": "I recently got into specialty coffee and bought a grinder.", "tr": "Son zamanlarda nitelikli kahveye merak sardım ve öğütücü aldım." },
+      { "en": "How did you get into running marathons?", "tr": "Maraton koşmaya nasıl başladın?" }
+    ]},
+    { "id": "pv-get-around", "ifade": "get around", "kok": "get", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": false, "tr": "(şehirde) dolaşmak, ulaşım sağlamak", "esAnlam": "travel around a place", "ornekler": [
+      { "en": "It's super easy to get around Amsterdam by bike.", "tr": "Amsterdam'da bisikletle dolaşmak çok kolay." },
+      { "en": "Without a car, how do you usually get around?", "tr": "Arabasız genelde ulaşımı nasıl sağlıyorsun?" }
+    ]},
+    { "id": "pv-give-up", "ifade": "give up", "kok": "give", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": true, "tr": "vazgeçmek, bırakmak (alışkanlık veya çaba)", "esAnlam": "quit / stop trying", "ornekler": [
+      { "en": "Don't give up just because the first week feels hard.", "tr": "Sadece ilk hafta zor geliyor diye sakın vazgeçme." },
+      { "en": "He gave up drinking sugary sodas last month.", "tr": "Geçen ay şekerli gazlı içecekleri bıraktı." }
+    ]},
+    { "id": "pv-look-forward-to", "ifade": "look forward to", "kok": "look", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "dört gözle beklemek (+ V-ing alır!)", "esAnlam": "be excited about", "ornekler": [
+      { "en": "I'm really looking forward to seeing you this weekend.", "tr": "Bu hafta sonu seni görmeyi dört gözle bekliyorum." },
+      { "en": "We look forward to hearing from you soon.", "tr": "Sizden yakında haber almayı bekliyoruz." }
+    ]},
+    { "id": "pv-look-up", "ifade": "look up", "kok": "look", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": true, "tr": "sözlükte/internette arayıp bakmak", "esAnlam": "search for info", "ornekler": [
+      { "en": "If you don't know the word, look it up after finishing the paragraph.", "tr": "Kelimeyi bilmiyorsan paragrafı bitirdikten sonra sözlükten bak." },
+      { "en": "Let me look up the opening hours of that cafe.", "tr": "O kafenin açılış saatlerine bir bakayım." }
+    ]},
+    { "id": "pv-look-after", "ifade": "look after", "kok": "look", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "ilgilenmek, göz kulak olmak, bakmak", "esAnlam": "take care of", "ornekler": [
+      { "en": "Could you look after my plants while I'm away?", "tr": "Ben yokken bitkilerime göz kulak olabilir misin?" },
+      { "en": "You need to look after your sleep if you want to stay focused.", "tr": "Odaklanmak istiyorsan uykuna dikkat etmelisin." }
+    ]},
+    { "id": "pv-look-into", "ifade": "look into", "kok": "look", "seviye": "B1", "tema": "Sorun Çözme", "ayrilabilir": false, "tr": "araştırmak, incelemek", "esAnlam": "investigate / examine", "ornekler": [
+      { "en": "I'll look into the billing issue and call you back today.", "tr": "Fatura sorununu inceleyip bugün sizi geri arayacağım." },
+      { "en": "We're looking into cheaper flight options for July.", "tr": "Temmuz için daha uygun uçuş seçeneklerini araştırıyoruz." }
+    ]},
+    { "id": "pv-pick-up", "ifade": "pick up", "kok": "pick", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": true, "tr": "1) arabayla almak 2) satın almak 3) kapmak (dil/beceri)", "esAnlam": "collect / learn naturally", "ornekler": [
+      { "en": "I can pick you up from the airport at six.", "tr": "Seni saat altıda havaalanından alabilirim." },
+      { "en": "She picked up a lot of natural phrases just by watching series.", "tr": "Sadece dizi izleyerek bir sürü doğal kalıp kaptı." }
+    ]},
+    { "id": "pv-put-off", "ifade": "put off", "kok": "put", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": true, "tr": "ertelemek (+ V-ing alır!)", "esAnlam": "postpone / delay", "ornekler": [
+      { "en": "Stop putting off that dentist appointment!", "tr": "O dişçi randevusunu ertelemeyi bırak artık!" },
+      { "en": "We had to put the picnic off because of the heavy rain.", "tr": "Şiddetli yağmur yüzünden pikniği ertelemek zorunda kaldık." }
+    ]},
+    { "id": "pv-put-up-with", "ifade": "put up with", "kok": "put", "seviye": "B2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "katlanmak, tahammül etmek", "esAnlam": "tolerate", "ornekler": [
+      { "en": "I can't put up with this loud construction noise anymore.", "tr": "Bu yüksek inşaat gürültüsüne artık katlanamıyorum." },
+      { "en": "She's very patient — I don't know how she puts up with that commute.", "tr": "Çok sabırlı — o trafiğe nasıl tahammül ediyor bilmiyorum." }
+    ]},
+    { "id": "pv-run-out-of", "ifade": "run out of", "kok": "run", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "tükenmek, bitmek (kahve, zaman, şarj)", "esAnlam": "have none left", "ornekler": [
+      { "en": "We ran out of coffee beans, so I need to stop by the store.", "tr": "Kahve çekirdeğimiz bitti, o yüzden markete uğramam gerek." },
+      { "en": "Hurry up, we're running out of time!", "tr": "Acele et, zamanımız tükeniyor!" }
+    ]},
+    { "id": "pv-run-into", "ifade": "run into", "kok": "run", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "1) tesadüfen biriyle karşılaşmak 2) sorunla karşılaşmak", "esAnlam": "meet by chance / encounter", "ornekler": [
+      { "en": "Guess who I ran into at the supermarket today?", "tr": "Bugün süpermarkette kime rastladım tahmin et?" },
+      { "en": "We ran into a small technical problem before the demo.", "tr": "Demodan önce küçük bir teknik sorunla karşılaştık." }
+    ]},
+    { "id": "pv-take-off", "ifade": "take off", "kok": "take", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": true, "tr": "1) (uçak) havalanmak 2) (kıyafet) çıkarmak 3) hızla yükselmek", "esAnlam": "depart / remove", "ornekler": [
+      { "en": "Our flight takes off at 9:15 a.m.", "tr": "Uçağımız sabah 9:15'te kalkıyor." },
+      { "en": "Please take off your shoes at the door.", "tr": "Lütfen ayakkabılarını kapıda çıkar." }
+    ]},
+    { "id": "pv-take-care-of", "ifade": "take care of", "kok": "take", "seviye": "A2", "tema": "Sorun Çözme", "ayrilabilir": false, "tr": "ilgilenmek, halletmek, bakmak", "esAnlam": "handle / care for", "ornekler": [
+      { "en": "Don't worry about the hotel booking, I'll take care of it.", "tr": "Otel rezervasyonunu dert etme, ben hallederim." },
+      { "en": "Take care of yourself and get some rest!", "tr": "Kendine iyi bak ve biraz dinlen!" }
+    ]},
+    { "id": "pv-take-up", "ifade": "take up", "kok": "take", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": true, "tr": "1) yeni bir hobiye başlamak 2) yer/zaman kaplamak", "esAnlam": "start a hobby / occupy", "ornekler": [
+      { "en": "I decided to take up swimming to fix my back pain.", "tr": "Sırt ağrımı düzeltmek için yüzmeye başlamaya karar verdim." },
+      { "en": "This old sofa takes up way too much space.", "tr": "Bu eski koltuk gereğinden fazla yer kaplıyor." }
+    ]},
+    { "id": "pv-turn-out", "ifade": "turn out", "kok": "turn", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "sonuçlanmak, ... olduğu ortaya çıkmak", "esAnlam": "prove to be / end up", "ornekler": [
+      { "en": "I was nervous about the trip, but everything turned out great.", "tr": "Gezi konusunda gergindim ama her şey harika sonuçlandı." },
+      { "en": "It turned out that we lived in the same neighborhood!", "tr": "Aynı mahallede yaşadığımız ortaya çıktı!" }
+    ]},
+    { "id": "pv-turn-down", "ifade": "turn down", "kok": "turn", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": true, "tr": "1) (teklifi) reddetmek 2) (sesi/ısıyı) kısmak", "esAnlam": "refuse / lower volume", "ornekler": [
+      { "en": "He turned down the job offer because the commute was too long.", "tr": "Yol çok uzun olduğu için iş teklifini reddetti." },
+      { "en": "Could you turn the music down a bit? I'm on a call.", "tr": "Müziği biraz kısabilir misin? Telefondayım." }
+    ]},
+    { "id": "pv-turn-up", "ifade": "turn up", "kok": "turn", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": true, "tr": "1) ortaya çıkmak/gelmek 2) (sesi) açmak", "esAnlam": "appear / increase volume", "ornekler": [
+      { "en": "My missing keys finally turned up under the couch.", "tr": "Kayıp anahtarlarım sonunda koltuğun altından çıktı." },
+      { "en": "Turn up the volume — I love this song!", "tr": "Sesi aç — bu şarkıya bayılıyorum!" }
+    ]},
+    { "id": "pv-work-out", "ifade": "work out", "kok": "work", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "1) spor yapmak 2) yolunda gitmek/çözülmek", "esAnlam": "exercise / succeed", "ornekler": [
+      { "en": "I try to work out three times a week after work.", "tr": "İşten sonra haftada üç kez spor yapmaya çalışıyorum." },
+      { "en": "I'm sure everything will work out in the end.", "tr": "Eminim sonunda her şey yoluna girecek." }
+    ]},
+    { "id": "pv-catch-up", "ifade": "catch up", "kok": "diğer", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "1) hasret gidermek/sohbet etmek 2) yetişmek (iş/ders)", "esAnlam": "reconnect / reach same level", "ornekler": [
+      { "en": "Let's grab coffee this weekend and catch up!", "tr": "Bu hafta sonu kahve içip uzun uzun sohbet edelim!" },
+      { "en": "I missed two days, so I'm using Saturday to catch up.", "tr": "İki gün kaçırdım, o yüzden Cumartesiyi yetişmek için kullanıyorum." }
+    ]},
+    { "id": "pv-hang-out", "ifade": "hang out", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "takılmak, birlikte vakit geçirmek", "esAnlam": "spend casual time", "ornekler": [
+      { "en": "We usually hang out at a quiet cafe near the park.", "tr": "Genelde parkın yanındaki sakin bir kafede takılıyoruz." },
+      { "en": "Do you want to hang out after work tomorrow?", "tr": "Yarın işten sonra biraz takılmak ister misin?" }
+    ]},
+    { "id": "pv-check-in", "ifade": "check in", "kok": "check", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": false, "tr": "1) otel/uçuş girişi yapmak 2) hal hatır/durum sormak", "esAnlam": "register / contact briefly", "ornekler": [
+      { "en": "We can check in at the hotel after 2 p.m.", "tr": "Otele öğleden sonra 2'den sonra giriş yapabiliriz." },
+      { "en": "Just checking in to see how your week is going!", "tr": "Haftanın nasıl gittiğini sormak için bir uğradım!" }
+    ]},
+    { "id": "pv-check-out", "ifade": "check out", "kok": "check", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": true, "tr": "1) otelden çıkış yapmak 2) göz atmak/incelemek", "esAnlam": "leave hotel / inspect", "ornekler": [
+      { "en": "We need to check out before 11 a.m.", "tr": "Sabah 11'den önce otelden çıkış yapmamız gerekiyor." },
+      { "en": "You should check out that new bakery on Main Street.", "tr": "Ana caddedeki o yeni fırına mutlaka bir göz atmalısın." }
+    ]},
+    { "id": "pv-break-down", "ifade": "break down", "kok": "break", "seviye": "B1", "tema": "Sorun Çözme", "ayrilabilir": true, "tr": "1) (araba/makine) bozulmak 2) parçalara ayırıp sadeleştirmek", "esAnlam": "stop working / divide into parts", "ornekler": [
+      { "en": "Our car broke down right in the middle of the highway.", "tr": "Arabamız tam otoyolun ortasında bozuldu." },
+      { "en": "Let's break this big project down into smaller steps.", "tr": "Bu büyük projeyi daha küçük adımlara bölelim." }
+    ]},
+    { "id": "pv-end-up", "ifade": "end up", "kok": "diğer", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "sonunda kendini ... yaparken/yerde bulmak", "esAnlam": "eventually reach/do", "ornekler": [
+      { "en": "We planned to stay for an hour, but we ended up talking till midnight.", "tr": "Bir saat kalmayı planladık ama gece yarısına kadar sohbet ettik." },
+      { "en": "If you don't book early, you'll end up paying twice as much.", "tr": "Erken rezervasyon yapmazsan sonunda iki katı ödersin." }
+    ]},
+    { "id": "pv-carry-on", "ifade": "carry on", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "devam etmek, sürdürmek", "esAnlam": "continue", "ornekler": [
+      { "en": "Sorry for the interruption — please carry on.", "tr": "Böldüğüm için kusura bakma — lütfen devam et." },
+      { "en": "Even when it started raining, they carried on walking.", "tr": "Yağmur başladığında bile yürümeye devam ettiler." }
+    ]},
+    { "id": "pv-cut-down-on", "ifade": "cut down on", "kok": "diğer", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "azaltmak (kahve, şeker, ekran süresi)", "esAnlam": "reduce consumption", "ornekler": [
+      { "en": "I'm trying to cut down on caffeine after 3 p.m.", "tr": "Öğleden sonra 3'ten sonra kafeini azaltmaya çalışıyorum." },
+      { "en": "We should cut down on single-use plastic.", "tr": "Tek kullanımlık plastiği azaltmalıyız." }
+    ]},
+    { "id": "pv-keep-up-with", "ifade": "keep up with", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "ayak uydurmak, hızına yetişmek, güncel kalmak", "esAnlam": "stay at the same pace", "ornekler": [
+      { "en": "It's hard to keep up with how fast AI tools are changing.", "tr": "Yapay zekâ araçlarının değişim hızına yetişmek zor." },
+      { "en": "Slow down a bit, I can't keep up with you!", "tr": "Biraz yavaşla, sana yetişemiyorum!" }
+    ]},
+    { "id": "pv-make-up", "ifade": "make up", "kok": "make", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": true, "tr": "1) uydurmak 2) barışmak 3) telafi etmek (make up for)", "esAnlam": "invent / reconcile", "ornekler": [
+      { "en": "Don't make up excuses — just tell the truth.", "tr": "Bahane uydurma — sadece doğruyu söyle." },
+      { "en": "They argued yesterday, but they made up this morning.", "tr": "Dün tartıştılar ama bu sabah barıştılar." }
+    ]},
+    { "id": "pv-set-up", "ifade": "set up", "kok": "set", "seviye": "A2", "tema": "İş & Planlama", "ayrilabilir": true, "tr": "kurmak, ayarlamak (toplantı, hesap, sistem)", "esAnlam": "arrange / establish", "ornekler": [
+      { "en": "Let me set up a quick call for tomorrow morning.", "tr": "Yarın sabah için kısa bir görüşme ayarlayayım." },
+      { "en": "It only took five minutes to set up the new router.", "tr": "Yeni modemi kurmak sadece beş dakika sürdü." }
+    ]},
+    { "id": "pv-show-up", "ifade": "show up", "kok": "diğer", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "çıkagelmek, (buluşmaya) gelmek", "esAnlam": "arrive / appear", "ornekler": [
+      { "en": "He showed up twenty minutes late without texting.", "tr": "Mesaj bile atmadan yirmi dakika geç geldi." },
+      { "en": "Half the battle in learning a language is just showing up every day.", "tr": "Dil öğrenmenin yarısı sadece her gün masaya oturmaktır." }
+    ]},
+    { "id": "pv-sort-out", "ifade": "sort out", "kok": "diğer", "seviye": "B1", "tema": "Sorun Çözme", "ayrilabilir": true, "tr": "çözmek, düzene sokmak, halletmek", "esAnlam": "resolve / organize", "ornekler": [
+      { "en": "Don't stress — customer support sorted everything out.", "tr": "Stres yapma — müşteri hizmetleri her şeyi halletti." },
+      { "en": "I need an hour on Sunday to sort out my files.", "tr": "Dosyalarımı düzene sokmak için Pazar günü bir saate ihtiyacım var." }
+    ]},
+    { "id": "pv-wrap-up", "ifade": "wrap up", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": true, "tr": "toparlayıp bitirmek (iş, toplantı)", "esAnlam": "finish / conclude", "ornekler": [
+      { "en": "Let's wrap up the meeting so everyone can grab lunch.", "tr": "Herkes öğle yemeğine çıkabilsin diye toplantıyı toparlayalım." },
+      { "en": "I'll wrap up this report and email it by five.", "tr": "Bu raporu bitirip beşe kadar e-postayla göndereceğim." }
+    ]},
+    { "id": "pv-go-on", "ifade": "go on", "kok": "go", "seviye": "A2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "1) devam etmek 2) olmak/dönmek (What's going on?)", "esAnlam": "continue / happen", "ornekler": [
+      { "en": "Hey, what's going on? Why is everyone outside?", "tr": "Hey, neler oluyor? Neden herkes dışarıda?" },
+      { "en": "Please go on, I'm listening.", "tr": "Lütfen devam et, dinliyorum." }
+    ]},
+    { "id": "pv-go-through", "ifade": "go through", "kok": "go", "seviye": "B1", "tema": "Sorun Çözme", "ayrilabilir": false, "tr": "1) zor bir süreçten geçmek 2) tek tek gözden geçirmek", "esAnlam": "experience / review", "ornekler": [
+      { "en": "Let's go through the checklist one more time before leaving.", "tr": "Çıkmadan önce kontrol listesini bir kez daha gözden geçirelim." },
+      { "en": "She's been going through a stressful week at work.", "tr": "İşte stresli bir haftadan geçiyor." }
+    ]},
+    { "id": "pv-drop-off", "ifade": "drop off", "kok": "diğer", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": true, "tr": "bırakmak (arabadan indirmek veya paket teslim etmek)", "esAnlam": "deliver / leave someone", "ornekler": [
+      { "en": "Could you drop me off near the metro station?", "tr": "Beni metro istasyonunun yakınında bırakabilir misin?" },
+      { "en": "I need to drop off a package at the post office.", "tr": "Postaneye bir paket bırakmam gerekiyor." }
+    ]},
+    { "id": "pv-follow-up", "ifade": "follow up", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "takip etmek, geri dönüp kontrol etmek", "esAnlam": "check back later", "ornekler": [
+      { "en": "I'll follow up with an email tomorrow morning.", "tr": "Yarın sabah bir e-posta ile takibini yapacağım." },
+      { "en": "Thanks for following up on my application.", "tr": "Başvurumu takip ettiğiniz için teşekkürler." }
+    ]},
+    { "id": "pv-bring-up", "ifade": "bring up", "kok": "diğer", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": true, "tr": "1) konuyu açmak/gündeme getirmek 2) çocuk büyütmek", "esAnlam": "mention a topic / raise", "ornekler": [
+      { "en": "I'm glad you brought that up during the discussion.", "tr": "Tartışma sırasında bu konuyu açmana sevindim." },
+      { "en": "She was brought up in a small town by the sea.", "tr": "Deniz kenarında küçük bir kasabada büyütüldü." }
+    ]},
+    { "id": "pv-calm-down", "ifade": "calm down", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": true, "tr": "sakinleşmek / sakinleştirmek", "esAnlam": "relax / become calm", "ornekler": [
+      { "en": "Take a deep breath and calm down — we'll fix it.", "tr": "Derin bir nefes al ve sakinleş — bunu düzelteceğiz." },
+      { "en": "The wind finally calmed down in the evening.", "tr": "Rüzgâr akşam sonunda dindi." }
+    ]},
+    { "id": "pv-deal-with", "ifade": "deal with", "kok": "diğer", "seviye": "B1", "tema": "Sorun Çözme", "ayrilabilir": false, "tr": "başa çıkmak, ilgilenmek, ele almak", "esAnlam": "handle / manage", "ornekler": [
+      { "en": "How do you usually deal with stress during busy weeks?", "tr": "Yoğun haftalarda stresle genelde nasıl başa çıkıyorsun?" },
+      { "en": "I'll deal with the emails first thing tomorrow.", "tr": "E-postalarla yarın ilk iş ilgileneceğim." }
+    ]},
+    { "id": "pv-point-out", "ifade": "point out", "kok": "diğer", "seviye": "B1", "tema": "İletişim & İlişkiler", "ayrilabilir": true, "tr": "dikkat çekmek, işaret etmek, belirtmek", "esAnlam": "highlight / indicate", "ornekler": [
+      { "en": "Thanks for pointing out that typo before I printed it.", "tr": "Çıktı almadan önce o yazım hatasını gösterdiğin için sağ ol." },
+      { "en": "Critics point out that the plan might be too expensive.", "tr": "Eleştirmenler planın fazla pahalı olabileceğine dikkat çekiyor." }
+    ]},
+    { "id": "pv-stick-to", "ifade": "stick to", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "sadık kalmak, bozmadan devam etmek (plan, diyet, bütçe)", "esAnlam": "continue without changing", "ornekler": [
+      { "en": "It's much easier to stick to a 15-minute daily habit.", "tr": "Günde 15 dakikalık bir alışkanlığa sadık kalmak çok daha kolay." },
+      { "en": "Let's stick to the original schedule.", "tr": "Orijinal programa bağlı kalalım." }
+    ]},
+    { "id": "pv-miss-out-on", "ifade": "miss out on", "kok": "diğer", "seviye": "B2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "kaçırmak (fırsat, eğlence)", "esAnlam": "lose a chance", "ornekler": [
+      { "en": "Book early so you don't miss out on the discount.", "tr": "İndirimi kaçırmamak için erken rezervasyon yap." },
+      { "en": "I felt sad to miss out on their road trip.", "tr": "Onların araba yolculuğunu kaçırdığım için üzüldüm." }
+    ]},
+    { "id": "pv-burn-out", "ifade": "burn out", "kok": "diğer", "seviye": "B2", "tema": "İş & Planlama", "ayrilabilir": false, "tr": "tükenmek (aşırı çalışmaktan)", "esAnlam": "become exhausted", "ornekler": [
+      { "en": "If you never take breaks, you'll burn out quickly.", "tr": "Hiç mola vermezsen çabuk tükenirsin." },
+      { "en": "He felt completely burnt out after working six months straight.", "tr": "Altı ay aralıksız çalıştıktan sonra tamamen tükenmiş hissetti." }
+    ]},
+    { "id": "pv-speak-up", "ifade": "speak up", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "1) daha yüksek sesle konuşmak 2) fikrini açıkça söylemek", "esAnlam": "talk louder / voice opinion", "ornekler": [
+      { "en": "Could you speak up a little? It's noisy in here.", "tr": "Biraz daha yüksek sesle konuşabilir misin? Burası gürültülü." },
+      { "en": "If something seems unfair, don't be afraid to speak up.", "tr": "Bir şey adaletsiz geliyorsa sesini çıkarmaktan korkma." }
+    ]},
+    { "id": "pv-hold-on", "ifade": "hold on", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "bir saniye beklemek / sıkı tutunmak", "esAnlam": "wait a moment", "ornekler": [
+      { "en": "Hold on a second — I think I forgot my umbrella.", "tr": "Bir saniye bekle — sanırım şemsiyemi unuttum." },
+      { "en": "Could you hold on while I transfer your call?", "tr": "Çağrınızı aktarırken hatta bekleyebilir misiniz?" }
+    ]},
+    { "id": "pv-back-up", "ifade": "back up", "kok": "diğer", "seviye": "B1", "tema": "İş & Planlama", "ayrilabilir": true, "tr": "1) yedeklemek (dosya) 2) desteklemek", "esAnlam": "copy data / support", "ornekler": [
+      { "en": "Always back up your photos before resetting your phone.", "tr": "Telefonunu sıfırlamadan önce fotoğraflarını mutlaka yedekle." },
+      { "en": "Thanks for backing me up in the meeting.", "tr": "Toplantıda beni desteklediğin için sağ ol." }
+    ]},
+    { "id": "pv-catch-on", "ifade": "catch on", "kok": "diğer", "seviye": "B2", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "1) popülerleşmek 2) jeton düşmek / anlamak", "esAnlam": "become popular / understand", "ornekler": [
+      { "en": "The four-day workweek is slowly catching on in Europe.", "tr": "Dört günlük çalışma haftası Avrupa'da yavaş yavaş yaygınlaşıyor." },
+      { "en": "At first the game seemed confusing, but I caught on fast.", "tr": "Başta oyun kafa karıştırıcı geldi ama çabuk kavradım." }
+    ]},
+    { "id": "pv-pass-by", "ifade": "stop by", "kok": "diğer", "seviye": "A2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "kısaca uğramak", "esAnlam": "visit briefly", "ornekler": [
+      { "en": "Feel free to stop by my office if you have any questions.", "tr": "Sorun olursa ofisime uğramaktan çekinme." },
+      { "en": "I'll stop by the bakery on my way home.", "tr": "Eve dönerken fırına uğrayacağım." }
+    ]},
+    { "id": "pv-fill-out", "ifade": "fill out", "kok": "diğer", "seviye": "A2", "tema": "Seyahat & Ulaşım", "ayrilabilir": true, "tr": "(form) doldurmak", "esAnlam": "complete a form", "ornekler": [
+      { "en": "Please fill out this registration form before seeing the doctor.", "tr": "Doktoru görmeden önce lütfen bu kayıt formunu doldurun." },
+      { "en": "It only takes two minutes to fill it out online.", "tr": "İnternetten doldurmak sadece iki dakika sürüyor." }
+    ]},
+    { "id": "pv-look-up-to", "ifade": "look up to", "kok": "look", "seviye": "B2", "tema": "İletişim & İlişkiler", "ayrilabilir": false, "tr": "hayran olmak, örnek almak", "esAnlam": "admire / respect", "ornekler": [
+      { "en": "I've always looked up to my older sister for her calm attitude.", "tr": "Sakin tavrı yüzünden ablamı hep örnek almışımdır." },
+      { "en": "Young designers often look up to mentors in their field.", "tr": "Genç tasarımcılar sık sık alanlarındaki mentorları örnek alır." }
+    ]},
+    { "id": "pv-settle-in", "ifade": "settle in", "kok": "set", "seviye": "B1", "tema": "Günlük Hayat", "ayrilabilir": false, "tr": "yeni yere/işe alışıp yerleşmek", "esAnlam": "get comfortable in a new place", "ornekler": [
+      { "en": "How are you settling in at your new apartment?", "tr": "Yeni dairene nasıl alıştın, yerleşebildin mi?" },
+      { "en": "It took a few weeks to settle into my new routine.", "tr": "Yeni rutinime alışmam birkaç hafta sürdü." }
+    ]}
+  ],
+  "kaliplar": [
+    { "id": "kl-make-mistake", "ifade": "make a mistake", "tur": "Eşdizim (Make/Do)", "seviye": "A2", "tr": "hata yapmak", "tuzak": "✗ do a mistake → ✓ make a mistake", "ornek": "Everyone makes mistakes when learning a new language.", "ornekTr": "Yeni bir dil öğrenirken herkes hata yapar." },
+    { "id": "kl-make-decision", "ifade": "make a decision", "tur": "Eşdizim (Make/Do)", "seviye": "A2", "tr": "karar vermek", "tuzak": "✗ give a decision → ✓ make a decision", "ornek": "Take your time before you make a final decision.", "ornekTr": "Son kararını vermeden önce acele etme." },
+    { "id": "kl-do-favor", "ifade": "do someone a favor", "tur": "Eşdizim (Make/Do)", "seviye": "A2", "tr": "birine iyilik yapmak", "tuzak": "✗ make me a favor → ✓ do me a favor", "ornek": "Could you do me a quick favor and hold the door?", "ornekTr": "Bana küçük bir iyilik yapıp kapıyı tutabilir misin?" },
+    { "id": "kl-take-photo", "ifade": "take a photo", "tur": "Eşdizim (Take/Have)", "seviye": "A2", "tr": "fotoğraf çekmek", "tuzak": "✗ pull / make a photo → ✓ take a photo", "ornek": "Excuse me, could you take a photo of us?", "ornekTr": "Affedersiniz, bizim bir fotoğrafımızı çekebilir misiniz?" },
+    { "id": "kl-take-time", "ifade": "take your time", "tur": "Günlük Kalıp", "seviye": "A2", "tr": "acele etme, rahatına bak", "tuzak": "✗ don't fast → ✓ take your time", "ornek": "No rush at all — take your time with the menu.", "ornekTr": "Hiç acele yok — menüye rahat rahat bakın." },
+    { "id": "kl-miss-bus", "ifade": "miss the bus / flight", "tur": "Eşdizim", "seviye": "A2", "tr": "otobüsü / uçağı kaçırmak", "tuzak": "✗ escape / lose the bus → ✓ miss the bus", "ornek": "If we don't leave now, we'll miss the last train.", "ornekTr": "Şimdi çıkmazsak son treni kaçıracağız." },
+    { "id": "kl-catch-cold", "ifade": "catch a cold", "tur": "Eşdizim", "seviye": "A2", "tr": "soğuk algınlığına yakalanmak, üşütmek", "tuzak": "✗ take a cold → ✓ catch a cold", "ornek": "Put on a scarf so you don't catch a cold.", "ornekTr": "Üşütmemek için atkını tak." },
+    { "id": "kl-pay-attention", "ifade": "pay attention to", "tur": "Eşdizim", "seviye": "A2", "tr": "dikkat etmek, özen göstermek", "tuzak": "✗ give attention → ✓ pay attention to", "ornek": "Pay attention to how native speakers link words together.", "ornekTr": "Ana dili İngilizce olanların kelimeleri nasıl bağladığına dikkat et." },
+    { "id": "kl-have-a-point", "ifade": "have a point / make a good point", "tur": "Günlük Kalıp", "seviye": "B1", "tr": "haklı bir noktaya değinmek", "tuzak": "✗ you have right → ✓ you have a point / you're right", "ornek": "Actually, you make a really good point about saving time.", "ornekTr": "Aslında zaman tasarrufu konusunda gerçekten haklı bir noktaya değindin." },
+    { "id": "kl-same-page", "ifade": "be on the same page", "tur": "Günlük Deyim", "seviye": "B1", "tr": "aynı fikirde / aynı anlayışta olmak", "tuzak": "Türkçedeki 'aynı kafada / hemfikir olmak'", "ornek": "Let's review the plan so we're all on the same page.", "ornekTr": "Hepimiz aynı noktada olalım diye planı gözden geçirelim." },
+    { "id": "kl-make-up-mind", "ifade": "make up your mind", "tur": "Günlük Deyim", "seviye": "B1", "tr": "kararını vermek", "tuzak": "✗ decide your brain → ✓ make up your mind", "ornek": "Have you made up your mind about which city to visit?", "ornekTr": "Hangi şehri ziyaret edeceğine karar verdin mi?" },
+    { "id": "kl-get-hang-of", "ifade": "get the hang of something", "tur": "Günlük Deyim", "seviye": "B1", "tr": "bir işin el alışkanlığını / püf noktasını kapmak", "tuzak": "Yeni becerilerde çok doğal kullanılır", "ornek": "Driving a manual car feels weird at first, but you'll get the hang of it.", "ornekTr": "Manuel araba başta garip gelir ama elin çabuk alışır." },
+    { "id": "kl-in-the-long-run", "ifade": "in the long run", "tur": "Günlük Kalıp", "seviye": "B1", "tr": "uzun vadede", "tuzak": "✗ in the long way → ✓ in the long run", "ornek": "Practicing 20 minutes every day works better in the long run.", "ornekTr": "Her gün 20 dakika çalışmak uzun vadede daha iyi sonuç verir." },
+    { "id": "kl-makes-sense", "ifade": "That makes sense", "tur": "Günlük Kalıp", "seviye": "A2", "tr": "Mantıklı / Şimdi anladım", "tuzak": "✗ It is logic → ✓ That makes sense", "ornek": "Oh, now that you explain it like that, it makes total sense!", "ornekTr": "Ha, böyle açıklayınca şimdi tamamen mantıklı geldi!" },
+    { "id": "kl-worth-it", "ifade": "be worth it / worth + V-ing", "tur": "Günlük Kalıp", "seviye": "B1", "tr": "buna değmek / yapmaya değer", "tuzak": "✗ worth to visit → ✓ worth visiting", "ornek": "The hike was tiring, but the view at the top was totally worth it.", "ornekTr": "Yürüyüş yorucuydu ama tepedeki manzaraya kesinlikle değdi." },
+    { "id": "kl-depends-on", "ifade": "it depends on...", "tur": "Eşdizim", "seviye": "A2", "tr": "...'ya bağlı", "tuzak": "✗ depends to / from → ✓ depends on", "ornek": "Whether we eat outside depends on the weather.", "ornekTr": "Dışarıda yiyip yemeyeceğimiz havaya bağlı." },
+    { "id": "kl-in-charge-of", "ifade": "be in charge of", "tur": "İş & Günlük", "seviye": "B1", "tr": "...'dan sorumlu olmak", "tuzak": "✗ responsible from → ✓ responsible for / in charge of", "ornek": "Who is in charge of organizing the conference?", "ornekTr": "Konferansı düzenlemekten kim sorumlu?" },
+    { "id": "kl-double-edged", "ifade": "a double-edged sword", "tur": "Günlük Deyim", "seviye": "B2", "tr": "iki ucu keskin bıçak (hem faydalı hem riskli)", "tuzak": "Görüş yazısı ve tartışmalarda B2+ fark yaratır", "ornek": "Social media is a double-edged sword: it connects us, yet distracts us.", "ornekTr": "Sosyal medya iki ucu keskin bıçak: bizi bağlıyor ama dikkatimizi de dağıtıyor." },
+    { "id": "kl-hit-or-miss", "ifade": "hit or miss", "tur": "Günlük Deyim", "seviye": "B2", "tr": "şans işi, bazen iyi bazen kötü", "tuzak": "Restoran/film yorumlarında çok doğal", "ornek": "The food at that cafe is a bit hit or miss, though the coffee is always great.", "ornekTr": "O kafenin yemekleri biraz şans işi ama kahvesi her zaman harika." },
+    { "id": "kl-out-of-the-blue", "ifade": "out of the blue", "tur": "Günlük Deyim", "seviye": "B1", "tr": "durup dururken, hiç beklenmedik anda", "tuzak": "Hikâye anlatırken çok canlı bir ifade", "ornek": "An old college friend texted me completely out of the blue.", "ornekTr": "Eski bir üniversite arkadaşım hiç beklenmedik anda mesaj attı." },
+    { "id": "kl-pros-and-cons", "ifade": "weigh the pros and cons", "tur": "İş & Günlük", "seviye": "B1", "tr": "artılarını ve eksilerini tartmak", "tuzak": "Karşılaştırma yaparken harika kalıp", "ornek": "Let's weigh the pros and cons before signing the contract.", "ornekTr": "Sözleşmeyi imzalamadan önce artılarını ve eksilerini tartalım." },
+    { "id": "kl-keep-posted", "ifade": "keep someone posted / in the loop", "tur": "İş & Günlük", "seviye": "B1", "tr": "birini gelişmelerden haberdar etmek", "tuzak": "İş ve arkadaş mesajlarında çok yaygın", "ornek": "Thanks for letting me know — please keep me posted!", "ornekTr": "Haber verdiğin için sağ ol — gelişmeleri bana da yaz!" },
+    { "id": "kl-on-second-thought", "ifade": "on second thought", "tur": "Günlük Kalıp", "seviye": "B1", "tr": "şimdi düşündüm de / fikrimi değiştirdim", "tuzak": "Konuşurken anlık fikir değiştirince", "ornek": "Actually, on second thought, let's take the train instead of driving.", "ornekTr": "Aslında şimdi düşündüm de araba yerine trenle gidelim." },
+    { "id": "kl-take-for-granted", "ifade": "take something for granted", "tur": "Günlük Deyim", "seviye": "B2", "tr": "kıymetini bilmemek, cepte görmek", "tuzak": "Derin sohbetlerde en çok kullanılan deyimlerden", "ornek": "We often take good health for granted until we get sick.", "ornekTr": "Hasta olana kadar sağlığımızın kıymetini çoğu zaman bilmeyiz." }
+  ]
+}

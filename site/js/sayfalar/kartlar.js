@@ -367,7 +367,7 @@ export function kartlarCiz(kok, baglam) {
       bos.className = 'kart hero';
       bos.innerHTML = `
         <h2 class="sayfa-baslik">Kelime kartların henüz boş</h2>
-        <p class="alt-yazi">Anki kurmadan tüm kelime, kalıp ve hata kartlarını buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da Gemini Prompt 3 çıktısını yapıştırabilirsin.</p>
+        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını yerleşik SRS motoruyla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da Gemini Prompt 3 çıktısını yapıştırabilirsin.</p>
         <div class="satir-btn" style="margin-top:14px">
           <button type="button" class="btn birincil" id="ornek-yukle">Örnek 5 kartı yükle ve dene</button>
           <button type="button" class="btn" id="ekle-git">Kart ekle / içe aktar</button>

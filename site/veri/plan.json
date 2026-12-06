@@ -19,8 +19,8 @@
   "taban": [
     {
       "id": "anki",
-      "ad": "Anki",
-      "aciklama": "O günün tekrarları ve yeni kartlar (~10 dk). Kapanış günü dahil her gün.",
+      "ad": "Kelime kartları (SRS)",
+      "aciklama": "O günün tekrarları ve yeni kartlar (~10 dk, Kelime kartları sekmesinden). Kapanış günü dahil her gün.",
       "ilkHafta": 1
     },
     {
@@ -165,7 +165,7 @@
   "kapanisFormu": [
     { "id": "zorlandigim", "ad": "En çok zorlandığın yer", "tur": "metin" },
     { "id": "engel", "ad": "Gelecek hafta bilinen engel (yoksa \"yok\")", "tur": "kisa" },
-    { "id": "ankiOrt", "ad": "Anki günlük ortalama tekrar sayısı (İstatistik → Reviews, son 1 hafta)", "tur": "sayi" },
+    { "id": "ankiOrt", "ad": "Kelime kartları günlük ortalama tekrar sayısı (Kelime kartları → son 7 gün)", "tur": "sayi" },
     { "id": "cd", "ad": "Can-do öz değerlendirmesi", "tur": "cando" },
     { "id": "not", "ad": "Eklemek istediğin not", "tur": "metin" }
   ],
@@ -222,9 +222,15 @@
         ]
       },
       {
-        "id": "h0-anki", "ad": "Anki kurulumu", "kol": "-", "dk": 30, "gun": 6,
-        "kisa": "Anki'yi kur, AnkiWeb hesabı aç, desteyi, kart tipini ve ayarları yap.",
-        "adimlar": ["Bu günün paketindeki adımları sırayla izle.", "Bulamadığın ya da hata veren adımı aşağıya yaz."]
+        "id": "h0-kartlar", "ad": "Kelime kartlarını hazırla (SRS)", "kol": "-", "dk": 10, "gun": 6,
+        "kisa": "Yerleşik Kelime kartları (SRS) sekmesini aç, günlük yeni kart limitini 5 yap ve ilk kartlarını ekle.",
+        "adimlar": [
+          "Menüden Kelime kartları sekmesini aç.",
+          "Günlük yeni kart limitinin 5 olduğunu kontrol et.",
+          "Örnek 5 kartı yükle ya da NGSL taramasında bilmediğin kelimelerden ilk kartlarını ekle.",
+          "Kısa bir deneme tekrarı yap (Again / Good akışını gör)."
+        ],
+        "arac": "kartlar"
       }
     ],
     "kayitlar": {
@@ -243,9 +249,9 @@
         { "id": "anlatiKural", "ad": "Kural bozuldu mu? (süre aştı, sözlüğe baktım vb.)", "tur": "kisa" },
         { "id": "cd", "ad": "Can-do öz değerlendirmesi", "tur": "cando" }
       ],
-      "h0-anki": [
-        { "id": "ankiTamam", "ad": "Kurulum tamam mı?", "tur": "kisa" },
-        { "id": "ankiSorun", "ad": "Bulamadığım ya da hata veren adım", "tur": "metin" }
+      "h0-kartlar": [
+        { "id": "kartHazir", "ad": "İlk kartlar eklendi mi?", "tur": "kisa", "ornek": "Evet, 5 kart" },
+        { "id": "kartNot", "ad": "Kartlarla ilgili notun (varsa)", "tur": "metin" }
       ]
     },
     "kapanisFormu": [
@@ -259,8 +265,6 @@
     "12": { "3": "Ölçüm yazısı: görüş (CD2) + yarı resmî e-posta (CD3) + anlatı (CD1). İskeletsiz.", "7": "Ölçüm konuşması: anlatı (CD1), görüş tartışması (CD2), hedeflerim (CD4)." }
   },
   "araclar": [
-    { "ad": "Anki", "ne": "Kelime kartı programı. Kartı unutmak üzereyken tekrar gösterir.", "url": "https://apps.ankiweb.net" },
-    { "ad": "AnkiWeb", "ne": "Anki'nin bulut hesabı; telefonda tarayıcıdan tekrar.", "url": "https://ankiweb.net" },
     { "ad": "Gemini", "ne": "Yazı ve konuşma geri bildirimi; hazır prompt yapıştırılır.", "url": "https://gemini.google.com" },
     { "ad": "Claude (telefon)", "ne": "Sesli senaryolu konuşma pratiği (iOS uygulaması, ses düğmesi).", "url": "https://claude.ai" },
     { "ad": "Netflix", "ne": "Dizi: The Good Place, İngilizce ses + İngilizce altyazı.", "url": "https://www.netflix.com/tr/title/80113701" },
@@ -278,7 +282,7 @@
     ["Pilot", "Metodu önce kendinde denediğin 12 hafta."],
     ["Paket", "O haftanın her şeyi: gün gün görevler, metinler, bağlantılar, prompt'lar."],
     ["Görev (1–12)", "Her hafta tekrarlanan 12 iş. Her birinin varsayılan günü var."],
-    ["Taban", "Her gün, kötü günde bile yapılan en az iş: Anki + 10 dk İngilizce."],
+    ["Taban", "Her gün, kötü günde bile yapılan en az iş: Kelime kartları (SRS) + 10 dk İngilizce temas."],
     ["Yapı", "Haftanın dil bilgisi konusu (ör. past simple)."],
     ["Bağlama adımı", "Haftanın bağlaçları (and, but, because…); cümle birleştirmede ve yazıda kullanılır."],
     ["Model ders", "Konuşma pratiğinden önce izlediğin VOA dersi. Kalıpları duyarsın."],
@@ -295,6 +299,6 @@
     ["Yetişme günü", "Cumartesi. Hafta içinde kalan işi yaparsın."],
     ["Telafi", "Kaçırılan işi sonraki günlere yayma kuralı. Bir günde en çok 2 günlük iş."],
     ["Kayma", "Hafta kötü geçerse (12 görevden 6'dan azı) plan bir hafta kayar; içerik sıkıştırılmaz."],
-    ["FSRS", "Anki'nin tekrar zamanlama algoritması. Hedef hatırlama 0,90."]
+    ["SRS (Aralıklı tekrar)", "Kelime kartlarını tam unutmak üzereyken tekrar gösteren yerleşik zamanlama motoru (Again / Good)."]
   ]
 }

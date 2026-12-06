@@ -1,0 +1,437 @@
+{
+  "_not": "Rastgele Konu & Doğaçlama (Konuşma + Hızlı Yazma) modülü için 48 özgün konu kartı (A2–C1, ADR-0003). Table Topics / IELTS Cue Card / LearnHip tarzı yapılandırılmış ipuçları.",
+  "konular": [
+    {
+      "id": "k01-sabah-rutini",
+      "seviye": "A2",
+      "kategori": "Günlük Hayat",
+      "baslik": "Describe your ideal Sunday morning from start to finish.",
+      "tr": "İdeal bir Pazar sabahını başından sonuna kadar anlat.",
+      "altSorular": ["What time do you wake up?", "What do you eat or drink first?", "Who are you with, or do you prefer being alone?"],
+      "kaliplar": ["My ideal Sunday starts with...", "I don't set an alarm", "After that, I like to...", "It makes me feel..."]
+    },
+    {
+      "id": "k02-kucuk-mutluluk",
+      "seviye": "A2",
+      "kategori": "Günlük Hayat",
+      "baslik": "Talk about three small things that instantly improve your mood.",
+      "tr": "Ruh halini anında güzelleştiren üç küçük şeyden bahset.",
+      "altSorular": ["What is the first one?", "When do you usually need it?", "Why do small things matter so much?"],
+      "kaliplar": ["Whenever I feel tired...", "One simple thing is...", "Another thing that helps is...", "It doesn't cost anything, but..."]
+    },
+    {
+      "id": "k03-favori-uygulama",
+      "seviye": "A2",
+      "kategori": "Teknoloji",
+      "baslik": "Which app on your phone do you use the most, and why?",
+      "tr": "Telefonunda en çok hangi uygulamayı kullanıyorsun ve neden?",
+      "altSorular": ["What does this app help you do?", "How many minutes a day do you spend on it?", "Could you live without it for a week?"],
+      "kaliplar": ["The app I use most is...", "I mainly use it to...", "On the downside...", "If I deleted it, I would..."]
+    },
+    {
+      "id": "k04-yemek-pisirmek",
+      "seviye": "A2",
+      "kategori": "Günlük Hayat",
+      "baslik": "Do you prefer cooking at home or ordering food? Explain why.",
+      "tr": "Evde yemek yapmayı mı yoksa dışarıdan sipariş vermeyi mi tercih edersin?",
+      "altSorular": ["How often do you cook?", "What dish are you best at making?", "When do you choose to order food?"],
+      "kaliplar": ["Most of the time I prefer...", "It's healthier and cheaper", "When I'm too busy...", "My favorite dish to make is..."]
+    },
+    {
+      "id": "k05-cocukluk-oyunu",
+      "seviye": "A2",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Talk about a game or hobby you loved when you were a child.",
+      "tr": "Çocukken çok sevdiğin bir oyundan veya hobiden bahset.",
+      "altSorular": ["How did you play or do it?", "Who did you share it with?", "Do you still enjoy anything similar today?"],
+      "kaliplar": ["When I was a kid, I used to...", "Every afternoon we would...", "Looking back, it was...", "These days, things are different because..."]
+    },
+    {
+      "id": "k06-sehir-tavsiyesi",
+      "seviye": "A2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "A tourist has only 24 hours in your city. What should they do?",
+      "tr": "Şehrinde sadece 24 saati olan bir turiste ne önerirsin?",
+      "altSorular": ["Where should they start in the morning?", "What local food must they try?", "Where is the best place to watch the sunset?"],
+      "kaliplar": ["First, they should definitely visit...", "You can't leave without trying...", "In the evening, I'd recommend...", "The best part about this place is..."]
+    },
+    {
+      "id": "k07-hediye",
+      "seviye": "A2",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Describe a memorable gift you gave or received.",
+      "tr": "Verdiğin ya da aldığın unutulmaz bir hediyeyi anlat.",
+      "altSorular": ["What was the occasion?", "What was the gift?", "Why was it so special?"],
+      "kaliplar": ["A few years ago...", "I didn't expect it at all", "What made it special was...", "I still keep it because..."]
+    },
+    {
+      "id": "k08-mevsim",
+      "seviye": "A2",
+      "kategori": "Günlük Hayat",
+      "baslik": "Which season of the year do you enjoy the most, and which the least?",
+      "tr": "Yılın en çok ve en az sevdiğin mevsimleri hangileri?",
+      "altSorular": ["What is the weather like in your favorite season?", "What activities do you do then?", "Why do you dislike the other season?"],
+      "kaliplar": ["My favorite season by far is...", "I love it when the weather is...", "On the other hand, I can't stand...", "During that time of year..."]
+    },
+    {
+      "id": "k09-sabah-kahvesi",
+      "seviye": "A2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Tea or coffee? Talk about the cafe culture where you live.",
+      "tr": "Çay mı kahve mi? Yaşadığın yerdeki kafe kültüründen bahset.",
+      "altSorular": ["How many cups do you drink a day?", "Do you prefer quiet cafes or lively ones?", "Why do people love meeting at cafes?"],
+      "kaliplar": ["I usually start my day with...", "In my country, people often...", "A good cafe should have...", "It's a great place to catch up"]
+    },
+    {
+      "id": "k10-ikilem-zaman",
+      "seviye": "A2",
+      "kategori": "İkilemler",
+      "baslik": "Would you rather travel 100 years into the past or 100 years into the future?",
+      "tr": "100 yıl geçmişe mi yoksa 100 yıl geleceğe mi gitmek isterdin?",
+      "altSorular": ["Which one would you choose immediately?", "What is the first thing you would want to see?", "What might scare or surprise you there?"],
+      "kaliplar": ["I would definitely choose...", "I'm really curious about...", "The downside might be...", "On the other hand..."]
+    },
+    {
+      "id": "k11-ikilem-sehir-doga",
+      "seviye": "A2",
+      "kategori": "İkilemler",
+      "baslik": "Would you rather live in a big lively city or a quiet house by the sea?",
+      "tr": "Hareketli büyük bir şehirde mi yoksa deniz kenarında sakin bir evde mi yaşamak isterdin?",
+      "altSorular": ["What attracts you to your choice?", "What would you miss from the other option?", "Could your answer change in 10 years?"],
+      "kaliplar": ["Right now, I would prefer...", "Life there is much...", "However, I might miss...", "Maybe in the future..."]
+    },
+    {
+      "id": "k12-is-gunu",
+      "seviye": "A2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Describe a job you think would be super interesting — or super stressful.",
+      "tr": "Sence çok ilginç — ya da çok stresli — olabilecek bir mesleği anlat.",
+      "altSorular": ["What does a person in this job do every day?", "What skills do they need?", "Would you try it for one week?"],
+      "kaliplar": ["I've always thought that being a ... is...", "They have to deal with...", "You need to be really patient and...", "I'd love to try it just once, because..."]
+    },
+    {
+      "id": "k13-beklenmedik-ders",
+      "seviye": "B1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Tell a story about a mistake that taught you an important lesson.",
+      "tr": "Sana önemli bir ders veren bir hatanı anlat.",
+      "altSorular": ["What happened and when?", "How did you react in the moment?", "What do you do differently now?"],
+      "kaliplar": ["At the time, I felt embarrassed...", "Looking back, I'm glad it happened because...", "Since then, I always make sure to...", "The main lesson was..."]
+    },
+    {
+      "id": "k14-uzaktan-calisma",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Is remote work good for teamwork and mental health, or does it make people lonely?",
+      "tr": "Uzaktan çalışma ekip ruhu ve ruh sağlığı için iyi mi, yoksa insanları yalnızlaştırıyor mu?",
+      "altSorular": ["What is the biggest benefit of working from home?", "What gets harder without an office?", "What is the healthiest balance?"],
+      "kaliplar": ["In my experience...", "One huge advantage is...", "At the same time, it's easy to feel...", "That's why I think a hybrid model..."]
+    },
+    {
+      "id": "k15-dil-ogrenmek",
+      "seviye": "B1",
+      "kategori": "Günlük Hayat",
+      "baslik": "What is the hardest part of learning a new language as an adult?",
+      "tr": "Yetişkin olarak yeni bir dil öğrenmenin en zor yanı ne?",
+      "altSorular": ["Is it grammar, speaking confidence, or finding time?", "What method works best for you?", "What motivates you to keep going?"],
+      "kaliplar": ["For me, the biggest challenge is...", "I can understand a lot, but when I speak...", "What really helps is...", "My goal is to..."]
+    },
+    {
+      "id": "k16-sosyal-medya",
+      "seviye": "B1",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Do social media algorithms bring people together or divide them?",
+      "tr": "Sosyal medya algoritmaları insanları birleştiriyor mu, yoksa kutuplaştırıyor mu?",
+      "altSorular": ["Have you ever met great people or learned useful things online?", "Why do angry posts get more attention?", "How do you manage your own feed?"],
+      "kaliplar": ["On one hand, social media lets us...", "However, algorithms tend to...", "I've noticed that...", "I try to limit my screen time by..."]
+    },
+    {
+      "id": "k17-seyahat-tarzi",
+      "seviye": "B1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Do you prefer planning every hour of a trip or just exploring spontaneously?",
+      "tr": "Seyahatte her saati planlamayı mı yoksa akışına bırakıp keşfetmeyi mi seversin?",
+      "altSorular": ["What goes wrong if you plan too much?", "What goes wrong if you plan nothing?", "Give an example from a past trip."],
+      "kaliplar": ["I'm somewhere in the middle...", "I like booking the basics, but...", "Some of my best travel memories happened when...", "If you overplan, you miss..."]
+    },
+    {
+      "id": "k18-kitap-film",
+      "seviye": "B1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Talk about a book, movie, or documentary that changed how you see something.",
+      "tr": "Bir konuya bakışını değiştiren bir kitap, film veya belgeselden bahset.",
+      "altSorular": ["What was it about?", "Which scene or idea stayed with you?", "Why would you recommend it to a friend?"],
+      "kaliplar": ["It completely changed my perspective on...", "What surprised me most was...", "There's a memorable part where...", "I still think about it whenever..."]
+    },
+    {
+      "id": "k19-yapay-zeka-gelecek",
+      "seviye": "B1",
+      "kategori": "Teknoloji",
+      "baslik": "Which daily task would you happily hand over to an AI assistant, and which would you keep?",
+      "tr": "Hangi günlük işi seve seve bir yapay zekâ asistanına devredersin, hangisini kendin yapmaya devam edersin?",
+      "altSorular": ["What boring task wastes your time right now?", "Which human activity should stay human?", "Do you trust AI with important decisions?"],
+      "kaliplar": ["I would love an AI to handle...", "That would save me hours every week", "However, I'd never want AI to replace...", "I think AI works best as a partner..."]
+    },
+    {
+      "id": "k20-ikilem-superguc",
+      "seviye": "B1",
+      "kategori": "İkilemler",
+      "baslik": "If you could instantly master either every human language or every musical instrument, which would you pick?",
+      "tr": "Tek tıkla dünyadaki tüm dilleri mi yoksa tüm müzik aletlerini mi kusursuz bilmek isterdin?",
+      "altSorular": ["Why is your choice more valuable to you?", "How would you use it in your real life?", "What would be the first thing you do tomorrow?"],
+      "kaliplar": ["Without a doubt, I'd choose...", "Imagine being able to...", "It would open so many doors...", "The very first thing I'd do is..."]
+    },
+    {
+      "id": "k21-ikilem-bedava-yemek",
+      "seviye": "B1",
+      "kategori": "İkilemler",
+      "baslik": "Would you rather have free flights for life or free rent in any city for 5 years?",
+      "tr": "Ömür boyu ücretsiz uçak bileti mi, yoksa istediğin şehirde 5 yıl ücretsiz ev mi seçerdin?",
+      "altSorular": ["Which one saves more money or creates better memories?", "Where would you go or live first?", "How would it change your work life?"],
+      "kaliplar": ["That's a tough choice, because...", "In the long run...", "If I had free flights, I'd...", "On the other hand, not paying rent would..."]
+    },
+    {
+      "id": "k22-iyi-yonetici",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "What separates a great manager or teacher from an average one?",
+      "tr": "Harika bir yöneticiyi veya öğretmeni sıradan olandan ayıran şey nedir?",
+      "altSorular": ["Think of one great mentor you've had.", "How do they give feedback?", "What behavior kills motivation fast?"],
+      "kaliplar": ["In my view, a great leader...", "They don't micromanage; instead, they...", "I once had a teacher/manager who...", "Nothing kills motivation faster than..."]
+    },
+    {
+      "id": "k23-erteleme",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Why do people procrastinate even on things they actually care about?",
+      "tr": "İnsanlar gerçekten önemsedikleri işleri bile neden erteler?",
+      "altSorular": ["When do you usually procrastinate?", "Is it laziness or fear of doing it imperfectly?", "What trick helps you start?"],
+      "kaliplar": ["I don't think procrastination is just laziness...", "Sometimes the task feels too big, so...", "What works for me is the 5-minute rule...", "Once I start, it's much easier..."]
+    },
+    {
+      "id": "k24-minimalizm",
+      "seviye": "B1",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Do we own our things, or do our things start owning us?",
+      "tr": "Eşyalarımıza biz mi sahibiz, yoksa eşyalarımız mı bize sahip olmaya başlıyor?",
+      "altSorular": ["Have you ever bought something you barely used?", "Why is throwing away clutter so hard?", "How would you feel owning half as much stuff?"],
+      "kaliplar": ["It's so easy to buy things on impulse...", "More stuff often means more stress...", "Whenever I declutter my room...", "Experiences usually bring more joy than..."]
+    },
+    {
+      "id": "k25-yabanci-arkadas",
+      "seviye": "B1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "You have to explain Turkish hospitality to someone from Mars in 2 minutes.",
+      "tr": "Türk misafirperverliğini Mars'tan gelen birine 2 dakikada anlatman gerekiyor.",
+      "altSorular": ["What happens the moment a guest walks in?", "Why is refusing food almost impossible?", "What might confuse an outsider at first?"],
+      "kaliplar": ["First of all, you have to understand...", "The moment you step inside...", "Even if you say you're full...", "It might seem overwhelming, but it comes from..."]
+    },
+    {
+      "id": "k26-zaman-kapsulu",
+      "seviye": "B1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "You are burying a time capsule to be opened in 2100. What 3 items do you put inside?",
+      "tr": "2100 yılında açılacak bir zaman kapsülü gömüyorsun. İçine hangi 3 eşyayı koyarsın?",
+      "altSorular": ["What represents everyday life today?", "What personal item would you include?", "What message would you write on the note?"],
+      "kaliplar": ["First, I'd include ... to show how we lived", "Next, I'd add...", "People in 2100 might laugh at...", "In my letter, I would tell them..."]
+    },
+    {
+      "id": "k27-ilk-izlenim",
+      "seviye": "B1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Talk about a time when your first impression of a person or place was completely wrong.",
+      "tr": "Bir kişi veya yer hakkındaki ilk izleniminin tamamen yanlış çıktığı bir anı anlat.",
+      "altSorular": ["What did you assume at first?", "What happened to change your mind?", "Did it make you more careful about judging quickly?"],
+      "kaliplar": ["At first glance, I assumed...", "To my surprise, it turned out that...", "After spending more time there...", "It reminded me not to judge..."]
+    },
+    {
+      "id": "k28-spor-saglik",
+      "seviye": "B1",
+      "kategori": "Günlük Hayat",
+      "baslik": "Why is building a regular exercise habit so hard, and how can people make it fun?",
+      "tr": "Düzenli spor alışkanlığı oturtmak neden bu kadar zor ve nasıl eğlenceli hale getirilebilir?",
+      "altSorular": ["What stops most adults from exercising?", "Do you prefer solo workouts or group sports?", "What small habit is easiest to keep?"],
+      "kaliplar": ["Most people start too intensely and burn out...", "If you treat it as a punishment...", "Walking while listening to a podcast...", "Consistency beats intensity every time"]
+    },
+    {
+      "id": "k29-egitim-okulu",
+      "seviye": "B2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "What is one essential life skill schools do not teach, but definitely should?",
+      "tr": "Okulların öğretmediği ama kesinlikle öğretmesi gereken en önemli yaşam becerisi nedir?",
+      "altSorular": ["Why is this skill so important in adulthood?", "How do people currently learn it (often the hard way)?", "How would you design a class for it?"],
+      "kaliplar": ["If I could redesign the curriculum...", "Many adults struggle with ... simply because...", "Hands-on practice would be far more useful than...", "In the long run, society would benefit..."]
+    },
+    {
+      "id": "k30-nakitsiz-toplum",
+      "seviye": "B2",
+      "kategori": "Teknoloji",
+      "baslik": "Should countries go completely cashless, or should paper money always exist?",
+      "tr": "Ülkeler tamamen nakitsiz topluma geçmeli mi, yoksa kâğıt para her zaman kalmalı mı?",
+      "altSorular": ["Why are digital payments so convenient?", "Who gets left behind in a cashless society?", "What happens during power outages or cyber issues?"],
+      "kaliplar": ["While digital payments are undeniably convenient...", "There's a hidden risk for...", "Paying with cash actually makes you more aware of...", "Keeping both options alive seems safer..."]
+    },
+    {
+      "id": "k31-basari-tanimi",
+      "seviye": "B2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Has your definition of 'success' changed over the past five years?",
+      "tr": "Senin için 'başarı' tanımı son beş yılda değişti mi?",
+      "altSorular": ["What did success mean to you five years ago?", "What matters more to you today?", "How much does social pressure shape our goals?"],
+      "kaliplar": ["Five years ago, I used to equate success with...", "Over time, I've come to value...", "External achievements are nice, yet...", "True success feels more like..."]
+    },
+    {
+      "id": "k32-yalnizlik-sehir",
+      "seviye": "B2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Why do people often feel lonelier in huge, crowded cities than in small towns?",
+      "tr": "İnsanlar dev ve kalabalık şehirlerde küçük kasabalara göre neden sık sık daha yalnız hisseder?",
+      "altSorular": ["How does the pace of city life affect friendships?", "What role do 'third places' (parks, cafes, libraries) play?", "How can adults actually make new friends today?"],
+      "kaliplar": ["It's a strange paradox that...", "Everyone is constantly rushing...", "Making friends as an adult takes intentional effort...", "Shared hobbies and community spaces..."]
+    },
+    {
+      "id": "k33-yapay-zeka-sanat",
+      "seviye": "B2",
+      "kategori": "Teknoloji",
+      "baslik": "Can AI-generated music or paintings ever be considered 'real art'?",
+      "tr": "Yapay zekâ tarafından üretilen müzik veya resimler 'gerçek sanat' sayılabilir mi?",
+      "altSorular": ["Does art require human emotion and lived experience?", "What if the viewer cannot tell the difference?", "How does this affect human artists?"],
+      "kaliplar": ["That depends on how we define art...", "Technically, the result can look impressive, but...", "Art isn't just the final product; it's...", "What worries me most for artists is..."]
+    },
+    {
+      "id": "k34-ikilem-bilmek",
+      "seviye": "B2",
+      "kategori": "İkilemler",
+      "baslik": "If you could know one completely true fact about your future, what would you ask — or would you refuse?",
+      "tr": "Geleceğinle ilgili tek bir kesin gerçeği öğrenebilsen ne sorardın — yoksa bilmeyi reddeder miydin?",
+      "altSorular": ["Would knowing the future relieve anxiety or ruin the surprise?", "Could knowing it accidentally change your behavior?", "What makes uncertainty valuable?"],
+      "kaliplar": ["At first, it's tempting to ask...", "However, knowing the outcome might...", "Uncertainty can be stressful, yet it also...", "Ultimately, I'd rather..."]
+    },
+    {
+      "id": "k35-kariyer-degisimi",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Is it better to specialize deeply in one field or become a generalist with many skills?",
+      "tr": "Tek bir alanda derinleşmek mi yoksa birçok beceriye sahip çok yönlü (generalist) olmak mı daha avantajlı?",
+      "altSorular": ["How is the job market changing because of automation?", "What is a 'T-shaped' skill set?", "Which style fits your personality better?"],
+      "kaliplar": ["In a fast-changing economy...", "Specialists are essential when...", "On the other hand, generalists connect dots across...", "Personally, I lean toward..."]
+    },
+    {
+      "id": "k36-turizm-etkisi",
+      "seviye": "B2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Does mass tourism help local communities or slowly destroy what made a place special?",
+      "tr": "Kitle turizmi yerel topluluklara katkı mı sağlıyor, yoksa o yeri özel kılan dokuyu mu yok ediyor?",
+      "altSorular": ["What economic benefits does tourism bring?", "What happens to housing prices and local culture?", "How can a traveler be more responsible?"],
+      "kaliplar": ["Tourism is clearly a double-edged sword...", "On the bright side, it creates jobs...", "Nevertheless, overtourism drives up rent and...", "As travelers, we can support..."]
+    },
+    {
+      "id": "k37-hizli-haber",
+      "seviye": "B2",
+      "kategori": "Teknoloji",
+      "baslik": "Do you follow the daily news closely, or do you try to protect your peace from 'doomscrolling'?",
+      "tr": "Günlük haberleri yakından takip eder misin, yoksa 'doomscrolling'den korunmaya mı çalışırsın?",
+      "altSorular": ["How do you stay informed without feeling overwhelmed?", "Why is bad news more clickable than good news?", "What is a healthy news routine?"],
+      "kaliplar": ["Staying informed is important, yet...", "Constant breaking news creates...", "I've found that checking headlines once a day...", "Quality journalism matters more than speed..."]
+    },
+    {
+      "id": "k38-yaratici-kural",
+      "seviye": "B2",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "You are mayor of your city for one year with an unlimited budget for ONE project. What do you build?",
+      "tr": "Bir yıllığına şehrinde belediye başkanısın ve TEK bir proje için sınırsız bütçen var. Ne yaparsın?",
+      "altSorular": ["What problem does your project solve?", "Who benefits the most from it?", "What pushback might you get from citizens?"],
+      "kaliplar": ["If I had one shot to transform my city...", "My top priority would be...", "Some people might complain at first, but...", "Within five years, you'd see..."]
+    },
+    {
+      "id": "k39-uyku-kulturu",
+      "seviye": "B2",
+      "kategori": "Günlük Hayat",
+      "baslik": "Why does modern hustle culture treat sleep like a weakness instead of a superpower?",
+      "tr": "Modern 'hep meşgul olma' kültürü uykuyu neden bir süper güç yerine zayıflık gibi görüyor?",
+      "altSorular": ["Have you ever felt guilty for resting?", "How does one bad night of sleep affect your decisions?", "Is society slowly changing its attitude?"],
+      "kaliplar": ["For decades, being busy was worn like a badge of honor...", "In reality, poor sleep destroys...", "Fortunately, more people now realize...", "Rest isn't the opposite of productivity; it's..."]
+    },
+    {
+      "id": "k40-abonelik-ekonomisi",
+      "seviye": "B2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Everything is a monthly subscription now — music, software, even car features. Is this good or bad?",
+      "tr": "Artık her şey aylık abonelik — müzik, yazılım, hatta araba özellikleri. Bu iyi mi kötü mü?",
+      "altSorular": ["When does a subscription actually make sense?", "When does it feel unfair to consumers?", "Do you miss truly owning what you buy?"],
+      "kaliplar": ["Subscription fatigue is very real...", "For streaming music, it makes total sense because...", "However, paying forever for basic software...", "Consumers are slowly losing the right to own..."]
+    },
+    {
+      "id": "k41-dikkat-ekonomisi",
+      "seviye": "C1",
+      "kategori": "Teknoloji",
+      "baslik": "If attention is the most valuable currency of the 21st century, how should we protect it?",
+      "tr": "Dikkat 21. yüzyılın en değerli para birimiyse, onu nasıl korumalıyız?",
+      "altSorular": ["How are modern apps engineered to capture attention?", "Is individual willpower enough, or do we need regulation?", "What does 'digital minimalism' look like in practice?"],
+      "kaliplar": ["We're essentially competing against teams of engineers...", "Relying solely on willpower rarely works...", "What's at stake isn't just time, it's...", "Designing friction into our devices..."]
+    },
+    {
+      "id": "k42-ikilem-etik-arac",
+      "seviye": "C1",
+      "kategori": "İkilemler",
+      "baslik": "Who should be held responsible when a self-driving car causes an accident: the passenger, the automaker, or the software developer?",
+      "tr": "Otonom bir araç kazaya karıştığında sorumlu kim olmalı: yolcu mu, üretici mi, yazılımı yazan mı?",
+      "altSorular": ["How does this differ from a human driver error?", "Will strict liability slow down life-saving innovation?", "Would you personally trust a fully autonomous car today?"],
+      "kaliplar": ["This question sits right at the intersection of law and ethics...", "On one level, the manufacturer bears...", "Conversely, if we demand perfection before deployment...", "Transparency in algorithmic decision-making..."]
+    },
+    {
+      "id": "k43-kuresel-kultur",
+      "seviye": "C1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Is globalization making cities around the world look and feel identical?",
+      "tr": "Küreselleşme dünyadaki şehirleri birbirinin aynısı haline mi getiriyor?",
+      "altSorular": ["Think of coffee chains, malls, and architecture worldwide.", "Where does authentic local culture still thrive?", "Can global openness and local identity coexist?"],
+      "kaliplar": ["Walk down any major shopping street and you'll notice...", "Yet beneath the surface, local nuances persist...", "The challenge isn't rejecting global influence, but...", "Cultural preservation requires..."]
+    },
+    {
+      "id": "k44-bilimsel-suphe",
+      "seviye": "C1",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "In an era of deepfakes and misinformation, how can an ordinary person decide what to trust?",
+      "tr": "Deepfake ve dezenformasyon çağında sıradan bir insan neye güveneceğine nasıl karar vermeli?",
+      "altSorular": ["Why do emotionally charged lies spread faster than corrections?", "What simple verification habits actually work?", "Is total skepticism just as dangerous as blind trust?"],
+      "kaliplar": ["The real danger isn't just believing lies; it's...", "Healthy skepticism differs from cynicism in that...", "Cross-checking primary sources...", "Media literacy should be treated as..."]
+    },
+    {
+      "id": "k45-uzun-omur",
+      "seviye": "C1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "If medical science allowed humans to live healthy lives to age 150, how would careers, families, and society change?",
+      "tr": "Tıp insanların 150 yaşına kadar sağlıklı yaşamasını sağlasa kariyerler, aileler ve toplum nasıl değişirdi?",
+      "altSorular": ["Would people have three or four completely different careers?", "What would happen to retirement and housing?", "Would life feel less urgent — or richer?"],
+      "kaliplar": ["Our entire social contract is built around an 80-year lifespan...", "Instead of one linear career, people might...", "At the same time, inequality could deepen if...", "Interestingly, knowing time is limited is often what..."]
+    },
+    {
+      "id": "k46-yaraticilik-kisit",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Does having unlimited freedom boost creativity, or do tight constraints produce better ideas?",
+      "tr": "Sınırsız özgürlük mü yaratıcılığı besler, yoksa sıkı kısıtlamalar mı daha iyi fikirler doğurur?",
+      "altSorular": ["Think of a time you had to improvise with limited time or tools.", "Why does a blank page often feel paralyzing?", "How can teams create 'productive constraints'?"],
+      "kaliplar": ["Paradoxically, total freedom often leads to paralysis...", "Constraints force you to strip away the unnecessary...", "Looking at classic films or startups...", "The sweet spot lies in..."]
+    },
+    {
+      "id": "k47-empati-dinleme",
+      "seviye": "C1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Why is genuinely listening — without waiting for your turn to speak — such a rare skill?",
+      "tr": "Kendi konuşma sıranı beklemeden gerçekten dinlemek neden bu kadar nadir bir beceri?",
+      "altSorular": ["What makes us interrupt or rush to give advice?", "How does it feel when someone truly listens to you?", "How can you practice active listening in daily conversations?"],
+      "kaliplar": ["Most of the time, we listen to reply rather than to understand...", "When someone gives you their undivided attention...", "Resisting the urge to immediately fix the problem...", "Curiosity is the antidote to..."]
+    },
+    {
+      "id": "k48-gelecek-beceri",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "As AI becomes better at writing and coding, which human qualities will become MORE valuable?",
+      "tr": "Yapay zekâ yazma ve kodlamada güçlendikçe hangi insani özellikler DAHA değerli hale gelecek?",
+      "altSorular": ["Think about judgment, taste, trust, and accountability.", "Why does human responsibility still matter?", "How are you personally preparing for this shift?"],
+      "kaliplar": ["When execution becomes cheap, judgment becomes priceless...", "People still want accountability and genuine empathy...", "Knowing which problem is actually worth solving...", "In that sense, clear communication and taste..."]
+    }
+  ]
+}

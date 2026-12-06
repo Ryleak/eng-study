@@ -137,17 +137,21 @@ test('okuma.json: A1–C1 her seviyede en az 2 parça ve tüm soru/cevap anahtar
 // ---- Gramer Modülü (A1–C1) ----
 const gramer = JSON.parse(oku('site/veri/gramer.json'));
 
-test('gramer.json: A1–C1 tüm seviyeler dolu, 30 konu ve tüm soru/cevap anahtarları doğrulanmış', () => {
-  assert.ok(gramer.konular.length >= 30, 'en az 30 gramer konusu olmalı');
+test('gramer.json: A1–C1 tüm seviyeler dolu, 48 konu, trickler/detaylar/tablolar ve tüm soru/cevap anahtarları doğrulanmış', () => {
+  assert.ok(gramer.konular.length >= 48, 'en az 48 gramer konusu olmalı');
   for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
-    assert.ok(gramer.konular.filter((k) => k.seviye === s).length >= 4, `${s} gramer konuları eksik`);
+    assert.ok(gramer.konular.filter((k) => k.seviye === s).length >= 6, `${s} gramer konuları eksik`);
   }
+  const tablolu = gramer.konular.filter((k) => k.tablo && k.tablo.sutunlar.length >= 2 && k.tablo.satirlar.length >= 3);
+  assert.ok(tablolu.length >= 20, 'en az 20 konuda referans tablosu olmalı');
   const idler = new Set();
   for (const k of gramer.konular) {
     assert.ok(!idler.has(k.id), `tekrarlanan gramer id: ${k.id}`);
     idler.add(k.id);
     assert.ok(k.baslik && k.ozet && k.mantik && k.ipucu, `${k.id}: temel alan eksik`);
     assert.ok(k.kalip.length >= 2 && k.ornekler.length >= 4 && k.hatalar.length >= 2, `${k.id}: içerik eksik`);
+    assert.ok(Array.isArray(k.trickler) && k.trickler.length >= 2, `${k.id}: trickler eksik`);
+    assert.ok(Array.isArray(k.detaylar) && k.detaylar.length >= 1, `${k.id}: detaylar eksik`);
     assert.ok(k.sorular.length >= 5, `${k.id}: en az 5 soru olmalı`);
     for (const s of k.sorular) {
       assert.ok(s.soru && s.aciklama && s.aciklama.length > 5, `${k.id}: soru/açıklama eksik`);
@@ -158,6 +162,49 @@ test('gramer.json: A1–C1 tüm seviyeler dolu, 30 konu ve tüm soru/cevap anaht
         assert.ok(s.dogru >= 0 && s.dogru < s.secenekler.length, `${k.id}: geçersiz doğru indeks`);
       }
     }
+  }
+});
+
+// ---- Yazma Stüdyosu ve Rastgele Konu Havuzu ----
+const yazma = JSON.parse(oku('site/veri/yazma.json'));
+const konular = JSON.parse(oku('site/veri/konular.json'));
+
+test('yazma.json: 12 haftalık görev, ek/Essay konular, rehber, bağlaçlar ve cümle yükseltme geçerli', () => {
+  assert.equal(yazma.haftalik.length, 12);
+  assert.deepEqual(yazma.haftalik.map((h) => h.hafta), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+  assert.ok(yazma.ekKonular.length >= 20, `ekKonular sayısı: ${yazma.ekKonular.length}`);
+  assert.ok(Array.isArray(yazma.rehber) && yazma.rehber.length >= 6);
+  assert.ok(Array.isArray(yazma.baglacBankasi) && yazma.baglacBankasi.length >= 7);
+  assert.ok(Array.isArray(yazma.cumleGelistirme) && yazma.cumleGelistirme.length >= 15);
+  const idler = new Set();
+  for (const k of [...yazma.haftalik, ...yazma.ekKonular]) {
+    assert.ok(!idler.has(k.id), `tekrarlanan yazma id: ${k.id}`);
+    idler.add(k.id);
+    assert.ok(k.baslik && k.trBaslik && k.aciklama && k.hedefYapi, `${k.id}: eksik alan`);
+    assert.ok(k.kelimeMin > 0 && k.kelimeMax > k.kelimeMin, `${k.id}: kelime aralığı geçersiz`);
+    assert.ok(Array.isArray(k.baglaclar) && k.baglaclar.length >= 2, `${k.id}: bağlaçlar eksik`);
+    assert.ok(Array.isArray(k.iskelet) && k.iskelet.length >= 2, `${k.id}: iskelet eksik`);
+  }
+  for (const r of yazma.rehber) {
+    assert.ok(r.id && r.baslik && r.ozet && Array.isArray(r.adimlar) && r.adimlar.length >= 4);
+  }
+  for (const c of yazma.cumleGelistirme) {
+    assert.ok(c.id && c.beceri && c.zayif && c.guclu && c.neden && c.ipucu);
+  }
+});
+
+test('konular.json: A2–C1 en az 40 rastgele konu, alt sorular ve kalıplar dolu', () => {
+  assert.ok(konular.konular.length >= 40);
+  for (const s of ['A2', 'B1', 'B2', 'C1']) {
+    assert.ok(konular.konular.filter((k) => k.seviye === s).length >= 6, `${s} rastgele konu eksik`);
+  }
+  const idler = new Set();
+  for (const k of konular.konular) {
+    assert.ok(!idler.has(k.id), `tekrarlanan konu id: ${k.id}`);
+    idler.add(k.id);
+    assert.ok(k.baslik && k.tr && k.kategori, `${k.id}: eksik alan`);
+    assert.ok(Array.isArray(k.altSorular) && k.altSorular.length >= 3, `${k.id}: altSorular eksik`);
+    assert.ok(Array.isArray(k.kaliplar) && k.kaliplar.length >= 3, `${k.id}: kaliplar eksik`);
   }
 });
 
@@ -258,5 +305,91 @@ test('gizlilik: site ve paketlerde e-posta adresi yok', () => {
   for (const f of [...dosyalar('site'), ...dosyalar('ogrenci/paket')]) {
     const m = eposta.exec(readFileSync(f, 'utf8'));
     assert.equal(m, null, `${f}: ${m && m[0]}`);
+  }
+});
+
+// ---- Günlük Konuşma & Phrasal Verbs veri bütünlüğü ----
+test('gunluk.json: gerçek hayat senaryoları geçerli ve eksiksiz', () => {
+  const gunluk = JSON.parse(oku('site/veri/gunluk.json'));
+  assert.ok(Array.isArray(gunluk.senaryolar) && gunluk.senaryolar.length >= 16);
+  const idler = new Set();
+  for (const s of gunluk.senaryolar) {
+    assert.ok(s.id && /^[a-z0-9-]+$/.test(s.id), `geçersiz senaryo id: ${s.id}`);
+    assert.ok(!idler.has(s.id), `tekrarlayan senaryo id: ${s.id}`);
+    idler.add(s.id);
+    assert.ok(s.baslik && s.enBaslik && s.kategori && s.seviye && s.ozet);
+    assert.ok(Array.isArray(s.diyalog) && s.diyalog.length >= 4, `${s.id} diyalog`);
+    for (const d of s.diyalog) assert.ok(d.kisi && d.en && d.tr, `${s.id} diyalog satırı`);
+    assert.ok(Array.isArray(s.kaliplar) && s.kaliplar.length >= 5, `${s.id} kalıplar`);
+    for (const k of s.kaliplar) assert.ok(k.en && k.tr, `${s.id} kalıp`);
+    assert.ok(Array.isArray(s.ipuclari) && s.ipuclari.length >= 2, `${s.id} ipuçları`);
+    assert.ok(Array.isArray(s.quiz) && s.quiz.length >= 2, `${s.id} quiz`);
+    for (const q of s.quiz) {
+      assert.ok(q.soru && Array.isArray(q.secenekler) && q.secenekler.length === 4);
+      assert.ok(Number.isInteger(q.dogru) && q.dogru >= 0 && q.dogru < q.secenekler.length);
+      assert.ok(q.aciklama);
+    }
+  }
+});
+
+test('phrasal.json: phrasal verbs ve eşdizimler geçerli ve benzersiz', () => {
+  const pv = JSON.parse(oku('site/veri/phrasal.json'));
+  assert.ok(Array.isArray(pv.phrasalVerbs) && pv.phrasalVerbs.length >= 45);
+  assert.ok(Array.isArray(pv.kaliplar) && pv.kaliplar.length >= 20);
+  const idler = new Set();
+  for (const p of pv.phrasalVerbs) {
+    assert.ok(p.id && /^[a-z0-9-]+$/.test(p.id), `geçersiz pv id: ${p.id}`);
+    assert.ok(!idler.has(p.id), `tekrarlayan pv id: ${p.id}`);
+    idler.add(p.id);
+    assert.ok(p.ifade && p.kok && p.seviye && p.tema && p.tr && p.esAnlam);
+    assert.equal(typeof p.ayrilabilir, 'boolean', `${p.id} ayrilabilir boolean`);
+    assert.ok(Array.isArray(p.ornekler) && p.ornekler.length >= 2, `${p.id} ornekler`);
+    for (const o of p.ornekler) assert.ok(o.en && o.tr, `${p.id} örnek`);
+  }
+  for (const k of pv.kaliplar) {
+    assert.ok(k.id && /^[a-z0-9-]+$/.test(k.id), `geçersiz kalıp id: ${k.id}`);
+    assert.ok(!idler.has(k.id), `tekrarlayan kalıp id: ${k.id}`);
+    idler.add(k.id);
+    assert.ok(k.ifade && k.tur && k.seviye && k.tr && k.ornek && k.ornekTr);
+  }
+});
+
+test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler geçerli', () => {
+  const biz = JSON.parse(oku('site/veri/is.json'));
+  assert.ok(Array.isArray(biz.senaryolar) && biz.senaryolar.length >= 10);
+  assert.ok(Array.isArray(biz.mailler) && biz.mailler.length >= 12);
+  assert.ok(Array.isArray(biz.tonDonusturucu) && biz.tonDonusturucu.length >= 15);
+  assert.ok(Array.isArray(biz.sozluk) && biz.sozluk.length >= 30);
+
+  const idler = new Set();
+  for (const s of biz.senaryolar) {
+    assert.ok(s.id && /^[a-z0-9-]+$/.test(s.id), `geçersiz iş senaryo id: ${s.id}`);
+    assert.ok(!idler.has(s.id), `tekrarlayan iş id: ${s.id}`);
+    idler.add(s.id);
+    assert.ok(s.baslik && s.enBaslik && s.kategori && s.seviye && s.ozet);
+    assert.ok(Array.isArray(s.diyalog) && s.diyalog.length >= 4, `${s.id} diyalog`);
+    assert.ok(Array.isArray(s.kaliplar) && s.kaliplar.length >= 5, `${s.id} kalıplar`);
+    assert.ok(Array.isArray(s.ipuclari) && s.ipuclari.length >= 2, `${s.id} ipuçları`);
+    assert.ok(Array.isArray(s.quiz) && s.quiz.length >= 2, `${s.id} quiz`);
+    for (const q of s.quiz) {
+      assert.ok(q.soru && Array.isArray(q.secenekler) && q.secenekler.length === 4);
+      assert.ok(Number.isInteger(q.dogru) && q.dogru >= 0 && q.dogru < q.secenekler.length);
+      assert.ok(q.aciklama);
+    }
+  }
+  for (const m of biz.mailler) {
+    assert.ok(m.id && !idler.has(m.id), `mail id: ${m.id}`);
+    idler.add(m.id);
+    assert.ok(m.tur && m.ton && m.baslik && m.konu && m.govde && m.trOzet && m.altinKural);
+  }
+  for (const t of biz.tonDonusturucu) {
+    assert.ok(t.id && !idler.has(t.id), `ton id: ${t.id}`);
+    idler.add(t.id);
+    assert.ok(t.kategori && t.sert && t.diplomatik && t.tr && t.neden);
+  }
+  for (const w of biz.sozluk) {
+    assert.ok(w.id && !idler.has(w.id), `sözlük id: ${w.id}`);
+    idler.add(w.id);
+    assert.ok(w.ifade && w.kategori && w.seviye && w.tr && w.ornek && w.ornekTr);
   }
 });
