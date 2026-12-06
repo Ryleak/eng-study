@@ -103,7 +103,7 @@ html, body {
   font-size: 15.5px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a { color: var(--accent-2); text-decoration: none; }
@@ -277,8 +277,11 @@ button, input, textarea, select { font: inherit; color: inherit; }
 @media (min-width: 900px) {
   .yan-menu {
     position: sticky;
+    top: 0;
     left: auto;
+    align-self: flex-start;
     transform: none;
+    height: 100vh;
     height: 100dvh;
     flex-shrink: 0;
     box-shadow: none;
