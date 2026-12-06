@@ -26,7 +26,15 @@ export function kartlarCiz(kok, baglam) {
   let altSekme = 'calis'; // 'calis' | 'havuz' | 'ekle' | 'deste'
   let seciliSeviye = 'A1';
   let havuzAra = '';
+  let havuzFiltre = 'hepsi'; // 'hepsi' | 'yok' | 'destede' | 'calisildi'
+  let havuzSayfa = 1;
+  let havuzSecili = new Set();
+  let desteAra = '';
+  let desteFiltre = 'hepsi'; // 'hepsi' | 'yeni' | 'calisildi' | 'sizinti'
+  let desteSayfa = 1;
+  let desteSecili = new Set();
   let acikYuz = false;
+  const SAYFA_BOYUTU = 25;
   let aktifKartId = null;
   let seciliCumleIdx = 0;
   let yazilanTahmin = '';
@@ -86,11 +94,26 @@ export function kartlarCiz(kok, baglam) {
     else desteSekmesi(kv);
   }
 
+  function sayfalamaBar(sayfa, toplamSayfa, degis) {
+    const bar = document.createElement('div');
+    bar.className = 'sayfa-bar';
+    bar.innerHTML = `
+      <button type="button" class="btn ince" data-yon="-1"${sayfa <= 1 ? ' disabled' : ''}>← Önceki</button>
+      <span class="kucuk-yazi">Sayfa <strong>${sayfa}</strong> / ${toplamSayfa}</span>
+      <button type="button" class="btn ince" data-yon="1"${sayfa >= toplamSayfa ? ' disabled' : ''}>Sonraki →</button>
+    `;
+    bar.querySelectorAll('[data-yon]').forEach((b) => {
+      b.addEventListener('click', () => degis(sayfa + Number(b.dataset.yon)));
+    });
+    return bar;
+  }
+
   function havuzSekmesi(kv) {
     const seviyeler = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-    const mevcutlar = new Set(kv.liste.map((k) => k.ifade.toLowerCase()));
+    const desteHarita = new Map(kv.liste.map((k) => [k.ifade.toLowerCase(), k]));
     const tumListe = havuzVeri?.seviyeler?.[seciliSeviye] || [];
-    const destedeSayi = tumListe.filter((w) => mevcutlar.has(w.en.toLowerCase())).length;
+    const destedeSayi = tumListe.filter((w) => desteHarita.has(w.en.toLowerCase())).length;
+    const calisilanSayi = tumListe.filter((w) => (desteHarita.get(w.en.toLowerCase())?.tekrarSayisi || 0) > 0).length;
 
     const aciklama = {
       A1: 'NGSL 1–500 (en temel 500 kelime · CC BY-SA 4.0)',
@@ -101,13 +124,20 @@ export function kartlarCiz(kok, baglam) {
       C2: 'Üst düzey / Akademik C2 seçkisi (bağlam cümleli)',
     };
 
+    const havuzdanKart = (w) => kartOlustur({
+      ifade: w.en,
+      tur: 'kelime',
+      tr: w.tr || `(${seciliSeviye} · #${w.sira})`,
+      cumleler: w.c1 ? [{ en: w.c1, tr: w.c1tr || '' }] : [],
+    });
+
     const ust = document.createElement('section');
     ust.className = 'kart';
     ust.innerHTML = `
       <div class="kart-baslik">
         <div>
           <h2>Seviye Havuzu (A1–C2)</h2>
-          <p class="alt-yazi">${kacir(aciklama[seciliSeviye])} · Destende: <strong>${destedeSayi}/${tumListe.length}</strong></p>
+          <p class="alt-yazi">${kacir(aciklama[seciliSeviye])} · Destede: <strong>${destedeSayi}</strong> · Çalışılan: <strong style="color:var(--ok)">${calisilanSayi}</strong> / ${tumListe.length}</p>
         </div>
       </div>
       <div class="hafta-secici" style="margin-bottom:14px">
@@ -117,12 +147,22 @@ export function kartlarCiz(kok, baglam) {
         }).join('')}
       </div>
       <div class="satir-btn">
-        <button type="button" class="btn birincil ince" data-toplu="10">Sıradaki 10 kelimeyi ekle</button>
-        <button type="button" class="btn ince" data-toplu="20">Sıradaki 20 kelimeyi ekle</button>
-        <button type="button" class="btn ince" data-toplu="50">Sıradaki 50 kelimeyi ekle</button>
+        <button type="button" class="btn birincil ince" data-toplu="10">Sıradaki 10 ekle</button>
+        <button type="button" class="btn ince" data-toplu="20">Sıradaki 20 ekle</button>
+        <button type="button" class="btn ince" data-toplu="50">Sıradaki 50 ekle</button>
       </div>
-      <div class="alan" style="margin-top:12px">
-        <input type="text" id="havuz-ara" value="${kacir(havuzAra)}" placeholder="${seciliSeviye} içinde ara (İngilizce veya Türkçe)…">
+      <div class="kayit-izgara" style="margin-top:12px">
+        <div class="alan">
+          <input type="text" id="havuz-ara" value="${kacir(havuzAra)}" placeholder="${seciliSeviye} içinde ara (İngilizce veya Türkçe)…">
+        </div>
+        <div class="satir-btn" style="align-items:center">
+          ${[
+            ['hepsi', 'Tümü'],
+            ['yok', 'Eklenmemiş'],
+            ['destede', 'Destede'],
+            ['calisildi', 'Çalışıldı'],
+          ].map(([id, ad]) => `<button type="button" class="btn ince${havuzFiltre === id ? ' birincil' : ''}" data-hf="${id}">${ad}</button>`).join('')}
+        </div>
       </div>
     `;
 
@@ -130,21 +170,25 @@ export function kartlarCiz(kok, baglam) {
       btn.addEventListener('click', () => {
         seciliSeviye = btn.dataset.sev;
         havuzAra = '';
+        havuzSayfa = 1;
+        havuzSecili.clear();
         ciz();
       });
     });
 
-    const havuzdanKart = (w) => kartOlustur({
-      ifade: w.en,
-      tur: 'kelime',
-      tr: w.tr || `(${seciliSeviye} · #${w.sira})`,
-      cumleler: w.c1 ? [{ en: w.c1, tr: w.c1tr || '' }] : [],
+    ust.querySelectorAll('[data-hf]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        havuzFiltre = btn.dataset.hf;
+        havuzSayfa = 1;
+        havuzSecili.clear();
+        ciz();
+      });
     });
 
     ust.querySelectorAll('[data-toplu]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const adet = Number(btn.dataset.toplu);
-        const adaylar = tumListe.filter((w) => !mevcutlar.has(w.en.toLowerCase())).slice(0, adet);
+        const adaylar = tumListe.filter((w) => !desteHarita.has(w.en.toLowerCase())).slice(0, adet);
         if (!adaylar.length) {
           bildir(`${seciliSeviye} seviyesindeki tüm kelimeler zaten destende`);
           return;
@@ -164,31 +208,112 @@ export function kartlarCiz(kok, baglam) {
 
     function listeyiCiz() {
       const q = havuzAra.trim().toLowerCase();
-      const eslesen = tumListe.filter((w) => !q || w.en.toLowerCase().includes(q) || (w.tr || '').toLowerCase().includes(q));
-      const goster = eslesen.slice(0, 80);
+      const eslesen = tumListe.filter((w) => {
+        if (q && !w.en.toLowerCase().includes(q) && !(w.tr || '').toLowerCase().includes(q)) return false;
+        const dk = desteHarita.get(w.en.toLowerCase());
+        if (havuzFiltre === 'yok') return !dk;
+        if (havuzFiltre === 'destede') return !!dk;
+        if (havuzFiltre === 'calisildi') return (dk?.tekrarSayisi || 0) > 0;
+        return true;
+      });
+
+      const toplamSayfa = Math.max(1, Math.ceil(eslesen.length / SAYFA_BOYUTU));
+      if (havuzSayfa > toplamSayfa) havuzSayfa = toplamSayfa;
+      const bas = (havuzSayfa - 1) * SAYFA_BOYUTU;
+      const goster = eslesen.slice(bas, bas + SAYFA_BOYUTU);
+
       if (!goster.length) {
-        tabloKap.innerHTML = '<div class="bos-durum">Eşleşen kelime bulunamadı.</div>';
+        tabloKap.innerHTML = '<div class="bos-durum">Bu filtreyle eşleşen kelime bulunamadı.</div>';
         return;
       }
+
+      const hepsiSecili = goster.every((w) => havuzSecili.has(w.en.toLowerCase()));
+      const seciliSayi = havuzSecili.size;
+
       tabloKap.innerHTML = `
-        <div class="kucuk-yazi" style="margin-bottom:8px">${eslesen.length} kelimeden ilk ${goster.length} gösteriliyor${eslesen.length > 80 ? ' (arama kutusuyla filtreleyebilirsin)' : ''}.</div>
+        <div class="kart-baslik" style="margin-bottom:10px">
+          <span class="kucuk-yazi">Toplam <strong>${eslesen.length}</strong> kelime · ${bas + 1}–${bas + goster.length} arası</span>
+          <div class="satir-btn">
+            ${seciliSayi > 0 ? `<button type="button" class="btn birincil ince" id="h-sec-ekle">Seçilenleri ekle (${seciliSayi})</button><button type="button" class="btn tehlike ince" id="h-sec-cikar">Desteden çıkar (${seciliSayi})</button>` : ''}
+          </div>
+        </div>
         <div class="tablo-sar">
           <table>
-            <thead><tr><th>#</th><th>Kelime</th><th>Türkçe</th><th></th></tr></thead>
+            <thead>
+              <tr>
+                <th style="width:40px"><input type="checkbox" class="sec-kutu" id="h-tumu"${hepsiSecili ? ' checked' : ''} aria-label="Sayfadakilerin tümünü seç"></th>
+                <th style="width:54px">#</th>
+                <th>Kelime</th>
+                <th>Türkçe</th>
+                <th style="text-align:right">Durum</th>
+              </tr>
+            </thead>
             <tbody>
               ${goster.map((w) => {
-                const varMi = mevcutlar.has(w.en.toLowerCase());
-                return `<tr>
+                const anahtar = w.en.toLowerCase();
+                const dk = desteHarita.get(anahtar);
+                const calisildi = (dk?.tekrarSayisi || 0) > 0;
+                const secili = havuzSecili.has(anahtar);
+                const durumHtml = calisildi
+                  ? `<span class="hap ok">✓ Çalışıldı (${dk.tekrarSayisi})</span>`
+                  : dk
+                    ? '<span class="hap mavi">Destede</span>'
+                    : `<button type="button" class="btn ince" data-ekle-en="${kacir(w.en)}">+ Ekle</button>`;
+                return `<tr class="${calisildi ? 'satir-ok' : ''}">
+                  <td><input type="checkbox" class="sec-kutu" data-h-sec="${kacir(anahtar)}"${secili ? ' checked' : ''}></td>
                   <td class="kucuk-yazi">${w.sira}</td>
                   <td><strong>${kacir(w.en)}</strong></td>
                   <td>${w.tr ? kacir(w.tr) : '<span class="kucuk-yazi">—</span>'}</td>
-                  <td style="text-align:right">${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-ekle-en="${kacir(w.en)}">+ Ekle</button>`}</td>
+                  <td style="text-align:right">${durumHtml}</td>
                 </tr>`;
               }).join('')}
             </tbody>
           </table>
         </div>
       `;
+
+      tabloKap.querySelector('#h-tumu')?.addEventListener('change', (e) => {
+        for (const w of goster) {
+          if (e.target.checked) havuzSecili.add(w.en.toLowerCase());
+          else havuzSecili.delete(w.en.toLowerCase());
+        }
+        listeyiCiz();
+      });
+
+      tabloKap.querySelectorAll('[data-h-sec]').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const k = cb.dataset.hSec;
+          if (cb.checked) havuzSecili.add(k);
+          else havuzSecili.delete(k);
+          listeyiCiz();
+        });
+      });
+
+      tabloKap.querySelector('#h-sec-ekle')?.addEventListener('click', () => {
+        const eklenecek = tumListe.filter((w) => havuzSecili.has(w.en.toLowerCase()) && !desteHarita.has(w.en.toLowerCase()));
+        havuzSecili.clear();
+        if (!eklenecek.length) {
+          bildir('Seçilenler zaten destende');
+          ciz();
+          return;
+        }
+        durumDegistir((d) => {
+          d.kartlar.liste.push(...eklenecek.map(havuzdanKart));
+        }, false);
+        bildir(`${eklenecek.length} kelime destene eklendi`);
+        ciz();
+      });
+
+      tabloKap.querySelector('#h-sec-cikar')?.addEventListener('click', () => {
+        const silinecek = new Set(havuzSecili);
+        havuzSecili.clear();
+        durumDegistir((d) => {
+          d.kartlar.liste = d.kartlar.liste.filter((x) => !silinecek.has(x.ifade.toLowerCase()));
+        }, false);
+        bildir('Seçilenler desteden çıkarıldı');
+        ciz();
+      });
+
       tabloKap.querySelectorAll('[data-ekle-en]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const w = tumListe.find((x) => x.en === btn.dataset.ekleEn);
@@ -200,10 +325,18 @@ export function kartlarCiz(kok, baglam) {
           ciz();
         });
       });
+
+      if (toplamSayfa > 1) {
+        tabloKap.appendChild(sayfalamaBar(havuzSayfa, toplamSayfa, (yeni) => {
+          havuzSayfa = Math.max(1, Math.min(toplamSayfa, yeni));
+          listeyiCiz();
+        }));
+      }
     }
 
     ust.querySelector('#havuz-ara').addEventListener('input', (e) => {
       havuzAra = e.target.value;
+      havuzSayfa = 1;
       listeyiCiz();
     });
 
@@ -484,24 +617,41 @@ export function kartlarCiz(kok, baglam) {
   }
 
   function desteSekmesi(kv) {
+    const calisilanSayi = kv.liste.filter((k) => (k.tekrarSayisi || 0) > 0).length;
+    const yeniSayi = kv.liste.filter((k) => k.durum === 'yeni').length;
+    const sizintiSayi = kv.liste.filter((k) => k.sizinti).length;
+
     const kart = document.createElement('section');
     kart.className = 'kart';
     kart.innerHTML = `
       <div class="kart-baslik">
         <div>
           <h2>Destem (${kv.liste.length} kart)</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Günlük yeni kart hedefi (pilot kuralı: 5 → 8 → 10).</p>
+          <p class="kucuk-yazi" style="margin:4px 0 0">Buradaki kartlar <strong>Çalış</strong> sekmesine otomatik gelir (önce tekrarlar, sonra günde <strong>${kv.gunlukYeni}</strong> yeni kart).</p>
         </div>
         <div class="satir-btn">
           <select id="gunluk-yeni" aria-label="Günlük yeni kart limiti" style="min-height:38px;padding:4px 12px;border-radius:10px;border:1.5px solid var(--border-strong);background:var(--bg)">
             ${[0, 5, 8, 10, 12, 15].map((n) => `<option value="${n}"${kv.gunlukYeni === n ? ' selected' : ''}>Yeni: ${n}/gün</option>`).join('')}
           </select>
+          ${kv.liste.length ? '<button type="button" class="btn ince tehlike" id="deste-sifirla">Tümünü temizle</button>' : ''}
         </div>
       </div>
-      <div class="alan">
-        <input id="deste-ara" type="text" placeholder="Kart ara (İngilizce veya Türkçe)…">
+
+      <div class="kayit-izgara" style="margin-bottom:12px">
+        <div class="alan">
+          <input id="deste-ara" type="text" value="${kacir(desteAra)}" placeholder="Kart ara (İngilizce veya Türkçe)…">
+        </div>
+        <div class="satir-btn" style="align-items:center">
+          ${[
+            ['hepsi', `Tümü (${kv.liste.length})`],
+            ['calisildi', `Çalışıldı (${calisilanSayi})`],
+            ['yeni', `Yeni (${yeniSayi})`],
+            ['sizinti', `Sızıntı (${sizintiSayi})`],
+          ].map(([id, ad]) => `<button type="button" class="btn ince${desteFiltre === id ? ' birincil' : ''}" data-df="${id}">${ad}</button>`).join('')}
+        </div>
       </div>
-      <div id="deste-tablo" style="margin-top:12px"></div>
+
+      <div id="deste-tablo"></div>
     `;
 
     kart.querySelector('#gunluk-yeni').addEventListener('change', (e) => {
@@ -513,37 +663,132 @@ export function kartlarCiz(kok, baglam) {
       ciz();
     });
 
+    kart.querySelector('#deste-sifirla')?.addEventListener('click', () => {
+      if (!confirm(`Destendeki tüm ${kv.liste.length} kart silinecek. Emin misin?`)) return;
+      desteSecili.clear();
+      durumDegistir((d) => {
+        d.kartlar.liste = [];
+      }, false);
+      bildir('Tüm deste temizlendi');
+      ciz();
+    });
+
+    kart.querySelectorAll('[data-df]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        desteFiltre = btn.dataset.df;
+        desteSayfa = 1;
+        desteSecili.clear();
+        ciz();
+      });
+    });
+
     const araEl = kart.querySelector('#deste-ara');
     const tabloEl = kart.querySelector('#deste-tablo');
 
     function listele() {
-      const q = araEl.value.trim().toLowerCase();
-      const satirlar = kv.liste.filter((k) => !q || k.ifade.toLowerCase().includes(q) || k.tr.toLowerCase().includes(q));
-      if (!satirlar.length) {
-        tabloEl.innerHTML = '<div class="bos-durum">Kart bulunamadı.</div>';
+      const q = desteAra.trim().toLowerCase();
+      const satirlar = kv.liste.filter((k) => {
+        if (q && !k.ifade.toLowerCase().includes(q) && !k.tr.toLowerCase().includes(q)) return false;
+        if (desteFiltre === 'calisildi') return (k.tekrarSayisi || 0) > 0;
+        if (desteFiltre === 'yeni') return k.durum === 'yeni';
+        if (desteFiltre === 'sizinti') return !!k.sizinti;
+        return true;
+      });
+
+      const toplamSayfa = Math.max(1, Math.ceil(satirlar.length / SAYFA_BOYUTU));
+      if (desteSayfa > toplamSayfa) desteSayfa = toplamSayfa;
+      const bas = (desteSayfa - 1) * SAYFA_BOYUTU;
+      const goster = satirlar.slice(bas, bas + SAYFA_BOYUTU);
+
+      if (!goster.length) {
+        tabloEl.innerHTML = '<div class="bos-durum">Bu filtreyle eşleşen kart yok.</div>';
         return;
       }
+
+      const sayfaTumuSecili = goster.every((k) => desteSecili.has(k.id));
+      const seciliSayi = desteSecili.size;
+
       tabloEl.innerHTML = `
+        <div class="kart-baslik" style="margin-bottom:10px">
+          <span class="kucuk-yazi">Gösterilen: ${bas + 1}–${bas + goster.length} / <strong>${satirlar.length}</strong> kart</span>
+          <div class="satir-btn">
+            ${seciliSayi > 0 ? `<button type="button" class="btn ince tehlike" id="d-toplu-sil">Seçilenleri sil (${seciliSayi})</button>` : ''}
+            ${satirlar.length > goster.length ? `<button type="button" class="btn ince" id="d-hepsini-sec">${seciliSayi === satirlar.length ? 'Seçimi kaldır' : `Tümünü seç (${satirlar.length})`}</button>` : ''}
+          </div>
+        </div>
         <div class="tablo-sar">
           <table>
-            <thead><tr><th>İfade</th><th>Türkçe</th><th>Durum</th><th>Sonraki</th><th></th></tr></thead>
+            <thead>
+              <tr>
+                <th style="width:40px"><input type="checkbox" class="sec-kutu" id="d-sayfa-tumu"${sayfaTumuSecili ? ' checked' : ''} aria-label="Sayfadakilerin tümünü seç"></th>
+                <th>İfade</th>
+                <th>Türkçe</th>
+                <th>Durum</th>
+                <th>Sonraki</th>
+                <th></th>
+              </tr>
+            </thead>
             <tbody>
-              ${satirlar.map((k) => `
-                <tr>
-                  <td><strong>${kacir(k.ifade)}</strong> <span class="hap" style="margin-left:4px">${kacir(k.tur)}</span>${k.sizinti ? ' <span class="hap err">Sızıntı</span>' : ''}</td>
+              ${goster.map((k) => {
+                const calisildi = (k.tekrarSayisi || 0) > 0;
+                const durumRozet = k.sizinti
+                  ? '<span class="hap err">Sızıntı</span>'
+                  : k.durum === 'ogrenme'
+                    ? '<span class="hap warn">Tekrar dene</span>'
+                    : calisildi
+                      ? `<span class="hap ok">✓ Çalışıldı (${k.aralik}g)</span>`
+                      : '<span class="hap mavi">Yeni</span>';
+                return `<tr class="${calisildi ? 'satir-ok' : ''}">
+                  <td><input type="checkbox" class="sec-kutu" data-d-sec="${kacir(k.id)}"${desteSecili.has(k.id) ? ' checked' : ''}></td>
+                  <td><strong>${kacir(k.ifade)}</strong> <span class="hap" style="margin-left:4px">${kacir(k.tur)}</span></td>
                   <td>${kacir(k.tr)}</td>
-                  <td>${k.durum === 'yeni' ? 'Yeni' : `${k.aralik} gün`}</td>
+                  <td>${durumRozet}</td>
                   <td class="kucuk-yazi">${k.sonrakiTarih || 'Bugün'}</td>
-                  <td><button type="button" class="btn ince tehlike" data-sil="${kacir(k.id)}">Sil</button></td>
-                </tr>
-              `).join('')}
+                  <td style="text-align:right"><button type="button" class="btn ince tehlike" data-sil="${kacir(k.id)}">Sil</button></td>
+                </tr>`;
+              }).join('')}
             </tbody>
           </table>
         </div>
       `;
+
+      tabloEl.querySelector('#d-sayfa-tumu')?.addEventListener('change', (e) => {
+        for (const k of goster) {
+          if (e.target.checked) desteSecili.add(k.id);
+          else desteSecili.delete(k.id);
+        }
+        listele();
+      });
+
+      tabloEl.querySelector('#d-hepsini-sec')?.addEventListener('click', () => {
+        if (desteSecili.size === satirlar.length) desteSecili.clear();
+        else for (const k of satirlar) desteSecili.add(k.id);
+        listele();
+      });
+
+      tabloEl.querySelectorAll('[data-d-sec]').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const id = cb.dataset.dSec;
+          if (cb.checked) desteSecili.add(id);
+          else desteSecili.delete(id);
+          listele();
+        });
+      });
+
+      tabloEl.querySelector('#d-toplu-sil')?.addEventListener('click', () => {
+        const silSet = new Set(desteSecili);
+        desteSecili.clear();
+        durumDegistir((d) => {
+          d.kartlar.liste = d.kartlar.liste.filter((x) => !silSet.has(x.id));
+        }, false);
+        bildir(`${silSet.size} kart silindi`);
+        ciz();
+      });
+
       tabloEl.querySelectorAll('[data-sil]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const id = btn.dataset.sil;
+          desteSecili.delete(id);
           durumDegistir((d) => {
             d.kartlar.liste = d.kartlar.liste.filter((x) => x.id !== id);
           }, false);
@@ -551,9 +796,20 @@ export function kartlarCiz(kok, baglam) {
           ciz();
         });
       });
+
+      if (toplamSayfa > 1) {
+        tabloEl.appendChild(sayfalamaBar(desteSayfa, toplamSayfa, (yeni) => {
+          desteSayfa = Math.max(1, Math.min(toplamSayfa, yeni));
+          listele();
+        }));
+      }
     }
 
-    araEl.addEventListener('input', listele);
+    araEl.addEventListener('input', (e) => {
+      desteAra = e.target.value;
+      desteSayfa = 1;
+      listele();
+    });
     listele();
     govde.appendChild(kart);
   }

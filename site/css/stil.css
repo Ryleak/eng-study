@@ -857,6 +857,19 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 .srs-puan-bar .btn { flex-direction: column; gap: 2px; min-height: 58px; padding: 8px 14px; }
 .srs-puan-bar .btn small { font-size: 11.5px; font-weight: 500; opacity: .85; }
 
+/* Sayfalama ve toplu seçim */
+.sayfa-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.sec-kutu { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; margin: 0; }
+.satir-ok { background: color-mix(in srgb, var(--ok-soft) 45%, transparent); }
+
 /* Bildirim (toast) */
 .bildirim {
   position: fixed;
