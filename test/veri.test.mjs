@@ -109,6 +109,25 @@ test('havuz.json güncel ve A1–C2 seviyelerinin hepsi dolu', () => {
   );
 });
 
+// ---- Okuma Parçaları (A1–C1) ----
+const okuma = JSON.parse(oku('site/veri/okuma.json'));
+
+test('okuma.json: A1–C1 her seviyede en az 2 parça ve geçerli sorular var', () => {
+  for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+    assert.ok(okuma.parcalar.filter((p) => p.seviye === s).length >= 2, `${s} okuma eksik`);
+  }
+  const idler = new Set();
+  for (const p of okuma.parcalar) {
+    assert.ok(!idler.has(p.id), `tekrarlanan id: ${p.id}`);
+    idler.add(p.id);
+    assert.ok(p.metin.length >= 2 && p.kelimeler.length >= 3 && p.sorular.length >= 3, p.id);
+    for (const s of p.sorular) {
+      assert.ok(s.dogru >= 0 && s.dogru < s.secenekler.length, `${p.id}: geçersiz doğru indeks`);
+      assert.ok(s.aciklama && s.aciklama.length > 5, `${p.id}: açıklama yok`);
+    }
+  }
+});
+
 // ---- plan.json ↔ 01-oturum-ve-hafta.md ----
 const md01 = oku('docs/metot/01-oturum-ve-hafta.md');
 const gorevTablosu = nesneler(tablolar(bolum(md01, /^3\. Haftalık çekirdek görevler/))[0]);

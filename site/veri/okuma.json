@@ -1,0 +1,415 @@
+{
+  "_not": "eng-study için özgün, açık lisanslı (CC BY-SA 4.0) A1–C1 okuma parçaları ve anlama soruları.",
+  "parcalar": [
+    {
+      "id": "a1-morning-routine",
+      "seviye": "A1",
+      "konu": "Günlük Yaşam",
+      "baslik": "A Quiet Morning in Istanbul",
+      "metin": [
+        "Deniz wakes up at six thirty every weekday. She does not check her phone in bed. First, she opens the window and drinks a glass of cold water. The street is very quiet at this hour, and she likes the fresh air.",
+        "At seven o'clock, Deniz makes Turkish tea and eats a simple breakfast with cheese, olives, and one slice of bread. She does not eat heavy food in the morning because she feels sleepy after a big meal.",
+        "She leaves home at seven forty-five and walks ten minutes to the metro station. On the train, she usually listens to a short English podcast for fifteen minutes. She arrives at her office at eight thirty and starts work with a clear mind."
+      ],
+      "kelimeler": [
+        { "en": "weekday", "tr": "hafta içi gün" },
+        { "en": "quiet", "tr": "sessiz" },
+        { "en": "heavy", "tr": "ağır" },
+        { "en": "arrive", "tr": "varmak" },
+        { "en": "clear mind", "tr": "berrak zihin" }
+      ],
+      "sorular": [
+        {
+          "soru": "What does Deniz do first after she wakes up?",
+          "secenekler": ["She checks her phone.", "She opens the window and drinks water.", "She makes Turkish tea.", "She walks to the metro."],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta önce pencereyi açıp bir bardak soğuk su içtiği yazıyor."
+        },
+        {
+          "soru": "Why does Deniz not eat heavy food in the morning?",
+          "secenekler": ["She has no time.", "She does not like cheese.", "A big meal makes her feel sleepy.", "She eats at the office."],
+          "dogru": 2,
+          "aciklama": "İkinci paragrafta büyük bir öğünden sonra uykulu hissettiği belirtiliyor."
+        },
+        {
+          "soru": "How does Deniz spend her time on the train?",
+          "secenekler": ["She reads emails.", "She sleeps for fifteen minutes.", "She listens to a short English podcast.", "She calls her friends."],
+          "dogru": 2,
+          "aciklama": "Son paragrafta trende 15 dakika kısa bir İngilizce podcast dinlediği geçiyor."
+        },
+        {
+          "soru": "Deniz arrives at her office at eight thirty.",
+          "secenekler": ["True (Doğru)", "False (Yanlış)"],
+          "dogru": 0,
+          "aciklama": "Son cümlede saat 8:30'da ofise vardığı açıkça yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a1-weekend-market",
+      "seviye": "A1",
+      "konu": "Alışveriş",
+      "baslik": "Saturday at the Neighborhood Market",
+      "metin": [
+        "Every Saturday morning, Kerem and his sister go to the open-air market near their apartment. The market is colorful and noisy. Vendors call out prices and offer small pieces of fruit to taste.",
+        "Kerem always brings two cloth bags from home because he does not want to use plastic bags. First, they buy fresh tomatoes, cucumbers, and spinach. Then they stop at a small stand for eggs and homemade yogurt.",
+        "The prices are lower than in big supermarkets, and the food tastes better. After shopping, they sit at a small tea garden across the street, drink hot tea, and plan their dinner for the evening."
+      ],
+      "kelimeler": [
+        { "en": "neighborhood", "tr": "mahalle" },
+        { "en": "vendor", "tr": "satıcı, pazarcı" },
+        { "en": "cloth bag", "tr": "bez çanta" },
+        { "en": "homemade", "tr": "ev yapımı" },
+        { "en": "across the street", "tr": "karşı sokakta / caddenin karşısında" }
+      ],
+      "sorular": [
+        {
+          "soru": "Why does Kerem bring cloth bags from home?",
+          "secenekler": ["They are cheaper.", "He does not want to use plastic bags.", "The market has no bags.", "His sister asks him to."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta plastik poşet kullanmak istemediği için bez çanta getirdiği yazıyor."
+        },
+        {
+          "soru": "How are the prices at the market compared to big supermarkets?",
+          "secenekler": ["Higher", "The same", "Lower", "Not mentioned"],
+          "dogru": 2,
+          "aciklama": "Üçüncü paragrafta fiyatların büyük süpermarketlerden daha düşük olduğu söyleniyor."
+        },
+        {
+          "soru": "What do they do after shopping?",
+          "secenekler": ["They go straight home.", "They visit a supermarket.", "They drink tea and plan dinner.", "They cook at the market."],
+          "dogru": 2,
+          "aciklama": "Son cümlede çay bahçesinde çay içip akşam yemeğini planladıkları yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-coffee-history",
+      "seviye": "A2",
+      "konu": "Kültür & Tarih",
+      "baslik": "How Coffee Travelled Around the World",
+      "metin": [
+        "Millions of people start their day with a cup of coffee, yet few stop to think about its long journey. Historians believe that coffee trees first grew in Ethiopia over a thousand years ago. According to a popular story, a young goat herder noticed that his goats became very energetic after eating red berries from a wild bush.",
+        "By the fifteenth century, coffee reached Yemen, where people began roasting the beans and brewing them as a hot drink. From there, traders carried coffee to Cairo, Damascus, and Istanbul. In the sixteenth century, the first coffeehouses opened in Istanbul. They quickly became lively places where people played chess, listened to music, and discussed daily news.",
+        "Later, European merchants brought coffee beans to Venice, London, and Paris. Today, coffee is grown in more than seventy countries, mostly near the equator. Whether it is a strong Turkish coffee or a cold iced latte, this simple bean continues to bring people together."
+      ],
+      "kelimeler": [
+        { "en": "journey", "tr": "yolculuk" },
+        { "en": "roast", "tr": "kavurmak" },
+        { "en": "brew", "tr": "demlemek" },
+        { "en": "lively", "tr": "canlı, hareketli" },
+        { "en": "merchant", "tr": "tüccar" }
+      ],
+      "sorular": [
+        {
+          "soru": "Where do historians believe coffee trees first grew?",
+          "secenekler": ["Yemen", "Ethiopia", "Turkey", "Italy"],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta kahve ağaçlarının ilk olarak Etiyopya'da yetiştiğine inanıldığı yazıyor."
+        },
+        {
+          "soru": "What happened in Istanbul's early coffeehouses?",
+          "secenekler": ["People only bought beans to take home.", "People played chess, listened to music, and talked about news.", "Merchants grew coffee trees.", "Only travelers were allowed inside."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta satranç oynanan, müzik dinlenen ve günlük haberlerin konuşulduğu canlı mekânlar olduğu belirtiliyor."
+        },
+        {
+          "soru": "Where is most coffee grown today?",
+          "secenekler": ["In cold northern countries", "Only in Yemen and Ethiopia", "In over seventy countries near the equator", "Mainly in Europe"],
+          "dogru": 2,
+          "aciklama": "Son paragrafta ekvatora yakın 70'ten fazla ülkede yetiştirildiği yazıyor."
+        },
+        {
+          "soru": "People in Yemen were the first to roast and brew coffee as a hot drink.",
+          "secenekler": ["True (Doğru)", "False (Yanlış)"],
+          "dogru": 0,
+          "aciklama": "İkinci paragrafta 15. yüzyılda Yemen'de çekirdeklerin kavrulup sıcak içecek olarak demlenmeye başlandığı yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "a2-sleeping-habits",
+      "seviye": "A2",
+      "konu": "Sağlık",
+      "baslik": "Why a Short Nap Can Help Your Brain",
+      "metin": [
+        "Many adults feel tired in the early afternoon, especially after lunch. Instead of drinking a third cup of coffee, sleep researchers often recommend a short nap. A nap of fifteen to twenty minutes can improve attention, mood, and memory for the rest of the day.",
+        "However, timing and length are very important. If you sleep for an hour or more during the afternoon, your brain enters deep sleep. When you wake up from deep sleep, you often feel heavy and confused for thirty minutes. A long nap can also make it harder to fall asleep at night.",
+        "The best time for a short rest is between one and three in the afternoon. Even if you do not fall completely asleep, closing your eyes in a quiet room for fifteen minutes gives your brain a useful break."
+      ],
+      "kelimeler": [
+        { "en": "recommend", "tr": "önermek" },
+        { "en": "nap", "tr": "kısa gündüz uykusu, şekerleme" },
+        { "en": "improve", "tr": "geliştirmek, iyileştirmek" },
+        { "en": "confused", "tr": "kafası karışmış, sersemlemiş" },
+        { "en": "fall asleep", "tr": "uykuya dalmak" }
+      ],
+      "sorular": [
+        {
+          "soru": "How long is an ideal afternoon nap according to the text?",
+          "secenekler": ["5 minutes", "15 to 20 minutes", "45 to 60 minutes", "2 hours"],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta 15–20 dakikalık kısa bir uykunun dikkat, ruh hali ve hafızayı iyileştirdiği belirtiliyor."
+        },
+        {
+          "soru": "What is a problem with sleeping for an hour or more in the afternoon?",
+          "secenekler": ["You get hungry.", "You enter deep sleep and wake up feeling heavy.", "You cannot drink coffee.", "Your memory becomes worse permanently."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta derin uykuya geçilince uyanıldığında ağır ve sersem hissedildiği, gece uykusunun da zorlaştığı yazıyor."
+        },
+        {
+          "soru": "What if you cannot fall completely asleep during a 15-minute rest?",
+          "secenekler": ["It is a complete waste of time.", "You should stay awake all night.", "Closing your eyes in a quiet room still gives your brain a useful break.", "You must sleep for two hours instead."],
+          "dogru": 2,
+          "aciklama": "Son cümlede tamamen uyuyamasan bile gözleri kapatmanın beyne yararlı bir mola verdiği söyleniyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-remote-work",
+      "seviye": "B1",
+      "konu": "İş Hayatı",
+      "baslik": "The Hidden Trade-Offs of Working From Home",
+      "metin": [
+        "When remote work became widespread a few years ago, many employees celebrated the end of long daily commutes. Saving two hours every day meant more time for exercise, cooking, and family. In surveys, a large majority of office workers still say they prefer working from home at least part of the week.",
+        "Yet as the novelty faded, quieter challenges began to appear. Without a physical separation between the office and the living room, some workers found it difficult to switch off in the evening. Checking a work message at nine o'clock at night slowly turned into a habit. In addition, junior staff often reported feeling isolated because casual hallway conversations—where people used to pick up quick advice—simply disappeared.",
+        "Because of these trade-offs, many companies have moved toward a hybrid model: two or three days in the office for collaboration, and the remaining days at home for deep, uninterrupted focus. Although no single schedule fits every personality, most experts agree that clear boundaries matter more than the location itself."
+      ],
+      "kelimeler": [
+        { "en": "widespread", "tr": "yaygın" },
+        { "en": "novelty", "tr": "yenilik, ilk heyecan" },
+        { "en": "switch off", "tr": "işten kopmak, zihni kapatmak" },
+        { "en": "trade-off", "tr": "ödünleşim, bir kazanım karşılığı kayıp" },
+        { "en": "boundary", "tr": "sınır" }
+      ],
+      "sorular": [
+        {
+          "soru": "Why did junior employees in particular struggle with full remote work?",
+          "secenekler": ["They did not have fast internet.", "They lost casual office conversations where they could get quick advice.", "They preferred longer commutes.", "They were paid less than senior staff."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta koridordaki gündelik sohbetlerin kaybolması nedeniyle genç çalışanların yalnız hissettiği vurgulanıyor."
+        },
+        {
+          "soru": "What is the main purpose of the hybrid model described in paragraph 3?",
+          "secenekler": ["To reduce office rent to zero", "To combine in-office collaboration with uninterrupted focus at home", "To force everyone back to the office full-time", "To monitor employees more closely"],
+          "dogru": 1,
+          "aciklama": "Üçüncü paragrafta ofis günlerinin iş birliği, ev günlerinin ise bölünmeden odaklanma için kullanıldığı anlatılıyor."
+        },
+        {
+          "soru": "According to most experts, what is more important than where you work?",
+          "secenekler": ["Working at least ten hours a day", "Having clear boundaries between work and personal time", "Living close to the city center", "Using video calls all day"],
+          "dogru": 1,
+          "aciklama": "Son cümlede uzmanların konumdan çok net sınırların önemli olduğu konusunda anlaştığı belirtiliyor."
+        },
+        {
+          "soru": "What does 'switch off' mean in paragraph 2?",
+          "secenekler": ["Turn off the lights", "Change to a different job", "Stop thinking about work and relax", "Cancel an online meeting"],
+          "dogru": 2,
+          "aciklama": "Bağlamda akşamları işten zihnen kopup dinlenebilmek anlamında kullanılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-memory-spacing",
+      "seviye": "B1",
+      "konu": "Öğrenme Bilimi",
+      "baslik": "Why Forgetting Helps You Remember",
+      "metin": [
+        "Most students assume that forgetting is the enemy of learning. When they study a list of new words five times in one evening, everything feels fresh and easy. A week later, however, most of those words have vanished. Psychologists call this the illusion of fluency: feeling comfortable during study does not guarantee long-term memory.",
+        "Surprisingly, research shows that allowing yourself to almost forget a word before reviewing it makes the memory much stronger. This principle is known as the spacing effect. Each time your brain has to work a little harder to pull a word back from memory, the neural pathway becomes more durable. Reviewing something ten seconds after seeing it requires almost no effort, so the brain treats it as unimportant.",
+        "This is why short daily sessions outperform long weekend cramming. Ten minutes of active recall every day may feel less impressive than a three-hour marathon, yet after three months, the daily learner remembers far more with less total effort."
+      ],
+      "kelimeler": [
+        { "en": "assume", "tr": "varsaymak" },
+        { "en": "vanish", "tr": "kaybolmak, uçup gitmek" },
+        { "en": "durable", "tr": "dayanıklı, kalıcı" },
+        { "en": "outperform", "tr": "daha iyi sonuç vermek" },
+        { "en": "cramming", "tr": "son dakika yığma ezber" }
+      ],
+      "sorular": [
+        {
+          "soru": "What is 'the illusion of fluency'?",
+          "secenekler": ["Speaking two languages at once", "Thinking you have learned something well just because it feels easy right now", "Forgetting words during an exam", "Reading very fast without understanding"],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta çalışma anında rahat hissetmenin uzun vadeli hafızayı garanti etmemesi 'akıcılık yanılsaması' diye tanımlanıyor."
+        },
+        {
+          "soru": "Why is immediate repetition (ten seconds later) less effective?",
+          "secenekler": ["It takes too much time.", "It requires almost no mental effort, so the brain treats it as unimportant.", "It confuses the spelling.", "It only works for children."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta 10 saniye sonra tekrarın neredeyse hiç çaba gerektirmediği için beynin bunu önemsiz saydığı açıklanıyor."
+        },
+        {
+          "soru": "What conclusion does the author reach in the final paragraph?",
+          "secenekler": ["Weekend marathons are best for busy adults.", "Short daily active-recall sessions beat long occasional cramming.", "You should study three hours every evening.", "Memory cannot be improved after childhood."],
+          "dogru": 1,
+          "aciklama": "Son paragrafta günlük kısa aktif geri çağırma oturumlarının uzun hafta sonu yığmalarından daha verimli olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-urban-trees",
+      "seviye": "B2",
+      "konu": "Şehir & Çevre",
+      "baslik": "Cooling Concrete: The Case for Urban Forests",
+      "metin": [
+        "Walk down a wide asphalt avenue in July and then turn onto a tree-lined side street: the temperature difference is immediately noticeable. Cities routinely record temperatures three to five degrees higher than surrounding rural areas—a phenomenon known as the urban heat island effect. Dark rooftops and paved roads absorb solar radiation throughout the day and release it slowly after sunset, keeping nights uncomfortably warm.",
+        "Urban planners increasingly view street trees not as decorative extras, but as essential infrastructure. A mature tree provides shade that can lower surface temperatures by over ten degrees, while also cooling the air through evapotranspiration. Beyond thermal relief, urban greenery absorbs stormwater runoff, reduces street noise, and has been linked in multiple public-health studies to lower stress levels among residents.",
+        "Nevertheless, expanding a city's canopy is more complex than simply planting saplings. Young trees in dense neighborhoods frequently die within five years due to compacted soil, limited root space, and summer drought. Successful programs therefore budget not just for planting, but for long-term maintenance, permeable pavements, and drought-tolerant native species."
+      ],
+      "kelimeler": [
+        { "en": "phenomenon", "tr": "olgu, fenomen" },
+        { "en": "infrastructure", "tr": "altyapı" },
+        { "en": "canopy", "tr": "ağaç örtüsü / taç tabakası" },
+        { "en": "compacted", "tr": "sıkışmış (toprak)" },
+        { "en": "drought-tolerant", "tr": "kuraklığa dayanıklı" }
+      ],
+      "sorular": [
+        {
+          "soru": "Why do cities remain warm even after sunset?",
+          "secenekler": ["Trees trap heat under their leaves.", "Dark roofs and paved surfaces absorb heat all day and release it slowly at night.", "Wind never blows in urban areas.", "Air conditioners only run at night."],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta koyu çatıların ve asfaltın gün boyu ısıyı emip güneş battıktan sonra yavaşça saldığı anlatılıyor."
+        },
+        {
+          "soru": "How has urban planners' attitude toward street trees changed?",
+          "secenekler": ["They now see trees as essential infrastructure rather than mere decoration.", "They prefer artificial shade structures.", "They stopped planting trees because of maintenance costs.", "They only plant trees in rural areas."],
+          "dogru": 0,
+          "aciklama": "İkinci paragrafta ağaçların artık süs değil temel altyapı olarak görüldüğü belirtiliyor."
+        },
+        {
+          "soru": "Why do many newly planted urban trees fail to survive?",
+          "secenekler": ["Residents cut them down.", "They receive too much rain.", "Compacted soil, tight root space, and summer drought kill them.", "Native species grow too fast."],
+          "dogru": 2,
+          "aciklama": "Üçüncü paragrafta sıkışmış toprak, dar kök alanı ve yaz kuraklığı nedeniyle ilk beş yılda öldükleri yazıyor."
+        },
+        {
+          "soru": "Which of the following is NOT mentioned as a benefit of urban greenery?",
+          "secenekler": ["Absorbing stormwater runoff", "Reducing street noise", "Lowering resident stress", "Increasing property taxes"],
+          "dogru": 3,
+          "aciklama": "Yağmur suyu emilimi, gürültü azaltma ve stres düşüşü metinde geçiyor; emlak vergisi hiç anılmıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-decision-fatigue",
+      "seviye": "B2",
+      "konu": "Psikoloji",
+      "baslik": "Why Too Many Choices Drain Our Energy",
+      "metin": [
+        "Modern life offers an unprecedented abundance of choice. Whether you are selecting a movie to stream, a podcast for your commute, or an app to learn a language, dozens of attractive options compete for your attention. Intuitively, we assume that more options always lead to better outcomes. Yet behavioral research suggests that beyond a certain threshold, extra choices often create hesitation and dissatisfaction.",
+        "One reason is decision fatigue: every choice—even a minor one—consumes a small share of our mental energy. After making hundreds of micro-decisions during a workday, people are far more likely to procrastinate or default to the easiest passive habit, such as scrolling through social media. This explains why well-intentioned study plans frequently collapse when learners have to decide each evening what to read, which video to watch, and how long to practice.",
+        "Removing unnecessary daily choices does not limit freedom; rather, it preserves energy for the work that actually counts. When the routine is pre-decided, starting takes seconds instead of willpower."
+      ],
+      "kelimeler": [
+        { "en": "unprecedented", "tr": "eşi görülmemiş" },
+        { "en": "intuitively", "tr": "sezgisel olarak" },
+        { "en": "threshold", "tr": "eşik" },
+        { "en": "procrastinate", "tr": "ertelemek" },
+        { "en": "willpower", "tr": "irade gücü" }
+      ],
+      "sorular": [
+        {
+          "soru": "What happens when the number of choices passes a certain threshold?",
+          "secenekler": ["Decisions become faster and happier.", "Extra options often produce hesitation and dissatisfaction.", "People stop using technology.", "Willpower increases automatically."],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta belirli bir eşiğin ötesinde fazla seçeneğin tereddüt ve memnuniyetsizlik yarattığı belirtiliyor."
+        },
+        {
+          "soru": "Why do many evening study plans fail according to paragraph 2?",
+          "secenekler": ["Learners lack internet access.", "Evening memory is always poor.", "After a day of micro-decisions, choosing what and how to study triggers procrastination.", "Apps are too expensive."],
+          "dogru": 2,
+          "aciklama": "Gün içindeki yüzlerce küçük karardan sonra akşam ne çalışacağını seçmek karar yorgunluğunu ve ertelemeyi tetikliyor."
+        },
+        {
+          "soru": "What is the author's main argument in the final paragraph?",
+          "secenekler": ["Pre-deciding routines saves mental energy for meaningful work.", "Routines destroy personal freedom.", "People should avoid all habits.", "Willpower is unlimited if you sleep well."],
+          "dogru": 0,
+          "aciklama": "Son paragrafta gereksiz günlük kararları önceden sabitlemenin zihinsel enerjiyi asıl işe sakladığı savunuluyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-ai-writing-thinking",
+      "seviye": "C1",
+      "konu": "Teknoloji & Eğitim",
+      "baslik": "Outsourcing the Draft: What Happens When We Stop Rewriting?",
+      "metin": [
+        "Generative AI tools can now produce a grammatically spotless email, summary, or essay in seconds. For professionals drowning in routine correspondence, the productivity gain is undeniable. Yet educators and cognitive scientists are raising a subtler concern: writing is not merely the final packaging of finished thoughts; it is often the very mechanism through which fuzzy ideas become clear.",
+        "When a learner struggles to express an argument in a second language, the friction is not a defect to be eliminated—it is the signal that drives acquisition. Searching for an elusive connector, noticing that a clause feels awkward, and revising a paragraph forces the brain to test hypotheses about how the language works. If an automated tool immediately rewrites the entire text on the learner's behalf, the output looks polished, yet the underlying skill barely moves.",
+        "This does not mean AI has no place in learning. On the contrary, when constrained to act as a diagnostic partner—pointing out two or three recurring error patterns without supplying the finished version—it can accelerate feedback loops that once required a private tutor. The decisive variable is agency: who does the cognitive heavy lifting?"
+      ],
+      "kelimeler": [
+        { "en": "spotless", "tr": "kusursuz, lekesiz" },
+        { "en": "friction", "tr": "sürtünme, zorlayıcı direnç" },
+        { "en": "elusive", "tr": "yakalanması zor, akla gelmeyen" },
+        { "en": "diagnostic", "tr": "tanı koyucu, tespit edici" },
+        { "en": "agency", "tr": "öznelik, kontrolün kişide olması" }
+      ],
+      "sorular": [
+        {
+          "soru": "Why do cognitive scientists view writing as more than 'packaging finished thoughts'?",
+          "secenekler": ["Because writing is slower than speaking.", "Because the act of writing itself clarifies vague ideas.", "Because AI cannot check grammar accurately.", "Because emails are always too long."],
+          "dogru": 1,
+          "aciklama": "İlk paragrafta yazmanın bulanık fikirlerin netleşmesini sağlayan mekanizma olduğu vurgulanıyor."
+        },
+        {
+          "soru": "In paragraph 2, why is 'friction' described as valuable for a language learner?",
+          "secenekler": ["It makes the final text longer.", "Struggling to revise and choose structures drives actual language acquisition.", "It helps learners type faster.", "It prevents teachers from grading."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta doğru bağlacı aramak ve paragrafı düzeltmek gibi zihinsel zorlanmanın edinimi tetiklediği anlatılıyor."
+        },
+        {
+          "soru": "Under what condition does the author consider AI helpful for learning?",
+          "secenekler": ["When it rewrites the entire essay immediately", "When it acts as a diagnostic partner that flags a few patterns while leaving the revision to the learner", "Only for native speakers", "When it replaces all human reading"],
+          "dogru": 1,
+          "aciklama": "Son paragrafta yapay zekânın metni baştan yazmadan 2–3 hata türünü gösteren tanı ortağı olarak kullanıldığında etkili olduğu belirtiliyor."
+        },
+        {
+          "soru": "What does 'the decisive variable is agency' imply?",
+          "secenekler": ["Software companies decide what students learn.", "Learning depends on whether the learner remains the one doing the mental work.", "Private tutors are always better than tools.", "Grammar rules change every year."],
+          "dogru": 1,
+          "aciklama": "Belirleyici değişkenin 'agency' olması, zihinsel yükü kimin üstlendiğinin (öğrencinin aktif kalmasının) sonucu belirlediği anlamına geliyor."
+        }
+      ]
+    },
+    {
+      "id": "c1-attention-economy",
+      "seviye": "C1",
+      "konu": "Toplum & Medya",
+      "baslik": "Shallow Reading in an Age of Infinite Feeds",
+      "metin": [
+        "For centuries, sustained reading was the default mode of engaging with complex information. Today, most of our daily reading happens on glowing screens designed around rapid skimming, algorithmic feeds, and constant notifications. Neuroscientists studying reading habits observe a measurable shift: people who spend hours jumping between brief posts increasingly find it taxing to stay with a dense, multi-page argument.",
+        "Skimming is not inherently harmful; it is an indispensable filter when navigating vast amounts of information. The risk arises when skimming becomes our sole reading gear, crowding out deep reading—the slower, reflective state in which we question assumptions, notice subtle irony, and connect a text to our own experience. Without deliberate practice, that deeper cognitive patience can quietly atrophy.",
+        "Encouragingly, reading brains remain remarkably plastic throughout adulthood. Rebuilding depth does not require abandoning digital tools altogether; simple structural choices—such as reading long-form articles without switching tabs, annotating unfamiliar ideas, and summarizing a passage in one's own words—can swiftly restore the capacity for sustained attention."
+      ],
+      "kelimeler": [
+        { "en": "sustained", "tr": "kesintisiz, sürdürülen" },
+        { "en": "taxing", "tr": "yorucu, zihnen zorlayıcı" },
+        { "en": "inherently", "tr": "doğası gereği" },
+        { "en": "atrophy", "tr": "körelmek, zayıflamak" },
+        { "en": "plastic", "tr": "esnek, yeniden şekillenebilir (beyin)" }
+      ],
+      "sorular": [
+        {
+          "soru": "What is the author's attitude toward skimming?",
+          "secenekler": ["It should be banned completely.", "It is useful as a filter, but risky if it replaces deep reading altogether.", "It is superior to deep reading.", "It only affects teenagers."],
+          "dogru": 1,
+          "aciklama": "İkinci paragrafta hızlı göz gezdirmenin filtre olarak yararlı olduğu, ancak tek okuma biçimine dönüştüğünde derin okumayı körelttiği belirtiliyor."
+        },
+        {
+          "soru": "What does 'atrophy' mean in paragraph 2?",
+          "secenekler": ["Grow rapidly", "Gradually weaken from lack of use", "Become more entertaining", "Spread to other skills"],
+          "dogru": 1,
+          "aciklama": "Bilinçli pratik yapılmazsa derin bilişsel sabrın kullanılmamaktan zamanla köreleceği anlamında geçiyor."
+        },
+        {
+          "soru": "Why does the final paragraph strike an optimistic tone?",
+          "secenekler": ["Because algorithms are being removed from phones", "Because adult brains stay adaptable and simple habits can restore deep attention", "Because printed books are now free", "Because skimming improves memory"],
+          "dogru": 1,
+          "aciklama": "Yetişkin beyninin esnekliğini koruduğu ve sekme değiştirmeden okuma, not alma, özetleme gibi basit alışkanlıkların derin dikkati geri getirdiği söyleniyor."
+        }
+      ]
+    }
+  ]
+}
