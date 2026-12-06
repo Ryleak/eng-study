@@ -13,6 +13,8 @@ import { haftaDurumuAl } from '../lib/depo.js';
 import { kapanisRaporuUret } from '../lib/rapor.js';
 import { mdToHtml, kacir } from '../lib/md.js';
 import { MODUL_REHBERI, KOL_ACIKLAMA, HAFTA_REHBERI } from '../lib/haftaRehber.js';
+import { haftaDiziBilgisi } from '../lib/dizi.js';
+import { son7GunIstatistik } from '../lib/srs.js';
 import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
@@ -144,6 +146,9 @@ export function haftaCiz(kok, baglam, param) {
           <div class="ho-etiket">Bağlama adımı (Cümle birleştirme)</div>
           <div class="ho-deger">${kacir(haftaBilgi.baglama === '—' ? 'Önceki haftaların tüm bağlaçları' : haftaBilgi.baglama)}</div>
           <div class="ho-alt">Görev 1’de alıştırmasını yapar, Görev 3 yazısında ve konuşmada kullanırsın.</div>
+          <div class="satir-btn" style="margin-top:8px">
+            <a class="btn ince" href="#yazma/birlestirme-${p}">🔗 Cümle Birleştirme</a>
+          </div>
         </div>
         <div class="hafta-ozet-kutu">
           <div class="ho-etiket">Türkçe aktarım odağı (Dikkat!)</div>
@@ -175,12 +180,15 @@ export function haftaCiz(kok, baglam, param) {
           <div class="ho-etiket">Okuma, Dizi &amp; Kelime Kartları</div>
           <div class="ho-deger">${kacir(haftaBilgi.okuma)}</div>
           <div class="ho-alt">
-            Dizi: <strong>The Good Place ${kacir(haftaBilgi.dizi.gorev5)} &amp; ${kacir(haftaBilgi.dizi.gorev11)}</strong> ·
+            ${(() => {
+              const db = haftaDiziBilgisi(durum, haftaBilgi);
+              return `Dizi: <strong>${kacir(db.diziAd)} ${kacir(db.gorev5)} &amp; ${kacir(db.gorev11)}</strong>`;
+            })()} ·
             Kart: <strong>${haftaBilgi.yeniKart} yeni/gün</strong>
           </div>
           <div class="satir-btn" style="margin-top:8px">
-            <a class="btn ince" href="#okuma">📖 Okuma parçaları</a>
-            <a class="btn ince" href="#kartlar">🗂 Kelime kartları</a>
+            <a class="btn ince" href="#okuma">📖 Okuma</a>
+            <a class="btn ince" href="#kaynaklar">🎬 Diziyi değiştir</a>
           </div>
         </div>
       </div>
@@ -351,7 +359,10 @@ export function haftaCiz(kok, baglam, param) {
                   <tr><th>Yazı (Görev 3)</th><td>${kacir(haftaBilgi.yazi)}</td></tr>
                   <tr><th>Senaryo (Görev 7–8)</th><td>${kacir(haftaBilgi.senaryo)}</td></tr>
                   <tr><th>Okuma konusu (Görev 2)</th><td>${kacir(haftaBilgi.okuma)}</td></tr>
-                  <tr><th>Dizi (Görev 5 / 11)</th><td>The Good Place · ${kacir(haftaBilgi.dizi.gorev5)} / ${kacir(haftaBilgi.dizi.gorev11)}</td></tr>
+                  <tr><th>Dizi (Görev 5 / 11)</th><td>${(() => {
+                    const db = haftaDiziBilgisi(durum, haftaBilgi);
+                    return `${kacir(db.diziAd)} · ${kacir(db.gorev5)} / ${kacir(db.gorev11)}`;
+                  })()} <a href="#kaynaklar" class="kucuk-yazi" style="margin-left:6px">(Değiştir)</a></td></tr>
                   ${haftaBilgi.model ? `<tr><th>Model ders (Görev 7)</th><td><a href="${kacir(haftaBilgi.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.model.kod)} · ${kacir(haftaBilgi.model.baslik)} ↗</a>${haftaBilgi.modelNeden ? ` — ${kacir(haftaBilgi.modelNeden)}` : ''}</td></tr>` : ''}
                   ${haftaBilgi.modelYedek ? `<tr><th>Yedek model ders</th><td><a href="${kacir(haftaBilgi.modelYedek.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.modelYedek.kod)} · ${kacir(haftaBilgi.modelYedek.baslik)} ↗</a></td></tr>` : ''}
                   ${haftaBilgi.shadowing ? `<tr><th>Shadowing (Görev 10)</th><td><a href="${kacir(haftaBilgi.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.shadowing.kod)} · ${kacir(haftaBilgi.shadowing.baslik)} ↗</a></td></tr>` : ''}
@@ -381,9 +392,10 @@ export function haftaCiz(kok, baglam, param) {
           : '9–12 görev bitti → sonraki haftaya devam · 6–8 görev → 60 dk telafiyle devam · 6’dan az → plan 1 hafta kayar, içerik sıkıştırılmaz.'}
       </div>
       <div id="kapanis-alanlar" style="margin-top:12px"></div>
-      <div class="satir-btn" style="margin-top:18px">
+      <div class="satir-btn" style="margin-top:18px;flex-wrap:wrap;gap:8px">
         <button type="button" class="btn birincil" id="rapor-kopyala">Kapanış raporunu kopyala</button>
         <button type="button" class="btn" id="rapor-onizle">Raporu göster</button>
+        ${p >= 1 ? '<button type="button" class="btn ince" id="rapor-oto-doldur">⚡ Yazı &amp; Doğaçlamalarımı Otomatik Çek</button>' : ''}
       </div>
       <div id="rapor-kutu" hidden style="margin-top:14px"></div>
     `;
@@ -424,6 +436,40 @@ export function haftaCiz(kok, baglam, param) {
 
     kapanisKart.querySelector('#rapor-kopyala').addEventListener('click', () => {
       panoyaKopyala(raporUret(), 'Kapanış raporu kopyalandı');
+    });
+
+    kapanisKart.querySelector('#rapor-oto-doldur')?.addEventListener('click', () => {
+      const eklenenler = [];
+      const hYazma = (baglam.yazmaVeri?.haftalik || []).find((x) => x.hafta === p);
+      const taslak = hYazma ? baglam.durum.yazma?.taslaklar?.[hYazma.id] : null;
+      const sonKonusma = (baglam.durum.konular?.gecmis || []).find((g) => g.mod === 'konus' && g.kelime > 0);
+      const srs7 = son7GunIstatistik(baglam.durum.kartlar?.gecmis, simdi);
+
+      haftaYaz(tk, (h) => {
+        if (taslak?.ilkTur?.trim() && !h.kayit.yaziIlk?.trim()) {
+          h.kayit.yaziIlk = taslak.ilkTur.trim();
+          eklenenler.push('Yazı 1. tur');
+        }
+        if (taslak?.ikinciTur?.trim() && !h.kayit.yaziYeni?.trim()) {
+          h.kayit.yaziYeni = taslak.ikinciTur.trim();
+          eklenenler.push('Yazı 2. tur');
+        }
+        if (sonKonusma && !h.kayit.dortUcIki) {
+          h.kayit.dortUcIki = String(sonKonusma.kelime);
+          eklenenler.push(`4/3/2 (${sonKonusma.kelime} k.)`);
+        }
+        if (srs7.ortalama > 0 && !h.kapanis.ankiOrt) {
+          h.kapanis.ankiOrt = String(Math.round(srs7.ortalama));
+          eklenenler.push(`Kart ort. (${Math.round(srs7.ortalama)}/gün)`);
+        }
+      }, false);
+
+      baglam.bildir(
+        eklenenler.length
+          ? `Otomatik çekildi: ${eklenenler.join(', ')} (rapora eklendi)`
+          : 'Tüm alanlar zaten dolu veya bu hafta için yeni taslak bulunamadı; ek modül aktivitelerin rapora otomatik dahil edilir.'
+      );
+      sekmeleriCiz();
     });
 
     const raporKutu = kapanisKart.querySelector('#rapor-kutu');

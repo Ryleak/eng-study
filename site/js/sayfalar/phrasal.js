@@ -5,6 +5,7 @@
 
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
+import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
 const ttsDestekli = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
@@ -152,12 +153,16 @@ export function phrasalCiz(kok, baglam) {
   let pvSeviye = 'hepsi';
   let pvTema = 'hepsi';
   let pvSadeceOgrenmedim = false;
+  let pvSayfa = 1;
+  const PV_SAYFA_BOYUTU = 12;
 
   // Kalıp filtreleri
   let klAra = '';
   let klTur = 'hepsi';
   let klSeviye = 'hepsi';
   let klSadeceOgrenmedim = false;
+  let klSayfa = 1;
+  const KL_SAYFA_BOYUTU = 12;
 
   // Quiz durumu
   let quizHavuz = 'hepsi'; // 'hepsi' | 'A2' | 'B1B2' | 'ogrenmedim'
@@ -214,7 +219,7 @@ export function phrasalCiz(kok, baglam) {
         })
       );
     }, false);
-    bildir(`"${p.ifade}" Cloze kart olarak destene eklendi`);
+    bildir(`"${p.ifade}" → Kelime Kartları (#kartlar) destene eklendi`);
   }
 
   function kalipKartaEkle(k) {
@@ -231,7 +236,7 @@ export function phrasalCiz(kok, baglam) {
         })
       );
     }, false);
-    bildir(`"${k.ifade}" kart destene eklendi`);
+    bildir(`"${k.ifade}" → Kelime Kartları (#kartlar) destene eklendi`);
   }
 
   function kpiCiz() {
@@ -279,8 +284,10 @@ export function phrasalCiz(kok, baglam) {
     filtreKart.className = 'kart';
     const listeKap = document.createElement('div');
     listeKap.className = 'pv-izgara';
+    const sayfaKap = document.createElement('div');
     icerikKap.appendChild(filtreKart);
     icerikKap.appendChild(listeKap);
+    icerikKap.appendChild(sayfaKap);
 
     function filtreCiz() {
       const seviyeler = ['hepsi', 'A2', 'B1', 'B2'];
@@ -288,8 +295,9 @@ export function phrasalCiz(kok, baglam) {
         <div class="kart-baslik">
           <div>
             <h1 class="sayfa-baslik">Phrasal Verbs & Günlük Kalıplar</h1>
-            <p class="alt-yazi">Ana dili İngilizce olanların günlük konuşmada en sık kullandığı fiil kalıpları. Tek tıkla <strong>Cloze (boşluk doldurma) SRS kartı</strong> olarak destene ekleyebilirsin.</p>
+            <p class="alt-yazi">Ana dili İngilizce olanların günlük konuşmada en sık kullandığı fiil kalıpları. <strong>+ SRS Kart</strong> ile eklediklerin <strong>Kelime Kartları</strong> destene gider; istediğini aynı düğmeden tekrar kaldırabilirsin.</p>
           </div>
+          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
 
         <div class="kayit-izgara" style="margin-bottom:12px">
@@ -336,15 +344,18 @@ export function phrasalCiz(kok, baglam) {
 
       filtreKart.querySelector('#pv-ara').addEventListener('input', (e) => {
         pvAra = e.target.value;
+        pvSayfa = 1;
         pvListeyiCiz();
       });
       filtreKart.querySelector('#pv-tema').addEventListener('change', (e) => {
         pvTema = e.target.value;
+        pvSayfa = 1;
         pvListeyiCiz();
       });
       filtreKart.querySelectorAll('[data-kok]').forEach((b) => {
         b.addEventListener('click', () => {
           pvKok = b.dataset.kok;
+          pvSayfa = 1;
           filtreCiz();
           pvListeyiCiz();
         });
@@ -352,12 +363,14 @@ export function phrasalCiz(kok, baglam) {
       filtreKart.querySelectorAll('[data-sev]').forEach((b) => {
         b.addEventListener('click', () => {
           pvSeviye = b.dataset.sev;
+          pvSayfa = 1;
           filtreCiz();
           pvListeyiCiz();
         });
       });
       filtreKart.querySelector('#pv-eksik').addEventListener('click', () => {
         pvSadeceOgrenmedim = !pvSadeceOgrenmedim;
+        pvSayfa = 1;
         filtreCiz();
         pvListeyiCiz();
       });
@@ -381,13 +394,18 @@ export function phrasalCiz(kok, baglam) {
         return true;
       });
 
+      const toplamSayfa = Math.max(1, Math.ceil(suzulen.length / PV_SAYFA_BOYUTU));
+      if (pvSayfa > toplamSayfa) pvSayfa = toplamSayfa;
+      const goster = suzulen.slice((pvSayfa - 1) * PV_SAYFA_BOYUTU, pvSayfa * PV_SAYFA_BOYUTU);
+
       listeKap.innerHTML = '';
-      if (!suzulen.length) {
+      sayfaKap.innerHTML = '';
+      if (!goster.length) {
         listeKap.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen phrasal verb bulunamadı.</div></div>';
         return;
       }
 
-      for (const p of suzulen) {
+      for (const p of goster) {
         const ogrendi = ogrenilenMi(p.id);
         const destede = mevcutlar.has(p.ifade.toLowerCase());
         const kart = document.createElement('article');
@@ -426,7 +444,11 @@ export function phrasalCiz(kok, baglam) {
             <button type="button" class="btn ince${ogrendi ? ' aktif-secim' : ''}" data-ogren="${p.id}">
               ${ogrendi ? '✓ Öğrendim' : 'Öğrendim işaretle'}
             </button>
-            ${destede ? '<span class="hap ok">✓ SRS Destede</span>' : `<button type="button" class="btn ince" data-kart="${p.id}">+ SRS Kart</button>`}
+            ${
+              destede
+                ? `<button type="button" class="btn ince srs-destede-btn" data-kaldir="${p.id}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>`
+                : `<button type="button" class="btn ince" data-kart="${p.id}" title="Kelime Kartları (#kartlar) destene ekle">+ SRS Kart</button>`
+            }
           </div>
         `;
 
@@ -445,9 +467,26 @@ export function phrasalCiz(kok, baglam) {
           pvKartaEkle(p);
           pvListeyiCiz();
         });
+        kart.querySelector('[data-kaldir]')?.addEventListener('click', () => {
+          srsKartKaldir(durumDegistir, p.ifade, bildir);
+          pvListeyiCiz();
+        });
 
         listeKap.appendChild(kart);
       }
+
+      const bar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: pvSayfa,
+        sayfaBoyutu: PV_SAYFA_BOYUTU,
+        etiket: 'phrasal verb',
+        hedefEl: filtreKart,
+        degistir: (yeni) => {
+          pvSayfa = yeni;
+          pvListeyiCiz();
+        },
+      });
+      if (bar) sayfaKap.appendChild(bar);
     }
 
     filtreCiz();
@@ -460,8 +499,10 @@ export function phrasalCiz(kok, baglam) {
     filtreKart.className = 'kart';
     const listeKap = document.createElement('div');
     listeKap.className = 'pv-izgara';
+    const sayfaKap = document.createElement('div');
     icerikKap.appendChild(filtreKart);
     icerikKap.appendChild(listeKap);
+    icerikKap.appendChild(sayfaKap);
 
     function filtreCiz() {
       const seviyeler = ['hepsi', 'A2', 'B1', 'B2'];
@@ -471,6 +512,7 @@ export function phrasalCiz(kok, baglam) {
             <h1 class="sayfa-baslik">Eşdizimler & Günlük Deyimler</h1>
             <p class="alt-yazi">Türkçeden birebir çevirince hata yapılan <strong>make / do / take / catch</strong> eşdizimleri ve doğal konuşma deyimleri.</p>
           </div>
+          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">
@@ -502,21 +544,25 @@ export function phrasalCiz(kok, baglam) {
 
       filtreKart.querySelector('#kl-ara').addEventListener('input', (e) => {
         klAra = e.target.value;
+        klSayfa = 1;
         kalipListeyiCiz();
       });
       filtreKart.querySelector('#kl-tur').addEventListener('change', (e) => {
         klTur = e.target.value;
+        klSayfa = 1;
         kalipListeyiCiz();
       });
       filtreKart.querySelectorAll('[data-sev]').forEach((b) => {
         b.addEventListener('click', () => {
           klSeviye = b.dataset.sev;
+          klSayfa = 1;
           filtreCiz();
           kalipListeyiCiz();
         });
       });
       filtreKart.querySelector('#kl-eksik').addEventListener('click', () => {
         klSadeceOgrenmedim = !klSadeceOgrenmedim;
+        klSayfa = 1;
         filtreCiz();
         kalipListeyiCiz();
       });
@@ -538,13 +584,18 @@ export function phrasalCiz(kok, baglam) {
         return true;
       });
 
+      const toplamSayfa = Math.max(1, Math.ceil(suzulen.length / KL_SAYFA_BOYUTU));
+      if (klSayfa > toplamSayfa) klSayfa = toplamSayfa;
+      const goster = suzulen.slice((klSayfa - 1) * KL_SAYFA_BOYUTU, klSayfa * KL_SAYFA_BOYUTU);
+
       listeKap.innerHTML = '';
-      if (!suzulen.length) {
+      sayfaKap.innerHTML = '';
+      if (!goster.length) {
         listeKap.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen kalıp bulunamadı.</div></div>';
         return;
       }
 
-      for (const k of suzulen) {
+      for (const k of goster) {
         const ogrendi = ogrenilenMi(k.id);
         const destede = mevcutlar.has(k.ifade.toLowerCase());
         const kart = document.createElement('article');
@@ -573,7 +624,11 @@ export function phrasalCiz(kok, baglam) {
             <button type="button" class="btn ince${ogrendi ? ' aktif-secim' : ''}" data-ogren="1">
               ${ogrendi ? '✓ Öğrendim' : 'Öğrendim işaretle'}
             </button>
-            ${destede ? '<span class="hap ok">✓ SRS Destede</span>' : `<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>`}
+            ${
+              destede
+                ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>'
+                : '<button type="button" class="btn ince" data-kart="1" title="Kelime Kartları (#kartlar) destene ekle">+ SRS Kart</button>'
+            }
           </div>
         `;
 
@@ -587,9 +642,26 @@ export function phrasalCiz(kok, baglam) {
           kalipKartaEkle(k);
           kalipListeyiCiz();
         });
+        kart.querySelector('[data-kaldir]')?.addEventListener('click', () => {
+          srsKartKaldir(durumDegistir, k.ifade, bildir);
+          kalipListeyiCiz();
+        });
 
         listeKap.appendChild(kart);
       }
+
+      const bar = sayfalamaOlustur({
+        toplamOge: suzulen.length,
+        sayfa: klSayfa,
+        sayfaBoyutu: KL_SAYFA_BOYUTU,
+        etiket: 'kalıp',
+        hedefEl: filtreKart,
+        degistir: (yeni) => {
+          klSayfa = yeni;
+          kalipListeyiCiz();
+        },
+      });
+      if (bar) sayfaKap.appendChild(bar);
     }
 
     filtreCiz();

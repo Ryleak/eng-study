@@ -32,10 +32,11 @@ export function bosDurum() {
     okuma: {},
     // Gramer modülü ilerlemesi: { [konuId]: { okundu, dogru, toplam, enIyi, tarih } }
     gramer: {},
-    // Yazma Stüdyosu: { taslaklar: { [id]: { ilkTur, ikinciTur, tarih } }, serbest: [...] }
+    // Yazma Stüdyosu: { taslaklar: { [id]: { ilkTur, ikinciTur, tarih } }, serbest: [...], birlestirme: { [id]: string } }
     yazma: {
       taslaklar: {},
       serbest: [],
+      birlestirme: {},
     },
     // Rastgele Konu & Doğaçlama geçmişi: { gecmis: [...] }
     konular: {
@@ -53,6 +54,13 @@ export function bosDurum() {
     is: {
       senaryolar: {},
       ogrenilen: {},
+    },
+    // Dizi seçimi, özel diziler, haftalık bölüm özelleştirme ve serbest izleme günlüğü
+    diziler: {
+      aktifDiziId: 'the-good-place',
+      ozelDiziler: [],
+      haftalikSecim: {},
+      izlenenler: [],
     },
   };
 }
@@ -130,6 +138,9 @@ export function gocEt(ham) {
     if (Array.isArray(ham.yazma.serbest)) {
       temel.yazma.serbest = ham.yazma.serbest.map((s) => ({ ...s }));
     }
+    if (ham.yazma.birlestirme && typeof ham.yazma.birlestirme === 'object') {
+      temel.yazma.birlestirme = { ...ham.yazma.birlestirme };
+    }
   }
   if (ham.konular && typeof ham.konular === 'object' && Array.isArray(ham.konular.gecmis)) {
     temel.konular.gecmis = ham.konular.gecmis.map((g) => ({ ...g }));
@@ -154,6 +165,23 @@ export function gocEt(ham) {
     }
     if (ham.is.ogrenilen && typeof ham.is.ogrenilen === 'object') {
       temel.is.ogrenilen = { ...ham.is.ogrenilen };
+    }
+  }
+  if (ham.diziler && typeof ham.diziler === 'object') {
+    if (typeof ham.diziler.aktifDiziId === 'string' && ham.diziler.aktifDiziId.trim()) {
+      temel.diziler.aktifDiziId = ham.diziler.aktifDiziId.trim();
+    }
+    if (Array.isArray(ham.diziler.ozelDiziler)) {
+      temel.diziler.ozelDiziler = ham.diziler.ozelDiziler.map((d) => ({ ...d }));
+    }
+    if (ham.diziler.haftalikSecim && typeof ham.diziler.haftalikSecim === 'object') {
+      temel.diziler.haftalikSecim = {};
+      for (const [k, v] of Object.entries(ham.diziler.haftalikSecim)) {
+        if (v && typeof v === 'object') temel.diziler.haftalikSecim[k] = { ...v };
+      }
+    }
+    if (Array.isArray(ham.diziler.izlenenler)) {
+      temel.diziler.izlenenler = ham.diziler.izlenenler.map((x) => ({ ...x }));
     }
   }
   return temel;

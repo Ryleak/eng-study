@@ -28,6 +28,8 @@ import {
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
 import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil } from '../site/js/lib/bulut.js';
+import { haftaDiziBilgisi, aktifDiziBul } from '../site/js/lib/dizi.js';
+import { dictoglossKarsilastir } from '../site/js/sayfalar/okuma.js';
 
 const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
 const plan = JSON.parse(readFileSync(join(KOK, 'site/veri/plan.json'), 'utf8'));
@@ -191,6 +193,11 @@ test('depo: kaydet, yükle, yedek dışa/içe aktarım birebir korunur', () => {
   d.phrasal.enIyiSkor = 90;
   d.is.senaryolar['toplanti-yonetimi'] = { tamam: true, dogru: 2, toplam: 2, tarih: '2026-12-21' };
   d.is.ogrenilen['biz-on-same-page'] = true;
+  d.yazma.birlestirme['cb-h01-1'] = 'I drink coffee, but I do not add sugar.';
+  d.diziler.aktifDiziId = 'friends';
+  d.diziler.ozelDiziler.push({ id: 'ozel-1', ad: 'Suits', seviye: 'B2', aksan: 'ABD', sureDk: 42, platform: 'Netflix', url: '', aciklama: 'İş İngilizcesi' });
+  d.diziler.haftalikSecim['1'] = { diziAd: 'Friends', gorev5: 'S01E03', gorev11: 'S01E04', izlendi5: true, izlendi11: false };
+  d.diziler.izlenenler.push({ id: 'iz-1', diziAd: 'Suits', bolum: 'S01E01', not: 'Great pilot', tarih: '2026-12-21' });
 
   assert.equal(durumKaydet(d, sahteStorage), true);
   const yuklenen = durumYukle(sahteStorage);
@@ -282,4 +289,31 @@ test('bulut: ayarlar ayrı anahtarda saklanır ve JSON yedeğine girmez', () => 
   assert.ok(!yedek.includes('ghp_test'));
   bulutAyarSil(s);
   assert.deepEqual(bulutAyarYukle(s), { token: '', gistId: '' });
+});
+
+// ---- Dictogloss (Dinle-Yaz) & Dizi Seçimi ----
+test('dictoglossKarsilastir: kaçırılan küçük kelimeleri ve doğruluğu hesaplar', () => {
+  const res = dictoglossKarsilastir('She went to the station in the morning.', 'She went station morning');
+  assert.equal(res.eslesen, 4);
+  assert.equal(res.toplam, 8);
+  assert.equal(res.yuzde, 50);
+  assert.ok(res.kacirilanKucukler.includes('to'));
+  assert.ok(res.kacirilanKucukler.includes('the'));
+  assert.ok(res.kacirilanKucukler.includes('in'));
+});
+
+test('dizi: aktif dizi seçimi ve haftalık özel bölüm ataması doğru çalışır', () => {
+  const d = bosDurum();
+  const h1 = haftalarVeri.haftalar[0];
+  assert.equal(aktifDiziBul(d).ad, 'The Good Place');
+  assert.equal(haftaDiziBilgisi(d, h1).diziAd, 'The Good Place');
+
+  d.diziler.aktifDiziId = 'friends';
+  assert.equal(haftaDiziBilgisi(d, h1).diziAd, 'Friends');
+
+  d.diziler.haftalikSecim['1'] = { diziAd: 'Ted Lasso', gorev5: 'S02E01', gorev11: 'S02E02', izlendi5: true, izlendi11: false };
+  const oz = haftaDiziBilgisi(d, h1);
+  assert.equal(oz.diziAd, 'Ted Lasso');
+  assert.equal(oz.gorev5, 'S02E01');
+  assert.equal(oz.izlendi5, true);
 });

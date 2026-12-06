@@ -4,6 +4,7 @@
 // ve seviye bazlı Karışık Test modu.
 
 import { kacir } from '../lib/md.js';
+import { sayfalamaOlustur } from '../lib/sayfalama.js';
 
 function vurguHtml(metin) {
   return kacir(metin).replace(/\*\*([^*]+)\*\*/g, '<mark class="gramer-vurgu">$1</mark>');
@@ -56,6 +57,8 @@ export function gramerCiz(kok, baglam, seciliId) {
   let kategori = 'hepsi';
   let sadeceEksik = false;
   let arama = '';
+  let sayfa = 1;
+  const SAYFA_BOYUTU = 12;
 
   const kategoriler = [...new Set(konular.map((k) => k.kategori))];
 
@@ -65,10 +68,12 @@ export function gramerCiz(kok, baglam, seciliId) {
   filtreKart.className = 'kart';
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
+  const sayfaKap = document.createElement('div');
 
   kok.appendChild(kpi);
   kok.appendChild(filtreKart);
   kok.appendChild(iz);
+  kok.appendChild(sayfaKap);
 
   function ciz() {
     const kayitlar = durum.gramer || {};
@@ -122,19 +127,23 @@ export function gramerCiz(kok, baglam, seciliId) {
     filtreKart.querySelectorAll('[data-s]').forEach((b) => {
       b.addEventListener('click', () => {
         seviye = b.dataset.s;
+        sayfa = 1;
         ciz();
       });
     });
     filtreKart.querySelector('#gramer-kat').addEventListener('change', (e) => {
       kategori = e.target.value;
+      sayfa = 1;
       ciz();
     });
     filtreKart.querySelector('#gramer-eksik').addEventListener('click', () => {
       sadeceEksik = !sadeceEksik;
+      sayfa = 1;
       ciz();
     });
     filtreKart.querySelector('#gramer-ara').addEventListener('input', (e) => {
       arama = e.target.value;
+      sayfa = 1;
       listeyiCiz();
     });
 
@@ -157,13 +166,18 @@ export function gramerCiz(kok, baglam, seciliId) {
       return true;
     });
 
+    const toplamSayfa = Math.max(1, Math.ceil(liste.length / SAYFA_BOYUTU));
+    if (sayfa > toplamSayfa) sayfa = toplamSayfa;
+    const goster = liste.slice((sayfa - 1) * SAYFA_BOYUTU, sayfa * SAYFA_BOYUTU);
+
     iz.innerHTML = '';
-    if (!liste.length) {
+    sayfaKap.innerHTML = '';
+    if (!goster.length) {
       iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen gramer konusu bulunamadı.</div></div>';
       return;
     }
 
-    for (const k of liste) {
+    for (const k of goster) {
       const rec = kayitlar[k.id];
       const bitti = !!(rec?.okundu || rec?.toplam > 0);
       const no = String(k.sira).padStart(2, '0');
@@ -186,6 +200,19 @@ export function gramerCiz(kok, baglam, seciliId) {
       `;
       iz.appendChild(a);
     }
+
+    const bar = sayfalamaOlustur({
+      toplamOge: liste.length,
+      sayfa,
+      sayfaBoyutu: SAYFA_BOYUTU,
+      etiket: 'konu',
+      hedefEl: filtreKart,
+      degistir: (yeni) => {
+        sayfa = yeni;
+        listeyiCiz();
+      },
+    });
+    if (bar) sayfaKap.appendChild(bar);
   }
 
   ciz();

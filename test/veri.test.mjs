@@ -176,6 +176,10 @@ test('yazma.json: 12 haftalık görev, ek/Essay konular, rehber, bağlaçlar ve 
   assert.ok(Array.isArray(yazma.rehber) && yazma.rehber.length >= 6);
   assert.ok(Array.isArray(yazma.baglacBankasi) && yazma.baglacBankasi.length >= 7);
   assert.ok(Array.isArray(yazma.cumleGelistirme) && yazma.cumleGelistirme.length >= 15);
+  assert.ok(Array.isArray(yazma.cumleBirlestirme) && yazma.cumleBirlestirme.length >= 24);
+  for (let h = 1; h <= 12; h++) {
+    assert.ok(yazma.cumleBirlestirme.filter((c) => c.hafta === h).length >= 2, `Hafta ${h} cümle birleştirme eksik`);
+  }
   const idler = new Set();
   for (const k of [...yazma.haftalik, ...yazma.ekKonular]) {
     assert.ok(!idler.has(k.id), `tekrarlanan yazma id: ${k.id}`);

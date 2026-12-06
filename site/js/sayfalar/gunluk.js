@@ -5,6 +5,7 @@
 
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
+import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
 const ttsDestekli = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
@@ -65,7 +66,7 @@ function kalipKartaEkle(kalip, seviye, durumDegistir, bildir) {
       })
     );
   }, false);
-  bildir(`"${kalip.en}" kart destene eklendi`);
+  bildir(`"${kalip.en}" → Kelime Kartları (#kartlar) destene eklendi`);
 }
 
 function aiRolPromptOlustur(senaryo) {
@@ -102,6 +103,8 @@ export function gunlukCiz(kok, baglam, seciliId) {
   let kategori = 'hepsi';
   let seviye = 'hepsi';
   let arama = '';
+  let sayfa = 1;
+  const SAYFA_BOYUTU = 12;
 
   const kategoriler = [...new Set(senaryolar.map((s) => s.kategori))];
   const seviyeler = ['hepsi', ...new Set(senaryolar.map((s) => s.seviye))];
@@ -114,11 +117,13 @@ export function gunlukCiz(kok, baglam, seciliId) {
   const hizliSonucKap = document.createElement('div');
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
+  const sayfaKap = document.createElement('div');
 
   kok.appendChild(kpi);
   kok.appendChild(filtreKart);
   kok.appendChild(hizliSonucKap);
   kok.appendChild(iz);
+  kok.appendChild(sayfaKap);
 
   function kpiCiz() {
     const kayitlar = durum.gunluk || {};
@@ -188,12 +193,14 @@ export function gunlukCiz(kok, baglam, seciliId) {
     const araInput = filtreKart.querySelector('#gunluk-ara');
     araInput.addEventListener('input', (e) => {
       arama = e.target.value;
+      sayfa = 1;
       sonuclariCiz();
     });
 
     filtreKart.querySelectorAll('[data-hizli]').forEach((b) => {
       b.addEventListener('click', () => {
         arama = arama.trim().toLowerCase() === b.dataset.hizli ? '' : b.dataset.hizli;
+        sayfa = 1;
         ustCiz();
         sonuclariCiz();
       });
@@ -201,18 +208,21 @@ export function gunlukCiz(kok, baglam, seciliId) {
 
     filtreKart.querySelector('#gunluk-ara-temizle')?.addEventListener('click', () => {
       arama = '';
+      sayfa = 1;
       ustCiz();
       sonuclariCiz();
     });
 
     filtreKart.querySelector('#gunluk-kat').addEventListener('change', (e) => {
       kategori = e.target.value;
+      sayfa = 1;
       sonuclariCiz();
     });
 
     filtreKart.querySelectorAll('[data-s]').forEach((b) => {
       b.addEventListener('click', () => {
         seviye = b.dataset.s;
+        sayfa = 1;
         ustCiz();
         sonuclariCiz();
       });
@@ -264,7 +274,7 @@ export function gunlukCiz(kok, baglam, seciliId) {
                   <div class="satir-btn" style="gap:6px;flex-shrink:0">
                     <a class="hap" href="#gunluk/${senaryo.id}" style="text-decoration:none">${senaryo.ikon} ${kacir(senaryo.baslik.split(':')[0].split(' ve ')[0])}</a>
                     ${ttsVar ? `<button type="button" class="ses-mini-btn" data-h-ses="${i}" title="Dinle" aria-label="Dinle">🔊</button>` : ''}
-                    ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-h-ekle="${i}">+ Kart</button>`}
+                    ${varMi ? `<button type="button" class="btn ince srs-destede-btn" data-h-kaldir="${i}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>` : `<button type="button" class="btn ince" data-h-ekle="${i}">+ Kart</button>`}
                   </div>
                 </div>`;
               })
@@ -285,6 +295,14 @@ export function gunlukCiz(kok, baglam, seciliId) {
             sonuclariCiz();
           });
         });
+        kutu.querySelectorAll('[data-h-kaldir]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const item = ilkSecim[Number(btn.dataset.hKaldir)];
+            if (!item) return;
+            srsKartKaldir(durumDegistir, item.kalip.en, bildir);
+            sonuclariCiz();
+          });
+        });
         hizliSonucKap.appendChild(kutu);
       }
     }
@@ -301,13 +319,18 @@ export function gunlukCiz(kok, baglam, seciliId) {
       return true;
     });
 
+    const toplamSayfa = Math.max(1, Math.ceil(liste.length / SAYFA_BOYUTU));
+    if (sayfa > toplamSayfa) sayfa = toplamSayfa;
+    const goster = liste.slice((sayfa - 1) * SAYFA_BOYUTU, sayfa * SAYFA_BOYUTU);
+
     iz.innerHTML = '';
-    if (!liste.length) {
+    sayfaKap.innerHTML = '';
+    if (!goster.length) {
       iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu aramayla eşleşen senaryo bulunamadı. Farklı bir anahtar kelime dene.</div></div>';
       return;
     }
 
-    for (const s of liste) {
+    for (const s of goster) {
       const rec = kayitlar[s.id];
       const tamam = !!rec?.tamam;
       const a = document.createElement('a');
@@ -328,6 +351,19 @@ export function gunlukCiz(kok, baglam, seciliId) {
       `;
       iz.appendChild(a);
     }
+
+    const bar = sayfalamaOlustur({
+      toplamOge: liste.length,
+      sayfa,
+      sayfaBoyutu: SAYFA_BOYUTU,
+      etiket: 'senaryo',
+      hedefEl: filtreKart,
+      degistir: (yeni) => {
+        sayfa = yeni;
+        sonuclariCiz();
+      },
+    });
+    if (bar) sayfaKap.appendChild(bar);
   }
 
   ustCiz();
@@ -566,8 +602,9 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Aklında kalmasını istediğin kalıbı tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekle.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Aklında kalmasını istediğin kalıbı tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekle veya çıkar.</p>
         </div>
+        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>
       <div class="gunluk-kalip-liste">
         ${senaryo.kaliplar
@@ -581,7 +618,7 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
               </div>
               <div class="satir-btn" style="gap:6px;flex-shrink:0">
                 ${ttsVar ? `<button type="button" class="ses-mini-btn" data-k-ses="${i}" title="Dinle" aria-label="Dinle">🔊</button>` : ''}
-                ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-k-ekle="${i}">+ Kart</button>`}
+                ${varMi ? `<button type="button" class="btn ince srs-destede-btn" data-k-kaldir="${i}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>` : `<button type="button" class="btn ince" data-k-ekle="${i}">+ Kart</button>`}
               </div>
             </div>`;
           })
@@ -600,6 +637,14 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
         const k = senaryo.kaliplar[Number(btn.dataset.kEkle)];
         if (!k) return;
         kalipKartaEkle(k, senaryo.seviye, durumDegistir, bildir);
+        kaliplariCiz();
+      });
+    });
+    kalipKart.querySelectorAll('[data-k-kaldir]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const k = senaryo.kaliplar[Number(btn.dataset.kKaldir)];
+        if (!k) return;
+        srsKartKaldir(durumDegistir, k.en, bildir);
         kaliplariCiz();
       });
     });

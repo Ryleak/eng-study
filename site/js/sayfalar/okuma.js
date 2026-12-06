@@ -8,6 +8,7 @@
 
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
+import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
 function kelimeSay(paragraflar) {
   return paragraflar.join(' ').trim().split(/\s+/).filter(Boolean).length;
@@ -59,6 +60,69 @@ function tekMetinOku(metin, hiz = 1) {
   const ses = ingilizceSesSec();
   if (ses) u.voice = ses;
   window.speechSynthesis.speak(u);
+}
+
+const KUCUK_KELIMELER = new Set([
+  'a', 'an', 'the', 'in', 'on', 'at', 'to', 'for', 'of', 'with', 'from', 'by', 'about', 'into', 'over', 'under',
+  'is', 'am', 'are', 'was', 'were', 'be', 'been', 'have', 'has', 'had', 'do', 'does', 'did', 'will', 'would',
+  'can', 'could', 'should', 'may', 'might', 'that', 'which', 'who', 'and', 'but', 'or', 'so', 'as', 'if', 'when',
+]);
+
+function kelimeTemizle(w) {
+  return String(w || '').toLowerCase().replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '');
+}
+
+/**
+ * Dictogloss (Dinle-Yaz) için LCS tabanlı kelime karşılaştırması.
+ * Saf fonksiyon: tarayıcıda ve Node testlerinde çalışır.
+ */
+export function dictoglossKarsilastir(hedefMetin, yazilanMetin) {
+  const hedefHam = String(hedefMetin || '').trim().split(/\s+/).filter(Boolean);
+  const yazilanHam = String(yazilanMetin || '').trim().split(/\s+/).filter(Boolean);
+  const a = hedefHam.map(kelimeTemizle);
+  const b = yazilanHam.map(kelimeTemizle);
+
+  const m = a.length;
+  const n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) {
+    for (let j = n - 1; j >= 0; j--) {
+      if (a[i] && a[i] === b[j]) dp[i][j] = dp[i + 1][j + 1] + 1;
+      else dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1]);
+    }
+  }
+
+  const parcalar = [];
+  const kacirilanKucukler = [];
+  let eslesen = 0;
+  let i = 0;
+  let j = 0;
+  while (i < m || j < n) {
+    if (i < m && j < n && a[i] && a[i] === b[j]) {
+      parcalar.push({ tur: 'dogru', metin: hedefHam[i] });
+      eslesen++;
+      i++;
+      j++;
+    } else if (i < m && (j === n || dp[i + 1][j] >= dp[i][j + 1])) {
+      parcalar.push({ tur: 'eksik', metin: hedefHam[i] });
+      if (KUCUK_KELIMELER.has(a[i]) && !kacirilanKucukler.includes(a[i])) {
+        kacirilanKucukler.push(a[i]);
+      }
+      i++;
+    } else {
+      parcalar.push({ tur: 'fazla', metin: yazilanHam[j] });
+      j++;
+    }
+  }
+
+  const yuzde = m ? Math.round((eslesen / m) * 100) : 0;
+  return { parcalar, eslesen, toplam: m, yuzde, kacirilanKucukler };
+}
+
+function cumleleriAyir(paragraflar) {
+  const metin = (paragraflar || []).join(' ');
+  const parcalar = metin.match(/[^.!?]+[.!?]+/g) || [metin];
+  return parcalar.map((s) => s.trim()).filter((s) => s.split(/\s+/).length >= 6);
 }
 
 export function okumaCiz(kok, baglam, seciliId) {
@@ -114,8 +178,9 @@ export function okumaCiz(kok, baglam, seciliId) {
       <div class="kart-baslik">
         <div>
           <h1 class="sayfa-baslik">Okuma parçaları (A1–C1)</h1>
-          <p class="alt-yazi">Özgün vaka, bilim ve kültür metinleri — referans, metinden kelime bulma, True/False/Not Given ve çıkarım sorularıyla.</p>
+          <p class="alt-yazi">Özgün vaka, bilim ve kültür metinleri — referans, metinden kelime bulma, True/False/Not Given, çıkarım soruları ve <strong>Dictogloss (Dinle-Yaz)</strong> egzersiziyle.</p>
         </div>
+        ${ttsDestekli() && parcalar.length ? '<button type="button" class="btn ince birincil" id="rastgele-dictogloss">🎧 Rastgele Dictogloss</button>' : ''}
       </div>
       <div class="hafta-secici" style="margin-bottom:12px">
         ${seviyeler.map((s) => {
@@ -152,6 +217,12 @@ export function okumaCiz(kok, baglam, seciliId) {
       arama = e.target.value;
       sayfa = 1;
       listeyiCiz();
+    });
+    filtreKart.querySelector('#rastgele-dictogloss')?.addEventListener('click', () => {
+      const aday = parcalar.filter((p) => (seviye === 'hepsi' || p.seviye === seviye));
+      const havuz = aday.length ? aday : parcalar;
+      const sec = havuz[Math.floor(Math.random() * havuz.length)];
+      if (sec) location.hash = `#okuma/${sec.id}`;
     });
 
     listeyiCiz();
@@ -205,23 +276,18 @@ export function okumaCiz(kok, baglam, seciliId) {
     }
 
     sayfaKap.innerHTML = '';
-    if (toplamSayfa > 1) {
-      const bar = document.createElement('div');
-      bar.className = 'sayfa-bar';
-      bar.innerHTML = `
-        <button type="button" class="btn ince" data-yon="-1"${sayfa <= 1 ? ' disabled' : ''}>← Önceki</button>
-        <span class="kucuk-yazi">Sayfa <strong>${sayfa}</strong> / ${toplamSayfa} (${liste.length} parça)</span>
-        <button type="button" class="btn ince" data-yon="1"${sayfa >= toplamSayfa ? ' disabled' : ''}>Sonraki →</button>
-      `;
-      bar.querySelectorAll('[data-yon]').forEach((b) => {
-        b.addEventListener('click', () => {
-          sayfa = Math.max(1, Math.min(toplamSayfa, sayfa + Number(b.dataset.yon)));
-          listeyiCiz();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      });
-      sayfaKap.appendChild(bar);
-    }
+    const bar = sayfalamaOlustur({
+      toplamOge: liste.length,
+      sayfa,
+      sayfaBoyutu: SAYFA_BOYUTU,
+      etiket: 'parça',
+      hedefEl: filtreKart,
+      degistir: (yeni) => {
+        sayfa = yeni;
+        listeyiCiz();
+      },
+    });
+    if (bar) sayfaKap.appendChild(bar);
   }
 
   ciz();
@@ -357,12 +423,15 @@ function okuyucuCiz(kok, baglam, parca) {
 
   const metinKart = document.createElement('article');
   metinKart.className = 'kart';
+  const dictoglossKart = document.createElement('section');
+  dictoglossKart.className = 'kart';
   const kelimeKart = document.createElement('section');
   kelimeKart.className = 'kart';
   const soruKart = document.createElement('section');
   soruKart.className = 'kart';
 
   kok.appendChild(metinKart);
+  if (ttsVar) kok.appendChild(dictoglossKart);
   kok.appendChild(kelimeKart);
   kok.appendChild(soruKart);
 
@@ -471,8 +540,9 @@ function okuyucuCiz(kok, baglam, parca) {
       <div class="kart-baslik">
         <div>
           <h2>Metnin anahtar kelimeleri</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Bilmediğin kelimeyi tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekleyebilirsin.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Bilmediğin kelimeyi tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekleyebilir veya çıkarabilirsin.</p>
         </div>
+        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>
       <div class="okuma-kelime-izgara">
         ${parca.kelimeler.map((w) => {
@@ -481,7 +551,7 @@ function okuyucuCiz(kok, baglam, parca) {
             <div><strong>${kacir(w.en)}</strong><div class="kucuk-yazi">${kacir(w.tr)}</div></div>
             <div class="satir-btn" style="gap:6px">
               ${ttsVar ? `<button type="button" class="ses-mini-btn" data-k-ses="${kacir(w.en)}" aria-label="${kacir(w.en)} telaffuzunu dinle" title="Telaffuzu dinle">🔊</button>` : ''}
-              ${varMi ? '<span class="hap ok">✓ Destede</span>' : `<button type="button" class="btn ince" data-k-ekle="${kacir(w.en)}">+ Kart</button>`}
+              ${varMi ? `<button type="button" class="btn ince srs-destede-btn" data-k-kaldir="${kacir(w.en)}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>` : `<button type="button" class="btn ince" data-k-ekle="${kacir(w.en)}">+ Kart</button>`}
             </div>
           </div>`;
         }).join('')}
@@ -501,7 +571,13 @@ function okuyucuCiz(kok, baglam, parca) {
           if (!d.kartlar) d.kartlar = { gunlukYeni: 5, liste: [], gecmis: {} };
           d.kartlar.liste.push(kartOlustur({ ifade: w.en, tur: 'kelime', seviye: parca.seviye, tr: w.tr }));
         }, false);
-        bildir(`"${w.en}" kart destene eklendi`);
+        bildir(`"${w.en}" → Kelime Kartları (#kartlar) destene eklendi`);
+        kelimeleriCiz();
+      });
+    });
+    kelimeKart.querySelectorAll('[data-k-kaldir]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        srsKartKaldir(durumDegistir, btn.dataset.kKaldir, bildir);
         kelimeleriCiz();
       });
     });
@@ -597,7 +673,139 @@ function okuyucuCiz(kok, baglam, parca) {
     });
   }
 
+  // ---- 🎧 Dictogloss (Dinle-Yaz Kulak Açma Egzersizi) ----
+  const tumCumleler = cumleleriAyir(parca.metin);
+  let dgBasIdx = 0;
+  let dgAcik = false;
+  let dgYazilan = '';
+  let dgSonuc = null;
+  let dgOrijinalAcik = false;
+
+  function dgSeciliMetin() {
+    if (!tumCumleler.length) return parca.metin[0] || '';
+    const dilim = tumCumleler.slice(dgBasIdx, dgBasIdx + 2);
+    return dilim.join(' ');
+  }
+
+  function dictoglossCiz() {
+    if (!ttsVar) return;
+    const hedef = dgSeciliMetin();
+    if (!dgAcik) {
+      dictoglossKart.innerHTML = `
+        <div class="kart-baslik">
+          <div>
+            <h2>🎧 Dictogloss: Dinle &amp; Yaz (Kulak Açma)</h2>
+            <p class="kucuk-yazi" style="margin:3px 0 0">Bu parçadan 2 cümleyi metinsiz dinle, duyduğunu yaz ve kaçırdığın <em>a/the/in/to/was</em> gibi küçük kelimeleri anında gör.</p>
+          </div>
+          <button type="button" class="btn birincil ince" id="dg-ac-btn">🎧 Egzersizi Başlat</button>
+        </div>
+      `;
+      dictoglossKart.querySelector('#dg-ac-btn').addEventListener('click', () => {
+        dgAcik = true;
+        dictoglossCiz();
+      });
+      return;
+    }
+
+    dictoglossKart.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h2>🎧 Dictogloss: Dinle &amp; Yaz (2 Cümle)</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Cümleleri 2–3 kez dinle, duyduğunu aynen yaz ve karşılaştır. Noktalama fark etmez; özellikle kaçırdığın artikel, edat ve yardımcı fiillere odaklan.</p>
+        </div>
+        <button type="button" class="btn ince" id="dg-kapat-btn">Kapat</button>
+      </div>
+
+      <div class="satir-btn" style="margin:12px 0;flex-wrap:wrap;gap:8px">
+        <button type="button" class="btn birincil ince" id="dg-dinle-normal">🔊 Dinle (Normal 0.95x)</button>
+        <button type="button" class="btn ince" id="dg-dinle-yavas">🐢 Yavaş Dinle (0.76x)</button>
+        <button type="button" class="btn ince" id="dg-durdur">⏹ Durdur</button>
+        ${tumCumleler.length > 2 ? '<button type="button" class="btn ince" id="dg-baska">🔀 Başka 2 Cümle</button>' : ''}
+        <button type="button" class="btn ince" id="dg-orijinal-btn">${dgOrijinalAcik ? '🙈 Orijinali Gizle' : '👁 Orijinali Göster'}</button>
+      </div>
+
+      ${dgOrijinalAcik ? `<div class="uyari mavi" style="margin-bottom:12px"><strong>Orijinal metin:</strong> ${kacir(hedef)}</div>` : ''}
+
+      <div class="alan" style="margin-bottom:12px">
+        <label for="dg-yazi">Duyduğun 2 cümleyi buraya yaz:</label>
+        <textarea id="dg-yazi" rows="3" placeholder="Önce 'Dinle' düğmesine bas ve duyduğunu yaz…" spellcheck="false">${kacir(dgYazilan)}</textarea>
+      </div>
+
+      <div class="satir-btn" style="gap:8px">
+        <button type="button" class="btn birincil" id="dg-kontrol">Karşılaştır &amp; Eksikleri Gör</button>
+        ${dgYazilan || dgSonuc ? '<button type="button" class="btn ince" id="dg-temizle">Temizle</button>' : ''}
+      </div>
+
+      ${
+        dgSonuc
+          ? `<div class="dg-sonuc-kutu" style="margin-top:14px">
+              <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
+                <strong>Doğruluk: %${dgSonuc.yuzde} (${dgSonuc.eslesen} / ${dgSonuc.toplam} kelime)</strong>
+                <span class="kucuk-yazi"><span class="dg-eksik">kırmızı = kaçırdığın</span> · <span class="dg-fazla">sarı = fazla/farklı</span></span>
+              </div>
+              <div class="dg-diff">
+                ${dgSonuc.parcalar
+                  .map((p) => {
+                    if (p.tur === 'dogru') return `<span class="dg-dogru">${kacir(p.metin)}</span>`;
+                    if (p.tur === 'eksik') return `<span class="dg-eksik" title="Kaçırdığın kelime">${kacir(p.metin)}</span>`;
+                    return `<span class="dg-fazla" title="Fazla / farklı yazılan">${kacir(p.metin)}</span>`;
+                  })
+                  .join(' ')}
+              </div>
+              ${
+                dgSonuc.kacirilanKucukler.length
+                  ? `<div class="uyari sari" style="margin-top:10px"><strong>⚠️ Kaçırdığın küçük kelimeler (artikel / edat / bağlaç):</strong> ${dgSonuc.kacirilanKucukler.map((w) => `<code>${kacir(w)}</code>`).join(' · ')} — Yavaş hızda tekrar dinleyip bu kelimelerin nasıl yutulduğuna (connected speech) kulak ver.</div>`
+                  : `<div class="uyari yesil" style="margin-top:10px">✓ Harika kulak! Hiçbir kritik küçük kelimeyi (artikel/edat/yardımcı fiil) kaçırmadın.</div>`
+              }
+            </div>`
+          : ''
+      }
+    `;
+
+    dictoglossKart.querySelector('#dg-kapat-btn').addEventListener('click', () => {
+      dinlemeyiDurdur();
+      dgAcik = false;
+      dictoglossCiz();
+    });
+    dictoglossKart.querySelector('#dg-dinle-normal').addEventListener('click', () => {
+      dinlemeyiDurdur();
+      tekMetinOku(hedef, 0.95);
+    });
+    dictoglossKart.querySelector('#dg-dinle-yavas').addEventListener('click', () => {
+      dinlemeyiDurdur();
+      tekMetinOku(hedef, 0.76);
+    });
+    dictoglossKart.querySelector('#dg-durdur').addEventListener('click', dinlemeyiDurdur);
+    dictoglossKart.querySelector('#dg-baska')?.addEventListener('click', () => {
+      dinlemeyiDurdur();
+      dgBasIdx = (dgBasIdx + 2) % Math.max(1, tumCumleler.length - 1);
+      dgYazilan = '';
+      dgSonuc = null;
+      dgOrijinalAcik = false;
+      dictoglossCiz();
+    });
+    dictoglossKart.querySelector('#dg-orijinal-btn').addEventListener('click', () => {
+      dgOrijinalAcik = !dgOrijinalAcik;
+      dictoglossCiz();
+    });
+    const ta = dictoglossKart.querySelector('#dg-yazi');
+    ta.addEventListener('input', (e) => {
+      dgYazilan = e.target.value;
+    });
+    dictoglossKart.querySelector('#dg-kontrol').addEventListener('click', () => {
+      if (!dgYazilan.trim()) return bildir('Önce duyduğun cümleleri yaz.');
+      dgSonuc = dictoglossKarsilastir(hedef, dgYazilan);
+      dictoglossCiz();
+    });
+    dictoglossKart.querySelector('#dg-temizle')?.addEventListener('click', () => {
+      dgYazilan = '';
+      dgSonuc = null;
+      dictoglossCiz();
+    });
+  }
+
   metniCiz();
+  dictoglossCiz();
   kelimeleriCiz();
   sorulariCiz();
 }
