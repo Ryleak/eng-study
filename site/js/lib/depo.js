@@ -27,6 +27,8 @@ export function bosDurum() {
       liste: [],
       gecmis: {}, // "YYYY-MM-DD" -> { tekrar: n, yeni: n, again: n }
     },
+    // Okuma parçaları ilerlemesi: { [parcaId]: { dogru, toplam, wpm, tarih } }
+    okuma: {},
   };
 }
 
@@ -88,6 +90,9 @@ export function gocEt(ham) {
     }
     if (Array.isArray(ham.kartlar.liste)) temel.kartlar.liste = ham.kartlar.liste.map((k) => ({ ...k }));
     if (ham.kartlar.gecmis && typeof ham.kartlar.gecmis === 'object') temel.kartlar.gecmis = { ...ham.kartlar.gecmis };
+  }
+  if (ham.okuma && typeof ham.okuma === 'object') {
+    temel.okuma = { ...ham.okuma };
   }
   return temel;
 }

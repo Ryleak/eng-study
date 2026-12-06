@@ -870,6 +870,50 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 .sec-kutu { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; margin: 0; }
 .satir-ok { background: color-mix(in srgb, var(--ok-soft) 45%, transparent); }
 
+/* Okuma Parçaları modülü */
+.okuma-metin { max-width: 72ch; line-height: 1.8; color: var(--ink); }
+.okuma-metin p { margin: 0 0 14px; }
+.okuma-kelime-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.okuma-kelime {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.soru-kutu {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.soru-metin { font-weight: 700; font-size: 15.5px; margin-bottom: 10px; }
+.secenek-liste { display: flex; flex-direction: column; gap: 8px; }
+.secenek-btn {
+  text-align: left;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.secenek-btn:hover:not(:disabled) { border-color: var(--accent); }
+.secenek-btn.secili { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.secenek-btn.dogru { border-color: var(--ok); background: var(--ok-soft); font-weight: 700; }
+.secenek-btn.yanlis { border-color: var(--err); background: var(--err-soft); }
+
 /* Bildirim (toast) */
 .bildirim {
   position: fixed;
