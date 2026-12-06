@@ -1,0 +1,11 @@
+{
+  "name": "eng-study-site",
+  "private": true,
+  "type": "module",
+  "description": "eng-study pilotunun takip sitesi (statik, GitHub Pages)",
+  "scripts": {
+    "uret": "node scripts/plan-uret.mjs",
+    "dogrula": "node scripts/dogrula.mjs",
+    "test": "node --test test/"
+  }
+}

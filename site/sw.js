@@ -1,0 +1,61 @@
+// Çevrimdışı çalışma için hafif service worker.
+// Kabuk dosyaları önbellekten hızlı gelir, veri/paket dosyaları ağ öncelikli güncellenir.
+
+const ONBELLEK = 'eng-study-v5';
+const KABUK = [
+  './',
+  './index.html',
+  './css/stil.css',
+  './manifest.webmanifest',
+  './simge.svg',
+  './js/app.js',
+  './js/lib/takvim.js',
+  './js/lib/depo.js',
+  './js/lib/rapor.js',
+  './js/lib/md.js',
+  './js/lib/srs.js',
+  './js/sayfalar/bugun.js',
+  './js/sayfalar/hafta.js',
+  './js/sayfalar/yol.js',
+  './js/sayfalar/kartlar.js',
+  './js/sayfalar/daha.js',
+  './veri/plan.json',
+  './veri/haftalar.json',
+  './veri/tarama.json',
+  './veri/promptlar.json',
+  './veri/havuz.json',
+  './icerik/hafta-00.md',
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(
+    caches.open(ONBELLEK).then((c) => c.addAll(KABUK)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys()
+      .then((adlar) => Promise.all(adlar.filter((a) => a !== ONBELLEK).map((a) => caches.delete(a))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  const url = new URL(e.request.url);
+  if (url.origin !== self.location.origin) return;
+
+  // Veri ve haftalık paketlerde önce ağ (güncel paket hemen gelsin), çevrimdışıysa önbellek
+  e.respondWith(
+    fetch(e.request)
+      .then((yanit) => {
+        if (yanit.ok) {
+          const kopya = yanit.clone();
+          caches.open(ONBELLEK).then((c) => c.put(e.request, kopya));
+        }
+        return yanit;
+      })
+      .catch(() => caches.match(e.request).then((m) => m || caches.match('./index.html')))
+  );
+});

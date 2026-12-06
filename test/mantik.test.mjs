@@ -1,0 +1,251 @@
+// A2: takvim, telafi, depo, kapanış raporu ve markdown çevirici testleri.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import {
+  konum,
+  haftaGunleri,
+  planHaftasi,
+  siraEngeli,
+  bugunOnerisi,
+  telafiSec,
+  bitmeDurumu,
+  tabanYapildi,
+  bosGun,
+  gunEkle,
+} from '../site/js/lib/takvim.js';
+import {
+  bosDurum,
+  gocEt,
+  durumYukle,
+  durumKaydet,
+  yedekDisaAktar,
+  yedekIceAktar,
+} from '../site/js/lib/depo.js';
+import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
+import { mdToHtml, kacir } from '../site/js/lib/md.js';
+
+const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
+const plan = JSON.parse(readFileSync(join(KOK, 'site/veri/plan.json'), 'utf8'));
+const haftalarVeri = JSON.parse(readFileSync(join(KOK, 'site/veri/haftalar.json'), 'utf8'));
+const taramaVeri = JSON.parse(readFileSync(join(KOK, 'site/veri/tarama.json'), 'utf8'));
+
+// ---- Takvim ve kayma ----
+test('konum: başlangıçtan önce, Hafta 0 ve Hafta 1 Pazartesi/Pazar sınırı', () => {
+  const bas = plan.pilot.hafta0Pazartesi; // 2026-12-14 (Pzt)
+  const once = konum(plan, gunEkle(bas, -2));
+  assert.equal(once.durum, 'once');
+  assert.equal(once.kalanGun, 2);
+
+  const h0Pzt = konum(plan, bas);
+  assert.equal(h0Pzt.durum, 'aktif');
+  assert.equal(h0Pzt.takvimHaftasi, 0);
+  assert.equal(h0Pzt.planHaftasi, 0);
+  assert.equal(h0Pzt.gun, 1);
+
+  const h0Paz = konum(plan, gunEkle(bas, 6));
+  assert.equal(h0Paz.takvimHaftasi, 0);
+  assert.equal(h0Paz.gun, 0);
+
+  const h1Pzt = konum(plan, gunEkle(bas, 7));
+  assert.equal(h1Pzt.takvimHaftasi, 1);
+  assert.equal(h1Pzt.planHaftasi, 1);
+  assert.equal(h1Pzt.gun, 1);
+});
+
+test('konum: yılbaşı sınırını doğru geçer (2026-12-28 -> 2027-01-03)', () => {
+  const gunler = haftaGunleri(plan, 2);
+  assert.equal(gunler[0], '2026-12-28');
+  assert.equal(gunler[6], '2027-01-03');
+  assert.equal(konum(plan, '2027-01-01').planHaftasi, 2);
+});
+
+test('kayma: 3. takvim haftası kayarsa 3. hafta 2. plan haftasını tekrar eder', () => {
+  const kaymali = structuredClone(plan);
+  kaymali.pilot.kaymalar = [{ takvimHaftasi: 3, neden: 'kötü hafta' }];
+  assert.equal(planHaftasi(kaymali, 0), 0);
+  assert.equal(planHaftasi(kaymali, 2), 2);
+  assert.equal(planHaftasi(kaymali, 3), 2);
+  assert.equal(planHaftasi(kaymali, 4), 3);
+  assert.equal(konum(kaymali, gunEkle(plan.pilot.hafta0Pazartesi, 13 * 7)).planHaftasi, 12);
+  assert.equal(konum(kaymali, gunEkle(plan.pilot.hafta0Pazartesi, 14 * 7)).durum, 'bitti');
+});
+
+test('ayar.hafta0Pazartesi yerel başlangıç tarihini ezer', () => {
+  const k = konum(plan, '2027-01-04', { hafta0Pazartesi: '2027-01-04' });
+  assert.equal(k.takvimHaftasi, 0);
+  assert.equal(k.planHaftasi, 0);
+});
+
+// ---- Sıra kuralları ve telafi ----
+test('siraEngeli: 8, 7’den en az 1 gün sonra; 9, 2’den en az 1 gün sonra', () => {
+  const g1 = '2026-12-21';
+  const g2 = '2026-12-22';
+  // Görev 2 bugün yapıldıysa görev 9 bugün engelli, yarın açık
+  assert.ok(siraEngeli(plan, 1, 9, g1, { 2: g1 }));
+  assert.equal(siraEngeli(plan, 1, 9, g2, { 2: g1 }), null);
+  // Görev 7 hiç yapılmadıysa görev 8 engelli
+  assert.ok(siraEngeli(plan, 1, 8, g2, {}));
+  assert.equal(siraEngeli(plan, 1, 8, g2, { 7: g1 }), null);
+});
+
+test('bugunOnerisi: 1 gün geride (Pzt kaçtı -> Salı önce 1-2-12, sonra 3-4-10)', () => {
+  const gunler = haftaGunleri(plan, 1); // Pzt..Paz
+  const oneri = bugunOnerisi({
+    plan,
+    p: 1,
+    gunler,
+    tarih: gunler[1], // Salı
+    yapilan: {},
+    gunKayit: { [gunler[0]]: { anki: true, temas: true } },
+  });
+  assert.equal(oneri.askida, false);
+  assert.deepEqual(oneri.liste.map((x) => x.id), [1, 2, 12, 3, 4, 10]);
+  assert.deepEqual(oneri.cumartesiye, []);
+});
+
+test('bugunOnerisi: 2 gün geride (Pzt ve Sal kaçtı, taban yapıldı -> Çar: en eski gün Pzt birleşir, Salı Cmt’ye; görev 9 engelli olduğu için Cmt’ye)', () => {
+  const gunler = haftaGunleri(plan, 1);
+  const oneri = bugunOnerisi({
+    plan,
+    p: 1,
+    gunler,
+    tarih: gunler[2], // Çarşamba
+    yapilan: {},
+    gunKayit: {
+      [gunler[0]]: { anki: true, temas: true },
+      [gunler[1]]: { anki: true, temas: true },
+    },
+  });
+  assert.equal(oneri.askida, false);
+  // Pzt (1,2,12) + Çar (5); 9 (2'den 1 gün sonra şartı) Cmt'ye gider; Salı (3,4,10) da Cmt'ye gider
+  assert.deepEqual(oneri.liste.map((x) => x.id), [1, 2, 12, 5]);
+  assert.ok(oneri.cumartesiye.includes(9));
+  assert.ok(oneri.cumartesiye.includes(3));
+});
+
+test('bugunOnerisi: taban 2 gün üst üste boşsa 3. gün birleştirme askıya alınır (06 §4)', () => {
+  const gunler = haftaGunleri(plan, 1);
+  const oneri = bugunOnerisi({
+    plan,
+    p: 1,
+    gunler,
+    tarih: gunler[2], // Çarşamba; Pzt ve Salı hiç dokunuş yok
+    yapilan: {},
+    gunKayit: {},
+  });
+  assert.equal(oneri.askida, true);
+  assert.deepEqual(oneri.liste.map((x) => x.id), [5]); // 9 engelli (2 yapılmadı), yalnız 5
+  assert.ok(oneri.cumartesiye.includes(1));
+  assert.ok(oneri.cumartesiye.includes(3));
+});
+
+test('telafiSec: Pazar telafisi ≤ 60 dk ve Ç → G → A öncelikli, kalan affedilir', () => {
+  // 3 (Ç, 30dk), 7 (Ç, 35dk), 5 (G, 35dk), 10 (A, 10dk), 12 (A, 10dk)
+  const { telafi, affedilen } = telafiSec(plan, 1, [12, 5, 7, 3, 10]);
+  // 3 (30dk) alınır, 7 (35dk) 65 > 60 sığmaz, 5 (35dk) sığmaz, 10 (10dk) -> 40, 12 (10dk) -> 50
+  assert.deepEqual(telafi, [3, 10, 12]);
+  assert.deepEqual(affedilen, [7, 5]);
+});
+
+test('bitmeDurumu: 6/12 ilerler, 5/12 kayar (06 §6)', () => {
+  assert.equal(bitmeDurumu(plan, 1, { 1: 'd', 2: 'd', 3: 'd', 4: 'd', 5: 'd', 6: 'd' }).karar, 'ilerler');
+  assert.equal(bitmeDurumu(plan, 1, { 1: 'd', 2: 'd', 3: 'd', 4: 'd', 5: 'd' }).karar, 'kayar');
+});
+
+test('tabanYapildi ve bosGun kuralları', () => {
+  assert.equal(tabanYapildi({ anki: true, temas: false }, true, true), true); // görev temas sayılır
+  assert.equal(tabanYapildi({ anki: false, temas: true }, false, true), false); // Anki eksik
+  assert.equal(tabanYapildi({ anki: false, temas: true }, false, false), true); // Hafta 0'da Anki yok
+  assert.equal(bosGun({}, false), true);
+  assert.equal(bosGun({ anki: true }, false), false);
+});
+
+// ---- Depo ve yedek ----
+test('depo: kaydet, yükle, yedek dışa/içe aktarım birebir korunur', () => {
+  const bellek = new Map();
+  const sahteStorage = {
+    getItem: (k) => bellek.get(k) ?? null,
+    setItem: (k, v) => bellek.set(k, v),
+  };
+  const d = bosDurum();
+  d.ayar.tema = 'koyu';
+  d.haftalar.h1 = {
+    yapilan: { 1: '2026-12-21' },
+    gun: { '2026-12-21': { anki: true, temas: true } },
+    kayit: { yaziIlk: 'Hello world.' },
+    kapanis: { ankiOrt: '42' },
+    cando: { CD1: 3 },
+  };
+  d.tarama.bilmediklerim[12] = true;
+
+  assert.equal(durumKaydet(d, sahteStorage), true);
+  const yuklenen = durumYukle(sahteStorage);
+  assert.deepEqual(yuklenen, d);
+
+  const yedek = yedekDisaAktar(d, '2026-12-27T18:00:00Z');
+  const geri = yedekIceAktar(yedek);
+  assert.deepEqual(geri, d);
+});
+
+test('depo: bozuk yedek hata fırlatır, bozuk nesne güvenli göç eder', () => {
+  assert.throws(() => yedekIceAktar('not json'));
+  assert.throws(() => yedekIceAktar('{"foo":1}'));
+  assert.deepEqual(gocEt(null), bosDurum());
+});
+
+// ---- Kapanış raporu ----
+test('kapanisRaporuUret: hafta 1 raporu görev, form, kayıt ve can-do içerir', () => {
+  const d = bosDurum();
+  d.haftalar.h1 = {
+    yapilan: { 1: '2026-12-21', 2: '2026-12-21', 3: '2026-12-22', 4: '2026-12-22', 5: '2026-12-23', 6: '2026-12-25' },
+    gun: { '2026-12-21': { anki: true, temas: true } },
+    kayit: { yaziIlk: 'I wake up at 7.', dortUcIki: '145' },
+    kapanis: { zorlandigim: 'do-support', engel: 'yok', ankiOrt: '35' },
+    cando: { CD1: 2, CD2: 2, CD3: 3, CD4: 2 },
+  };
+  const metin = kapanisRaporuUret({
+    plan,
+    haftalarVeri,
+    taramaVeri,
+    durum: d,
+    takvimHaftasi: 1,
+    planHaftasi: 1,
+  });
+  assert.match(metin, /Hafta 01/);
+  assert.match(metin, /Biten görev: 6\/12 \(iskelet kararı: ilerler\)/);
+  assert.match(metin, /I wake up at 7\./);
+  assert.match(metin, /CD1=2 · CD2=2 · CD3=3 · CD4=2/);
+  assert.match(metin, /145/);
+});
+
+test('kapanisRaporuUret: hafta 0 raporu NGSL H listesini ekler', () => {
+  const d = bosDurum();
+  d.tarama.bilmediklerim = { 42: true, 88: true };
+  d.tarama.tamamlananBloklar = { 'Blok 1 (1–100)': true };
+  const metin = kapanisRaporuUret({
+    plan,
+    haftalarVeri,
+    taramaVeri,
+    durum: d,
+    takvimHaftasi: 0,
+    planHaftasi: 0,
+  });
+  assert.match(metin, /NGSL kelime taraması/);
+  assert.match(metin, /H\(2\) = 42, 88/);
+});
+
+// ---- Markdown çevirici ----
+test('mdToHtml: XSS kaçar, başlık/tablo/liste/kod bloğu çevrilir', () => {
+  assert.equal(kacir('<script>x</script>'), '&lt;script&gt;x&lt;/script&gt;');
+  const html = mdToHtml('# Başlık\n\nMetin **kalın** ve [link](https://example.com) ve [kötü](javascript:alert(1))\n\n```\nkod()\n```\n\n| A | B |\n|---|---|\n| 1 | 2 |');
+  assert.match(html, /<h1>Başlık<\/h1>/);
+  assert.match(html, /<strong>kalın<\/strong>/);
+  assert.match(html, /href="https:\/\/example\.com"/);
+  assert.match(html, /href="#"/); // javascript: engellendi
+  assert.match(html, /data-kopyala/);
+  assert.match(html, /<table>/);
+});

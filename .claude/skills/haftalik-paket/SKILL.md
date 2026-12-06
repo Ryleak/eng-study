@@ -103,12 +103,9 @@ Sonda: "Ek (serbest menü)" bağlantıları ve boş başlıklı "Kayıtlarım" b
 1. `ogrenci/takvim.md`'yi güncelle (kayma, ölçüm).
 2. `docs/DURUM.md`'ye tek satır: hafta NN kapandı, bitme oranı, düğme değişiklikleri, kayma.
 3. Commit: `faz-3: hafta NN kapanış ve paket` (Faz 2'deki deneme haftasında `faz-2: ...`).
-4. **Drive** (düzen: CLAUDE.md §7). Açılışta (§0) öğrencinin bu haftaki girdilerini Drive'dan oku: `Hafta NN · Çalışmalarım` ve hafta klasöründeki diğer belgeler (`read_file_content`). Kapanışta:
-   - Paketi HTML'e çevirip gelecek haftanın klasörüne (`Hafta NN+1 · …`, başlıkla ara) `Hafta NN+1 paketi` adıyla Google Doc olarak yükle (Drive `create_file`, `contentMimeType: text/html`). Paket terimleri açıklar, her görevi adım adım yazar (CLAUDE.md §7).
-   - Aynı klasöre boş `Hafta NN+1 · Çalışmalarım` belgesini koy: her gün için başlık ve altında "Yazım", "Konuşma dökümü", "Gemini cevabı" kutuları; en sonda kapanış formu.
-   - Anki dosyasını (`hafta-NN-anki.txt`) aynı klasöre düz metin olarak yükle (`disableConversionToGoogleType: true`); pakette indirme ve içe aktarma adımlarını yaz.
-   - `01 · İlerleme`'yi Docs bağlayıcısıyla güncelle: biten haftayı ✅ yap, biten görev sayısını yaz, yeni haftayı ▶️ yap; ölçüm haftasıysa ölçüm tablosunu doldur.
-   - Klasör rengi: biten haftanın yeşilini kaldır (ölçüm haftası pembe kalır), yeni haftayı yeşil yap (`update_file`, `folderColorRgb`).
-   - Takvim, kaynak ya da prompt değiştiyse `00 · Başla buradan`'daki ilgili belgeyi Docs bağlayıcısıyla yerinde düzelt; yeni belge açma.
-   - Yükledikten sonra `read_file_content` ile denetle, bağlantıyı öğrenciye ver. Ses dosyası dinlenmez; puanlama dökümden yapılır.
+4. **Web sitesi yayını** (ADR-0014, CLAUDE.md §7). Açılışta (§0) öğrenci sitedeki **Hafta → Kapanış raporunu kopyala** düğmesiyle haftanın özetini, kayıtlarını ve formunu sohbete yapıştırır. Kapanışta:
+   - Yeni haftanın paketini `site/icerik/hafta-NN.md` olarak kaydet (terimler açık, adımlar numaralı, bağlantılar tıklanabilir).
+   - Kayma olduysa `site/veri/plan.json` içindeki `pilot.kaymalar` dizisine ekle.
+   - `node scripts/plan-uret.mjs` ve `node scripts/dogrula.mjs` çalıştır; bütün testlerin geçtiğini doğrula.
+   - Commit ve `git push`: GitHub Actions (`pages.yml`) testleri geçirip siteyi otomatik yayımlar.
 5. Öğrenciye kısa rapor: bu hafta ne oldu, gelecek hafta neyi farklı, Pazartesi ilk iş ne.

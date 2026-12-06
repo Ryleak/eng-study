@@ -1,0 +1,7325 @@
+{
+  "_not": "Bu dosya scripts/plan-uret.mjs ile ogrenci/kelime-tarama.md dosyasından üretilir. Lisans: NGSL 1.2 (Browne, Culligan & Phillips), CC BY-SA 4.0; Türkçe anlamlar projenin üretimidir.",
+  "bloklar": [
+    {
+      "ad": "Blok 1 (1–100)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 1,
+          "tr": "(belirli tanımlık: \"o / bu\")",
+          "ipucu": "t…",
+          "en": "the"
+        },
+        {
+          "no": 2,
+          "tr": "olmak",
+          "ipucu": "b…",
+          "en": "be"
+        },
+        {
+          "no": 3,
+          "tr": "ve",
+          "ipucu": "a…",
+          "en": "and"
+        },
+        {
+          "no": 4,
+          "tr": "-in, -nın (iyelik)",
+          "ipucu": "o…",
+          "en": "of"
+        },
+        {
+          "no": 5,
+          "tr": "-e, -a doğru; (fiilde) -mek",
+          "ipucu": "t…",
+          "en": "to"
+        },
+        {
+          "no": 6,
+          "tr": "bir (belirsiz tanımlık)",
+          "ipucu": "a…",
+          "en": "a"
+        },
+        {
+          "no": 7,
+          "tr": "içinde, -de",
+          "ipucu": "i…",
+          "en": "in"
+        },
+        {
+          "no": 8,
+          "tr": "sahip olmak",
+          "ipucu": "h…",
+          "en": "have"
+        },
+        {
+          "no": 9,
+          "tr": "o (cansız / hayvan)",
+          "ipucu": "i…",
+          "en": "it"
+        },
+        {
+          "no": 10,
+          "tr": "sen, siz",
+          "ipucu": "y…",
+          "en": "you"
+        },
+        {
+          "no": 11,
+          "tr": "o (erkek)",
+          "ipucu": "h…",
+          "en": "he"
+        },
+        {
+          "no": 12,
+          "tr": "için",
+          "ipucu": "f…",
+          "en": "for"
+        },
+        {
+          "no": 13,
+          "tr": "onlar",
+          "ipucu": "t…",
+          "en": "they"
+        },
+        {
+          "no": 14,
+          "tr": "değil",
+          "ipucu": "n…",
+          "en": "not"
+        },
+        {
+          "no": 15,
+          "tr": "şu, o; ki",
+          "ipucu": "t…",
+          "en": "that"
+        },
+        {
+          "no": 16,
+          "tr": "biz",
+          "ipucu": "w…",
+          "en": "we"
+        },
+        {
+          "no": 17,
+          "tr": "üstünde",
+          "ipucu": "o…",
+          "en": "on"
+        },
+        {
+          "no": 18,
+          "tr": "ile, birlikte",
+          "ipucu": "w…",
+          "en": "with"
+        },
+        {
+          "no": 19,
+          "tr": "bu",
+          "ipucu": "t…",
+          "en": "this"
+        },
+        {
+          "no": 20,
+          "tr": "ben",
+          "ipucu": "I…",
+          "en": "I"
+        },
+        {
+          "no": 21,
+          "tr": "yapmak",
+          "ipucu": "d…",
+          "en": "do"
+        },
+        {
+          "no": 22,
+          "tr": "olarak; -dığı gibi",
+          "ipucu": "a…",
+          "en": "as"
+        },
+        {
+          "no": 23,
+          "tr": "-de (yer / saat)",
+          "ipucu": "a…",
+          "en": "at"
+        },
+        {
+          "no": 24,
+          "tr": "o (kadın)",
+          "ipucu": "s…",
+          "en": "she"
+        },
+        {
+          "no": 25,
+          "tr": "ama",
+          "ipucu": "b…",
+          "en": "but"
+        },
+        {
+          "no": 26,
+          "tr": "-den",
+          "ipucu": "f…",
+          "en": "from"
+        },
+        {
+          "no": 27,
+          "tr": "tarafından; yanında",
+          "ipucu": "b…",
+          "en": "by"
+        },
+        {
+          "no": 28,
+          "tr": "-ecek (gelecek)",
+          "ipucu": "w…",
+          "en": "will"
+        },
+        {
+          "no": 29,
+          "tr": "ya da",
+          "ipucu": "o…",
+          "en": "or"
+        },
+        {
+          "no": 30,
+          "tr": "söylemek, demek",
+          "ipucu": "s…",
+          "en": "say"
+        },
+        {
+          "no": 31,
+          "tr": "gitmek",
+          "ipucu": "g…",
+          "en": "go"
+        },
+        {
+          "no": 32,
+          "tr": "bu yüzden; o kadar",
+          "ipucu": "s…",
+          "en": "so"
+        },
+        {
+          "no": 33,
+          "tr": "hepsi, tüm",
+          "ipucu": "a…",
+          "en": "all"
+        },
+        {
+          "no": 34,
+          "tr": "eğer",
+          "ipucu": "i…",
+          "en": "if"
+        },
+        {
+          "no": 35,
+          "tr": "bir (sayı)",
+          "ipucu": "o…",
+          "en": "one"
+        },
+        {
+          "no": 36,
+          "tr": "-erdi, -ecekti",
+          "ipucu": "w…",
+          "en": "would"
+        },
+        {
+          "no": 37,
+          "tr": "hakkında",
+          "ipucu": "a…",
+          "en": "about"
+        },
+        {
+          "no": 38,
+          "tr": "-ebilmek",
+          "ipucu": "c…",
+          "en": "can"
+        },
+        {
+          "no": 39,
+          "tr": "hangi; ki o",
+          "ipucu": "w…",
+          "en": "which"
+        },
+        {
+          "no": 40,
+          "tr": "orada; (var)",
+          "ipucu": "t…",
+          "en": "there"
+        },
+        {
+          "no": 41,
+          "tr": "bilmek",
+          "ipucu": "k…",
+          "en": "know"
+        },
+        {
+          "no": 42,
+          "tr": "daha fazla",
+          "ipucu": "m…",
+          "en": "more"
+        },
+        {
+          "no": 43,
+          "tr": "almak, elde etmek",
+          "ipucu": "g…",
+          "en": "get"
+        },
+        {
+          "no": 44,
+          "tr": "kim",
+          "ipucu": "w…",
+          "en": "who"
+        },
+        {
+          "no": 45,
+          "tr": "sevmek, hoşlanmak; gibi",
+          "ipucu": "l…",
+          "en": "like"
+        },
+        {
+          "no": 46,
+          "tr": "ne zaman; -dığında",
+          "ipucu": "w…",
+          "en": "when"
+        },
+        {
+          "no": 47,
+          "tr": "düşünmek",
+          "ipucu": "t…",
+          "en": "think"
+        },
+        {
+          "no": 48,
+          "tr": "yapmak, üretmek",
+          "ipucu": "m…",
+          "en": "make"
+        },
+        {
+          "no": 49,
+          "tr": "zaman",
+          "ipucu": "t…",
+          "en": "time"
+        },
+        {
+          "no": 50,
+          "tr": "görmek",
+          "ipucu": "s…",
+          "en": "see"
+        },
+        {
+          "no": 51,
+          "tr": "ne",
+          "ipucu": "w…",
+          "en": "what"
+        },
+        {
+          "no": 52,
+          "tr": "yukarı",
+          "ipucu": "u…",
+          "en": "up"
+        },
+        {
+          "no": 53,
+          "tr": "biraz, bazı",
+          "ipucu": "s…",
+          "en": "some"
+        },
+        {
+          "no": 54,
+          "tr": "diğer",
+          "ipucu": "o…",
+          "en": "other"
+        },
+        {
+          "no": 55,
+          "tr": "dışarı",
+          "ipucu": "o…",
+          "en": "out"
+        },
+        {
+          "no": 56,
+          "tr": "iyi",
+          "ipucu": "g…",
+          "en": "good"
+        },
+        {
+          "no": 57,
+          "tr": "insanlar",
+          "ipucu": "p…",
+          "en": "people"
+        },
+        {
+          "no": 58,
+          "tr": "yıl",
+          "ipucu": "y…",
+          "en": "year"
+        },
+        {
+          "no": 59,
+          "tr": "almak, götürmek",
+          "ipucu": "t…",
+          "en": "take"
+        },
+        {
+          "no": 60,
+          "tr": "hayır; hiç",
+          "ipucu": "n…",
+          "en": "no"
+        },
+        {
+          "no": 61,
+          "tr": "iyi (zarf); peki",
+          "ipucu": "w…",
+          "en": "well"
+        },
+        {
+          "no": 62,
+          "tr": "çünkü",
+          "ipucu": "b…",
+          "en": "because"
+        },
+        {
+          "no": 63,
+          "tr": "çok",
+          "ipucu": "v…",
+          "en": "very"
+        },
+        {
+          "no": 64,
+          "tr": "sadece; az önce",
+          "ipucu": "j…",
+          "en": "just"
+        },
+        {
+          "no": 65,
+          "tr": "gelmek",
+          "ipucu": "c…",
+          "en": "come"
+        },
+        {
+          "no": 66,
+          "tr": "-ebilirdi",
+          "ipucu": "c…",
+          "en": "could"
+        },
+        {
+          "no": 67,
+          "tr": "çalışmak; iş",
+          "ipucu": "w…",
+          "en": "work"
+        },
+        {
+          "no": 68,
+          "tr": "kullanmak",
+          "ipucu": "u…",
+          "en": "use"
+        },
+        {
+          "no": 69,
+          "tr": "-den (karşılaştırma)",
+          "ipucu": "t…",
+          "en": "than"
+        },
+        {
+          "no": 70,
+          "tr": "şimdi",
+          "ipucu": "n…",
+          "en": "now"
+        },
+        {
+          "no": 71,
+          "tr": "sonra; o zaman",
+          "ipucu": "t…",
+          "en": "then"
+        },
+        {
+          "no": 72,
+          "tr": "ayrıca, de/da",
+          "ipucu": "a…",
+          "en": "also"
+        },
+        {
+          "no": 73,
+          "tr": "-in içine",
+          "ipucu": "i…",
+          "en": "into"
+        },
+        {
+          "no": 74,
+          "tr": "sadece",
+          "ipucu": "o…",
+          "en": "only"
+        },
+        {
+          "no": 75,
+          "tr": "bakmak",
+          "ipucu": "l…",
+          "en": "look"
+        },
+        {
+          "no": 76,
+          "tr": "istemek",
+          "ipucu": "w…",
+          "en": "want"
+        },
+        {
+          "no": 77,
+          "tr": "vermek",
+          "ipucu": "g…",
+          "en": "give"
+        },
+        {
+          "no": 78,
+          "tr": "ilk, birinci",
+          "ipucu": "f…",
+          "en": "first"
+        },
+        {
+          "no": 79,
+          "tr": "yeni",
+          "ipucu": "n…",
+          "en": "new"
+        },
+        {
+          "no": 80,
+          "tr": "yol, yöntem",
+          "ipucu": "w…",
+          "en": "way"
+        },
+        {
+          "no": 81,
+          "tr": "bulmak",
+          "ipucu": "f…",
+          "en": "find"
+        },
+        {
+          "no": 82,
+          "tr": "üzerinde; bitti",
+          "ipucu": "o…",
+          "en": "over"
+        },
+        {
+          "no": 83,
+          "tr": "herhangi; hiç",
+          "ipucu": "a…",
+          "en": "any"
+        },
+        {
+          "no": 84,
+          "tr": "-den sonra",
+          "ipucu": "a…",
+          "en": "after"
+        },
+        {
+          "no": 85,
+          "tr": "gün",
+          "ipucu": "d…",
+          "en": "day"
+        },
+        {
+          "no": 86,
+          "tr": "nerede",
+          "ipucu": "w…",
+          "en": "where"
+        },
+        {
+          "no": 87,
+          "tr": "şey",
+          "ipucu": "t…",
+          "en": "thing"
+        },
+        {
+          "no": 88,
+          "tr": "en çok",
+          "ipucu": "m…",
+          "en": "most"
+        },
+        {
+          "no": 89,
+          "tr": "-meli",
+          "ipucu": "s…",
+          "en": "should"
+        },
+        {
+          "no": 90,
+          "tr": "ihtiyaç duymak",
+          "ipucu": "n…",
+          "en": "need"
+        },
+        {
+          "no": 91,
+          "tr": "çok (sayılamayan)",
+          "ipucu": "m…",
+          "en": "much"
+        },
+        {
+          "no": 92,
+          "tr": "doğru; sağ",
+          "ipucu": "r…",
+          "en": "right"
+        },
+        {
+          "no": 93,
+          "tr": "nasıl",
+          "ipucu": "h…",
+          "en": "how"
+        },
+        {
+          "no": 94,
+          "tr": "geri; sırt",
+          "ipucu": "b…",
+          "en": "back"
+        },
+        {
+          "no": 95,
+          "tr": "anlamına gelmek, kastetmek",
+          "ipucu": "m…",
+          "en": "mean"
+        },
+        {
+          "no": 96,
+          "tr": "bile",
+          "ipucu": "e…",
+          "en": "even"
+        },
+        {
+          "no": 97,
+          "tr": "-ebilir (olasılık)",
+          "ipucu": "m…",
+          "en": "may"
+        },
+        {
+          "no": 98,
+          "tr": "burada",
+          "ipucu": "h…",
+          "en": "here"
+        },
+        {
+          "no": 99,
+          "tr": "çok (sayılabilen)",
+          "ipucu": "m…",
+          "en": "many"
+        },
+        {
+          "no": 100,
+          "tr": "böyle, öyle",
+          "ipucu": "s…",
+          "en": "such"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 2 (101–200)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 101,
+          "tr": "son; geçen",
+          "ipucu": "l…",
+          "en": "last"
+        },
+        {
+          "no": 102,
+          "tr": "çocuk",
+          "ipucu": "c…",
+          "en": "child"
+        },
+        {
+          "no": 103,
+          "tr": "anlatmak, söylemek",
+          "ipucu": "t…",
+          "en": "tell"
+        },
+        {
+          "no": 104,
+          "tr": "gerçekten",
+          "ipucu": "r…",
+          "en": "really"
+        },
+        {
+          "no": 105,
+          "tr": "aramak, çağırmak",
+          "ipucu": "c…",
+          "en": "call"
+        },
+        {
+          "no": 106,
+          "tr": "-den önce",
+          "ipucu": "b…",
+          "en": "before"
+        },
+        {
+          "no": 107,
+          "tr": "şirket",
+          "ipucu": "c…",
+          "en": "company"
+        },
+        {
+          "no": 108,
+          "tr": "içinden, boyunca",
+          "ipucu": "t…",
+          "en": "through"
+        },
+        {
+          "no": 109,
+          "tr": "aşağı",
+          "ipucu": "d…",
+          "en": "down"
+        },
+        {
+          "no": 110,
+          "tr": "göstermek",
+          "ipucu": "s…",
+          "en": "show"
+        },
+        {
+          "no": 111,
+          "tr": "hayat",
+          "ipucu": "l…",
+          "en": "life"
+        },
+        {
+          "no": 112,
+          "tr": "adam",
+          "ipucu": "m…",
+          "en": "man"
+        },
+        {
+          "no": 113,
+          "tr": "değiştirmek",
+          "ipucu": "c…",
+          "en": "change"
+        },
+        {
+          "no": 114,
+          "tr": "yer",
+          "ipucu": "p…",
+          "en": "place"
+        },
+        {
+          "no": 115,
+          "tr": "uzun",
+          "ipucu": "l…",
+          "en": "long"
+        },
+        {
+          "no": 116,
+          "tr": "arasında",
+          "ipucu": "b…",
+          "en": "between"
+        },
+        {
+          "no": 117,
+          "tr": "hissetmek",
+          "ipucu": "f…",
+          "en": "feel"
+        },
+        {
+          "no": 118,
+          "tr": "de/da; fazla",
+          "ipucu": "t…",
+          "en": "too"
+        },
+        {
+          "no": 119,
+          "tr": "hâlâ",
+          "ipucu": "s…",
+          "en": "still"
+        },
+        {
+          "no": 120,
+          "tr": "sorun",
+          "ipucu": "p…",
+          "en": "problem"
+        },
+        {
+          "no": 121,
+          "tr": "yazmak",
+          "ipucu": "w…",
+          "en": "write"
+        },
+        {
+          "no": 122,
+          "tr": "aynı",
+          "ipucu": "s…",
+          "en": "same"
+        },
+        {
+          "no": 123,
+          "tr": "çok (a ...)",
+          "ipucu": "l…",
+          "en": "lot"
+        },
+        {
+          "no": 124,
+          "tr": "harika, büyük",
+          "ipucu": "g…",
+          "en": "great"
+        },
+        {
+          "no": 125,
+          "tr": "denemek",
+          "ipucu": "t…",
+          "en": "try"
+        },
+        {
+          "no": 126,
+          "tr": "ayrılmak, bırakmak",
+          "ipucu": "l…",
+          "en": "leave"
+        },
+        {
+          "no": 127,
+          "tr": "sayı, numara",
+          "ipucu": "n…",
+          "en": "number"
+        },
+        {
+          "no": 128,
+          "tr": "ikisi de",
+          "ipucu": "b…",
+          "en": "both"
+        },
+        {
+          "no": 129,
+          "tr": "kendi",
+          "ipucu": "o…",
+          "en": "own"
+        },
+        {
+          "no": 130,
+          "tr": "parça, bölüm",
+          "ipucu": "p…",
+          "en": "part"
+        },
+        {
+          "no": 131,
+          "tr": "nokta; işaret etmek",
+          "ipucu": "p…",
+          "en": "point"
+        },
+        {
+          "no": 132,
+          "tr": "küçük; az",
+          "ipucu": "l…",
+          "en": "little"
+        },
+        {
+          "no": 133,
+          "tr": "yardım etmek",
+          "ipucu": "h…",
+          "en": "help"
+        },
+        {
+          "no": 134,
+          "tr": "sormak",
+          "ipucu": "a…",
+          "en": "ask"
+        },
+        {
+          "no": 135,
+          "tr": "tanışmak, buluşmak",
+          "ipucu": "m…",
+          "en": "meet"
+        },
+        {
+          "no": 136,
+          "tr": "başlamak",
+          "ipucu": "s…",
+          "en": "start"
+        },
+        {
+          "no": 137,
+          "tr": "konuşmak",
+          "ipucu": "t…",
+          "en": "talk"
+        },
+        {
+          "no": 138,
+          "tr": "bir şey",
+          "ipucu": "s…",
+          "en": "something"
+        },
+        {
+          "no": 139,
+          "tr": "koymak",
+          "ipucu": "p…",
+          "en": "put"
+        },
+        {
+          "no": 140,
+          "tr": "başka bir",
+          "ipucu": "a…",
+          "en": "another"
+        },
+        {
+          "no": 141,
+          "tr": "olmak, haline gelmek",
+          "ipucu": "b…",
+          "en": "become"
+        },
+        {
+          "no": 142,
+          "tr": "ilgi",
+          "ipucu": "i…",
+          "en": "interest"
+        },
+        {
+          "no": 143,
+          "tr": "ülke",
+          "ipucu": "c…",
+          "en": "country"
+        },
+        {
+          "no": 144,
+          "tr": "yaşlı, eski",
+          "ipucu": "o…",
+          "en": "old"
+        },
+        {
+          "no": 145,
+          "tr": "her bir",
+          "ipucu": "e…",
+          "en": "each"
+        },
+        {
+          "no": 146,
+          "tr": "okul",
+          "ipucu": "s…",
+          "en": "school"
+        },
+        {
+          "no": 147,
+          "tr": "geç",
+          "ipucu": "l…",
+          "en": "late"
+        },
+        {
+          "no": 148,
+          "tr": "yüksek",
+          "ipucu": "h…",
+          "en": "high"
+        },
+        {
+          "no": 149,
+          "tr": "farklı",
+          "ipucu": "d…",
+          "en": "different"
+        },
+        {
+          "no": 150,
+          "tr": "kapalı; -den uzak",
+          "ipucu": "o…",
+          "en": "off"
+        },
+        {
+          "no": 151,
+          "tr": "sonraki",
+          "ipucu": "n…",
+          "en": "next"
+        },
+        {
+          "no": 152,
+          "tr": "son, bitiş",
+          "ipucu": "e…",
+          "en": "end"
+        },
+        {
+          "no": 153,
+          "tr": "yaşamak",
+          "ipucu": "l…",
+          "en": "live"
+        },
+        {
+          "no": 154,
+          "tr": "neden",
+          "ipucu": "w…",
+          "en": "why"
+        },
+        {
+          "no": 155,
+          "tr": "-iken",
+          "ipucu": "w…",
+          "en": "while"
+        },
+        {
+          "no": 156,
+          "tr": "dünya",
+          "ipucu": "w…",
+          "en": "world"
+        },
+        {
+          "no": 157,
+          "tr": "hafta",
+          "ipucu": "w…",
+          "en": "week"
+        },
+        {
+          "no": 158,
+          "tr": "oynamak",
+          "ipucu": "p…",
+          "en": "play"
+        },
+        {
+          "no": 159,
+          "tr": "-ebilir (zayıf olasılık)",
+          "ipucu": "m…",
+          "en": "might"
+        },
+        {
+          "no": 160,
+          "tr": "-meli (zorunluluk)",
+          "ipucu": "m…",
+          "en": "must"
+        },
+        {
+          "no": 161,
+          "tr": "ev, yuva",
+          "ipucu": "h…",
+          "en": "home"
+        },
+        {
+          "no": 162,
+          "tr": "asla",
+          "ipucu": "n…",
+          "en": "never"
+        },
+        {
+          "no": 163,
+          "tr": "içermek, dahil etmek",
+          "ipucu": "i…",
+          "en": "include"
+        },
+        {
+          "no": 164,
+          "tr": "ders, kurs",
+          "ipucu": "c…",
+          "en": "course"
+        },
+        {
+          "no": 165,
+          "tr": "ev (bina)",
+          "ipucu": "h…",
+          "en": "house"
+        },
+        {
+          "no": 166,
+          "tr": "rapor",
+          "ipucu": "r…",
+          "en": "report"
+        },
+        {
+          "no": 167,
+          "tr": "grup",
+          "ipucu": "g…",
+          "en": "group"
+        },
+        {
+          "no": 168,
+          "tr": "durum, vaka",
+          "ipucu": "c…",
+          "en": "case"
+        },
+        {
+          "no": 169,
+          "tr": "kadın",
+          "ipucu": "w…",
+          "en": "woman"
+        },
+        {
+          "no": 170,
+          "tr": "etrafında",
+          "ipucu": "a…",
+          "en": "around"
+        },
+        {
+          "no": 171,
+          "tr": "kitap",
+          "ipucu": "b…",
+          "en": "book"
+        },
+        {
+          "no": 172,
+          "tr": "aile",
+          "ipucu": "f…",
+          "en": "family"
+        },
+        {
+          "no": 173,
+          "tr": "gibi görünmek",
+          "ipucu": "s…",
+          "en": "seem"
+        },
+        {
+          "no": 174,
+          "tr": "izin vermek",
+          "ipucu": "l…",
+          "en": "let"
+        },
+        {
+          "no": 175,
+          "tr": "tekrar",
+          "ipucu": "a…",
+          "en": "again"
+        },
+        {
+          "no": 176,
+          "tr": "tür; nazik",
+          "ipucu": "k…",
+          "en": "kind"
+        },
+        {
+          "no": 177,
+          "tr": "tutmak, saklamak",
+          "ipucu": "k…",
+          "en": "keep"
+        },
+        {
+          "no": 178,
+          "tr": "duymak",
+          "ipucu": "h…",
+          "en": "hear"
+        },
+        {
+          "no": 179,
+          "tr": "sistem",
+          "ipucu": "s…",
+          "en": "system"
+        },
+        {
+          "no": 180,
+          "tr": "her",
+          "ipucu": "e…",
+          "en": "every"
+        },
+        {
+          "no": 181,
+          "tr": "soru",
+          "ipucu": "q…",
+          "en": "question"
+        },
+        {
+          "no": 182,
+          "tr": "sırasında",
+          "ipucu": "d…",
+          "en": "during"
+        },
+        {
+          "no": 183,
+          "tr": "her zaman",
+          "ipucu": "a…",
+          "en": "always"
+        },
+        {
+          "no": 184,
+          "tr": "büyük",
+          "ipucu": "b…",
+          "en": "big"
+        },
+        {
+          "no": 185,
+          "tr": "kurmak, ayarlamak",
+          "ipucu": "s…",
+          "en": "set"
+        },
+        {
+          "no": 186,
+          "tr": "küçük",
+          "ipucu": "s…",
+          "en": "small"
+        },
+        {
+          "no": 187,
+          "tr": "çalışmak (ders)",
+          "ipucu": "s…",
+          "en": "study"
+        },
+        {
+          "no": 188,
+          "tr": "takip etmek",
+          "ipucu": "f…",
+          "en": "follow"
+        },
+        {
+          "no": 189,
+          "tr": "başlamak (b...)",
+          "ipucu": "b…",
+          "en": "begin"
+        },
+        {
+          "no": 190,
+          "tr": "önemli",
+          "ipucu": "i…",
+          "en": "important"
+        },
+        {
+          "no": 191,
+          "tr": "-den beri",
+          "ipucu": "s…",
+          "en": "since"
+        },
+        {
+          "no": 192,
+          "tr": "koşmak",
+          "ipucu": "r…",
+          "en": "run"
+        },
+        {
+          "no": 193,
+          "tr": "altında",
+          "ipucu": "u…",
+          "en": "under"
+        },
+        {
+          "no": 194,
+          "tr": "dönmek",
+          "ipucu": "t…",
+          "en": "turn"
+        },
+        {
+          "no": 195,
+          "tr": "az (sayılabilen)",
+          "ipucu": "f…",
+          "en": "few"
+        },
+        {
+          "no": 196,
+          "tr": "getirmek",
+          "ipucu": "b…",
+          "en": "bring"
+        },
+        {
+          "no": 197,
+          "tr": "erken",
+          "ipucu": "e…",
+          "en": "early"
+        },
+        {
+          "no": 198,
+          "tr": "el",
+          "ipucu": "h…",
+          "en": "hand"
+        },
+        {
+          "no": 199,
+          "tr": "devlet, eyalet; belirtmek",
+          "ipucu": "s…",
+          "en": "state"
+        },
+        {
+          "no": 200,
+          "tr": "hareket etmek, taşınmak",
+          "ipucu": "m…",
+          "en": "move"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 3 (201–300)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 201,
+          "tr": "para",
+          "ipucu": "m…",
+          "en": "money"
+        },
+        {
+          "no": 202,
+          "tr": "gerçek, olgu",
+          "ipucu": "f…",
+          "en": "fact"
+        },
+        {
+          "no": 203,
+          "tr": "ancak, yine de",
+          "ipucu": "h…",
+          "en": "however"
+        },
+        {
+          "no": 204,
+          "tr": "alan, bölge",
+          "ipucu": "a…",
+          "en": "area"
+        },
+        {
+          "no": 205,
+          "tr": "sağlamak",
+          "ipucu": "p…",
+          "en": "provide"
+        },
+        {
+          "no": 206,
+          "tr": "ad, isim",
+          "ipucu": "n…",
+          "en": "name"
+        },
+        {
+          "no": 207,
+          "tr": "okumak",
+          "ipucu": "r…",
+          "en": "read"
+        },
+        {
+          "no": 208,
+          "tr": "arkadaş",
+          "ipucu": "f…",
+          "en": "friend"
+        },
+        {
+          "no": 209,
+          "tr": "ay (takvim)",
+          "ipucu": "m…",
+          "en": "month"
+        },
+        {
+          "no": 210,
+          "tr": "büyük, geniş",
+          "ipucu": "l…",
+          "en": "large"
+        },
+        {
+          "no": 211,
+          "tr": "iş, ticaret",
+          "ipucu": "b…",
+          "en": "business"
+        },
+        {
+          "no": 212,
+          "tr": "-sız, olmadan",
+          "ipucu": "w…",
+          "en": "without"
+        },
+        {
+          "no": 213,
+          "tr": "bilgi",
+          "ipucu": "i…",
+          "en": "information"
+        },
+        {
+          "no": 214,
+          "tr": "açmak; açık",
+          "ipucu": "o…",
+          "en": "open"
+        },
+        {
+          "no": 215,
+          "tr": "sipariş; sıra; emir",
+          "ipucu": "o…",
+          "en": "order"
+        },
+        {
+          "no": 216,
+          "tr": "hükümet",
+          "ipucu": "g…",
+          "en": "government"
+        },
+        {
+          "no": 217,
+          "tr": "kelime",
+          "ipucu": "w…",
+          "en": "word"
+        },
+        {
+          "no": 218,
+          "tr": "mesele, konu",
+          "ipucu": "i…",
+          "en": "issue"
+        },
+        {
+          "no": 219,
+          "tr": "pazar, piyasa",
+          "ipucu": "m…",
+          "en": "market"
+        },
+        {
+          "no": 220,
+          "tr": "ödemek",
+          "ipucu": "p…",
+          "en": "pay"
+        },
+        {
+          "no": 221,
+          "tr": "inşa etmek",
+          "ipucu": "b…",
+          "en": "build"
+        },
+        {
+          "no": 222,
+          "tr": "tutmak",
+          "ipucu": "h…",
+          "en": "hold"
+        },
+        {
+          "no": 223,
+          "tr": "hizmet",
+          "ipucu": "s…",
+          "en": "service"
+        },
+        {
+          "no": 224,
+          "tr": "karşı",
+          "ipucu": "a…",
+          "en": "against"
+        },
+        {
+          "no": 225,
+          "tr": "inanmak",
+          "ipucu": "b…",
+          "en": "believe"
+        },
+        {
+          "no": 226,
+          "tr": "ikinci; saniye",
+          "ipucu": "s…",
+          "en": "second"
+        },
+        {
+          "no": 227,
+          "tr": "gerçi",
+          "ipucu": "t…",
+          "en": "though"
+        },
+        {
+          "no": 228,
+          "tr": "evet",
+          "ipucu": "y…",
+          "en": "yes"
+        },
+        {
+          "no": 229,
+          "tr": "sevmek, aşk",
+          "ipucu": "l…",
+          "en": "love"
+        },
+        {
+          "no": 230,
+          "tr": "artmak, artırmak",
+          "ipucu": "i…",
+          "en": "increase"
+        },
+        {
+          "no": 231,
+          "tr": "iş (görev)",
+          "ipucu": "j…",
+          "en": "job"
+        },
+        {
+          "no": 232,
+          "tr": "plan",
+          "ipucu": "p…",
+          "en": "plan"
+        },
+        {
+          "no": 233,
+          "tr": "sonuç",
+          "ipucu": "r…",
+          "en": "result"
+        },
+        {
+          "no": 234,
+          "tr": "uzakta",
+          "ipucu": "a…",
+          "en": "away"
+        },
+        {
+          "no": 235,
+          "tr": "örnek",
+          "ipucu": "e…",
+          "en": "example"
+        },
+        {
+          "no": 236,
+          "tr": "olmak, meydana gelmek",
+          "ipucu": "h…",
+          "en": "happen"
+        },
+        {
+          "no": 237,
+          "tr": "teklif etmek",
+          "ipucu": "o…",
+          "en": "offer"
+        },
+        {
+          "no": 238,
+          "tr": "genç",
+          "ipucu": "y…",
+          "en": "young"
+        },
+        {
+          "no": 239,
+          "tr": "kapatmak; yakın",
+          "ipucu": "c…",
+          "en": "close"
+        },
+        {
+          "no": 240,
+          "tr": "program",
+          "ipucu": "p…",
+          "en": "program"
+        },
+        {
+          "no": 241,
+          "tr": "önderlik etmek",
+          "ipucu": "l…",
+          "en": "lead"
+        },
+        {
+          "no": 242,
+          "tr": "satın almak",
+          "ipucu": "b…",
+          "en": "buy"
+        },
+        {
+          "no": 243,
+          "tr": "anlamak",
+          "ipucu": "u…",
+          "en": "understand"
+        },
+        {
+          "no": 244,
+          "tr": "teşekkür etmek",
+          "ipucu": "t…",
+          "en": "thank"
+        },
+        {
+          "no": 245,
+          "tr": "uzak",
+          "ipucu": "f…",
+          "en": "far"
+        },
+        {
+          "no": 246,
+          "tr": "bugün",
+          "ipucu": "t…",
+          "en": "today"
+        },
+        {
+          "no": 247,
+          "tr": "saat (süre)",
+          "ipucu": "h…",
+          "en": "hour"
+        },
+        {
+          "no": 248,
+          "tr": "öğrenci",
+          "ipucu": "s…",
+          "en": "student"
+        },
+        {
+          "no": 249,
+          "tr": "yüz",
+          "ipucu": "f…",
+          "en": "face"
+        },
+        {
+          "no": 250,
+          "tr": "ummak",
+          "ipucu": "h…",
+          "en": "hope"
+        },
+        {
+          "no": 251,
+          "tr": "fikir",
+          "ipucu": "i…",
+          "en": "idea"
+        },
+        {
+          "no": 252,
+          "tr": "maliyet; mal olmak",
+          "ipucu": "c…",
+          "en": "cost"
+        },
+        {
+          "no": 253,
+          "tr": "daha az",
+          "ipucu": "l…",
+          "en": "less"
+        },
+        {
+          "no": 254,
+          "tr": "oda",
+          "ipucu": "r…",
+          "en": "room"
+        },
+        {
+          "no": 255,
+          "tr": "-e kadar",
+          "ipucu": "u…",
+          "en": "until"
+        },
+        {
+          "no": 256,
+          "tr": "sebep",
+          "ipucu": "r…",
+          "en": "reason"
+        },
+        {
+          "no": 257,
+          "tr": "form; oluşturmak",
+          "ipucu": "f…",
+          "en": "form"
+        },
+        {
+          "no": 258,
+          "tr": "harcamak",
+          "ipucu": "s…",
+          "en": "spend"
+        },
+        {
+          "no": 259,
+          "tr": "baş, kafa",
+          "ipucu": "h…",
+          "en": "head"
+        },
+        {
+          "no": 260,
+          "tr": "araba",
+          "ipucu": "c…",
+          "en": "car"
+        },
+        {
+          "no": 261,
+          "tr": "öğrenmek",
+          "ipucu": "l…",
+          "en": "learn"
+        },
+        {
+          "no": 262,
+          "tr": "seviye",
+          "ipucu": "l…",
+          "en": "level"
+        },
+        {
+          "no": 263,
+          "tr": "kişi",
+          "ipucu": "p…",
+          "en": "person"
+        },
+        {
+          "no": 264,
+          "tr": "deneyim",
+          "ipucu": "e…",
+          "en": "experience"
+        },
+        {
+          "no": 265,
+          "tr": "bir kez",
+          "ipucu": "o…",
+          "en": "once"
+        },
+        {
+          "no": 266,
+          "tr": "üye",
+          "ipucu": "m…",
+          "en": "member"
+        },
+        {
+          "no": 267,
+          "tr": "yeterli",
+          "ipucu": "e…",
+          "en": "enough"
+        },
+        {
+          "no": 268,
+          "tr": "kötü",
+          "ipucu": "b…",
+          "en": "bad"
+        },
+        {
+          "no": 269,
+          "tr": "şehir",
+          "ipucu": "c…",
+          "en": "city"
+        },
+        {
+          "no": 270,
+          "tr": "gece",
+          "ipucu": "n…",
+          "en": "night"
+        },
+        {
+          "no": 271,
+          "tr": "-ebilen (be ... to)",
+          "ipucu": "a…",
+          "en": "able"
+        },
+        {
+          "no": 272,
+          "tr": "desteklemek",
+          "ipucu": "s…",
+          "en": "support"
+        },
+        {
+          "no": 273,
+          "tr": "-ip -mediği",
+          "ipucu": "w…",
+          "en": "whether"
+        },
+        {
+          "no": 274,
+          "tr": "çizgi, satır",
+          "ipucu": "l…",
+          "en": "line"
+        },
+        {
+          "no": 275,
+          "tr": "sunmak; şimdiki",
+          "ipucu": "p…",
+          "en": "present"
+        },
+        {
+          "no": 276,
+          "tr": "taraf",
+          "ipucu": "s…",
+          "en": "side"
+        },
+        {
+          "no": 277,
+          "tr": "oldukça",
+          "ipucu": "q…",
+          "en": "quite"
+        },
+        {
+          "no": 278,
+          "tr": "-e rağmen, -se de",
+          "ipucu": "a…",
+          "en": "although"
+        },
+        {
+          "no": 279,
+          "tr": "emin",
+          "ipucu": "s…",
+          "en": "sure"
+        },
+        {
+          "no": 280,
+          "tr": "terim; dönem",
+          "ipucu": "t…",
+          "en": "term"
+        },
+        {
+          "no": 281,
+          "tr": "en az",
+          "ipucu": "l…",
+          "en": "least"
+        },
+        {
+          "no": 282,
+          "tr": "yaş",
+          "ipucu": "a…",
+          "en": "age"
+        },
+        {
+          "no": 283,
+          "tr": "düşük",
+          "ipucu": "l…",
+          "en": "low"
+        },
+        {
+          "no": 284,
+          "tr": "konuşmak (dil)",
+          "ipucu": "s…",
+          "en": "speak"
+        },
+        {
+          "no": 285,
+          "tr": "içinde (sınır)",
+          "ipucu": "w…",
+          "en": "within"
+        },
+        {
+          "no": 286,
+          "tr": "süreç",
+          "ipucu": "p…",
+          "en": "process"
+        },
+        {
+          "no": 287,
+          "tr": "halk; kamu",
+          "ipucu": "p…",
+          "en": "public"
+        },
+        {
+          "no": 288,
+          "tr": "sık sık",
+          "ipucu": "o…",
+          "en": "often"
+        },
+        {
+          "no": 289,
+          "tr": "tren; eğitmek",
+          "ipucu": "t…",
+          "en": "train"
+        },
+        {
+          "no": 290,
+          "tr": "mümkün",
+          "ipucu": "p…",
+          "en": "possible"
+        },
+        {
+          "no": 291,
+          "tr": "aslında",
+          "ipucu": "a…",
+          "en": "actually"
+        },
+        {
+          "no": 292,
+          "tr": "-den ziyade; oldukça",
+          "ipucu": "r…",
+          "en": "rather"
+        },
+        {
+          "no": 293,
+          "tr": "görüş, manzara",
+          "ipucu": "v…",
+          "en": "view"
+        },
+        {
+          "no": 294,
+          "tr": "birlikte",
+          "ipucu": "t…",
+          "en": "together"
+        },
+        {
+          "no": 295,
+          "tr": "göz önünde bulundurmak",
+          "ipucu": "c…",
+          "en": "consider"
+        },
+        {
+          "no": 296,
+          "tr": "fiyat",
+          "ipucu": "p…",
+          "en": "price"
+        },
+        {
+          "no": 297,
+          "tr": "ebeveyn",
+          "ipucu": "p…",
+          "en": "parent"
+        },
+        {
+          "no": 298,
+          "tr": "zor; sert",
+          "ipucu": "h…",
+          "en": "hard"
+        },
+        {
+          "no": 299,
+          "tr": "parti",
+          "ipucu": "p…",
+          "en": "party"
+        },
+        {
+          "no": 300,
+          "tr": "yerel",
+          "ipucu": "l…",
+          "en": "local"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 4 (301–400)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 301,
+          "tr": "kontrol etmek",
+          "ipucu": "c…",
+          "en": "control"
+        },
+        {
+          "no": 302,
+          "tr": "zaten, çoktan",
+          "ipucu": "a…",
+          "en": "already"
+        },
+        {
+          "no": 303,
+          "tr": "endişe; ilgilendirmek",
+          "ipucu": "c…",
+          "en": "concern"
+        },
+        {
+          "no": 304,
+          "tr": "ürün",
+          "ipucu": "p…",
+          "en": "product"
+        },
+        {
+          "no": 305,
+          "tr": "kaybetmek",
+          "ipucu": "l…",
+          "en": "lose"
+        },
+        {
+          "no": 306,
+          "tr": "hikâye",
+          "ipucu": "s…",
+          "en": "story"
+        },
+        {
+          "no": 307,
+          "tr": "neredeyse",
+          "ipucu": "a…",
+          "en": "almost"
+        },
+        {
+          "no": 308,
+          "tr": "devam etmek",
+          "ipucu": "c…",
+          "en": "continue"
+        },
+        {
+          "no": 309,
+          "tr": "ayakta durmak",
+          "ipucu": "s…",
+          "en": "stand"
+        },
+        {
+          "no": 310,
+          "tr": "bütün",
+          "ipucu": "w…",
+          "en": "whole"
+        },
+        {
+          "no": 311,
+          "tr": "henüz",
+          "ipucu": "y…",
+          "en": "yet"
+        },
+        {
+          "no": 312,
+          "tr": "oran",
+          "ipucu": "r…",
+          "en": "rate"
+        },
+        {
+          "no": 313,
+          "tr": "önemsemek, bakım",
+          "ipucu": "c…",
+          "en": "care"
+        },
+        {
+          "no": 314,
+          "tr": "beklemek (umarak)",
+          "ipucu": "e…",
+          "en": "expect"
+        },
+        {
+          "no": 315,
+          "tr": "etki",
+          "ipucu": "e…",
+          "en": "effect"
+        },
+        {
+          "no": 316,
+          "tr": "tür; sıralamak",
+          "ipucu": "s…",
+          "en": "sort"
+        },
+        {
+          "no": 317,
+          "tr": "hiç (soru)",
+          "ipucu": "e…",
+          "en": "ever"
+        },
+        {
+          "no": 318,
+          "tr": "herhangi bir şey",
+          "ipucu": "a…",
+          "en": "anything"
+        },
+        {
+          "no": 319,
+          "tr": "neden olmak",
+          "ipucu": "c…",
+          "en": "cause"
+        },
+        {
+          "no": 320,
+          "tr": "düşmek",
+          "ipucu": "f…",
+          "en": "fall"
+        },
+        {
+          "no": 321,
+          "tr": "anlaşma",
+          "ipucu": "d…",
+          "en": "deal"
+        },
+        {
+          "no": 322,
+          "tr": "su",
+          "ipucu": "w…",
+          "en": "water"
+        },
+        {
+          "no": 323,
+          "tr": "göndermek",
+          "ipucu": "s…",
+          "en": "send"
+        },
+        {
+          "no": 324,
+          "tr": "izin vermek (a...)",
+          "ipucu": "a…",
+          "en": "allow"
+        },
+        {
+          "no": 325,
+          "tr": "yakında",
+          "ipucu": "s…",
+          "en": "soon"
+        },
+        {
+          "no": 326,
+          "tr": "izlemek",
+          "ipucu": "w…",
+          "en": "watch"
+        },
+        {
+          "no": 327,
+          "tr": "temel",
+          "ipucu": "b…",
+          "en": "base"
+        },
+        {
+          "no": 328,
+          "tr": "muhtemelen",
+          "ipucu": "p…",
+          "en": "probably"
+        },
+        {
+          "no": 329,
+          "tr": "önermek",
+          "ipucu": "s…",
+          "en": "suggest"
+        },
+        {
+          "no": 330,
+          "tr": "geçmiş",
+          "ipucu": "p…",
+          "en": "past"
+        },
+        {
+          "no": 331,
+          "tr": "güç",
+          "ipucu": "p…",
+          "en": "power"
+        },
+        {
+          "no": 332,
+          "tr": "sınav, test",
+          "ipucu": "t…",
+          "en": "test"
+        },
+        {
+          "no": 333,
+          "tr": "ziyaret etmek",
+          "ipucu": "v…",
+          "en": "visit"
+        },
+        {
+          "no": 334,
+          "tr": "merkez",
+          "ipucu": "c…",
+          "en": "center"
+        },
+        {
+          "no": 335,
+          "tr": "büyümek",
+          "ipucu": "g…",
+          "en": "grow"
+        },
+        {
+          "no": 336,
+          "tr": "hiçbir şey",
+          "ipucu": "n…",
+          "en": "nothing"
+        },
+        {
+          "no": 337,
+          "tr": "geri dönmek",
+          "ipucu": "r…",
+          "en": "return"
+        },
+        {
+          "no": 338,
+          "tr": "anne",
+          "ipucu": "m…",
+          "en": "mother"
+        },
+        {
+          "no": 339,
+          "tr": "yürümek",
+          "ipucu": "w…",
+          "en": "walk"
+        },
+        {
+          "no": 340,
+          "tr": "önemli olmak; mesele",
+          "ipucu": "m…",
+          "en": "matter"
+        },
+        {
+          "no": 341,
+          "tr": "zihin; aldırmak",
+          "ipucu": "m…",
+          "en": "mind"
+        },
+        {
+          "no": 342,
+          "tr": "değer",
+          "ipucu": "v…",
+          "en": "value"
+        },
+        {
+          "no": 343,
+          "tr": "ofis",
+          "ipucu": "o…",
+          "en": "office"
+        },
+        {
+          "no": 344,
+          "tr": "kayıt",
+          "ipucu": "r…",
+          "en": "record"
+        },
+        {
+          "no": 345,
+          "tr": "kalmak",
+          "ipucu": "s…",
+          "en": "stay"
+        },
+        {
+          "no": 346,
+          "tr": "güç; zorlamak",
+          "ipucu": "f…",
+          "en": "force"
+        },
+        {
+          "no": 347,
+          "tr": "durmak",
+          "ipucu": "s…",
+          "en": "stop"
+        },
+        {
+          "no": 348,
+          "tr": "birkaç",
+          "ipucu": "s…",
+          "en": "several"
+        },
+        {
+          "no": 349,
+          "tr": "ışık; hafif",
+          "ipucu": "l…",
+          "en": "light"
+        },
+        {
+          "no": 350,
+          "tr": "geliştirmek",
+          "ipucu": "d…",
+          "en": "develop"
+        },
+        {
+          "no": 351,
+          "tr": "hatırlamak",
+          "ipucu": "r…",
+          "en": "remember"
+        },
+        {
+          "no": 352,
+          "tr": "biraz (a ...)",
+          "ipucu": "b…",
+          "en": "bit"
+        },
+        {
+          "no": 353,
+          "tr": "paylaşmak",
+          "ipucu": "s…",
+          "en": "share"
+        },
+        {
+          "no": 354,
+          "tr": "gerçek",
+          "ipucu": "r…",
+          "en": "real"
+        },
+        {
+          "no": 355,
+          "tr": "cevap",
+          "ipucu": "a…",
+          "en": "answer"
+        },
+        {
+          "no": 356,
+          "tr": "oturmak",
+          "ipucu": "s…",
+          "en": "sit"
+        },
+        {
+          "no": 357,
+          "tr": "rakam; şekil",
+          "ipucu": "f…",
+          "en": "figure"
+        },
+        {
+          "no": 358,
+          "tr": "mektup; harf",
+          "ipucu": "l…",
+          "en": "letter"
+        },
+        {
+          "no": 359,
+          "tr": "karar vermek",
+          "ipucu": "d…",
+          "en": "decide"
+        },
+        {
+          "no": 360,
+          "tr": "dil",
+          "ipucu": "l…",
+          "en": "language"
+        },
+        {
+          "no": 361,
+          "tr": "konu; ders",
+          "ipucu": "s…",
+          "en": "subject"
+        },
+        {
+          "no": 362,
+          "tr": "sınıf, ders",
+          "ipucu": "c…",
+          "en": "class"
+        },
+        {
+          "no": 363,
+          "tr": "gelişme",
+          "ipucu": "d…",
+          "en": "development"
+        },
+        {
+          "no": 364,
+          "tr": "kasaba",
+          "ipucu": "t…",
+          "en": "town"
+        },
+        {
+          "no": 365,
+          "tr": "yarım",
+          "ipucu": "h…",
+          "en": "half"
+        },
+        {
+          "no": 366,
+          "tr": "dakika",
+          "ipucu": "m…",
+          "en": "minute"
+        },
+        {
+          "no": 367,
+          "tr": "yiyecek",
+          "ipucu": "f…",
+          "en": "food"
+        },
+        {
+          "no": 368,
+          "tr": "kırmak; mola",
+          "ipucu": "b…",
+          "en": "break"
+        },
+        {
+          "no": 369,
+          "tr": "açık, net",
+          "ipucu": "c…",
+          "en": "clear"
+        },
+        {
+          "no": 370,
+          "tr": "gelecek",
+          "ipucu": "f…",
+          "en": "future"
+        },
+        {
+          "no": 371,
+          "tr": "ya ... ya da; ikisinden biri",
+          "ipucu": "e…",
+          "en": "either"
+        },
+        {
+          "no": 372,
+          "tr": "önce (... zaman önce)",
+          "ipucu": "a…",
+          "en": "ago"
+        },
+        {
+          "no": 373,
+          "tr": "başına (her biri için)",
+          "ipucu": "p…",
+          "en": "per"
+        },
+        {
+          "no": 374,
+          "tr": "kalmak (r...)",
+          "ipucu": "r…",
+          "en": "remain"
+        },
+        {
+          "no": 375,
+          "tr": "tepe, üst",
+          "ipucu": "t…",
+          "en": "top"
+        },
+        {
+          "no": 376,
+          "tr": "arasında (çok kişi)",
+          "ipucu": "a…",
+          "en": "among"
+        },
+        {
+          "no": 377,
+          "tr": "kazanmak (yarış)",
+          "ipucu": "w…",
+          "en": "win"
+        },
+        {
+          "no": 378,
+          "tr": "renk",
+          "ipucu": "c…",
+          "en": "color"
+        },
+        {
+          "no": 379,
+          "tr": "içermek, karıştırmak",
+          "ipucu": "i…",
+          "en": "involve"
+        },
+        {
+          "no": 380,
+          "tr": "ulaşmak",
+          "ipucu": "r…",
+          "en": "reach"
+        },
+        {
+          "no": 381,
+          "tr": "sosyal",
+          "ipucu": "s…",
+          "en": "social"
+        },
+        {
+          "no": 382,
+          "tr": "dönem",
+          "ipucu": "p…",
+          "en": "period"
+        },
+        {
+          "no": 383,
+          "tr": "karşıya, boyunca",
+          "ipucu": "a…",
+          "en": "across"
+        },
+        {
+          "no": 384,
+          "tr": "not",
+          "ipucu": "n…",
+          "en": "note"
+        },
+        {
+          "no": 385,
+          "tr": "tarih (geçmiş)",
+          "ipucu": "h…",
+          "en": "history"
+        },
+        {
+          "no": 386,
+          "tr": "yaratmak",
+          "ipucu": "c…",
+          "en": "create"
+        },
+        {
+          "no": 387,
+          "tr": "araba sürmek",
+          "ipucu": "d…",
+          "en": "drive"
+        },
+        {
+          "no": 388,
+          "tr": "boyunca",
+          "ipucu": "a…",
+          "en": "along"
+        },
+        {
+          "no": 389,
+          "tr": "tür; yazmak (klavye)",
+          "ipucu": "t…",
+          "en": "type"
+        },
+        {
+          "no": 390,
+          "tr": "ses",
+          "ipucu": "s…",
+          "en": "sound"
+        },
+        {
+          "no": 391,
+          "tr": "göz",
+          "ipucu": "e…",
+          "en": "eye"
+        },
+        {
+          "no": 392,
+          "tr": "müzik",
+          "ipucu": "m…",
+          "en": "music"
+        },
+        {
+          "no": 393,
+          "tr": "oyun",
+          "ipucu": "g…",
+          "en": "game"
+        },
+        {
+          "no": 394,
+          "tr": "siyasi",
+          "ipucu": "p…",
+          "en": "political"
+        },
+        {
+          "no": 395,
+          "tr": "özgür; bedava",
+          "ipucu": "f…",
+          "en": "free"
+        },
+        {
+          "no": 396,
+          "tr": "almak (gelen şey)",
+          "ipucu": "r…",
+          "en": "receive"
+        },
+        {
+          "no": 397,
+          "tr": "an",
+          "ipucu": "m…",
+          "en": "moment"
+        },
+        {
+          "no": 398,
+          "tr": "satış",
+          "ipucu": "s…",
+          "en": "sale"
+        },
+        {
+          "no": 399,
+          "tr": "politika",
+          "ipucu": "p…",
+          "en": "policy"
+        },
+        {
+          "no": 400,
+          "tr": "daha ileri",
+          "ipucu": "f…",
+          "en": "further"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 5 (401–500)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 401,
+          "tr": "vücut",
+          "ipucu": "b…",
+          "en": "body"
+        },
+        {
+          "no": 402,
+          "tr": "gerektirmek",
+          "ipucu": "r…",
+          "en": "require"
+        },
+        {
+          "no": 403,
+          "tr": "beklemek",
+          "ipucu": "w…",
+          "en": "wait"
+        },
+        {
+          "no": 404,
+          "tr": "genel",
+          "ipucu": "g…",
+          "en": "general"
+        },
+        {
+          "no": 405,
+          "tr": "ortaya çıkmak",
+          "ipucu": "a…",
+          "en": "appear"
+        },
+        {
+          "no": 406,
+          "tr": "-e doğru",
+          "ipucu": "t…",
+          "en": "toward"
+        },
+        {
+          "no": 407,
+          "tr": "takım",
+          "ipucu": "t…",
+          "en": "team"
+        },
+        {
+          "no": 408,
+          "tr": "kolay",
+          "ipucu": "e…",
+          "en": "easy"
+        },
+        {
+          "no": 409,
+          "tr": "birey",
+          "ipucu": "i…",
+          "en": "individual"
+        },
+        {
+          "no": 410,
+          "tr": "dolu",
+          "ipucu": "f…",
+          "en": "full"
+        },
+        {
+          "no": 411,
+          "tr": "siyah",
+          "ipucu": "b…",
+          "en": "black"
+        },
+        {
+          "no": 412,
+          "tr": "his, anlam",
+          "ipucu": "s…",
+          "en": "sense"
+        },
+        {
+          "no": 413,
+          "tr": "belki (p...)",
+          "ipucu": "p…",
+          "en": "perhaps"
+        },
+        {
+          "no": 414,
+          "tr": "eklemek",
+          "ipucu": "a…",
+          "en": "add"
+        },
+        {
+          "no": 415,
+          "tr": "kural",
+          "ipucu": "r…",
+          "en": "rule"
+        },
+        {
+          "no": 416,
+          "tr": "geçmek",
+          "ipucu": "p…",
+          "en": "pass"
+        },
+        {
+          "no": 417,
+          "tr": "üretmek",
+          "ipucu": "p…",
+          "en": "produce"
+        },
+        {
+          "no": 418,
+          "tr": "satmak",
+          "ipucu": "s…",
+          "en": "sell"
+        },
+        {
+          "no": 419,
+          "tr": "kısa",
+          "ipucu": "s…",
+          "en": "short"
+        },
+        {
+          "no": 420,
+          "tr": "katılmak (fikre)",
+          "ipucu": "a…",
+          "en": "agree"
+        },
+        {
+          "no": 421,
+          "tr": "hukuk, yasa",
+          "ipucu": "l…",
+          "en": "law"
+        },
+        {
+          "no": 422,
+          "tr": "her şey",
+          "ipucu": "e…",
+          "en": "everything"
+        },
+        {
+          "no": 423,
+          "tr": "araştırma",
+          "ipucu": "r…",
+          "en": "research"
+        },
+        {
+          "no": 424,
+          "tr": "örtmek, kapsamak",
+          "ipucu": "c…",
+          "en": "cover"
+        },
+        {
+          "no": 425,
+          "tr": "kâğıt",
+          "ipucu": "p…",
+          "en": "paper"
+        },
+        {
+          "no": 426,
+          "tr": "konum",
+          "ipucu": "p…",
+          "en": "position"
+        },
+        {
+          "no": 427,
+          "tr": "yakın",
+          "ipucu": "n…",
+          "en": "near"
+        },
+        {
+          "no": 428,
+          "tr": "insan",
+          "ipucu": "h…",
+          "en": "human"
+        },
+        {
+          "no": 429,
+          "tr": "bilgisayar",
+          "ipucu": "c…",
+          "en": "computer"
+        },
+        {
+          "no": 430,
+          "tr": "durum",
+          "ipucu": "s…",
+          "en": "situation"
+        },
+        {
+          "no": 431,
+          "tr": "personel",
+          "ipucu": "s…",
+          "en": "staff"
+        },
+        {
+          "no": 432,
+          "tr": "etkinlik",
+          "ipucu": "a…",
+          "en": "activity"
+        },
+        {
+          "no": 433,
+          "tr": "film",
+          "ipucu": "f…",
+          "en": "film"
+        },
+        {
+          "no": 434,
+          "tr": "sabah",
+          "ipucu": "m…",
+          "en": "morning"
+        },
+        {
+          "no": 435,
+          "tr": "savaş",
+          "ipucu": "w…",
+          "en": "war"
+        },
+        {
+          "no": 436,
+          "tr": "hesap",
+          "ipucu": "a…",
+          "en": "account"
+        },
+        {
+          "no": 437,
+          "tr": "dükkân",
+          "ipucu": "s…",
+          "en": "shop"
+        },
+        {
+          "no": 438,
+          "tr": "büyük, ana",
+          "ipucu": "m…",
+          "en": "major"
+        },
+        {
+          "no": 439,
+          "tr": "biri",
+          "ipucu": "s…",
+          "en": "someone"
+        },
+        {
+          "no": 440,
+          "tr": "üstünde (yukarıda)",
+          "ipucu": "a…",
+          "en": "above"
+        },
+        {
+          "no": 441,
+          "tr": "tasarım",
+          "ipucu": "d…",
+          "en": "design"
+        },
+        {
+          "no": 442,
+          "tr": "olay, etkinlik",
+          "ipucu": "e…",
+          "en": "event"
+        },
+        {
+          "no": 443,
+          "tr": "özel",
+          "ipucu": "s…",
+          "en": "special"
+        },
+        {
+          "no": 444,
+          "tr": "bazen",
+          "ipucu": "s…",
+          "en": "sometimes"
+        },
+        {
+          "no": 445,
+          "tr": "koşul",
+          "ipucu": "c…",
+          "en": "condition"
+        },
+        {
+          "no": 446,
+          "tr": "taşımak",
+          "ipucu": "c…",
+          "en": "carry"
+        },
+        {
+          "no": 447,
+          "tr": "seçmek",
+          "ipucu": "c…",
+          "en": "choose"
+        },
+        {
+          "no": 448,
+          "tr": "baba",
+          "ipucu": "f…",
+          "en": "father"
+        },
+        {
+          "no": 449,
+          "tr": "karar",
+          "ipucu": "d…",
+          "en": "decision"
+        },
+        {
+          "no": 450,
+          "tr": "masa",
+          "ipucu": "t…",
+          "en": "table"
+        },
+        {
+          "no": 451,
+          "tr": "belli; emin",
+          "ipucu": "c…",
+          "en": "certain"
+        },
+        {
+          "no": 452,
+          "tr": "ileri",
+          "ipucu": "f…",
+          "en": "forward"
+        },
+        {
+          "no": 453,
+          "tr": "ana",
+          "ipucu": "m…",
+          "en": "main"
+        },
+        {
+          "no": 454,
+          "tr": "ölmek",
+          "ipucu": "d…",
+          "en": "die"
+        },
+        {
+          "no": 455,
+          "tr": "ayı; katlanmak",
+          "ipucu": "b…",
+          "en": "bear"
+        },
+        {
+          "no": 456,
+          "tr": "kesmek",
+          "ipucu": "c…",
+          "en": "cut"
+        },
+        {
+          "no": 457,
+          "tr": "tarif etmek",
+          "ipucu": "d…",
+          "en": "describe"
+        },
+        {
+          "no": 458,
+          "tr": "kendisi (erkek)",
+          "ipucu": "h…",
+          "en": "himself"
+        },
+        {
+          "no": 459,
+          "tr": "mevcut, müsait",
+          "ipucu": "a…",
+          "en": "available"
+        },
+        {
+          "no": 460,
+          "tr": "özellikle",
+          "ipucu": "e…",
+          "en": "especially"
+        },
+        {
+          "no": 461,
+          "tr": "güçlü",
+          "ipucu": "s…",
+          "en": "strong"
+        },
+        {
+          "no": 462,
+          "tr": "yükselmek",
+          "ipucu": "r…",
+          "en": "rise"
+        },
+        {
+          "no": 463,
+          "tr": "kız",
+          "ipucu": "g…",
+          "en": "girl"
+        },
+        {
+          "no": 464,
+          "tr": "belki",
+          "ipucu": "m…",
+          "en": "maybe"
+        },
+        {
+          "no": 465,
+          "tr": "topluluk",
+          "ipucu": "c…",
+          "en": "community"
+        },
+        {
+          "no": 466,
+          "tr": "başka",
+          "ipucu": "e…",
+          "en": "else"
+        },
+        {
+          "no": 467,
+          "tr": "belirli",
+          "ipucu": "p…",
+          "en": "particular"
+        },
+        {
+          "no": 468,
+          "tr": "rol",
+          "ipucu": "r…",
+          "en": "role"
+        },
+        {
+          "no": 469,
+          "tr": "katılmak (gruba)",
+          "ipucu": "j…",
+          "en": "join"
+        },
+        {
+          "no": 470,
+          "tr": "zor (d...)",
+          "ipucu": "d…",
+          "en": "difficult"
+        },
+        {
+          "no": 471,
+          "tr": "lütfen",
+          "ipucu": "p…",
+          "en": "please"
+        },
+        {
+          "no": 472,
+          "tr": "ayrıntı",
+          "ipucu": "d…",
+          "en": "detail"
+        },
+        {
+          "no": 473,
+          "tr": "fark",
+          "ipucu": "d…",
+          "en": "difference"
+        },
+        {
+          "no": 474,
+          "tr": "eylem",
+          "ipucu": "a…",
+          "en": "action"
+        },
+        {
+          "no": 475,
+          "tr": "sağlık",
+          "ipucu": "h…",
+          "en": "health"
+        },
+        {
+          "no": 476,
+          "tr": "yemek yemek",
+          "ipucu": "e…",
+          "en": "eat"
+        },
+        {
+          "no": 477,
+          "tr": "adım",
+          "ipucu": "s…",
+          "en": "step"
+        },
+        {
+          "no": 478,
+          "tr": "doğru, gerçek",
+          "ipucu": "t…",
+          "en": "true"
+        },
+        {
+          "no": 479,
+          "tr": "telefon",
+          "ipucu": "p…",
+          "en": "phone"
+        },
+        {
+          "no": 480,
+          "tr": "kendileri",
+          "ipucu": "t…",
+          "en": "themselves"
+        },
+        {
+          "no": 481,
+          "tr": "çizmek",
+          "ipucu": "d…",
+          "en": "draw"
+        },
+        {
+          "no": 482,
+          "tr": "beyaz",
+          "ipucu": "w…",
+          "en": "white"
+        },
+        {
+          "no": 483,
+          "tr": "tarih (gün)",
+          "ipucu": "d…",
+          "en": "date"
+        },
+        {
+          "no": 484,
+          "tr": "pratik",
+          "ipucu": "p…",
+          "en": "practice"
+        },
+        {
+          "no": 485,
+          "tr": "model",
+          "ipucu": "m…",
+          "en": "model"
+        },
+        {
+          "no": 486,
+          "tr": "kaldırmak, yükseltmek",
+          "ipucu": "r…",
+          "en": "raise"
+        },
+        {
+          "no": 487,
+          "tr": "müşteri",
+          "ipucu": "c…",
+          "en": "customer"
+        },
+        {
+          "no": 488,
+          "tr": "ön",
+          "ipucu": "f…",
+          "en": "front"
+        },
+        {
+          "no": 489,
+          "tr": "açıklamak",
+          "ipucu": "e…",
+          "en": "explain"
+        },
+        {
+          "no": 490,
+          "tr": "kapı",
+          "ipucu": "d…",
+          "en": "door"
+        },
+        {
+          "no": 491,
+          "tr": "dışarıda",
+          "ipucu": "o…",
+          "en": "outside"
+        },
+        {
+          "no": 492,
+          "tr": "arkasında",
+          "ipucu": "b…",
+          "en": "behind"
+        },
+        {
+          "no": 493,
+          "tr": "ekonomik",
+          "ipucu": "e…",
+          "en": "economic"
+        },
+        {
+          "no": 494,
+          "tr": "alan, site",
+          "ipucu": "s…",
+          "en": "site"
+        },
+        {
+          "no": 495,
+          "tr": "yaklaşım",
+          "ipucu": "a…",
+          "en": "approach"
+        },
+        {
+          "no": 496,
+          "tr": "öğretmen",
+          "ipucu": "t…",
+          "en": "teacher"
+        },
+        {
+          "no": 497,
+          "tr": "kara, arazi",
+          "ipucu": "l…",
+          "en": "land"
+        },
+        {
+          "no": 498,
+          "tr": "ücret; şarj",
+          "ipucu": "c…",
+          "en": "charge"
+        },
+        {
+          "no": 499,
+          "tr": "sonunda",
+          "ipucu": "f…",
+          "en": "finally"
+        },
+        {
+          "no": 500,
+          "tr": "işaret; imzalamak",
+          "ipucu": "s…",
+          "en": "sign"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 6 (501–600)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 501,
+          "tr": "iddia etmek",
+          "ipucu": "c…",
+          "en": "claim"
+        },
+        {
+          "no": 502,
+          "tr": "ilişki",
+          "ipucu": "r…",
+          "en": "relationship"
+        },
+        {
+          "no": 503,
+          "tr": "seyahat etmek",
+          "ipucu": "t…",
+          "en": "travel"
+        },
+        {
+          "no": 504,
+          "tr": "keyif almak",
+          "ipucu": "e…",
+          "en": "enjoy"
+        },
+        {
+          "no": 505,
+          "tr": "ölüm",
+          "ipucu": "d…",
+          "en": "death"
+        },
+        {
+          "no": 506,
+          "tr": "hoş",
+          "ipucu": "n…",
+          "en": "nice"
+        },
+        {
+          "no": 507,
+          "tr": "miktar",
+          "ipucu": "a…",
+          "en": "amount"
+        },
+        {
+          "no": 508,
+          "tr": "geliştirmek, iyileştirmek",
+          "ipucu": "i…",
+          "en": "improve"
+        },
+        {
+          "no": 509,
+          "tr": "resim",
+          "ipucu": "p…",
+          "en": "picture"
+        },
+        {
+          "no": 510,
+          "tr": "erkek çocuk",
+          "ipucu": "b…",
+          "en": "boy"
+        },
+        {
+          "no": 511,
+          "tr": "saymak, gözüyle bakmak",
+          "ipucu": "r…",
+          "en": "regard"
+        },
+        {
+          "no": 512,
+          "tr": "kuruluş",
+          "ipucu": "o…",
+          "en": "organization"
+        },
+        {
+          "no": 513,
+          "tr": "mutlu",
+          "ipucu": "h…",
+          "en": "happy"
+        },
+        {
+          "no": 514,
+          "tr": "çift",
+          "ipucu": "c…",
+          "en": "couple"
+        },
+        {
+          "no": 515,
+          "tr": "davranmak",
+          "ipucu": "a…",
+          "en": "act"
+        },
+        {
+          "no": 516,
+          "tr": "aralık, yelpaze",
+          "ipucu": "r…",
+          "en": "range"
+        },
+        {
+          "no": 517,
+          "tr": "kalite",
+          "ipucu": "q…",
+          "en": "quality"
+        },
+        {
+          "no": 518,
+          "tr": "proje",
+          "ipucu": "p…",
+          "en": "project"
+        },
+        {
+          "no": 519,
+          "tr": "yuvarlak; tur",
+          "ipucu": "r…",
+          "en": "round"
+        },
+        {
+          "no": 520,
+          "tr": "fırsat",
+          "ipucu": "o…",
+          "en": "opportunity"
+        },
+        {
+          "no": 521,
+          "tr": "yol (araç)",
+          "ipucu": "r…",
+          "en": "road"
+        },
+        {
+          "no": 522,
+          "tr": "uyum (according to: -e göre)",
+          "ipucu": "a…",
+          "en": "accord"
+        },
+        {
+          "no": 523,
+          "tr": "liste",
+          "ipucu": "l…",
+          "en": "list"
+        },
+        {
+          "no": 524,
+          "tr": "dilemek",
+          "ipucu": "w…",
+          "en": "wish"
+        },
+        {
+          "no": 525,
+          "tr": "bu nedenle",
+          "ipucu": "t…",
+          "en": "therefore"
+        },
+        {
+          "no": 526,
+          "tr": "giymek",
+          "ipucu": "w…",
+          "en": "wear"
+        },
+        {
+          "no": 527,
+          "tr": "fon",
+          "ipucu": "f…",
+          "en": "fund"
+        },
+        {
+          "no": 528,
+          "tr": "dinlenmek",
+          "ipucu": "r…",
+          "en": "rest"
+        },
+        {
+          "no": 529,
+          "tr": "çocuk (gündelik)",
+          "ipucu": "k…",
+          "en": "kid"
+        },
+        {
+          "no": 530,
+          "tr": "sanayi",
+          "ipucu": "i…",
+          "en": "industry"
+        },
+        {
+          "no": 531,
+          "tr": "eğitim",
+          "ipucu": "e…",
+          "en": "education"
+        },
+        {
+          "no": 532,
+          "tr": "ölçmek",
+          "ipucu": "m…",
+          "en": "measure"
+        },
+        {
+          "no": 533,
+          "tr": "öldürmek",
+          "ipucu": "k…",
+          "en": "kill"
+        },
+        {
+          "no": 534,
+          "tr": "hizmet etmek",
+          "ipucu": "s…",
+          "en": "serve"
+        },
+        {
+          "no": 535,
+          "tr": "muhtemel",
+          "ipucu": "l…",
+          "en": "likely"
+        },
+        {
+          "no": 536,
+          "tr": "kesinlikle",
+          "ipucu": "c…",
+          "en": "certainly"
+        },
+        {
+          "no": 537,
+          "tr": "ulusal",
+          "ipucu": "n…",
+          "en": "national"
+        },
+        {
+          "no": 538,
+          "tr": "kendisi (cansız)",
+          "ipucu": "i…",
+          "en": "itself"
+        },
+        {
+          "no": 539,
+          "tr": "öğretmek",
+          "ipucu": "t…",
+          "en": "teach"
+        },
+        {
+          "no": 540,
+          "tr": "alan, tarla",
+          "ipucu": "f…",
+          "en": "field"
+        },
+        {
+          "no": 541,
+          "tr": "güvenlik",
+          "ipucu": "s…",
+          "en": "security"
+        },
+        {
+          "no": 542,
+          "tr": "hava",
+          "ipucu": "a…",
+          "en": "air"
+        },
+        {
+          "no": 543,
+          "tr": "fayda",
+          "ipucu": "b…",
+          "en": "benefit"
+        },
+        {
+          "no": 544,
+          "tr": "ticaret",
+          "ipucu": "t…",
+          "en": "trade"
+        },
+        {
+          "no": 545,
+          "tr": "risk",
+          "ipucu": "r…",
+          "en": "risk"
+        },
+        {
+          "no": 546,
+          "tr": "haber",
+          "ipucu": "n…",
+          "en": "news"
+        },
+        {
+          "no": 547,
+          "tr": "standart",
+          "ipucu": "s…",
+          "en": "standard"
+        },
+        {
+          "no": 548,
+          "tr": "oy vermek",
+          "ipucu": "v…",
+          "en": "vote"
+        },
+        {
+          "no": 549,
+          "tr": "yüzde",
+          "ipucu": "p…",
+          "en": "percent"
+        },
+        {
+          "no": 550,
+          "tr": "odaklanmak",
+          "ipucu": "f…",
+          "en": "focus"
+        },
+        {
+          "no": 551,
+          "tr": "aşama; sahne",
+          "ipucu": "s…",
+          "en": "stage"
+        },
+        {
+          "no": 552,
+          "tr": "alan, uzay",
+          "ipucu": "s…",
+          "en": "space"
+        },
+        {
+          "no": 553,
+          "tr": "yerine",
+          "ipucu": "i…",
+          "en": "instead"
+        },
+        {
+          "no": 554,
+          "tr": "fark etmek",
+          "ipucu": "r…",
+          "en": "realize"
+        },
+        {
+          "no": 555,
+          "tr": "genellikle",
+          "ipucu": "u…",
+          "en": "usually"
+        },
+        {
+          "no": 556,
+          "tr": "veri",
+          "ipucu": "d…",
+          "en": "data"
+        },
+        {
+          "no": 557,
+          "tr": "tek; bekâr",
+          "ipucu": "s…",
+          "en": "single"
+        },
+        {
+          "no": 558,
+          "tr": "adres",
+          "ipucu": "a…",
+          "en": "address"
+        },
+        {
+          "no": 559,
+          "tr": "performans",
+          "ipucu": "p…",
+          "en": "performance"
+        },
+        {
+          "no": 560,
+          "tr": "şans, ihtimal",
+          "ipucu": "c…",
+          "en": "chance"
+        },
+        {
+          "no": 561,
+          "tr": "kabul etmek",
+          "ipucu": "a…",
+          "en": "accept"
+        },
+        {
+          "no": 562,
+          "tr": "toplum",
+          "ipucu": "s…",
+          "en": "society"
+        },
+        {
+          "no": 563,
+          "tr": "teknoloji",
+          "ipucu": "t…",
+          "en": "technology"
+        },
+        {
+          "no": 564,
+          "tr": "bahsetmek",
+          "ipucu": "m…",
+          "en": "mention"
+        },
+        {
+          "no": 565,
+          "tr": "seçim (tercih)",
+          "ipucu": "c…",
+          "en": "choice"
+        },
+        {
+          "no": 566,
+          "tr": "kurtarmak; biriktirmek",
+          "ipucu": "s…",
+          "en": "save"
+        },
+        {
+          "no": 567,
+          "tr": "yaygın, ortak",
+          "ipucu": "c…",
+          "en": "common"
+        },
+        {
+          "no": 568,
+          "tr": "kültür",
+          "ipucu": "c…",
+          "en": "culture"
+        },
+        {
+          "no": 569,
+          "tr": "toplam",
+          "ipucu": "t…",
+          "en": "total"
+        },
+        {
+          "no": 570,
+          "tr": "talep",
+          "ipucu": "d…",
+          "en": "demand"
+        },
+        {
+          "no": 571,
+          "tr": "malzeme",
+          "ipucu": "m…",
+          "en": "material"
+        },
+        {
+          "no": 572,
+          "tr": "sınır",
+          "ipucu": "l…",
+          "en": "limit"
+        },
+        {
+          "no": 573,
+          "tr": "dinlemek",
+          "ipucu": "l…",
+          "en": "listen"
+        },
+        {
+          "no": 574,
+          "tr": "-den dolayı; vadesi gelmiş",
+          "ipucu": "d…",
+          "en": "due"
+        },
+        {
+          "no": 575,
+          "tr": "yanlış",
+          "ipucu": "w…",
+          "en": "wrong"
+        },
+        {
+          "no": 576,
+          "tr": "ayak",
+          "ipucu": "f…",
+          "en": "foot"
+        },
+        {
+          "no": 577,
+          "tr": "çaba",
+          "ipucu": "e…",
+          "en": "effort"
+        },
+        {
+          "no": 578,
+          "tr": "dikkat",
+          "ipucu": "a…",
+          "en": "attention"
+        },
+        {
+          "no": 579,
+          "tr": "üzerine",
+          "ipucu": "u…",
+          "en": "upon"
+        },
+        {
+          "no": 580,
+          "tr": "kontrol etmek",
+          "ipucu": "c…",
+          "en": "check"
+        },
+        {
+          "no": 581,
+          "tr": "tamamlamak",
+          "ipucu": "c…",
+          "en": "complete"
+        },
+        {
+          "no": 582,
+          "tr": "yalan söylemek; uzanmak",
+          "ipucu": "l…",
+          "en": "lie"
+        },
+        {
+          "no": 583,
+          "tr": "seçmek, toplamak",
+          "ipucu": "p…",
+          "en": "pick"
+        },
+        {
+          "no": 584,
+          "tr": "azaltmak",
+          "ipucu": "r…",
+          "en": "reduce"
+        },
+        {
+          "no": 585,
+          "tr": "kişisel",
+          "ipucu": "p…",
+          "en": "personal"
+        },
+        {
+          "no": 586,
+          "tr": "yer, zemin",
+          "ipucu": "g…",
+          "en": "ground"
+        },
+        {
+          "no": 587,
+          "tr": "hayvan",
+          "ipucu": "a…",
+          "en": "animal"
+        },
+        {
+          "no": 588,
+          "tr": "varmak",
+          "ipucu": "a…",
+          "en": "arrive"
+        },
+        {
+          "no": 589,
+          "tr": "hasta; sabırlı",
+          "ipucu": "p…",
+          "en": "patient"
+        },
+        {
+          "no": 590,
+          "tr": "şimdiki, güncel",
+          "ipucu": "c…",
+          "en": "current"
+        },
+        {
+          "no": 591,
+          "tr": "yüzyıl",
+          "ipucu": "c…",
+          "en": "century"
+        },
+        {
+          "no": 592,
+          "tr": "kanıt",
+          "ipucu": "e…",
+          "en": "evidence"
+        },
+        {
+          "no": 593,
+          "tr": "var olmak",
+          "ipucu": "e…",
+          "en": "exist"
+        },
+        {
+          "no": 594,
+          "tr": "benzer",
+          "ipucu": "s…",
+          "en": "similar"
+        },
+        {
+          "no": 595,
+          "tr": "kavga etmek",
+          "ipucu": "f…",
+          "en": "fight"
+        },
+        {
+          "no": 596,
+          "tr": "lider",
+          "ipucu": "l…",
+          "en": "leader"
+        },
+        {
+          "no": 597,
+          "tr": "iyi; para cezası",
+          "ipucu": "f…",
+          "en": "fine"
+        },
+        {
+          "no": 598,
+          "tr": "sokak",
+          "ipucu": "s…",
+          "en": "street"
+        },
+        {
+          "no": 599,
+          "tr": "eski (önceki)",
+          "ipucu": "f…",
+          "en": "former"
+        },
+        {
+          "no": 600,
+          "tr": "iletişim kurmak",
+          "ipucu": "c…",
+          "en": "contact"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 7 (601–700)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 601,
+          "tr": "özellikle (p...)",
+          "ipucu": "p…",
+          "en": "particularly"
+        },
+        {
+          "no": 602,
+          "tr": "eş (kadın)",
+          "ipucu": "w…",
+          "en": "wife"
+        },
+        {
+          "no": 603,
+          "tr": "spor",
+          "ipucu": "s…",
+          "en": "sport"
+        },
+        {
+          "no": 604,
+          "tr": "hazırlamak",
+          "ipucu": "p…",
+          "en": "prepare"
+        },
+        {
+          "no": 605,
+          "tr": "tartışmak (konuyu)",
+          "ipucu": "d…",
+          "en": "discuss"
+        },
+        {
+          "no": 606,
+          "tr": "yanıt",
+          "ipucu": "r…",
+          "en": "response"
+        },
+        {
+          "no": 607,
+          "tr": "ses (insan)",
+          "ipucu": "v…",
+          "en": "voice"
+        },
+        {
+          "no": 608,
+          "tr": "parça",
+          "ipucu": "p…",
+          "en": "piece"
+        },
+        {
+          "no": 609,
+          "tr": "bitirmek",
+          "ipucu": "f…",
+          "en": "finish"
+        },
+        {
+          "no": 610,
+          "tr": "sanmak, farz etmek",
+          "ipucu": "s…",
+          "en": "suppose"
+        },
+        {
+          "no": 611,
+          "tr": "başvurmak",
+          "ipucu": "a…",
+          "en": "apply"
+        },
+        {
+          "no": 612,
+          "tr": "başkan",
+          "ipucu": "p…",
+          "en": "president"
+        },
+        {
+          "no": 613,
+          "tr": "ateş, yangın",
+          "ipucu": "f…",
+          "en": "fire"
+        },
+        {
+          "no": 614,
+          "tr": "karşılaştırmak",
+          "ipucu": "c…",
+          "en": "compare"
+        },
+        {
+          "no": 615,
+          "tr": "mahkeme",
+          "ipucu": "c…",
+          "en": "court"
+        },
+        {
+          "no": 616,
+          "tr": "polis",
+          "ipucu": "p…",
+          "en": "police"
+        },
+        {
+          "no": 617,
+          "tr": "mağaza",
+          "ipucu": "s…",
+          "en": "store"
+        },
+        {
+          "no": 618,
+          "tr": "fakir",
+          "ipucu": "p…",
+          "en": "poor"
+        },
+        {
+          "no": 619,
+          "tr": "bilgi (birikim)",
+          "ipucu": "k…",
+          "en": "knowledge"
+        },
+        {
+          "no": 620,
+          "tr": "gülmek",
+          "ipucu": "l…",
+          "en": "laugh"
+        },
+        {
+          "no": 621,
+          "tr": "kol",
+          "ipucu": "a…",
+          "en": "arm"
+        },
+        {
+          "no": 622,
+          "tr": "kalp",
+          "ipucu": "h…",
+          "en": "heart"
+        },
+        {
+          "no": 623,
+          "tr": "kaynak",
+          "ipucu": "s…",
+          "en": "source"
+        },
+        {
+          "no": 624,
+          "tr": "çalışan",
+          "ipucu": "e…",
+          "en": "employee"
+        },
+        {
+          "no": 625,
+          "tr": "yönetmek, başarmak",
+          "ipucu": "m…",
+          "en": "manage"
+        },
+        {
+          "no": 626,
+          "tr": "basitçe",
+          "ipucu": "s…",
+          "en": "simply"
+        },
+        {
+          "no": 627,
+          "tr": "banka",
+          "ipucu": "b…",
+          "en": "bank"
+        },
+        {
+          "no": 628,
+          "tr": "firma",
+          "ipucu": "f…",
+          "en": "firm"
+        },
+        {
+          "no": 629,
+          "tr": "hücre",
+          "ipucu": "c…",
+          "en": "cell"
+        },
+        {
+          "no": 630,
+          "tr": "makale",
+          "ipucu": "a…",
+          "en": "article"
+        },
+        {
+          "no": 631,
+          "tr": "hızlı",
+          "ipucu": "f…",
+          "en": "fast"
+        },
+        {
+          "no": 632,
+          "tr": "saldırmak",
+          "ipucu": "a…",
+          "en": "attack"
+        },
+        {
+          "no": 633,
+          "tr": "yabancı",
+          "ipucu": "f…",
+          "en": "foreign"
+        },
+        {
+          "no": 634,
+          "tr": "sürpriz",
+          "ipucu": "s…",
+          "en": "surprise"
+        },
+        {
+          "no": 635,
+          "tr": "özellik",
+          "ipucu": "f…",
+          "en": "feature"
+        },
+        {
+          "no": 636,
+          "tr": "etken",
+          "ipucu": "f…",
+          "en": "factor"
+        },
+        {
+          "no": 637,
+          "tr": "güzel; oldukça",
+          "ipucu": "p…",
+          "en": "pretty"
+        },
+        {
+          "no": 638,
+          "tr": "son zamanlarda",
+          "ipucu": "r…",
+          "en": "recently"
+        },
+        {
+          "no": 639,
+          "tr": "etkilemek",
+          "ipucu": "a…",
+          "en": "affect"
+        },
+        {
+          "no": 640,
+          "tr": "düşürmek",
+          "ipucu": "d…",
+          "en": "drop"
+        },
+        {
+          "no": 641,
+          "tr": "son, yakın zamandaki",
+          "ipucu": "r…",
+          "en": "recent"
+        },
+        {
+          "no": 642,
+          "tr": "ilişkilendirmek",
+          "ipucu": "r…",
+          "en": "relate"
+        },
+        {
+          "no": 643,
+          "tr": "resmi",
+          "ipucu": "o…",
+          "en": "official"
+        },
+        {
+          "no": 644,
+          "tr": "mali",
+          "ipucu": "f…",
+          "en": "financial"
+        },
+        {
+          "no": 645,
+          "tr": "kaçırmak; özlemek",
+          "ipucu": "m…",
+          "en": "miss"
+        },
+        {
+          "no": 646,
+          "tr": "sanat",
+          "ipucu": "a…",
+          "en": "art"
+        },
+        {
+          "no": 647,
+          "tr": "kampanya",
+          "ipucu": "c…",
+          "en": "campaign"
+        },
+        {
+          "no": 648,
+          "tr": "özel (kişisel)",
+          "ipucu": "p…",
+          "en": "private"
+        },
+        {
+          "no": 649,
+          "tr": "duraklamak",
+          "ipucu": "p…",
+          "en": "pause"
+        },
+        {
+          "no": 650,
+          "tr": "herkes",
+          "ipucu": "e…",
+          "en": "everyone"
+        },
+        {
+          "no": 651,
+          "tr": "unutmak",
+          "ipucu": "f…",
+          "en": "forget"
+        },
+        {
+          "no": 652,
+          "tr": "sayfa",
+          "ipucu": "p…",
+          "en": "page"
+        },
+        {
+          "no": 653,
+          "tr": "endişelenmek",
+          "ipucu": "w…",
+          "en": "worry"
+        },
+        {
+          "no": 654,
+          "tr": "yaz",
+          "ipucu": "s…",
+          "en": "summer"
+        },
+        {
+          "no": 655,
+          "tr": "içmek",
+          "ipucu": "d…",
+          "en": "drink"
+        },
+        {
+          "no": 656,
+          "tr": "fikir, görüş",
+          "ipucu": "o…",
+          "en": "opinion"
+        },
+        {
+          "no": 657,
+          "tr": "park",
+          "ipucu": "p…",
+          "en": "park"
+        },
+        {
+          "no": 658,
+          "tr": "temsil etmek",
+          "ipucu": "r…",
+          "en": "represent"
+        },
+        {
+          "no": 659,
+          "tr": "anahtar",
+          "ipucu": "k…",
+          "en": "key"
+        },
+        {
+          "no": 660,
+          "tr": "içeride",
+          "ipucu": "i…",
+          "en": "inside"
+        },
+        {
+          "no": 661,
+          "tr": "müdür",
+          "ipucu": "m…",
+          "en": "manager"
+        },
+        {
+          "no": 662,
+          "tr": "uluslararası",
+          "ipucu": "i…",
+          "en": "international"
+        },
+        {
+          "no": 663,
+          "tr": "içermek (c...)",
+          "ipucu": "c…",
+          "en": "contain"
+        },
+        {
+          "no": 664,
+          "tr": "fark etmek (n...)",
+          "ipucu": "n…",
+          "en": "notice"
+        },
+        {
+          "no": 665,
+          "tr": "merak etmek",
+          "ipucu": "w…",
+          "en": "wonder"
+        },
+        {
+          "no": 666,
+          "tr": "doğa",
+          "ipucu": "n…",
+          "en": "nature"
+        },
+        {
+          "no": 667,
+          "tr": "yapı",
+          "ipucu": "s…",
+          "en": "structure"
+        },
+        {
+          "no": 668,
+          "tr": "bölüm (s...)",
+          "ipucu": "s…",
+          "en": "section"
+        },
+        {
+          "no": 669,
+          "tr": "kendim",
+          "ipucu": "m…",
+          "en": "myself"
+        },
+        {
+          "no": 670,
+          "tr": "tam olarak",
+          "ipucu": "e…",
+          "en": "exactly"
+        },
+        {
+          "no": 671,
+          "tr": "bitki",
+          "ipucu": "p…",
+          "en": "plant"
+        },
+        {
+          "no": 672,
+          "tr": "boyamak",
+          "ipucu": "p…",
+          "en": "paint"
+        },
+        {
+          "no": 673,
+          "tr": "işçi",
+          "ipucu": "w…",
+          "en": "worker"
+        },
+        {
+          "no": 674,
+          "tr": "basmak; basın",
+          "ipucu": "p…",
+          "en": "press"
+        },
+        {
+          "no": 675,
+          "tr": "her ne",
+          "ipucu": "w…",
+          "en": "whatever"
+        },
+        {
+          "no": 676,
+          "tr": "gerekli",
+          "ipucu": "n…",
+          "en": "necessary"
+        },
+        {
+          "no": 677,
+          "tr": "bölge (r...)",
+          "ipucu": "r…",
+          "en": "region"
+        },
+        {
+          "no": 678,
+          "tr": "büyüme",
+          "ipucu": "g…",
+          "en": "growth"
+        },
+        {
+          "no": 679,
+          "tr": "akşam",
+          "ipucu": "e…",
+          "en": "evening"
+        },
+        {
+          "no": 680,
+          "tr": "etki (i...)",
+          "ipucu": "i…",
+          "en": "influence"
+        },
+        {
+          "no": 681,
+          "tr": "saygı",
+          "ipucu": "r…",
+          "en": "respect"
+        },
+        {
+          "no": 682,
+          "tr": "çeşitli",
+          "ipucu": "v…",
+          "en": "various"
+        },
+        {
+          "no": 683,
+          "tr": "yakalamak",
+          "ipucu": "c…",
+          "en": "catch"
+        },
+        {
+          "no": 684,
+          "tr": "böylece",
+          "ipucu": "t…",
+          "en": "thus"
+        },
+        {
+          "no": 685,
+          "tr": "beceri",
+          "ipucu": "s…",
+          "en": "skill"
+        },
+        {
+          "no": 686,
+          "tr": "girişim",
+          "ipucu": "a…",
+          "en": "attempt"
+        },
+        {
+          "no": 687,
+          "tr": "oğul",
+          "ipucu": "s…",
+          "en": "son"
+        },
+        {
+          "no": 688,
+          "tr": "basit",
+          "ipucu": "s…",
+          "en": "simple"
+        },
+        {
+          "no": 689,
+          "tr": "orta",
+          "ipucu": "m…",
+          "en": "medium"
+        },
+        {
+          "no": 690,
+          "tr": "ortalama",
+          "ipucu": "a…",
+          "en": "average"
+        },
+        {
+          "no": 691,
+          "tr": "stok",
+          "ipucu": "s…",
+          "en": "stock"
+        },
+        {
+          "no": 692,
+          "tr": "yönetim",
+          "ipucu": "m…",
+          "en": "management"
+        },
+        {
+          "no": 693,
+          "tr": "karakter",
+          "ipucu": "c…",
+          "en": "character"
+        },
+        {
+          "no": 694,
+          "tr": "yatak",
+          "ipucu": "b…",
+          "en": "bed"
+        },
+        {
+          "no": 695,
+          "tr": "vurmak",
+          "ipucu": "h…",
+          "en": "hit"
+        },
+        {
+          "no": 696,
+          "tr": "kurmak (kurum)",
+          "ipucu": "e…",
+          "en": "establish"
+        },
+        {
+          "no": 697,
+          "tr": "gerçekten de",
+          "ipucu": "i…",
+          "en": "indeed"
+        },
+        {
+          "no": 698,
+          "tr": "son, final",
+          "ipucu": "f…",
+          "en": "final"
+        },
+        {
+          "no": 699,
+          "tr": "ekonomi",
+          "ipucu": "e…",
+          "en": "economy"
+        },
+        {
+          "no": 700,
+          "tr": "uymak; formda",
+          "ipucu": "f…",
+          "en": "fit"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 8 (701–800)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 701,
+          "tr": "adam (gündelik)",
+          "ipucu": "g…",
+          "en": "guy"
+        },
+        {
+          "no": 702,
+          "tr": "işlev",
+          "ipucu": "f…",
+          "en": "function"
+        },
+        {
+          "no": 703,
+          "tr": "dün",
+          "ipucu": "y…",
+          "en": "yesterday"
+        },
+        {
+          "no": 704,
+          "tr": "görüntü",
+          "ipucu": "i…",
+          "en": "image"
+        },
+        {
+          "no": 705,
+          "tr": "boyut, beden",
+          "ipucu": "s…",
+          "en": "size"
+        },
+        {
+          "no": 706,
+          "tr": "davranış",
+          "ipucu": "b…",
+          "en": "behavior"
+        },
+        {
+          "no": 707,
+          "tr": "ekleme (in ...: ayrıca)",
+          "ipucu": "a…",
+          "en": "addition"
+        },
+        {
+          "no": 708,
+          "tr": "belirlemek",
+          "ipucu": "d…",
+          "en": "determine"
+        },
+        {
+          "no": 709,
+          "tr": "istasyon",
+          "ipucu": "s…",
+          "en": "station"
+        },
+        {
+          "no": 710,
+          "tr": "nüfus",
+          "ipucu": "p…",
+          "en": "population"
+        },
+        {
+          "no": 711,
+          "tr": "başarısız olmak",
+          "ipucu": "f…",
+          "en": "fail"
+        },
+        {
+          "no": 712,
+          "tr": "çevre",
+          "ipucu": "e…",
+          "en": "environment"
+        },
+        {
+          "no": 713,
+          "tr": "üretim",
+          "ipucu": "p…",
+          "en": "production"
+        },
+        {
+          "no": 714,
+          "tr": "sözleşme",
+          "ipucu": "c…",
+          "en": "contract"
+        },
+        {
+          "no": 715,
+          "tr": "oyuncu",
+          "ipucu": "p…",
+          "en": "player"
+        },
+        {
+          "no": 716,
+          "tr": "yorum",
+          "ipucu": "c…",
+          "en": "comment"
+        },
+        {
+          "no": 717,
+          "tr": "girmek",
+          "ipucu": "e…",
+          "en": "enter"
+        },
+        {
+          "no": 718,
+          "tr": "meydana gelmek (o...)",
+          "ipucu": "o…",
+          "en": "occur"
+        },
+        {
+          "no": 719,
+          "tr": "yalnız",
+          "ipucu": "a…",
+          "en": "alone"
+        },
+        {
+          "no": 720,
+          "tr": "önemli, kayda değer",
+          "ipucu": "s…",
+          "en": "significant"
+        },
+        {
+          "no": 721,
+          "tr": "ilaç; uyuşturucu",
+          "ipucu": "d…",
+          "en": "drug"
+        },
+        {
+          "no": 722,
+          "tr": "duvar",
+          "ipucu": "w…",
+          "en": "wall"
+        },
+        {
+          "no": 723,
+          "tr": "dizi",
+          "ipucu": "s…",
+          "en": "series"
+        },
+        {
+          "no": 724,
+          "tr": "doğrudan",
+          "ipucu": "d…",
+          "en": "direct"
+        },
+        {
+          "no": 725,
+          "tr": "başarı",
+          "ipucu": "s…",
+          "en": "success"
+        },
+        {
+          "no": 726,
+          "tr": "yarın",
+          "ipucu": "t…",
+          "en": "tomorrow"
+        },
+        {
+          "no": 727,
+          "tr": "yönetmen, müdür",
+          "ipucu": "d…",
+          "en": "director"
+        },
+        {
+          "no": 728,
+          "tr": "açıkça",
+          "ipucu": "c…",
+          "en": "clearly"
+        },
+        {
+          "no": 729,
+          "tr": "eksiklik",
+          "ipucu": "l…",
+          "en": "lack"
+        },
+        {
+          "no": 730,
+          "tr": "gözden geçirmek",
+          "ipucu": "r…",
+          "en": "review"
+        },
+        {
+          "no": 731,
+          "tr": "bağlı olmak",
+          "ipucu": "d…",
+          "en": "depend"
+        },
+        {
+          "no": 732,
+          "tr": "yarış; ırk",
+          "ipucu": "r…",
+          "en": "race"
+        },
+        {
+          "no": 733,
+          "tr": "tanımak",
+          "ipucu": "r…",
+          "en": "recognize"
+        },
+        {
+          "no": 734,
+          "tr": "pencere",
+          "ipucu": "w…",
+          "en": "window"
+        },
+        {
+          "no": 735,
+          "tr": "amaç",
+          "ipucu": "p…",
+          "en": "purpose"
+        },
+        {
+          "no": 736,
+          "tr": "bölüm (kurum)",
+          "ipucu": "d…",
+          "en": "department"
+        },
+        {
+          "no": 737,
+          "tr": "kazanmak (elde)",
+          "ipucu": "g…",
+          "en": "gain"
+        },
+        {
+          "no": 738,
+          "tr": "ağaç",
+          "ipucu": "t…",
+          "en": "tree"
+        },
+        {
+          "no": 739,
+          "tr": "yüksekokul",
+          "ipucu": "c…",
+          "en": "college"
+        },
+        {
+          "no": 740,
+          "tr": "tartışmak (karşı çıkarak)",
+          "ipucu": "a…",
+          "en": "argue"
+        },
+        {
+          "no": 741,
+          "tr": "tahta; kurul",
+          "ipucu": "b…",
+          "en": "board"
+        },
+        {
+          "no": 742,
+          "tr": "tatil",
+          "ipucu": "h…",
+          "en": "holiday"
+        },
+        {
+          "no": 743,
+          "tr": "işaret; not",
+          "ipucu": "m…",
+          "en": "mark"
+        },
+        {
+          "no": 744,
+          "tr": "kilise",
+          "ipucu": "c…",
+          "en": "church"
+        },
+        {
+          "no": 745,
+          "tr": "makine",
+          "ipucu": "m…",
+          "en": "machine"
+        },
+        {
+          "no": 746,
+          "tr": "başarmak (a...)",
+          "ipucu": "a…",
+          "en": "achieve"
+        },
+        {
+          "no": 747,
+          "tr": "öğe, ürün",
+          "ipucu": "i…",
+          "en": "item"
+        },
+        {
+          "no": 748,
+          "tr": "kanıtlamak",
+          "ipucu": "p…",
+          "en": "prove"
+        },
+        {
+          "no": 749,
+          "tr": "sent",
+          "ipucu": "c…",
+          "en": "cent"
+        },
+        {
+          "no": 750,
+          "tr": "mevsim",
+          "ipucu": "s…",
+          "en": "season"
+        },
+        {
+          "no": 751,
+          "tr": "zemin; kat",
+          "ipucu": "f…",
+          "en": "floor"
+        },
+        {
+          "no": 752,
+          "tr": "şeyler (gündelik)",
+          "ipucu": "s…",
+          "en": "stuff"
+        },
+        {
+          "no": 753,
+          "tr": "geniş",
+          "ipucu": "w…",
+          "en": "wide"
+        },
+        {
+          "no": 754,
+          "tr": "herhangi biri",
+          "ipucu": "a…",
+          "en": "anyone"
+        },
+        {
+          "no": 755,
+          "tr": "yöntem",
+          "ipucu": "m…",
+          "en": "method"
+        },
+        {
+          "no": 756,
+          "tr": "analiz",
+          "ipucu": "a…",
+          "en": "analysis"
+        },
+        {
+          "no": 757,
+          "tr": "seçim (oylama)",
+          "ipucu": "e…",
+          "en": "election"
+        },
+        {
+          "no": 758,
+          "tr": "askeri",
+          "ipucu": "m…",
+          "en": "military"
+        },
+        {
+          "no": 759,
+          "tr": "otel",
+          "ipucu": "h…",
+          "en": "hotel"
+        },
+        {
+          "no": 760,
+          "tr": "kulüp",
+          "ipucu": "c…",
+          "en": "club"
+        },
+        {
+          "no": 761,
+          "tr": "aşağıda",
+          "ipucu": "b…",
+          "en": "below"
+        },
+        {
+          "no": 762,
+          "tr": "film (m...)",
+          "ipucu": "m…",
+          "en": "movie"
+        },
+        {
+          "no": 763,
+          "tr": "doktor",
+          "ipucu": "d…",
+          "en": "doctor"
+        },
+        {
+          "no": 764,
+          "tr": "tartışma",
+          "ipucu": "d…",
+          "en": "discussion"
+        },
+        {
+          "no": 765,
+          "tr": "üzgün; özür dilerim",
+          "ipucu": "s…",
+          "en": "sorry"
+        },
+        {
+          "no": 766,
+          "tr": "zorluk, meydan okuma",
+          "ipucu": "c…",
+          "en": "challenge"
+        },
+        {
+          "no": 767,
+          "tr": "millet",
+          "ipucu": "n…",
+          "en": "nation"
+        },
+        {
+          "no": 768,
+          "tr": "neredeyse (n...)",
+          "ipucu": "n…",
+          "en": "nearly"
+        },
+        {
+          "no": 769,
+          "tr": "açıklama, beyan",
+          "ipucu": "s…",
+          "en": "statement"
+        },
+        {
+          "no": 770,
+          "tr": "bağlantı",
+          "ipucu": "l…",
+          "en": "link"
+        },
+        {
+          "no": 771,
+          "tr": "-e rağmen (d...)",
+          "ipucu": "d…",
+          "en": "despite"
+        },
+        {
+          "no": 772,
+          "tr": "tanıtmak",
+          "ipucu": "i…",
+          "en": "introduce"
+        },
+        {
+          "no": 773,
+          "tr": "avantaj",
+          "ipucu": "a…",
+          "en": "advantage"
+        },
+        {
+          "no": 774,
+          "tr": "hazır",
+          "ipucu": "r…",
+          "en": "ready"
+        },
+        {
+          "no": 775,
+          "tr": "evlenmek",
+          "ipucu": "m…",
+          "en": "marry"
+        },
+        {
+          "no": 776,
+          "tr": "vurmak; grev",
+          "ipucu": "s…",
+          "en": "strike"
+        },
+        {
+          "no": 777,
+          "tr": "mil",
+          "ipucu": "m…",
+          "en": "mile"
+        },
+        {
+          "no": 778,
+          "tr": "aramak (s...)",
+          "ipucu": "s…",
+          "en": "seek"
+        },
+        {
+          "no": 779,
+          "tr": "yetenek",
+          "ipucu": "a…",
+          "en": "ability"
+        },
+        {
+          "no": 780,
+          "tr": "birim",
+          "ipucu": "u…",
+          "en": "unit"
+        },
+        {
+          "no": 781,
+          "tr": "kart",
+          "ipucu": "c…",
+          "en": "card"
+        },
+        {
+          "no": 782,
+          "tr": "hastane",
+          "ipucu": "h…",
+          "en": "hospital"
+        },
+        {
+          "no": 783,
+          "tr": "hızlıca",
+          "ipucu": "q…",
+          "en": "quickly"
+        },
+        {
+          "no": 784,
+          "tr": "röportaj, mülakat",
+          "ipucu": "i…",
+          "en": "interview"
+        },
+        {
+          "no": 785,
+          "tr": "anlaşma (a...)",
+          "ipucu": "a…",
+          "en": "agreement"
+        },
+        {
+          "no": 786,
+          "tr": "serbest bırakmak",
+          "ipucu": "r…",
+          "en": "release"
+        },
+        {
+          "no": 787,
+          "tr": "vergi",
+          "ipucu": "t…",
+          "en": "tax"
+        },
+        {
+          "no": 788,
+          "tr": "çözüm",
+          "ipucu": "s…",
+          "en": "solution"
+        },
+        {
+          "no": 789,
+          "tr": "başkent; sermaye",
+          "ipucu": "c…",
+          "en": "capital"
+        },
+        {
+          "no": 790,
+          "tr": "popüler",
+          "ipucu": "p…",
+          "en": "popular"
+        },
+        {
+          "no": 791,
+          "tr": "belirli (s...)",
+          "ipucu": "s…",
+          "en": "specific"
+        },
+        {
+          "no": 792,
+          "tr": "güzel",
+          "ipucu": "b…",
+          "en": "beautiful"
+        },
+        {
+          "no": 793,
+          "tr": "korku",
+          "ipucu": "f…",
+          "en": "fear"
+        },
+        {
+          "no": 794,
+          "tr": "amaç; hedeflemek",
+          "ipucu": "a…",
+          "en": "aim"
+        },
+        {
+          "no": 795,
+          "tr": "televizyon",
+          "ipucu": "t…",
+          "en": "television"
+        },
+        {
+          "no": 796,
+          "tr": "ciddi",
+          "ipucu": "s…",
+          "en": "serious"
+        },
+        {
+          "no": 797,
+          "tr": "hedef",
+          "ipucu": "t…",
+          "en": "target"
+        },
+        {
+          "no": 798,
+          "tr": "derece",
+          "ipucu": "d…",
+          "en": "degree"
+        },
+        {
+          "no": 799,
+          "tr": "çekmek",
+          "ipucu": "p…",
+          "en": "pull"
+        },
+        {
+          "no": 800,
+          "tr": "kırmızı",
+          "ipucu": "r…",
+          "en": "red"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 9 (801–900)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 801,
+          "tr": "koca",
+          "ipucu": "h…",
+          "en": "husband"
+        },
+        {
+          "no": 802,
+          "tr": "erişim",
+          "ipucu": "a…",
+          "en": "access"
+        },
+        {
+          "no": 803,
+          "tr": "hareket",
+          "ipucu": "m…",
+          "en": "movement"
+        },
+        {
+          "no": 804,
+          "tr": "davranmak; tedavi etmek",
+          "ipucu": "t…",
+          "en": "treat"
+        },
+        {
+          "no": 805,
+          "tr": "belirlemek, tanımlamak",
+          "ipucu": "i…",
+          "en": "identify"
+        },
+        {
+          "no": 806,
+          "tr": "kayıp",
+          "ipucu": "l…",
+          "en": "loss"
+        },
+        {
+          "no": 807,
+          "tr": "-eyim mi? (öneri)",
+          "ipucu": "s…",
+          "en": "shall"
+        },
+        {
+          "no": 808,
+          "tr": "modern",
+          "ipucu": "m…",
+          "en": "modern"
+        },
+        {
+          "no": 809,
+          "tr": "baskı",
+          "ipucu": "p…",
+          "en": "pressure"
+        },
+        {
+          "no": 810,
+          "tr": "otobüs",
+          "ipucu": "b…",
+          "en": "bus"
+        },
+        {
+          "no": 811,
+          "tr": "tedavi",
+          "ipucu": "t…",
+          "en": "treatment"
+        },
+        {
+          "no": 812,
+          "tr": "konferans",
+          "ipucu": "c…",
+          "en": "conference"
+        },
+        {
+          "no": 813,
+          "tr": "kendin",
+          "ipucu": "y…",
+          "en": "yourself"
+        },
+        {
+          "no": 814,
+          "tr": "tedarik",
+          "ipucu": "s…",
+          "en": "supply"
+        },
+        {
+          "no": 815,
+          "tr": "köy",
+          "ipucu": "v…",
+          "en": "village"
+        },
+        {
+          "no": 816,
+          "tr": "değer (... değerinde)",
+          "ipucu": "w…",
+          "en": "worth"
+        },
+        {
+          "no": 817,
+          "tr": "doğal",
+          "ipucu": "n…",
+          "en": "natural"
+        },
+        {
+          "no": 818,
+          "tr": "ifade etmek",
+          "ipucu": "e…",
+          "en": "express"
+        },
+        {
+          "no": 819,
+          "tr": "göstermek (i...)",
+          "ipucu": "i…",
+          "en": "indicate"
+        },
+        {
+          "no": 820,
+          "tr": "katılmak (derse, toplantıya)",
+          "ipucu": "a…",
+          "en": "attend"
+        },
+        {
+          "no": 821,
+          "tr": "erkek kardeş",
+          "ipucu": "b…",
+          "en": "brother"
+        },
+        {
+          "no": 822,
+          "tr": "yatırım",
+          "ipucu": "i…",
+          "en": "investment"
+        },
+        {
+          "no": 823,
+          "tr": "skor, puan",
+          "ipucu": "s…",
+          "en": "score"
+        },
+        {
+          "no": 824,
+          "tr": "düzenlemek",
+          "ipucu": "o…",
+          "en": "organize"
+        },
+        {
+          "no": 825,
+          "tr": "gezi",
+          "ipucu": "t…",
+          "en": "trip"
+        },
+        {
+          "no": 826,
+          "tr": "ötesinde",
+          "ipucu": "b…",
+          "en": "beyond"
+        },
+        {
+          "no": 827,
+          "tr": "uyumak",
+          "ipucu": "s…",
+          "en": "sleep"
+        },
+        {
+          "no": 828,
+          "tr": "balık",
+          "ipucu": "f…",
+          "en": "fish"
+        },
+        {
+          "no": 829,
+          "tr": "söz vermek",
+          "ipucu": "p…",
+          "en": "promise"
+        },
+        {
+          "no": 830,
+          "tr": "potansiyel",
+          "ipucu": "p…",
+          "en": "potential"
+        },
+        {
+          "no": 831,
+          "tr": "enerji",
+          "ipucu": "e…",
+          "en": "energy"
+        },
+        {
+          "no": 832,
+          "tr": "sıkıntı",
+          "ipucu": "t…",
+          "en": "trouble"
+        },
+        {
+          "no": 833,
+          "tr": "ilişki (r...)",
+          "ipucu": "r…",
+          "en": "relation"
+        },
+        {
+          "no": 834,
+          "tr": "dokunmak",
+          "ipucu": "t…",
+          "en": "touch"
+        },
+        {
+          "no": 835,
+          "tr": "dosya",
+          "ipucu": "f…",
+          "en": "file"
+        },
+        {
+          "no": 836,
+          "tr": "orta",
+          "ipucu": "m…",
+          "en": "middle"
+        },
+        {
+          "no": 837,
+          "tr": "bar; çubuk",
+          "ipucu": "b…",
+          "en": "bar"
+        },
+        {
+          "no": 838,
+          "tr": "acı çekmek",
+          "ipucu": "s…",
+          "en": "suffer"
+        },
+        {
+          "no": 839,
+          "tr": "strateji",
+          "ipucu": "s…",
+          "en": "strategy"
+        },
+        {
+          "no": 840,
+          "tr": "derin",
+          "ipucu": "d…",
+          "en": "deep"
+        },
+        {
+          "no": 841,
+          "tr": "hariç",
+          "ipucu": "e…",
+          "en": "except"
+        },
+        {
+          "no": 842,
+          "tr": "temiz",
+          "ipucu": "c…",
+          "en": "clean"
+        },
+        {
+          "no": 843,
+          "tr": "eğiliminde olmak",
+          "ipucu": "t…",
+          "en": "tend"
+        },
+        {
+          "no": 844,
+          "tr": "ilerlemek",
+          "ipucu": "a…",
+          "en": "advance"
+        },
+        {
+          "no": 845,
+          "tr": "doldurmak",
+          "ipucu": "f…",
+          "en": "fill"
+        },
+        {
+          "no": 846,
+          "tr": "yıldız",
+          "ipucu": "s…",
+          "en": "star"
+        },
+        {
+          "no": 847,
+          "tr": "ağ",
+          "ipucu": "n…",
+          "en": "network"
+        },
+        {
+          "no": 848,
+          "tr": "genellikle (g...)",
+          "ipucu": "g…",
+          "en": "generally"
+        },
+        {
+          "no": 849,
+          "tr": "operasyon, işlem",
+          "ipucu": "o…",
+          "en": "operation"
+        },
+        {
+          "no": 850,
+          "tr": "maç; eşleşmek",
+          "ipucu": "m…",
+          "en": "match"
+        },
+        {
+          "no": 851,
+          "tr": "kaçınmak",
+          "ipucu": "a…",
+          "en": "avoid"
+        },
+        {
+          "no": 852,
+          "tr": "koltuk",
+          "ipucu": "s…",
+          "en": "seat"
+        },
+        {
+          "no": 853,
+          "tr": "atmak",
+          "ipucu": "t…",
+          "en": "throw"
+        },
+        {
+          "no": 854,
+          "tr": "görev",
+          "ipucu": "t…",
+          "en": "task"
+        },
+        {
+          "no": 855,
+          "tr": "normal",
+          "ipucu": "n…",
+          "en": "normal"
+        },
+        {
+          "no": 856,
+          "tr": "hedef (g...); gol",
+          "ipucu": "g…",
+          "en": "goal"
+        },
+        {
+          "no": 857,
+          "tr": "ilişkilendirmek (a...)",
+          "ipucu": "a…",
+          "en": "associate"
+        },
+        {
+          "no": 858,
+          "tr": "mavi",
+          "ipucu": "b…",
+          "en": "blue"
+        },
+        {
+          "no": 859,
+          "tr": "olumlu",
+          "ipucu": "p…",
+          "en": "positive"
+        },
+        {
+          "no": 860,
+          "tr": "seçenek",
+          "ipucu": "o…",
+          "en": "option"
+        },
+        {
+          "no": 861,
+          "tr": "kutu",
+          "ipucu": "b…",
+          "en": "box"
+        },
+        {
+          "no": 862,
+          "tr": "devasa",
+          "ipucu": "h…",
+          "en": "huge"
+        },
+        {
+          "no": 863,
+          "tr": "mesaj",
+          "ipucu": "m…",
+          "en": "message"
+        },
+        {
+          "no": 864,
+          "tr": "örnek (for ...)",
+          "ipucu": "i…",
+          "en": "instance"
+        },
+        {
+          "no": 865,
+          "tr": "tarz",
+          "ipucu": "s…",
+          "en": "style"
+        },
+        {
+          "no": 866,
+          "tr": "atıfta bulunmak",
+          "ipucu": "r…",
+          "en": "refer"
+        },
+        {
+          "no": 867,
+          "tr": "soğuk",
+          "ipucu": "c…",
+          "en": "cold"
+        },
+        {
+          "no": 868,
+          "tr": "itmek",
+          "ipucu": "p…",
+          "en": "push"
+        },
+        {
+          "no": 869,
+          "tr": "çeyrek",
+          "ipucu": "q…",
+          "en": "quarter"
+        },
+        {
+          "no": 870,
+          "tr": "varsaymak",
+          "ipucu": "a…",
+          "en": "assume"
+        },
+        {
+          "no": 871,
+          "tr": "bebek",
+          "ipucu": "b…",
+          "en": "baby"
+        },
+        {
+          "no": 872,
+          "tr": "başarılı",
+          "ipucu": "s…",
+          "en": "successful"
+        },
+        {
+          "no": 873,
+          "tr": "şarkı söylemek",
+          "ipucu": "s…",
+          "en": "sing"
+        },
+        {
+          "no": 874,
+          "tr": "şüphe",
+          "ipucu": "d…",
+          "en": "doubt"
+        },
+        {
+          "no": 875,
+          "tr": "yarışma",
+          "ipucu": "c…",
+          "en": "competition"
+        },
+        {
+          "no": 876,
+          "tr": "teori",
+          "ipucu": "t…",
+          "en": "theory"
+        },
+        {
+          "no": 877,
+          "tr": "önermek (p...)",
+          "ipucu": "p…",
+          "en": "propose"
+        },
+        {
+          "no": 878,
+          "tr": "referans",
+          "ipucu": "r…",
+          "en": "reference"
+        },
+        {
+          "no": 879,
+          "tr": "tartışma; argüman",
+          "ipucu": "a…",
+          "en": "argument"
+        },
+        {
+          "no": 880,
+          "tr": "yetişkin",
+          "ipucu": "a…",
+          "en": "adult"
+        },
+        {
+          "no": 881,
+          "tr": "uçmak",
+          "ipucu": "f…",
+          "en": "fly"
+        },
+        {
+          "no": 882,
+          "tr": "belge",
+          "ipucu": "d…",
+          "en": "document"
+        },
+        {
+          "no": 883,
+          "tr": "desen, örüntü",
+          "ipucu": "p…",
+          "en": "pattern"
+        },
+        {
+          "no": 884,
+          "tr": "başvuru; uygulama",
+          "ipucu": "a…",
+          "en": "application"
+        },
+        {
+          "no": 885,
+          "tr": "sıcak",
+          "ipucu": "h…",
+          "en": "hot"
+        },
+        {
+          "no": 886,
+          "tr": "açıkça, belli ki",
+          "ipucu": "o…",
+          "en": "obviously"
+        },
+        {
+          "no": 887,
+          "tr": "belirsiz",
+          "ipucu": "u…",
+          "en": "unclear"
+        },
+        {
+          "no": 888,
+          "tr": "fatura",
+          "ipucu": "b…",
+          "en": "bill"
+        },
+        {
+          "no": 889,
+          "tr": "aramak (s...)",
+          "ipucu": "s…",
+          "en": "search"
+        },
+        {
+          "no": 890,
+          "tr": "ayrı",
+          "ipucu": "s…",
+          "en": "separate"
+        },
+        {
+          "no": 891,
+          "tr": "merkezi",
+          "ipucu": "c…",
+          "en": "central"
+        },
+        {
+          "no": 892,
+          "tr": "kariyer",
+          "ipucu": "c…",
+          "en": "career"
+        },
+        {
+          "no": 893,
+          "tr": "neyse",
+          "ipucu": "a…",
+          "en": "anyway"
+        },
+        {
+          "no": 894,
+          "tr": "konuşma (hitabet)",
+          "ipucu": "s…",
+          "en": "speech"
+        },
+        {
+          "no": 895,
+          "tr": "köpek",
+          "ipucu": "d…",
+          "en": "dog"
+        },
+        {
+          "no": 896,
+          "tr": "memur, subay",
+          "ipucu": "o…",
+          "en": "officer"
+        },
+        {
+          "no": 897,
+          "tr": "boyunca (t...)",
+          "ipucu": "t…",
+          "en": "throughout"
+        },
+        {
+          "no": 898,
+          "tr": "yağ, petrol",
+          "ipucu": "o…",
+          "en": "oil"
+        },
+        {
+          "no": 899,
+          "tr": "elbise",
+          "ipucu": "d…",
+          "en": "dress"
+        },
+        {
+          "no": 900,
+          "tr": "kâr",
+          "ipucu": "p…",
+          "en": "profit"
+        }
+      ]
+    },
+    {
+      "ad": "Blok 10 (901–1000)",
+      "kisim": "A",
+      "maddeler": [
+        {
+          "no": 901,
+          "tr": "tahmin etmek",
+          "ipucu": "g…",
+          "en": "guess"
+        },
+        {
+          "no": 902,
+          "tr": "eğlence",
+          "ipucu": "f…",
+          "en": "fun"
+        },
+        {
+          "no": 903,
+          "tr": "korumak",
+          "ipucu": "p…",
+          "en": "protect"
+        },
+        {
+          "no": 904,
+          "tr": "kaynak (r...)",
+          "ipucu": "r…",
+          "en": "resource"
+        },
+        {
+          "no": 905,
+          "tr": "bilim",
+          "ipucu": "s…",
+          "en": "science"
+        },
+        {
+          "no": 906,
+          "tr": "hastalık",
+          "ipucu": "d…",
+          "en": "disease"
+        },
+        {
+          "no": 907,
+          "tr": "denge",
+          "ipucu": "b…",
+          "en": "balance"
+        },
+        {
+          "no": 908,
+          "tr": "hasar",
+          "ipucu": "d…",
+          "en": "damage"
+        },
+        {
+          "no": 909,
+          "tr": "temel (b...)",
+          "ipucu": "b…",
+          "en": "basis"
+        },
+        {
+          "no": 910,
+          "tr": "yazar",
+          "ipucu": "a…",
+          "en": "author"
+        },
+        {
+          "no": 911,
+          "tr": "temel (sıfat)",
+          "ipucu": "b…",
+          "en": "basic"
+        },
+        {
+          "no": 912,
+          "tr": "cesaretlendirmek",
+          "ipucu": "e…",
+          "en": "encourage"
+        },
+        {
+          "no": 913,
+          "tr": "saç",
+          "ipucu": "h…",
+          "en": "hair"
+        },
+        {
+          "no": 914,
+          "tr": "erkek (cinsiyet)",
+          "ipucu": "m…",
+          "en": "male"
+        },
+        {
+          "no": 915,
+          "tr": "işletmek",
+          "ipucu": "o…",
+          "en": "operate"
+        },
+        {
+          "no": 916,
+          "tr": "yansıtmak",
+          "ipucu": "r…",
+          "en": "reflect"
+        },
+        {
+          "no": 917,
+          "tr": "egzersiz",
+          "ipucu": "e…",
+          "en": "exercise"
+        },
+        {
+          "no": 918,
+          "tr": "yararlı",
+          "ipucu": "u…",
+          "en": "useful"
+        },
+        {
+          "no": 919,
+          "tr": "restoran",
+          "ipucu": "r…",
+          "en": "restaurant"
+        },
+        {
+          "no": 920,
+          "tr": "gelir",
+          "ipucu": "i…",
+          "en": "income"
+        },
+        {
+          "no": 921,
+          "tr": "mülk",
+          "ipucu": "p…",
+          "en": "property"
+        },
+        {
+          "no": 922,
+          "tr": "önceki",
+          "ipucu": "p…",
+          "en": "previous"
+        },
+        {
+          "no": 923,
+          "tr": "karanlık",
+          "ipucu": "d…",
+          "en": "dark"
+        },
+        {
+          "no": 924,
+          "tr": "hayal etmek",
+          "ipucu": "i…",
+          "en": "imagine"
+        },
+        {
+          "no": 925,
+          "tr": "tamam",
+          "ipucu": "o…",
+          "en": "okay"
+        },
+        {
+          "no": 926,
+          "tr": "kazanmak (para)",
+          "ipucu": "e…",
+          "en": "earn"
+        },
+        {
+          "no": 927,
+          "tr": "kız evlat",
+          "ipucu": "d…",
+          "en": "daughter"
+        },
+        {
+          "no": 928,
+          "tr": "göndermek; gönderi",
+          "ipucu": "p…",
+          "en": "post"
+        },
+        {
+          "no": 929,
+          "tr": "gazete",
+          "ipucu": "n…",
+          "en": "newspaper"
+        },
+        {
+          "no": 930,
+          "tr": "tanımlamak",
+          "ipucu": "d…",
+          "en": "define"
+        },
+        {
+          "no": 931,
+          "tr": "sonuç (c...)",
+          "ipucu": "c…",
+          "en": "conclusion"
+        },
+        {
+          "no": 932,
+          "tr": "saat (duvar)",
+          "ipucu": "c…",
+          "en": "clock"
+        },
+        {
+          "no": 933,
+          "tr": "herkes (e...body)",
+          "ipucu": "e…",
+          "en": "everybody"
+        },
+        {
+          "no": 934,
+          "tr": "hafta sonu",
+          "ipucu": "w…",
+          "en": "weekend"
+        },
+        {
+          "no": 935,
+          "tr": "sergilemek, yapmak",
+          "ipucu": "p…",
+          "en": "perform"
+        },
+        {
+          "no": 936,
+          "tr": "profesyonel",
+          "ipucu": "p…",
+          "en": "professional"
+        },
+        {
+          "no": 937,
+          "tr": "benimki; maden",
+          "ipucu": "m…",
+          "en": "mine"
+        },
+        {
+          "no": 938,
+          "tr": "tartışma (resmi)",
+          "ipucu": "d…",
+          "en": "debate"
+        },
+        {
+          "no": 939,
+          "tr": "hafıza, anı",
+          "ipucu": "m…",
+          "en": "memory"
+        },
+        {
+          "no": 940,
+          "tr": "yeşil",
+          "ipucu": "g…",
+          "en": "green"
+        },
+        {
+          "no": 941,
+          "tr": "şarkı",
+          "ipucu": "s…",
+          "en": "song"
+        },
+        {
+          "no": 942,
+          "tr": "nesne",
+          "ipucu": "o…",
+          "en": "object"
+        },
+        {
+          "no": 943,
+          "tr": "sürdürmek",
+          "ipucu": "m…",
+          "en": "maintain"
+        },
+        {
+          "no": 944,
+          "tr": "kredi",
+          "ipucu": "c…",
+          "en": "credit"
+        },
+        {
+          "no": 945,
+          "tr": "yüzük; çalmak",
+          "ipucu": "r…",
+          "en": "ring"
+        },
+        {
+          "no": 946,
+          "tr": "keşfetmek",
+          "ipucu": "d…",
+          "en": "discover"
+        },
+        {
+          "no": 947,
+          "tr": "ölü",
+          "ipucu": "d…",
+          "en": "dead"
+        },
+        {
+          "no": 948,
+          "tr": "öğleden sonra",
+          "ipucu": "a…",
+          "en": "afternoon"
+        },
+        {
+          "no": 949,
+          "tr": "tercih etmek",
+          "ipucu": "p…",
+          "en": "prefer"
+        },
+        {
+          "no": 950,
+          "tr": "uzatmak",
+          "ipucu": "e…",
+          "en": "extend"
+        },
+        {
+          "no": 951,
+          "tr": "olasılık",
+          "ipucu": "p…",
+          "en": "possibility"
+        },
+        {
+          "no": 952,
+          "tr": "yön",
+          "ipucu": "d…",
+          "en": "direction"
+        },
+        {
+          "no": 953,
+          "tr": "tesis",
+          "ipucu": "f…",
+          "en": "facility"
+        },
+        {
+          "no": 954,
+          "tr": "çeşit",
+          "ipucu": "v…",
+          "en": "variety"
+        },
+        {
+          "no": 955,
+          "tr": "günlük",
+          "ipucu": "d…",
+          "en": "daily"
+        },
+        {
+          "no": 956,
+          "tr": "giysiler",
+          "ipucu": "c…",
+          "en": "clothes"
+        },
+        {
+          "no": 957,
+          "tr": "ekran",
+          "ipucu": "s…",
+          "en": "screen"
+        },
+        {
+          "no": 958,
+          "tr": "iz; parça (şarkı)",
+          "ipucu": "t…",
+          "en": "track"
+        },
+        {
+          "no": 959,
+          "tr": "dans etmek",
+          "ipucu": "d…",
+          "en": "dance"
+        },
+        {
+          "no": 960,
+          "tr": "tamamen",
+          "ipucu": "c…",
+          "en": "completely"
+        },
+        {
+          "no": 961,
+          "tr": "kadın (cinsiyet)",
+          "ipucu": "f…",
+          "en": "female"
+        },
+        {
+          "no": 962,
+          "tr": "sorumluluk",
+          "ipucu": "r…",
+          "en": "responsibility"
+        },
+        {
+          "no": 963,
+          "tr": "orijinal, asıl",
+          "ipucu": "o…",
+          "en": "original"
+        },
+        {
+          "no": 964,
+          "tr": "kız kardeş",
+          "ipucu": "s…",
+          "en": "sister"
+        },
+        {
+          "no": 965,
+          "tr": "kaya",
+          "ipucu": "r…",
+          "en": "rock"
+        },
+        {
+          "no": 966,
+          "tr": "rüya, hayal",
+          "ipucu": "d…",
+          "en": "dream"
+        },
+        {
+          "no": 967,
+          "tr": "ne de",
+          "ipucu": "n…",
+          "en": "nor"
+        },
+        {
+          "no": 968,
+          "tr": "üniversite",
+          "ipucu": "u…",
+          "en": "university"
+        },
+        {
+          "no": 969,
+          "tr": "kolayca",
+          "ipucu": "e…",
+          "en": "easily"
+        },
+        {
+          "no": 970,
+          "tr": "ajans",
+          "ipucu": "a…",
+          "en": "agency"
+        },
+        {
+          "no": 971,
+          "tr": "dolar",
+          "ipucu": "d…",
+          "en": "dollar"
+        },
+        {
+          "no": 972,
+          "tr": "bahçe",
+          "ipucu": "g…",
+          "en": "garden"
+        },
+        {
+          "no": 973,
+          "tr": "tamir etmek",
+          "ipucu": "f…",
+          "en": "fix"
+        },
+        {
+          "no": 974,
+          "tr": "ileride",
+          "ipucu": "a…",
+          "en": "ahead"
+        },
+        {
+          "no": 975,
+          "tr": "geçmek (karşıya)",
+          "ipucu": "c…",
+          "en": "cross"
+        },
+        {
+          "no": 976,
+          "tr": "evet (gündelik)",
+          "ipucu": "y…",
+          "en": "yeah"
+        },
+        {
+          "no": 977,
+          "tr": "aday",
+          "ipucu": "c…",
+          "en": "candidate"
+        },
+        {
+          "no": 978,
+          "tr": "ağırlık",
+          "ipucu": "w…",
+          "en": "weight"
+        },
+        {
+          "no": 979,
+          "tr": "yasal",
+          "ipucu": "l…",
+          "en": "legal"
+        },
+        {
+          "no": 980,
+          "tr": "teklif",
+          "ipucu": "p…",
+          "en": "proposal"
+        },
+        {
+          "no": 981,
+          "tr": "sürüm",
+          "ipucu": "v…",
+          "en": "version"
+        },
+        {
+          "no": 982,
+          "tr": "sohbet",
+          "ipucu": "c…",
+          "en": "conversation"
+        },
+        {
+          "no": 983,
+          "tr": "birisi (s...body)",
+          "ipucu": "s…",
+          "en": "somebody"
+        },
+        {
+          "no": 984,
+          "tr": "pound, sterlin",
+          "ipucu": "p…",
+          "en": "pound"
+        },
+        {
+          "no": 985,
+          "tr": "dergi",
+          "ipucu": "m…",
+          "en": "magazine"
+        },
+        {
+          "no": 986,
+          "tr": "şekil",
+          "ipucu": "s…",
+          "en": "shape"
+        },
+        {
+          "no": 987,
+          "tr": "deniz",
+          "ipucu": "s…",
+          "en": "sea"
+        },
+        {
+          "no": 988,
+          "tr": "hemen",
+          "ipucu": "i…",
+          "en": "immediately"
+        },
+        {
+          "no": 989,
+          "tr": "hoş geldin; karşılamak",
+          "ipucu": "w…",
+          "en": "welcome"
+        },
+        {
+          "no": 990,
+          "tr": "gülümsemek",
+          "ipucu": "s…",
+          "en": "smile"
+        },
+        {
+          "no": 991,
+          "tr": "iletişim",
+          "ipucu": "c…",
+          "en": "communication"
+        },
+        {
+          "no": 992,
+          "tr": "ajan, temsilci",
+          "ipucu": "a…",
+          "en": "agent"
+        },
+        {
+          "no": 993,
+          "tr": "geleneksel",
+          "ipucu": "t…",
+          "en": "traditional"
+        },
+        {
+          "no": 994,
+          "tr": "yerine koymak",
+          "ipucu": "r…",
+          "en": "replace"
+        },
+        {
+          "no": 995,
+          "tr": "yargıç",
+          "ipucu": "j…",
+          "en": "judge"
+        },
+        {
+          "no": 996,
+          "tr": "kendisi (kadın)",
+          "ipucu": "h…",
+          "en": "herself"
+        },
+        {
+          "no": 997,
+          "tr": "aniden",
+          "ipucu": "s…",
+          "en": "suddenly"
+        },
+        {
+          "no": 998,
+          "tr": "nesil",
+          "ipucu": "g…",
+          "en": "generation"
+        },
+        {
+          "no": 999,
+          "tr": "tahmin etmek (e...)",
+          "ipucu": "e…",
+          "en": "estimate"
+        },
+        {
+          "no": 1000,
+          "tr": "en sevilen",
+          "ipucu": "f…",
+          "en": "favorite"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 1 (1001–1100)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1004,
+          "tr": "duyurmak",
+          "ipucu": "a…",
+          "en": "announce"
+        },
+        {
+          "no": 1010,
+          "tr": "yapışmak; sopa",
+          "ipucu": "s…",
+          "en": "stick"
+        },
+        {
+          "no": 1012,
+          "tr": "zengin",
+          "ipucu": "r…",
+          "en": "rich"
+        },
+        {
+          "no": 1013,
+          "tr": "rüzgâr",
+          "ipucu": "w…",
+          "en": "wind"
+        },
+        {
+          "no": 1015,
+          "tr": "değiş tokuş",
+          "ipucu": "e…",
+          "en": "exchange"
+        },
+        {
+          "no": 1021,
+          "tr": "ılık, sıcak",
+          "ipucu": "w…",
+          "en": "warm"
+        },
+        {
+          "no": 1023,
+          "tr": "sahne",
+          "ipucu": "s…",
+          "en": "scene"
+        },
+        {
+          "no": 1024,
+          "tr": "yazar (w...)",
+          "ipucu": "w…",
+          "en": "writer"
+        },
+        {
+          "no": 1035,
+          "tr": "yenmek; vurmak",
+          "ipucu": "b…",
+          "en": "beat"
+        },
+        {
+          "no": 1049,
+          "tr": "bağlam",
+          "ipucu": "c…",
+          "en": "context"
+        },
+        {
+          "no": 1050,
+          "tr": "binmek (bisiklet, at)",
+          "ipucu": "r…",
+          "en": "ride"
+        },
+        {
+          "no": 1055,
+          "tr": "ekipman",
+          "ipucu": "e…",
+          "en": "equipment"
+        },
+        {
+          "no": 1064,
+          "tr": "teslim etmek",
+          "ipucu": "d…",
+          "en": "deliver"
+        },
+        {
+          "no": 1070,
+          "tr": "bilgilendirmek",
+          "ipucu": "i…",
+          "en": "inform"
+        },
+        {
+          "no": 1072,
+          "tr": "düz, dosdoğru",
+          "ipucu": "s…",
+          "en": "straight"
+        },
+        {
+          "no": 1074,
+          "tr": "son derece",
+          "ipucu": "h…",
+          "en": "highly"
+        },
+        {
+          "no": 1084,
+          "tr": "koleksiyon",
+          "ipucu": "c…",
+          "en": "collection"
+        },
+        {
+          "no": 1094,
+          "tr": "tutum",
+          "ipucu": "a…",
+          "en": "attitude"
+        },
+        {
+          "no": 1095,
+          "tr": "ucuz",
+          "ipucu": "c…",
+          "en": "cheap"
+        },
+        {
+          "no": 1097,
+          "tr": "bacak",
+          "ipucu": "l…",
+          "en": "leg"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 2 (1101–1200)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1106,
+          "tr": "hız",
+          "ipucu": "s…",
+          "en": "speed"
+        },
+        {
+          "no": 1107,
+          "tr": "siyaset",
+          "ipucu": "p…",
+          "en": "politics"
+        },
+        {
+          "no": 1108,
+          "tr": "cevap vermek (r...)",
+          "ipucu": "r…",
+          "en": "reply"
+        },
+        {
+          "no": 1115,
+          "tr": "kullanıcı",
+          "ipucu": "u…",
+          "en": "user"
+        },
+        {
+          "no": 1126,
+          "tr": "barış",
+          "ipucu": "p…",
+          "en": "peace"
+        },
+        {
+          "no": 1131,
+          "tr": "başlatmak, piyasaya sürmek",
+          "ipucu": "l…",
+          "en": "launch"
+        },
+        {
+          "no": 1135,
+          "tr": "kuru",
+          "ipucu": "d…",
+          "en": "dry"
+        },
+        {
+          "no": 1137,
+          "tr": "kurum",
+          "ipucu": "i…",
+          "en": "institution"
+        },
+        {
+          "no": 1142,
+          "tr": "heyecanlandırmak",
+          "ipucu": "e…",
+          "en": "excite"
+        },
+        {
+          "no": 1144,
+          "tr": "önem",
+          "ipucu": "i…",
+          "en": "importance"
+        },
+        {
+          "no": 1160,
+          "tr": "emek, işgücü",
+          "ipucu": "l…",
+          "en": "labor"
+        },
+        {
+          "no": 1161,
+          "tr": "yüzey",
+          "ipucu": "s…",
+          "en": "surface"
+        },
+        {
+          "no": 1162,
+          "tr": "kütüphane",
+          "ipucu": "l…",
+          "en": "library"
+        },
+        {
+          "no": 1173,
+          "tr": "seçmek (s...)",
+          "ipucu": "s…",
+          "en": "select"
+        },
+        {
+          "no": 1176,
+          "tr": "nehir",
+          "ipucu": "r…",
+          "en": "river"
+        },
+        {
+          "no": 1185,
+          "tr": "tüm (e...)",
+          "ipucu": "e…",
+          "en": "entire"
+        },
+        {
+          "no": 1187,
+          "tr": "kalabalık",
+          "ipucu": "c…",
+          "en": "crowd"
+        },
+        {
+          "no": 1193,
+          "tr": "sekreter",
+          "ipucu": "s…",
+          "en": "secretary"
+        },
+        {
+          "no": 1197,
+          "tr": "yaymak",
+          "ipucu": "s…",
+          "en": "spread"
+        },
+        {
+          "no": 1198,
+          "tr": "nükleer",
+          "ipucu": "n…",
+          "en": "nuclear"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 3 (1201–1300)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1207,
+          "tr": "kıdemli",
+          "ipucu": "s…",
+          "en": "senior"
+        },
+        {
+          "no": 1208,
+          "tr": "fotoğraf",
+          "ipucu": "p…",
+          "en": "photo"
+        },
+        {
+          "no": 1217,
+          "tr": "futbol",
+          "ipucu": "f…",
+          "en": "football"
+        },
+        {
+          "no": 1234,
+          "tr": "ders (l...)",
+          "ipucu": "l…",
+          "en": "lesson"
+        },
+        {
+          "no": 1239,
+          "tr": "başarısızlık",
+          "ipucu": "f…",
+          "en": "failure"
+        },
+        {
+          "no": 1240,
+          "tr": "program, takvim",
+          "ipucu": "s…",
+          "en": "schedule"
+        },
+        {
+          "no": 1242,
+          "tr": "dip, alt",
+          "ipucu": "b…",
+          "en": "bottom"
+        },
+        {
+          "no": 1248,
+          "tr": "evlilik",
+          "ipucu": "m…",
+          "en": "marriage"
+        },
+        {
+          "no": 1251,
+          "tr": "iş arkadaşı",
+          "ipucu": "c…",
+          "en": "colleague"
+        },
+        {
+          "no": 1252,
+          "tr": "çanta",
+          "ipucu": "b…",
+          "en": "bag"
+        },
+        {
+          "no": 1253,
+          "tr": "tekrarlamak",
+          "ipucu": "r…",
+          "en": "repeat"
+        },
+        {
+          "no": 1254,
+          "tr": "eşit",
+          "ipucu": "e…",
+          "en": "equal"
+        },
+        {
+          "no": 1266,
+          "tr": "ayarlamak, düzenlemek (a...)",
+          "ipucu": "a…",
+          "en": "arrange"
+        },
+        {
+          "no": 1267,
+          "tr": "plan, düzen (s...)",
+          "ipucu": "s…",
+          "en": "scheme"
+        },
+        {
+          "no": 1269,
+          "tr": "maalesef",
+          "ipucu": "u…",
+          "en": "unfortunately"
+        },
+        {
+          "no": 1275,
+          "tr": "bölüm (kitap)",
+          "ipucu": "c…",
+          "en": "chapter"
+        },
+        {
+          "no": 1282,
+          "tr": "ilk, başlangıç",
+          "ipucu": "i…",
+          "en": "initial"
+        },
+        {
+          "no": 1284,
+          "tr": "öneri",
+          "ipucu": "s…",
+          "en": "suggestion"
+        },
+        {
+          "no": 1293,
+          "tr": "şu anda",
+          "ipucu": "c…",
+          "en": "currently"
+        },
+        {
+          "no": 1294,
+          "tr": "istihdam etmek",
+          "ipucu": "e…",
+          "en": "employ"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 4 (1301–1400)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1302,
+          "tr": "kriz",
+          "ipucu": "c…",
+          "en": "crisis"
+        },
+        {
+          "no": 1324,
+          "tr": "zıplamak",
+          "ipucu": "j…",
+          "en": "jump"
+        },
+        {
+          "no": 1325,
+          "tr": "silah",
+          "ipucu": "w…",
+          "en": "weapon"
+        },
+        {
+          "no": 1329,
+          "tr": "ilçe, semt",
+          "ipucu": "d…",
+          "en": "district"
+        },
+        {
+          "no": 1335,
+          "tr": "gerçek, asıl (a...)",
+          "ipucu": "a…",
+          "en": "actual"
+        },
+        {
+          "no": 1339,
+          "tr": "nakit",
+          "ipucu": "c…",
+          "en": "cash"
+        },
+        {
+          "no": 1343,
+          "tr": "deney",
+          "ipucu": "e…",
+          "en": "experiment"
+        },
+        {
+          "no": 1351,
+          "tr": "gelir (r...)",
+          "ipucu": "r…",
+          "en": "revenue"
+        },
+        {
+          "no": 1355,
+          "tr": "sonuca varmak",
+          "ipucu": "c…",
+          "en": "conclude"
+        },
+        {
+          "no": 1360,
+          "tr": "çevresel",
+          "ipucu": "e…",
+          "en": "environmental"
+        },
+        {
+          "no": 1364,
+          "tr": "ses düzeyi; hacim",
+          "ipucu": "v…",
+          "en": "volume"
+        },
+        {
+          "no": 1365,
+          "tr": "konum (l...)",
+          "ipucu": "l…",
+          "en": "location"
+        },
+        {
+          "no": 1370,
+          "tr": "memnun",
+          "ipucu": "g…",
+          "en": "glad"
+        },
+        {
+          "no": 1381,
+          "tr": "yumurta",
+          "ipucu": "e…",
+          "en": "egg"
+        },
+        {
+          "no": 1382,
+          "tr": "konser",
+          "ipucu": "c…",
+          "en": "concert"
+        },
+        {
+          "no": 1386,
+          "tr": "dikkatlice",
+          "ipucu": "c…",
+          "en": "carefully"
+        },
+        {
+          "no": 1387,
+          "tr": "paketlemek, bavul hazırlamak",
+          "ipucu": "p…",
+          "en": "pack"
+        },
+        {
+          "no": 1391,
+          "tr": "yüzmek",
+          "ipucu": "s…",
+          "en": "swim"
+        },
+        {
+          "no": 1394,
+          "tr": "döngü",
+          "ipucu": "c…",
+          "en": "cycle"
+        },
+        {
+          "no": 1398,
+          "tr": "ziyaretçi",
+          "ipucu": "v…",
+          "en": "visitor"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 5 (1401–1500)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1405,
+          "tr": "tarihi",
+          "ipucu": "h…",
+          "en": "historical"
+        },
+        {
+          "no": 1416,
+          "tr": "tehlike",
+          "ipucu": "d…",
+          "en": "danger"
+        },
+        {
+          "no": 1417,
+          "tr": "bomba",
+          "ipucu": "b…",
+          "en": "bomb"
+        },
+        {
+          "no": 1421,
+          "tr": "incitmek, acımak",
+          "ipucu": "h…",
+          "en": "hurt"
+        },
+        {
+          "no": 1422,
+          "tr": "konsey, meclis",
+          "ipucu": "c…",
+          "en": "council"
+        },
+        {
+          "no": 1431,
+          "tr": "herhangi biri (a...body)",
+          "ipucu": "a…",
+          "en": "anybody"
+        },
+        {
+          "no": 1434,
+          "tr": "tırmanmak",
+          "ipucu": "c…",
+          "en": "climb"
+        },
+        {
+          "no": 1444,
+          "tr": "vesile, özel gün",
+          "ipucu": "o…",
+          "en": "occasion"
+        },
+        {
+          "no": 1453,
+          "tr": "altın",
+          "ipucu": "g…",
+          "en": "gold"
+        },
+        {
+          "no": 1455,
+          "tr": "yük",
+          "ipucu": "l…",
+          "en": "load"
+        },
+        {
+          "no": 1458,
+          "tr": "teknik",
+          "ipucu": "t…",
+          "en": "technical"
+        },
+        {
+          "no": 1461,
+          "tr": "cilt, deri",
+          "ipucu": "s…",
+          "en": "skin"
+        },
+        {
+          "no": 1468,
+          "tr": "katılmak (p...)",
+          "ipucu": "p…",
+          "en": "participate"
+        },
+        {
+          "no": 1472,
+          "tr": "kapasite",
+          "ipucu": "c…",
+          "en": "capacity"
+        },
+        {
+          "no": 1482,
+          "tr": "kaçmak",
+          "ipucu": "e…",
+          "en": "escape"
+        },
+        {
+          "no": 1487,
+          "tr": "bileşen",
+          "ipucu": "c…",
+          "en": "component"
+        },
+        {
+          "no": 1489,
+          "tr": "avukat",
+          "ipucu": "l…",
+          "en": "lawyer"
+        },
+        {
+          "no": 1490,
+          "tr": "şüphelenmek; şüpheli",
+          "ipucu": "s…",
+          "en": "suspect"
+        },
+        {
+          "no": 1492,
+          "tr": "tarif, tanım",
+          "ipucu": "d…",
+          "en": "description"
+        },
+        {
+          "no": 1493,
+          "tr": "güven (özgüven)",
+          "ipucu": "c…",
+          "en": "confidence"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 6 (1501–1600)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1503,
+          "tr": "parmak",
+          "ipucu": "f…",
+          "en": "finger"
+        },
+        {
+          "no": 1506,
+          "tr": "liderlik",
+          "ipucu": "l…",
+          "en": "leadership"
+        },
+        {
+          "no": 1510,
+          "tr": "parlak",
+          "ipucu": "b…",
+          "en": "bright"
+        },
+        {
+          "no": 1524,
+          "tr": "hayrete düşürmek",
+          "ipucu": "a…",
+          "en": "amaze"
+        },
+        {
+          "no": 1527,
+          "tr": "orman",
+          "ipucu": "f…",
+          "en": "forest"
+        },
+        {
+          "no": 1529,
+          "tr": "kök",
+          "ipucu": "r…",
+          "en": "root"
+        },
+        {
+          "no": 1533,
+          "tr": "soruşturmak",
+          "ipucu": "i…",
+          "en": "investigate"
+        },
+        {
+          "no": 1538,
+          "tr": "arkadaş canlısı",
+          "ipucu": "f…",
+          "en": "friendly"
+        },
+        {
+          "no": 1540,
+          "tr": "sağlama, hüküm",
+          "ipucu": "p…",
+          "en": "provision"
+        },
+        {
+          "no": 1543,
+          "tr": "ihraç etmek",
+          "ipucu": "e…",
+          "en": "export"
+        },
+        {
+          "no": 1552,
+          "tr": "birleşim",
+          "ipucu": "c…",
+          "en": "combination"
+        },
+        {
+          "no": 1556,
+          "tr": "usta",
+          "ipucu": "m…",
+          "en": "master"
+        },
+        {
+          "no": 1564,
+          "tr": "büyük ölçüde",
+          "ipucu": "l…",
+          "en": "largely"
+        },
+        {
+          "no": 1567,
+          "tr": "atış",
+          "ipucu": "s…",
+          "en": "shot"
+        },
+        {
+          "no": 1570,
+          "tr": "garanti",
+          "ipucu": "g…",
+          "en": "guarantee"
+        },
+        {
+          "no": 1579,
+          "tr": "atmosfer",
+          "ipucu": "a…",
+          "en": "atmosphere"
+        },
+        {
+          "no": 1582,
+          "tr": "özellik (c...)",
+          "ipucu": "c…",
+          "en": "characteristic"
+        },
+        {
+          "no": 1584,
+          "tr": "güvenmek (... on)",
+          "ipucu": "r…",
+          "en": "rely"
+        },
+        {
+          "no": 1587,
+          "tr": "kimlik",
+          "ipucu": "i…",
+          "en": "identity"
+        },
+        {
+          "no": 1590,
+          "tr": "ciddi şekilde",
+          "ipucu": "s…",
+          "en": "seriously"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 7 (1601–1700)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1603,
+          "tr": "gençlik",
+          "ipucu": "y…",
+          "en": "youth"
+        },
+        {
+          "no": 1604,
+          "tr": "kilit",
+          "ipucu": "l…",
+          "en": "lock"
+        },
+        {
+          "no": 1608,
+          "tr": "kutlamak",
+          "ipucu": "c…",
+          "en": "celebrate"
+        },
+        {
+          "no": 1613,
+          "tr": "ithal etmek",
+          "ipucu": "i…",
+          "en": "import"
+        },
+        {
+          "no": 1626,
+          "tr": "sonuç (o...)",
+          "ipucu": "o…",
+          "en": "outcome"
+        },
+        {
+          "no": 1629,
+          "tr": "ortaya çıkmak (a...)",
+          "ipucu": "a…",
+          "en": "arise"
+        },
+        {
+          "no": 1631,
+          "tr": "iyileşmek",
+          "ipucu": "r…",
+          "en": "recover"
+        },
+        {
+          "no": 1632,
+          "tr": "baba (gündelik)",
+          "ipucu": "d…",
+          "en": "dad"
+        },
+        {
+          "no": 1634,
+          "tr": "ilan etmek",
+          "ipucu": "d…",
+          "en": "declare"
+        },
+        {
+          "no": 1635,
+          "tr": "emekli olmak",
+          "ipucu": "r…",
+          "en": "retire"
+        },
+        {
+          "no": 1640,
+          "tr": "meyve",
+          "ipucu": "f…",
+          "en": "fruit"
+        },
+        {
+          "no": 1641,
+          "tr": "analiz etmek",
+          "ipucu": "a…",
+          "en": "analyze"
+        },
+        {
+          "no": 1643,
+          "tr": "posta",
+          "ipucu": "m…",
+          "en": "mail"
+        },
+        {
+          "no": 1646,
+          "tr": "sıradan",
+          "ipucu": "o…",
+          "en": "ordinary"
+        },
+        {
+          "no": 1651,
+          "tr": "vizyon, görme",
+          "ipucu": "v…",
+          "en": "vision"
+        },
+        {
+          "no": 1652,
+          "tr": "kişilik",
+          "ipucu": "p…",
+          "en": "personality"
+        },
+        {
+          "no": 1660,
+          "tr": "indirim",
+          "ipucu": "d…",
+          "en": "discount"
+        },
+        {
+          "no": 1663,
+          "tr": "oran (p...)",
+          "ipucu": "p…",
+          "en": "proportion"
+        },
+        {
+          "no": 1678,
+          "tr": "kedi",
+          "ipucu": "c…",
+          "en": "cat"
+        },
+        {
+          "no": 1685,
+          "tr": "zayıf",
+          "ipucu": "w…",
+          "en": "weak"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 8 (1701–1800)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1706,
+          "tr": "yasaklamak",
+          "ipucu": "b…",
+          "en": "ban"
+        },
+        {
+          "no": 1711,
+          "tr": "sık sık (f...)",
+          "ipucu": "f…",
+          "en": "frequently"
+        },
+        {
+          "no": 1713,
+          "tr": "yardımcı",
+          "ipucu": "h…",
+          "en": "helpful"
+        },
+        {
+          "no": 1717,
+          "tr": "izlenim",
+          "ipucu": "i…",
+          "en": "impression"
+        },
+        {
+          "no": 1720,
+          "tr": "gökyüzü",
+          "ipucu": "s…",
+          "en": "sky"
+        },
+        {
+          "no": 1728,
+          "tr": "kıyı",
+          "ipucu": "c…",
+          "en": "coast"
+        },
+        {
+          "no": 1741,
+          "tr": "grafik, çizelge",
+          "ipucu": "c…",
+          "en": "chart"
+        },
+        {
+          "no": 1742,
+          "tr": "eklemek (dosya)",
+          "ipucu": "a…",
+          "en": "attach"
+        },
+        {
+          "no": 1747,
+          "tr": "kabul etmek (a...)",
+          "ipucu": "a…",
+          "en": "acknowledge"
+        },
+        {
+          "no": 1749,
+          "tr": "doğu",
+          "ipucu": "e…",
+          "en": "east"
+        },
+        {
+          "no": 1753,
+          "tr": "bu arada",
+          "ipucu": "m…",
+          "en": "meanwhile"
+        },
+        {
+          "no": 1759,
+          "tr": "inşa etmek (c...)",
+          "ipucu": "c…",
+          "en": "construct"
+        },
+        {
+          "no": 1765,
+          "tr": "düzine",
+          "ipucu": "d…",
+          "en": "dozen"
+        },
+        {
+          "no": 1771,
+          "tr": "mülk, emlak",
+          "ipucu": "e…",
+          "en": "estate"
+        },
+        {
+          "no": 1773,
+          "tr": "maruz bırakmak",
+          "ipucu": "e…",
+          "en": "expose"
+        },
+        {
+          "no": 1775,
+          "tr": "kapatmak (s...)",
+          "ipucu": "s…",
+          "en": "shut"
+        },
+        {
+          "no": 1777,
+          "tr": "çözmek (r...)",
+          "ipucu": "r…",
+          "en": "resolve"
+        },
+        {
+          "no": 1782,
+          "tr": "kalıcı",
+          "ipucu": "p…",
+          "en": "permanent"
+        },
+        {
+          "no": 1789,
+          "tr": "süt",
+          "ipucu": "m…",
+          "en": "milk"
+        },
+        {
+          "no": 1792,
+          "tr": "önceki (p...)",
+          "ipucu": "p…",
+          "en": "prior"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 9 (1801–1900)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1804,
+          "tr": "yapımcı",
+          "ipucu": "p…",
+          "en": "producer"
+        },
+        {
+          "no": 1808,
+          "tr": "çocukluk",
+          "ipucu": "c…",
+          "en": "childhood"
+        },
+        {
+          "no": 1812,
+          "tr": "politikacı",
+          "ipucu": "p…",
+          "en": "politician"
+        },
+        {
+          "no": 1816,
+          "tr": "maaş",
+          "ipucu": "s…",
+          "en": "salary"
+        },
+        {
+          "no": 1825,
+          "tr": "gerçekten (t...)",
+          "ipucu": "t…",
+          "en": "truly"
+        },
+        {
+          "no": 1832,
+          "tr": "uçak (a...)",
+          "ipucu": "a…",
+          "en": "aircraft"
+        },
+        {
+          "no": 1835,
+          "tr": "varlık",
+          "ipucu": "e…",
+          "en": "existence"
+        },
+        {
+          "no": 1837,
+          "tr": "panel",
+          "ipucu": "p…",
+          "en": "panel"
+        },
+        {
+          "no": 1841,
+          "tr": "en fazla",
+          "ipucu": "m…",
+          "en": "maximum"
+        },
+        {
+          "no": 1842,
+          "tr": "etkili şekilde",
+          "ipucu": "e…",
+          "en": "effectively"
+        },
+        {
+          "no": 1843,
+          "tr": "başka yerde",
+          "ipucu": "e…",
+          "en": "elsewhere"
+        },
+        {
+          "no": 1854,
+          "tr": "patron",
+          "ipucu": "b…",
+          "en": "boss"
+        },
+        {
+          "no": 1865,
+          "tr": "cep",
+          "ipucu": "p…",
+          "en": "pocket"
+        },
+        {
+          "no": 1868,
+          "tr": "gözlem",
+          "ipucu": "o…",
+          "en": "observation"
+        },
+        {
+          "no": 1873,
+          "tr": "alışılmadık",
+          "ipucu": "u…",
+          "en": "unusual"
+        },
+        {
+          "no": 1877,
+          "tr": "etkileşim",
+          "ipucu": "i…",
+          "en": "interaction"
+        },
+        {
+          "no": 1887,
+          "tr": "başkanlık ile ilgili",
+          "ipucu": "p…",
+          "en": "presidential"
+        },
+        {
+          "no": 1891,
+          "tr": "acil durum",
+          "ipucu": "e…",
+          "en": "emergency"
+        },
+        {
+          "no": 1897,
+          "tr": "kaymak",
+          "ipucu": "s…",
+          "en": "slide"
+        },
+        {
+          "no": 1900,
+          "tr": "göğüs",
+          "ipucu": "b…",
+          "en": "breast"
+        }
+      ]
+    },
+    {
+      "ad": "Örneklem 10 (1901–2000)",
+      "kisim": "B",
+      "maddeler": [
+        {
+          "no": 1903,
+          "tr": "konaklama",
+          "ipucu": "a…",
+          "en": "accommodation"
+        },
+        {
+          "no": 1915,
+          "tr": "bahane",
+          "ipucu": "e…",
+          "en": "excuse"
+        },
+        {
+          "no": 1916,
+          "tr": "kısmen",
+          "ipucu": "p…",
+          "en": "partly"
+        },
+        {
+          "no": 1927,
+          "tr": "matematik",
+          "ipucu": "m…",
+          "en": "mathematics"
+        },
+        {
+          "no": 1928,
+          "tr": "üst",
+          "ipucu": "u…",
+          "en": "upper"
+        },
+        {
+          "no": 1937,
+          "tr": "sallanmak",
+          "ipucu": "s…",
+          "en": "swing"
+        },
+        {
+          "no": 1938,
+          "tr": "hastalık (i...)",
+          "ipucu": "i…",
+          "en": "illness"
+        },
+        {
+          "no": 1950,
+          "tr": "kar",
+          "ipucu": "s…",
+          "en": "snow"
+        },
+        {
+          "no": 1954,
+          "tr": "öncelikle",
+          "ipucu": "p…",
+          "en": "primarily"
+        },
+        {
+          "no": 1956,
+          "tr": "eleştiri",
+          "ipucu": "c…",
+          "en": "criticism"
+        },
+        {
+          "no": 1965,
+          "tr": "terk etmek",
+          "ipucu": "a…",
+          "en": "abandon"
+        },
+        {
+          "no": 1971,
+          "tr": "büyük sevinç",
+          "ipucu": "d…",
+          "en": "delight"
+        },
+        {
+          "no": 1974,
+          "tr": "yaslanmak",
+          "ipucu": "l…",
+          "en": "lean"
+        },
+        {
+          "no": 1976,
+          "tr": "farklı olmak",
+          "ipucu": "d…",
+          "en": "differ"
+        },
+        {
+          "no": 1979,
+          "tr": "bisiklet",
+          "ipucu": "b…",
+          "en": "bike"
+        },
+        {
+          "no": 1984,
+          "tr": "işsizlik",
+          "ipucu": "u…",
+          "en": "unemployment"
+        },
+        {
+          "no": 1986,
+          "tr": "ekin, mahsul",
+          "ipucu": "c…",
+          "en": "crop"
+        },
+        {
+          "no": 1997,
+          "tr": "küçük, önemsiz",
+          "ipucu": "m…",
+          "en": "minor"
+        },
+        {
+          "no": 1999,
+          "tr": "fırtına",
+          "ipucu": "s…",
+          "en": "storm"
+        },
+        {
+          "no": 2000,
+          "tr": "kalın",
+          "ipucu": "t…",
+          "en": "thick"
+        }
+      ]
+    }
+  ]
+}

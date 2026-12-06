@@ -1,0 +1,428 @@
+{
+  "_not": "Bu dosya scripts/plan-uret.mjs ile üretilir. Elle düzenleme; kaynağı docs/metot/02-mufredat.md ve ogrenci/kaynaklar.md.",
+  "cando": [
+    {
+      "kod": "CD1",
+      "metin": "Bir deneyimi ya da olayı sıralı ve bağlı cümlelerle anlatırım (ne oldu, ne zaman, neden, nasıl hissettim).",
+      "olcumGorevi": "2 dk sesli anlatı + 120 kelimelik yazılı anlatı"
+    },
+    {
+      "kod": "CD2",
+      "metin": "Tanıdık bir konuda görüşümü söyler, kısaca gerekçelendirir, karşı görüşü anarım.",
+      "olcumGorevi": "150 kelimelik görüş paragrafı + Claude'la 5 dk tartışma"
+    },
+    {
+      "kod": "CD3",
+      "metin": "Arkadaşa ve yarı resmî bir muhataba kısa e-posta yazarım (haber, davet, istek, şikâyet).",
+      "olcumGorevi": "2 e-posta: biri kişisel, biri yarı resmî"
+    },
+    {
+      "kod": "CD4",
+      "metin": "Planlarımı, niyetlerimi ve hedeflerimi anlatır, nedenini söylerim.",
+      "olcumGorevi": "2 dk sesli anlatım"
+    }
+  ],
+  "haftalar": [
+    {
+      "no": 1,
+      "cando": [],
+      "candoMetin": "A2+",
+      "yapi": "Present simple: olumsuz ve soru (do/does), sıklık zarfları",
+      "baglama": "and, but, or",
+      "aktarim": "do-support, -s eki",
+      "yazi": "Kendini ve gününü anlatan paragraf (80–100 kelime)",
+      "senaryo": "Yeni biriyle tanışma: iş, rutin, hobiler",
+      "okuma": "Bir insanın günlük rutini",
+      "yeniKart": 5,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S01E01",
+        "gorev11": "S01E02"
+      },
+      "model": {
+        "kod": "L1-16",
+        "baslik": "Where Are You From?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html"
+      },
+      "modelNeden": "Sokak röportajı: gerçek kişilere \"Where are you from?\" ve takip soruları",
+      "modelYedek": {
+        "kod": "L1-2",
+        "baslik": "Hello, I'm Anna!",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html"
+      },
+      "shadowing": {
+        "kod": "L1-16",
+        "baslik": "Where Are You From?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html"
+      }
+    },
+    {
+      "no": 2,
+      "cando": [
+        "CD1"
+      ],
+      "candoMetin": "CD1",
+      "yapi": "Past simple: düzenli/düzensiz, olumsuz, soru",
+      "baglama": "first, then, after that, finally",
+      "aktarim": "düzensiz fiil, did + yalın fiil",
+      "yazi": "Geçen hafta sonu (100 kelime, sıralı)",
+      "senaryo": "Arkadaşa hafta sonunu anlatma, onun sorularını yanıtlama",
+      "okuma": "Kısa bir seyahat anlatısı",
+      "yeniKart": 8,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S01E03",
+        "gorev11": "S01E04"
+      },
+      "model": {
+        "kod": "L1-24",
+        "baslik": "Yesterday Was Amazing!",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-24-yesterday-was-amazing/3439164.html"
+      },
+      "modelNeden": "Past simple anlatı; metinde şimdiki ve geçmiş biçimler yan yana",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L1-24",
+        "baslik": "Yesterday Was Amazing!",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-24-yesterday-was-amazing/3439164.html"
+      }
+    },
+    {
+      "no": 3,
+      "cando": [
+        "CD1"
+      ],
+      "candoMetin": "CD1",
+      "yapi": "Past simple + zaman cümleciği",
+      "baglama": "when, before, after (+ virgül kuralı)",
+      "aktarim": "artikel a/an/the",
+      "yazi": "Bir anı: \"Unutamadığım bir gün\" (120 kelime)",
+      "senaryo": "Bir anıyı anlatma; dinleyen ayrıntı soruyor",
+      "okuma": "Bir olay haberi (VOA seviyeli)",
+      "yeniKart": 8,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S01E05",
+        "gorev11": "S01E06"
+      },
+      "model": {
+        "kod": "L1-29",
+        "baslik": "A Long Time Ago",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-29-a-long-time-ago/3509519.html"
+      },
+      "modelNeden": "Çocukluk anıları, \"When I was a kid…\"",
+      "modelYedek": {
+        "kod": "L2-15",
+        "baslik": "Before and After",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-15-before-after/4159057.html",
+        "not": "when/before/after ders sayfasında açıkça işleniyor"
+      },
+      "shadowing": {
+        "kod": "L1-29",
+        "baslik": "A Long Time Ago",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-29-a-long-time-ago/3509519.html"
+      }
+    },
+    {
+      "no": 4,
+      "cando": [
+        "CD1",
+        "CD3"
+      ],
+      "candoMetin": "CD1, CD3",
+      "yapi": "Present perfect (ever/never, deneyim) vs past simple",
+      "baglama": "because, so",
+      "aktarim": "present perfect ↔ \"-dim/-miştim\" karışıklığı",
+      "yazi": "Arkadaşa e-posta: son zamanlarda neler yaptın (120 kelime)",
+      "senaryo": "\"Have you ever…?\" deneyim sohbeti",
+      "okuma": "Biri hakkında deneyim yazısı",
+      "yeniKart": 10,
+      "olcum": {
+        "tur": "Hafif kontrol",
+        "ayrinti": "20 öğelik kelime üretim testi, can-do öz değerlendirmesi (~10 dk)"
+      },
+      "dizi": {
+        "gorev5": "S01E07",
+        "gorev11": "S01E08"
+      },
+      "model": {
+        "kod": "L1-48",
+        "baslik": "Have You Ever …?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-48-have-you-ever/3753664.html"
+      },
+      "modelNeden": "Present perfect: \"Have you ever seen…?\", \"I've never been to…\"",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L1-48",
+        "baslik": "Have You Ever …?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-48-have-you-ever/3753664.html"
+      }
+    },
+    {
+      "no": 5,
+      "cando": [
+        "CD4",
+        "CD3"
+      ],
+      "candoMetin": "CD4, CD3",
+      "yapi": "Gelecek: going to (plan), present continuous (ayarlanmış), will (anlık karar, tahmin)",
+      "baglama": "so, because + bağlam tekrarı",
+      "aktarim": "will / going to ayrımı",
+      "yazi": "Davet e-postası: plan, saat, yer, neden (120 kelime)",
+      "senaryo": "Arkadaşla hafta sonu planı yapma, teklif ve red",
+      "okuma": "Bir etkinlik duyurusu",
+      "yeniKart": 10,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S01E09",
+        "gorev11": "S01E10"
+      },
+      "model": {
+        "kod": "L1-17",
+        "baslik": "Are You Free on Friday?",
+        "url": "https://learningenglish.voanews.com/a/are-you-free-on-friday-lets-learn-english/3355785.html"
+      },
+      "modelNeden": "Davet, kabul, \"I'm busy\" ile red, \"going to\"",
+      "modelYedek": {
+        "kod": "L1-21",
+        "baslik": "Can You Come to the Party?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-21-can-you-come-to-the-party/3406732.html"
+      },
+      "shadowing": {
+        "kod": "L1-17",
+        "baslik": "Are You Free on Friday?",
+        "url": "https://learningenglish.voanews.com/a/are-you-free-on-friday-lets-learn-english/3355785.html"
+      }
+    },
+    {
+      "no": 6,
+      "cando": [],
+      "candoMetin": "Tekrar",
+      "yapi": "Karışık tekrar: past, present perfect, gelecek; hafta 1–5 bağlaçları cümle birleştirmede",
+      "baglama": "—",
+      "aktarim": "hata defterinin ilk 3 türü",
+      "yazi": "Ölçüm yazısı: anlatı (CD1) + kısa e-posta (CD3)",
+      "senaryo": "Ölçüm konuşması: 2 dk anlatı + 2 dk plan (CD4)",
+      "okuma": "Hafta 1–5 metinlerinden biri, hızlı okuma",
+      "yeniKart": 10,
+      "olcum": {
+        "tur": "Ara ölçüm",
+        "ayrinti": "CD1, CD3, CD4 görevleri; hata defterindeki türlerin sıklığı"
+      },
+      "dizi": {
+        "gorev5": "S01E11",
+        "gorev11": "S01E12"
+      },
+      "model": null,
+      "modelNeden": "—",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L2-15",
+        "baslik": "Before and After",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-15-before-after/4159057.html",
+        "not": "hafta 1–5 yapılarının tekrarı"
+      }
+    },
+    {
+      "no": 7,
+      "cando": [
+        "CD1"
+      ],
+      "candoMetin": "CD1 alt yapı",
+      "yapi": "Tanımlayıcı ilgi cümlesi: who, that, which, where",
+      "baglama": "who / that / which ile iki cümleyi birleştirme",
+      "aktarim": "ilgi cümlesinin yeri (Türkçe ön-ad \"-en/-dığı\" karşılaştırması)",
+      "yazi": "Bir kişiyi ya da yeri tanıtma (130 kelime)",
+      "senaryo": "Bir yeri/kişiyi tarif et, dinleyen tahmin etsin",
+      "okuma": "Bir şehir ya da mekân tanıtımı",
+      "yeniKart": 10,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S01E13",
+        "gorev11": "S02E01"
+      },
+      "model": {
+        "kod": "L1-15",
+        "baslik": "I Love People-Watching!",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-15-i-love-people-watching/3343720.html",
+        "not": "kişi"
+      },
+      "modelNeden": "Boy, saç, göz tarifi",
+      "modelYedek": {
+        "kod": "L1-11",
+        "baslik": "This Is My Neighborhood",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html",
+        "not": "yer"
+      },
+      "shadowing": {
+        "kod": "L1-15",
+        "baslik": "I Love People-Watching!",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-15-i-love-people-watching/3343720.html",
+        "not": "kişi"
+      }
+    },
+    {
+      "no": 8,
+      "cando": [
+        "CD2"
+      ],
+      "candoMetin": "CD2",
+      "yapi": "Karşılaştırma ve üstünlük; should, have to",
+      "baglama": "I think, in my opinion, for example",
+      "aktarim": "more + sıfat-er karışması",
+      "yazi": "Görüş paragrafı: iki seçenek karşılaştırması (130 kelime)",
+      "senaryo": "Tavsiye isteme ve verme (iş, telefon, şehir seçimi)",
+      "okuma": "Kısa bir karşılaştırma yazısı",
+      "yeniKart": 10,
+      "olcum": {
+        "tur": "Hafif kontrol",
+        "ayrinti": "4. haftanın aynısı"
+      },
+      "dizi": {
+        "gorev5": "S02E02",
+        "gorev11": "S02E03"
+      },
+      "model": {
+        "kod": "L1-44",
+        "baslik": "Making Healthy Choices",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-44-making-healthy-choices/3688552.html"
+      },
+      "modelNeden": "should, must, mustn't. Eksik: karşılaştırma (more/-er) bu derste yok; kalıp listesine paket ekler",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L1-44",
+        "baslik": "Making Healthy Choices",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-44-making-healthy-choices/3688552.html"
+      }
+    },
+    {
+      "no": 9,
+      "cando": [
+        "CD2"
+      ],
+      "candoMetin": "CD2",
+      "yapi": "Birinci koşul (if + present, will)",
+      "baglama": "although, however, on the other hand",
+      "aktarim": "if cümlesinde will kullanma",
+      "yazi": "Görüş + gerekçe + karşı görüş (150 kelime)",
+      "senaryo": "Katılıyorum/katılmıyorum tartışması, gerekçeyle",
+      "okuma": "Bir köşe yazısı (seviyeli)",
+      "yeniKart": 10,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S02E04",
+        "gorev11": "S02E05"
+      },
+      "model": {
+        "kod": "L1-37",
+        "baslik": "Let's Agree to Disagree",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-37-lets-agree-to-disagree/3574029.html"
+      },
+      "modelNeden": "\"I agree\", \"I disagree\", \"I think\"",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L1-37",
+        "baslik": "Let's Agree to Disagree",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-37-lets-agree-to-disagree/3574029.html"
+      }
+    },
+    {
+      "no": 10,
+      "cando": [
+        "CD1"
+      ],
+      "candoMetin": "CD1",
+      "yapi": "Past continuous + past simple (arka plan + olay)",
+      "baglama": "while, as soon as, when",
+      "aktarim": "was/were + -ing ile past simple seçimi",
+      "yazi": "Hikâye: başına gelen beklenmedik bir olay (150 kelime)",
+      "senaryo": "Bir olayı anlat; 4/3/2 ile ikinci tur",
+      "okuma": "Kısa bir hikâye",
+      "yeniKart": 10,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S02E06",
+        "gorev11": "S02E07"
+      },
+      "model": {
+        "kod": "L1-42",
+        "baslik": "I Was Minding My Own Business",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-42-i-was-minding-my-own-business/3647264.html"
+      },
+      "modelNeden": "Beklenmedik olay; \"While I was running, I tripped and fell\"",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L1-42",
+        "baslik": "I Was Minding My Own Business",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-42-i-was-minding-my-own-business/3647264.html"
+      }
+    },
+    {
+      "no": 11,
+      "cando": [
+        "CD3"
+      ],
+      "candoMetin": "CD3",
+      "yapi": "Kibar istek ve öneri: could, would, would like; I'd like to…",
+      "baglama": "so that, in order to",
+      "aktarim": "doğrudan Türkçe çeviri kibarlığı (\"I want…\")",
+      "yazi": "Yarı resmî e-posta: istek ya da şikâyet (150 kelime)",
+      "senaryo": "Bir hizmette sorun çözme (otel, kargo, servis)",
+      "okuma": "Resmî bir duyuru ya da kurallar metni",
+      "yeniKart": 10,
+      "olcum": null,
+      "dizi": {
+        "gorev5": "S02E08",
+        "gorev11": "S02E09"
+      },
+      "model": {
+        "kod": "Everyday Grammar",
+        "baslik": "How to Make a Complaint in English",
+        "url": "https://learningenglish.voanews.com/a/how-to-make-a-complaint-in-english/4657004.html",
+        "not": "yalnız ses, 2018"
+      },
+      "modelNeden": "Kibar şikâyet: sorun, his, istek. \"Could I please speak with the manager?\" Kuru temizlemecide sorun diyaloğu",
+      "modelYedek": {
+        "kod": "L1-46",
+        "baslik": "May I Borrow That?",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-46-may-i-borrow-that/3723588.html",
+        "not": "kibar istek"
+      },
+      "shadowing": {
+        "kod": "Everyday Grammar",
+        "baslik": "How to Make a Complaint in English",
+        "url": "https://learningenglish.voanews.com/a/how-to-make-a-complaint-in-english/4657004.html",
+        "not": "yalnız ses, 2018"
+      }
+    },
+    {
+      "no": 12,
+      "cando": [],
+      "candoMetin": "Tekrar",
+      "yapi": "Karışık tekrar: hafta 7–11; hedefler için want to / hope to / plan to",
+      "baglama": "Tüm bağlama dizisi",
+      "aktarim": "hata defterinin ilk 3 türü",
+      "yazi": "Ölçüm yazısı: görüş (CD2) + yarı resmî e-posta (CD3) + anlatı (CD1)",
+      "senaryo": "Ölçüm konuşması: anlatı (CD1), görüş tartışması (CD2), hedeflerim (CD4)",
+      "okuma": "Serbest",
+      "yeniKart": 10,
+      "olcum": {
+        "tur": "Pilot sonu",
+        "ayrinti": "4 can-do görevi; aynı test; başlangıçla karşılaştırma"
+      },
+      "dizi": {
+        "gorev5": "S02E10",
+        "gorev11": "S02E11"
+      },
+      "model": null,
+      "modelNeden": "—",
+      "modelYedek": null,
+      "shadowing": {
+        "kod": "L2-30",
+        "baslik": "Dream a Little Dream",
+        "url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-30/4465315.html",
+        "not": "hedefler; \"I plan on…\""
+      }
+    }
+  ]
+}

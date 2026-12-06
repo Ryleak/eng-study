@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="eng-study">
+  <meta name="description" content="Kanıta dayalı 12 haftalık İngilizce öğrenme pilotu: gün gün görevler, kaynaklar, kelime taraması ve haftalık takip.">
+  <title>eng-study — Pilot Takip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./simge.svg">
+  <link rel="apple-touch-icon" href="./simge.svg">
+  <link rel="stylesheet" href="./css/stil.css">
+</head>
+<body>
+  <div class="kabuk" id="kabuk">
+    <div class="perde" id="menu-perde" hidden></div>
+
+    <aside class="yan-menu" id="yan-menu" aria-label="Ana menü">
+      <div class="yan-ust">
+        <div class="marka">
+          <span class="marka-rozet" aria-hidden="true">EN</span>
+          <div>
+            <div class="marka-ad">eng-study</div>
+            <div class="marka-alt" id="yan-durum">Pilot · 12 hafta</div>
+          </div>
+        </div>
+        <button type="button" class="kapat-btn" id="menu-kapat" aria-label="Menüyü kapat" title="Menüyü kapat">✕</button>
+      </div>
+
+      <nav class="yan-nav">
+        <a href="#bugun" class="nav-oge" data-sekme="bugun">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="#hafta" class="nav-oge" data-sekme="hafta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span>Haftalar</span>
+        </a>
+        <a href="#yol" class="nav-oge" data-sekme="yol">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M4 15l4-4 4 3 8-8"/></svg>
+          <span>Yol haritası</span>
+        </a>
+        <a href="#kartlar" class="nav-oge" data-sekme="kartlar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/></svg>
+          <span>Kelime kartları</span>
+        </a>
+        <a href="#tarama" class="nav-oge" data-sekme="tarama">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M16 15l2 2 4-4"/></svg>
+          <span>Kelime taraması</span>
+        </a>
+      </nav>
+
+      <div class="yan-kisayol">
+        <div class="yan-baslik">Araçlar</div>
+        <a href="#promptlar" class="yan-link" data-sekme="promptlar">Prompt şablonları</a>
+        <a href="#kaynaklar" class="yan-link" data-sekme="kaynaklar">Kaynak havuzu</a>
+        <a href="#rehber" class="yan-link" data-sekme="rehber">Rehber ve sözlük</a>
+        <a href="#ilerleme" class="yan-link" data-sekme="ilerleme">İlerleme ve ölçümler</a>
+        <a href="#ayarlar" class="yan-link" data-sekme="ayarlar">Ayarlar ve yedek</a>
+      </div>
+
+      <div class="yan-alt">
+        <button type="button" class="ikon-btn" id="tema-btn-yan" aria-label="Temayı değiştir">Tema: Sistem</button>
+      </div>
+    </aside>
+
+    <div class="ana-alan">
+      <header class="ust-cubuk">
+        <div class="ust-sol">
+          <button type="button" class="menu-ac-btn" id="menu-ac" aria-label="Menüyü aç veya kapat" title="Menü">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <span class="ust-baslik" id="ust-baslik">Dashboard</span>
+        </div>
+        <div class="ust-sag">
+          <a href="#hafta" class="hap mavi" id="ust-hafta-hap">Hafta 00</a>
+          <button type="button" class="ikon-btn" id="tema-btn-ust" aria-label="Temayı değiştir" title="Tema değiştir">◐</button>
+        </div>
+      </header>
+
+      <main id="icerik" class="icerik" tabindex="-1">
+        <div class="yukleniyor">Yükleniyor…</div>
+      </main>
+    </div>
+
+    <nav class="alt-bar" aria-label="Alt menü">
+      <a href="#bugun" class="alt-oge" data-sekme="bugun">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        <span>Özet</span>
+      </a>
+      <a href="#hafta" class="alt-oge" data-sekme="hafta">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span>Hafta</span>
+      </a>
+      <a href="#yol" class="alt-oge" data-sekme="yol">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M4 15l4-4 4 3 8-8"/></svg>
+        <span>Yol</span>
+      </a>
+      <a href="#daha" class="alt-oge" data-sekme="daha">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>
+        <span>Daha</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="bildirim" class="bildirim" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "eng-study — Pilot Takip",
+  "short_name": "eng-study",
+  "description": "12 haftalık kanıta dayalı İngilizce öğrenme pilotu takip sitesi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#1d4ed8",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./simge.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
