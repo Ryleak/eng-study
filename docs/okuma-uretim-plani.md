@@ -1,6 +1,6 @@
 # Okuma Kütüphanesi Üretim Planı (Hedef: 150 Özgün Parça, A1–C1)
 
-> **Durum:** 75 / 150 parça hazır (Paket 07 tamam).
+> **Durum:** 85 / 150 parça hazır (Paket 08 tamam).
 > **Amaç:** Yeni bir sohbette (hafif/hızlı bir ajanla) az token harcayarak her seferinde **1 paket (10 parça)** üretip `site/veri/okuma.json` dosyasına eklemek, otomatik testten geçirmek ve yayına almak.
 
 ---
@@ -96,7 +96,7 @@ docs/okuma-uretim-plani.md dosyasını oku. Sıradaki ilk boş [ ] paketteki 10 
 | [x] | **Paket 05** | 10 | **A2–B1** | Sağlık & Beden (yürüyüşün beyne etkisi, su içme miti, mavi ışık ve uyku, kahkaha ve stres, el yıkamanın tarihi, müzik ve odaklanma, renklerin ruh haline etkisi, esnemenin bulaşıcılığı, tat ve koku ilişkisi, soğuk duş) |
 | [x] | **Paket 06** | 10 | **B1** | Tarih & Gizem (Voynich El Yazması, D.B. Cooper vakası, Kayıp Roanoke Kolonisi, Tunguska olayı, Paskalya Adası heykelleri, Antikythera mekanizması, Nazca çizgileri, Pompeii’nin son günü, İpek Yolu kervanları, Terra Cotta ordusu) |
 | [x] | **Paket 07** | 10 | **B1** | Doğa & Hayvanlar (ahtapot zekâsı, göçmen kuşların yön bulması, mantar ağları, kutup ayılarının kürkü, mercan resifleri, karınca kolonileri, balinaların şarkıları, çöl bitkileri, uyuyan yanardağlar, derin deniz canlıları) |
-| [ ] | **Paket 08** | 10 | **B1** | İş, Ekonomi & Günlük Hayat (dört günlük çalışma haftası, minimalist yaşam, takas ekonomisinden paraya, kredi kartının doğuşu, hızlı moda, gıda israfı, küçük esnafın dönüşü, freelancer ekonomisi, reklam psikolojisi, abonelik tuzağı) |
+| [x] | **Paket 08** | 10 | **B1** | İş, Ekonomi & Günlük Hayat (dört günlük çalışma haftası, minimalist yaşam, takas ekonomisinden paraya, kredi kartının doğuşu, hızlı moda, gıda israfı, küçük esnafın dönüşü, freelancer ekonomisi, reklam psikolojisi, abonelik tuzağı) |
 | [ ] | **Paket 09** | 10 | **B1–B2** | Psikoloji & Zihin (Hafıza Sarayı tekniği, Dunning-Kruger etkisi, Zeigarnik etkisi, doğrulama yanlılığı, çerçeveleme etkisi, akış/flow hali, alışkanlık döngüsü, sahtekâr sendromu, seçici dikkat/görünmez goril, uyku ve yaratıcılık) |
 | [ ] | **Paket 10** | 10 | **B2** | Bilim & Buluşlar (penisilinin tesadüfen bulunması, X-ışınları, CRISPR gen düzenleme, Voyager altın plağı, karanlık madde, biyomimikri, süperiletkenler, aşıların tarihi, güneş fırtınaları, laboratuvar eti) |
 | [ ] | **Paket 11** | 10 | **B2** | Teknoloji & Yapay Zekâ (Turing testi, algoritmik öneri sistemleri, deepfake ve güven, otonom araç ikilemleri, açık kaynak yazılım, kuantum bilgisayarlar, dijital gizlilik, e-atık krizi, akıllı şehirler, sanal gerçeklikte eğitim) |
