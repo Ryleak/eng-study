@@ -11778,6 +11778,1066 @@
           "aciklama": "4. paragrafta ileri görüşlü okulların kısa sanal saha gezilerini sonrasında grup tartışması ve yazılı değerlendirme ile birleştirdiği belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "b2-fifteen-minute-city",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Everything Within Reach: The Promise and Debate of the 15-Minute City",
+      "metin": [
+        "For much of the twentieth century, urban planning separated daily life into distinct zones: quiet residential suburbs on the edge, office towers in the center, and shopping malls along highways. While this model maximized car mobility, it also trapped millions of commuters in exhausting daily traffic and hollowed out street life in single-use districts. In response, urban theorist Carlos Moreno popularized the concept of the 15-minute city, a model in which residents can reach groceries, schools, parks, clinics, and workplaces within a quarter-hour walk or bike ride from home.",
+        "Paris became one of the most visible testing grounds for this approach after Mayor Anne Hidalgo placed neighborhood proximity at the heart of her urban agenda. City planners began transforming asphalt schoolyards into shaded community gardens on weekends, widening narrow sidewalks, and turning former roadside parking lanes into protected bicycle tracks. Local authorities also encouraged mixed-use zoning so that bakeries, repair shops, childcare centers, and small offices could occupy the ground floors of apartment buildings rather than sitting miles away across congested bridges.",
+        "Advocates argue that shorter daily trips deliver benefits far beyond cleaner air. When people walk or cycle through their own neighborhoods, they regularly bump into neighbors, support independent storefronts, and spend far less money on fuel and vehicle maintenance. Elderly residents and children, who cannot always drive, gain greater independence when essential services sit nearby. Researchers also note that greener streetscapes encourage routine physical activity, lowering chronic stress and fostering stronger civic trust across diverse communities.",
+        "Nevertheless, implementing the 15-minute city evenly across an entire metropolis remains difficult. Critics point out that wealthy historic districts often already enjoy dense transit, lively cafes, and nearby parks, whereas outer suburbs lack the infrastructure to become self-sufficient overnight. Others worry that aggressive parking restrictions could hurt delivery workers, tradespeople, or residents with limited mobility if accessible transit is not expanded first. Urban planners therefore emphasize that proximity works best when paired with affordable housing and reliable regional rail connections."
+      ],
+      "kelimeler": [
+        {
+          "en": "mobility",
+          "tr": "hareketlilik, ulaşım kolaylığı"
+        },
+        {
+          "en": "proximity",
+          "tr": "yakınlık"
+        },
+        {
+          "en": "zoning",
+          "tr": "imar planlaması, bölgeleme"
+        },
+        {
+          "en": "fostering",
+          "tr": "geliştiren, teşvik eden"
+        },
+        {
+          "en": "metropolis",
+          "tr": "metropol, büyük kent"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this model' in paragraph 1 ('While this model maximized car mobility') refer to?",
+          "secenekler": [
+            "Separating housing, offices, and shopping into distinct urban zones",
+            "Building protected bicycle lanes along major highways",
+            "Converting schoolyards into weekend community gardens",
+            "Placing grocery stores inside downtown office towers"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'this model' ifadesi konutları, ofisleri ve alışveriş merkezlerini ayrı bölgelere ayıran kentsel planlama yaklaşımını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"made wider or broader\".",
+          "cevap": "widening",
+          "aciklama": "2. paragrafta 'widening' (genişletme) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"ordinary, regular, or done as a habit\".",
+          "cevap": "routine",
+          "aciklama": "3. paragrafta 'routine' (olağan, düzenli) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Mixed-use zoning allows small shops and offices to be located in the same buildings as apartments.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta karma kullanım imarının fırınların, tamir dükkânlarının, kreşlerin ve küçük ofislerin apartmanların zemin katlarında yer almasına imkân verdiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Paris banned all private cars from entering the city center in 2022.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Paris’te 2022 yılında tüm özel araçların şehir merkezine girişinin yasaklandığından söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, how do 15-minute neighborhoods particularly help older adults and children?",
+          "secenekler": [
+            "By giving them independence without needing to drive",
+            "By providing free electric bicycles to every household",
+            "By eliminating all local schools and clinics",
+            "By moving all workplaces into rural areas"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta her zaman araba kullanamayan yaşlıların ve çocukların temel hizmetler yakında olduğunda daha fazla bağımsızlık kazandığı vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What concern do critics raise in paragraph 4?",
+          "secenekler": [
+            "Outer suburbs may lack the infrastructure and transit needed to adopt the model fairly",
+            "Historic districts have too many parks and cafes for residents to use",
+            "Neighborhood shops cannot survive without highway billboards",
+            "Affordable housing makes cities too crowded for walking"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta eleştirmenlerin dış banliyölerin bir gecede kendi kendine yetecek altyapıdan yoksun olduğuna ve erişilebilir toplu taşıma olmadan kısıtlamaların sorun yaratabileceğine dikkat çektiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-copenhagen-cycling",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Pedaling Through Winter: How Copenhagen Built a Bicycle-First City",
+      "metin": [
+        "Visitors stepping out of Copenhagen’s central train station are often struck by the steady stream of commuters gliding smoothly past on bicycles. Dressed in tailored business coats, waterproof rain jackets, or thick winter scarves, tens of thousands of residents pedal across the Danish capital every morning regardless of the chilly Nordic weather. Today, bicycles outnumber cars in central Copenhagen, yet this vibrant cycling culture was neither accidental nor purely cultural; it was shaped by decades of deliberate engineering and patient political decisions.",
+        "During the 1960s and 1970s, Copenhagen experienced the same rapid rise in car ownership as many other European cities, leading to congested streets, noisy squares, and dangerous intersections. Public protests against child traffic fatalities, combined with the global oil crisis of 1973, pushed city leaders to rethink how scarce street space was allocated. Instead of widening roads for automobiles, engineers began carving out continuous, curb-separated cycle tracks raised slightly above car lanes to give everyday riders physical protection rather than mere painted lines.",
+        "Modern Copenhagen maintains that network with remarkable attention to detail. On major commuter corridors, traffic signals are synchronized to a steady cycling speed of twenty kilometers per hour—known as the \"green wave\"—so riders can travel several kilometers without stopping at red lights. When heavy snow falls in winter, municipal crews clear primary bicycle tracks even before clearing secondary car streets. Dedicated bicycle and pedestrian bridges across the harbor further shave valuable minutes off daily journeys while keeping walkers and cyclists safely separated.",
+        "The payoff extends well beyond lower carbon emissions. Surveys show that most Copenhageners cycle primarily because it is the fastest, cheapest, and most convenient way to reach work or school, not solely out of environmental idealism. Fewer cars mean quieter residential avenues, cleaner air around neighborhood schools, and lower healthcare costs linked to sedentary lifestyles. While narrow medieval streets and growing cargo-bike traffic still pose space challenges, Copenhagen illustrates that consistent infrastructure turns cycling into an ordinary choice for everyone."
+      ],
+      "kelimeler": [
+        {
+          "en": "deliberate",
+          "tr": "kasıtlı, planlı"
+        },
+        {
+          "en": "allocated",
+          "tr": "tahsis edilmiş, ayrılmış"
+        },
+        {
+          "en": "synchronized",
+          "tr": "eşzamanlı hale getirilmiş"
+        },
+        {
+          "en": "sedentary",
+          "tr": "hareketsiz"
+        },
+        {
+          "en": "consistent",
+          "tr": "tutarlı, istikrarlı"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that network' in paragraph 3 ('Modern Copenhagen maintains that network') refer to?",
+          "secenekler": [
+            "The system of raised, curb-separated cycle tracks",
+            "The European highway network built in the 1960s",
+            "The central train station and suburban rail lines",
+            "The oil supply pipelines constructed after 1973"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 'that network' ifadesi bir önceki paragrafta anlatılan kaldırımla ayrılmış, yükseltilmiş bisiklet yolları ağını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"lively, energetic, and full of life\".",
+          "cevap": "vibrant",
+          "aciklama": "1. paragrafta 'vibrant' (canlı, dinamik) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"deaths resulting from an accident or disaster\".",
+          "cevap": "fatalities",
+          "aciklama": "2. paragrafta 'fatalities' (ölümler, can kayıpları) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "During heavy winter snow, Copenhagen clears major bicycle paths before secondary car roads.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta kışın yoğun kar yağdığında belediye ekiplerinin ana bisiklet yollarını ikincil araç yollarından bile önce temizlediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Most residents in Copenhagen say they cycle mainly to protect polar ecosystems.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 4. paragrafta anketlerin Kopenhaglıların çoğunun yalnızca çevreci idealizmle değil, işe veya okula ulaşmanın en hızlı, en ucuz ve en pratik yolu olduğu için bisiklete bindiğini gösterdiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the purpose of the \"green wave\" described in paragraph 3?",
+          "secenekler": [
+            "To let cyclists ride through multiple intersections without stopping at red lights",
+            "To plant green trees along every harbor bridge",
+            "To warn drivers when snowplows are approaching",
+            "To separate electric scooters from cargo bicycles"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta \"yeşil dalga\" sisteminin trafik ışıklarını sabit bir bisiklet hızına göre senkronize ederek sürücülerin kırmızı ışıklarda durmadan kilometrelerce gidebilmesini sağladığı açıklanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What broader lesson does Copenhagen offer according to the passage?",
+          "secenekler": [
+            "Safe, well-maintained infrastructure makes cycling practical for everyday commuters",
+            "Cycling culture can only succeed in cities with warm, dry climates",
+            "Painted lines on highways are sufficient to protect cyclists from traffic",
+            "Medieval streets must be demolished before bike lanes can work"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafın sonunda tutarlı altyapının bisikleti herkes için sıradan bir günlük tercihe dönüştürdüğü vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-public-transit-design",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Seamless Journeys: Designing Public Transit Around Human Behavior",
+      "metin": [
+        "Even the fastest train in the world loses passengers if reaching the platform feels confusing, unsafe, or physically exhausting. Great public transit is therefore as much a triumph of human-centered design as of heavy civil engineering. When planners carefully treat an entire trip—from leaving the front door to stepping off at a workplace or school—as a single continuous experience, buses, trams, and subways quickly become attractive daily alternatives to private cars for people of all ages and backgrounds.",
+        "Clarity begins with visual communication and thoughtful spatial layout inside every station. Iconic systems such as the London Underground diagram succeeded by simplifying twisted urban geography into clean, color-coded lines that hurried travelers can scan in seconds. Inside busy terminals, generous natural daylight, wide sightlines, and intuitive directional signs pointing toward exits or platform transfers dramatically reduce anxiety for first-time riders and tourists. Equally vital is universal physical accessibility: step-free boarding, tactile paving for visually impaired passengers, and reliable elevators ensure that parents with strollers and older adults can move independently.",
+        "Beyond architecture, scheduling and fare design strongly shape daily rider behavior. Long, unpredictable waits at exposed roadside bus stops discourage commuters far more than a slightly longer ride inside a warm, comfortable vehicle. Cities that run frequent service—where passengers barely need to check a printed timetable—consistently attract much higher ridership across every neighborhood. Integrated payment cards or contactless mobile passes also remove friction by letting travelers transfer smoothly between commuter trains, harbor ferries, and local buses without buying separate tickets at every step.",
+        "Ultimately, thoughtful transit design clearly reflects what a society truly values in shared public spaces. Well-lit waiting shelters, accurate real-time arrival displays, and clean stations signal respect for everyday commuters rather than treating public transport as a reluctant last resort for low-income riders. When cities invest simultaneously in speed and everyday dignity, transit networks knit fragmented neighborhoods together, ease highway bottlenecks, and expand real economic opportunity to households without cars."
+      ],
+      "kelimeler": [
+        {
+          "en": "continuous",
+          "tr": "kesintisiz, sürekli"
+        },
+        {
+          "en": "intuitive",
+          "tr": "sezgisel, kolay anlaşılan"
+        },
+        {
+          "en": "tactile",
+          "tr": "dokunsal, dokunmaya dayalı"
+        },
+        {
+          "en": "friction",
+          "tr": "pürüz, zorluk, sürtünme"
+        },
+        {
+          "en": "fragmented",
+          "tr": "parçalanmış, kopuk"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'the platform' in paragraph 1 ('if reaching the platform feels confusing') illustrate?",
+          "secenekler": [
+            "The boarding area of a transit station as part of the overall passenger journey",
+            "A software dashboard used by bus drivers",
+            "A private highway toll booth outside the city",
+            "A mobile ticket app developed in London"
+          ],
+          "dogru": 0,
+          "aciklama": "1. paragrafta 'the platform' en hızlı trenin bile perona ulaşmak kafa karıştırıcı veya yorucu olduğunda yolcu kaybedeceğini anlatırken istasyondaki biniş alanını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"widely recognized and serving as a classic symbol\".",
+          "cevap": "iconic",
+          "aciklama": "2. paragrafta 'iconic' (ikonik, simgesel) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"happening at short, regular intervals\".",
+          "cevap": "frequent",
+          "aciklama": "3. paragrafta 'frequent' (sık) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The London Underground map became effective because it showed every street and curve in exact geographic scale.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta Londra Metrosu diyagramının karmaşık kent coğrafyasını birkaç saniyede taranabilecek sade ve renk kodlu hatlara indirgeyerek başarılı olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Unpredictable waiting times at exposed bus stops tend to frustrate commuters more than slightly longer time spent riding.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta açık duraklarda uzun ve öngörülemez beklemenin yolcuları sıcak, konforlu bir araçta biraz daha uzun yolculuk yapmaktan çok daha fazla caydırdığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How do integrated fare cards benefit passengers according to paragraph 3?",
+          "secenekler": [
+            "They allow riders to switch between different modes of transit without buying new tickets each time",
+            "They automatically reserve seats on intercity ferries",
+            "They eliminate the need for real-time arrival screens at stations",
+            "They guarantee free travel for tourists visiting historic centers"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta entegre ödeme kartlarının her adımda ayrı bilet almadan banliyö treni, vapur ve otobüs arasında akıcı aktarma sağladığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main argument of paragraph 4?",
+          "secenekler": [
+            "Well-designed transit shows public respect and connects divided neighborhoods to opportunity",
+            "Public buses should only serve wealthy suburban commuters",
+            "Underground stations are always cheaper to maintain than bus shelters",
+            "Highway expansion is the fastest way to remove urban bottlenecks"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta özenli toplu taşıma tasarımının günlük yolculara saygı gösterdiği, kopuk mahalleleri birbirine bağladığı ve ekonomik fırsatları genişlettiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-loneliness-epidemic",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Crowded Streets, Quiet Rooms: Urban Design and the Loneliness Epidemic",
+      "metin": [
+        "It sounds paradoxical that someone surrounded by millions of neighbors in a dense metropolis can feel deeply isolated, yet public health researchers increasingly warn of an urban loneliness epidemic. Studies across Europe, North America, and East Asia link chronic social isolation to elevated risks of heart disease, depression, and premature cognitive decline. While remote work, digital entertainment, and smaller single-person households all contribute to this worrying trend, architects and sociologists emphasize that the physical layout of modern cities also plays a surprisingly powerful role.",
+        "Throughout recent decades, many residential towers and suburban developments have prioritized private security and maximum indoor floor space over shared community life. High-rise apartments often feature long, windowless corridors where neighbors rush straight from underground parking garages into private elevators without ever crossing paths. Similarly, sprawling car-dependent neighborhoods frequently lack corner cafes, shaded park benches, or small lively plazas—places sociologists call \"third places\" because they sit outside home and work and invite casual everyday conversation among strangers.",
+        "Encouragingly, forward-thinking architects and municipal leaders are designing buildings and streets that gently nudge people together without sacrificing personal privacy. Co-housing complexes cluster private apartments around shared kitchens, sunny rooftop gardens, and communal tool workshops so residents encounter one another naturally while doing laundry or watering plants. At the street level, widening sidewalks to hold outdoor cafe seating, placing children’s playgrounds beside senior centers, and turning vacant urban lots into weekly community markets help transform passive passersby into familiar neighborhood faces.",
+        "Even subtle architectural choices can lower everyday social barriers. Adding front porches that face the sidewalk rather than blank garage doors encourages brief waves and weather chats that gradually build lasting neighborhood trust. Public benches arranged in gentle curves instead of rigid straight lines make group conversation far more comfortable and welcoming. Architecture alone cannot cure every emotional struggle, of course, but cities shaped thoughtfully around human encounter make genuine belonging a daily possibility rather than a rare luxury."
+      ],
+      "kelimeler": [
+        {
+          "en": "paradoxical",
+          "tr": "çelişkili görünen, paradoksal"
+        },
+        {
+          "en": "sprawling",
+          "tr": "yayılan, dağınık biçimde genişleyen"
+        },
+        {
+          "en": "vacant",
+          "tr": "boş, kullanılmayan"
+        },
+        {
+          "en": "barriers",
+          "tr": "engeller, bariyerler"
+        },
+        {
+          "en": "encounter",
+          "tr": "karşılaşma, temas"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 2 ('because they sit outside home and work') refer to?",
+          "secenekler": [
+            "Third places such as corner cafes, shaded park benches, and small lively plazas",
+            "Underground parking garages in high-rise apartments",
+            "Private elevators inside modern office towers",
+            "Suburban highways built for commuters"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'they' zamiri sosyologların ev ve iş dışındaki mekânlar olarak tanımladığı köşe kafeler, gölgeli park bankları ve küçük meydanlar gibi 'üçüncü mekânları' ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"long-lasting or continuing for a long time\".",
+          "cevap": "chronic",
+          "aciklama": "1. paragrafta 'chronic' (kronik, uzun süreli) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"pushing or encouraging someone gently in a certain direction\".",
+          "cevap": "nudge",
+          "aciklama": "3. paragrafta 'nudge' (nazikçe teşvik etmek, yönlendirmek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Chronic social isolation can negatively affect both mental and physical health.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta kronik sosyal izolasyonun kalp hastalığı, depresyon ve erken bilişsel gerileme riskini artırdığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Co-housing buildings require residents to share bedrooms as well as kitchens.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta ortak konut (co-housing) komplekslerinin özel daireleri ortak mutfaklar, çatı bahçeleri ve atölyeler etrafında topladığı; mahremiyetten ödün vermediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do modern high-rise apartments often limit neighborly contact according to paragraph 2?",
+          "secenekler": [
+            "Residents travel directly from underground garages to private floors with few shared spaces",
+            "Building laws forbid neighbors from speaking in elevators",
+            "Every apartment building is required to include a loud corner cafe",
+            "People spend all evening sitting on front porches"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta yüksek binalarda sakinlerin yeraltı garajlarından doğrudan özel asansörlere geçip uzun penceresiz koridorlardan evlerine girmesi nedeniyle yollarının kesişmediği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do the examples in paragraph 4—front porches and curved benches—demonstrate?",
+          "secenekler": [
+            "Small architectural details can encourage casual interaction and build trust",
+            "Curved benches cost half as much as straight wooden benches",
+            "Garages should be moved to the roofs of residential houses",
+            "Architecture can completely replace professional healthcare services"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta sokağa bakan verandalar ve kavisli banklar gibi küçük tasarım seçimlerinin kısa selamlaşmaları ve sohbeti kolaylaştırarak mahalle güvenini artırdığı gösteriliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-modern-libraries",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "More Than Quiet Shelves: The Reinvention of Public Libraries",
+      "metin": [
+        "When digital books and high-speed search engines first became widespread, many commentators confidently predicted that public libraries would quickly turn into dusty, forgotten relics. Yet in cities ranging from Helsinki to Medellín, renovated central libraries are busier and more beloved than ever. Rather than clinging solely to silent rows of printed volumes, modern libraries have reinvented themselves as vibrant civic living rooms—rare indoor spaces where anyone can enter without buying a coffee, showing an admission ticket, or explaining why they are there.",
+        "Inside a contemporary public library, traditional oak reading tables now share space with soundproof podcast studios, 3D printers, sewing machines, and bright community kitchens. Helsinki’s flagship Oodi Library, for example, devotes only one upper floor mainly to books while dedicating the others to collaborative workspaces, music practice rooms, urban planning exhibits, and public meeting halls. In neighborhood branches elsewhere, librarians help job seekers polish resumes, guide elderly visitors patiently through online government forms, and lend not only novels but also musical instruments and garden tools.",
+        "This broad shift has also made libraries vital pillars of urban resilience and everyday social equity. During severe summer heat waves or sudden winter power outages, municipal libraries serve as reliable climate shelters equipped with air conditioning, clean drinking water, and phone charging stations. For university or high-school students living in crowded apartments without quiet study desks, free Wi-Fi and well-lit reading halls offer crucial academic breathing room. Because libraries welcome newcomers, unhoused residents, and retirees side by side, they function as practical anchors of everyday democracy.",
+        "Still, rapidly expanding public expectations place heavy pressure on library budgets and dedicated staff. Librarians increasingly act as technology tutors, crisis responders, and informal community navigators without always receiving matching municipal funding or specialized social-work training. Protecting these institutions requires cities to recognize that libraries are not optional luxuries left over from a paper era, but essential social infrastructure that keeps knowledge, creativity, and human connection open to everyone."
+      ],
+      "kelimeler": [
+        {
+          "en": "relics",
+          "tr": "kalıntılar, modası geçmiş şeyler"
+        },
+        {
+          "en": "collaborative",
+          "tr": "iş birliğine dayalı"
+        },
+        {
+          "en": "resilience",
+          "tr": "dayanıklılık, direnç"
+        },
+        {
+          "en": "outages",
+          "tr": "kesintiler (elektrik vb.)"
+        },
+        {
+          "en": "anchors",
+          "tr": "dayanaklar, temel taşları"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'the others' in paragraph 2 ('while dedicating the others to collaborative workspaces') refer to?",
+          "secenekler": [
+            "The remaining floors of Helsinki’s Oodi Library",
+            "Neighborhood library branches in Medellín",
+            "Soundproof podcast studios and community kitchens",
+            "Digital search engines and online government forms"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'the others' ifadesi Oodi Kütüphanesi'nin ağırlıklı olarak kitaplara ayrılan tek katı dışındaki diğer katlarını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"holding tightly onto something from the past\".",
+          "cevap": "clinging",
+          "aciklama": "1. paragrafta 'clinging' (sıkı sıkıya tutunan) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"fairness and equal access within society\".",
+          "cevap": "equity",
+          "aciklama": "3. paragrafta 'equity' (hakkaniyet, sosyal eşitlik) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Visitors must purchase a membership or café drink before spending time inside a modern public library.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta modern kütüphanelerin herkesin kahve satın almadan, bilet göstermeden veya neden orada olduğunu açıklamadan girebildiği nadir kapalı kamusal alanlar olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Public libraries can serve as emergency shelters during extreme weather events.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta şiddetli yaz sıcaklarında veya kışın elektrik kesintilerinde kütüphanelerin klima, temiz su ve şarj istasyonlarıyla iklim sığınağı görevi gördüğü yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which of the following is NOT mentioned in paragraph 2 as a modern library service?",
+          "secenekler": [
+            "Offering free medical surgeries",
+            "Lending musical instruments and garden tools",
+            "Helping job applicants improve their resumes",
+            "Providing 3D printers and podcast studios"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta podcast stüdyoları, 3D yazıcılar, özgeçmiş yardımı ile müzik aleti/bahçe aleti ödünç verme hizmetleri geçerken tıbbi ameliyatlardan söz edilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What challenge do modern libraries face according to paragraph 4?",
+          "secenekler": [
+            "Staff take on wider community roles while budgets and training often lag behind",
+            "Printed books have completely disappeared from library shelves",
+            "Young students prefer studying at highway coffee shops instead of libraries",
+            "High-speed Wi-Fi is illegal in most municipal buildings"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta artan beklentilerle birlikte kütüphanecilerin teknoloji eğitmeni ve topluluk rehberi gibi roller üstlendiği, ancak belediye bütçesi ile uzmanlık eğitiminin her zaman aynı hızda artmadığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-green-buildings",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Living Roofs and Timber Towers: How Green Buildings Cut Urban Emissions",
+      "metin": [
+        "When people discuss climate change, commercial airplanes and crowded highways usually grab the headlines, yet buildings actually account for nearly forty percent of global energy-related carbon emissions. Everyday heating, air conditioning, artificial lighting, and manufacturing heavy structural materials such as steel and concrete demand enormous quantities of fossil energy. In response, sustainable architects are fundamentally rethinking both how structures operate day to day and what low-impact materials hold them together in the first place.",
+        "Smart passive design strategies dramatically reduce energy demand long before a single solar panel is installed on a roof. By orienting large windows toward low winter sunlight while shading them with deep overhangs in summer, architects keep interiors naturally comfortable without constant mechanical cooling. Thick wall insulation, triple-glazed windows, and airtight seals prevent heated or cooled air from leaking outdoors. Meanwhile, green roofs planted with drought-tolerant vegetation absorb heavy rainwater during storms and cool surrounding streets by reducing the urban heat-island effect.",
+        "Equally transformative is the modern revival of engineered timber—often called mass timber—as a low-carbon structural alternative to steel and reinforced concrete. By bonding layers of sustainably harvested wood under intense pressure, engineers create beams and floor panels strong enough for multi-story offices and residential towers. Unlike cement production, which releases huge amounts of carbon dioxide into the atmosphere, trees absorb carbon while growing, turning wooden buildings into long-term carbon stores that can also be assembled more quietly and quickly on tight urban sites.",
+        "Critics rightly caution that \"green\" marketing labels lose all meaning if a glass skyscraper wastes energy on empty luxury floors or depends on timber logged from fragile old-growth forests. Furthermore, upfront construction costs for high-efficiency mechanical systems can be slightly higher, even though much lower utility bills steadily repay the initial investment over time. As cities tighten building codes and invest in retrofitting older residential apartments—not just constructing shiny new landmarks—sustainable architecture is steadily becoming a practical standard rather than a boutique luxury."
+      ],
+      "kelimeler": [
+        {
+          "en": "overhangs",
+          "tr": "saçaklar, çıkıntılar"
+        },
+        {
+          "en": "insulation",
+          "tr": "yalıtım, izolasyon"
+        },
+        {
+          "en": "harvested",
+          "tr": "kesilmiş, hasat edilmiş"
+        },
+        {
+          "en": "upfront",
+          "tr": "peşin, başlangıçtaki"
+        },
+        {
+          "en": "retrofitting",
+          "tr": "yenileme, verimlilik için uyarlama"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('while shading them with deep overhangs') refer to?",
+          "secenekler": [
+            "Windows",
+            "Solar panels",
+            "Green roofs",
+            "Urban streets"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'them' zamiri kış güneşine yönlendirilen ancak yazın derin saçaklarla gölgelendirilen pencereleri (windows) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"capable of surviving with very little water\".",
+          "cevap": "drought-tolerant",
+          "aciklama": "2. paragrafta 'drought-tolerant' (kuraklığa dayanıklı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"putting parts together to build a structure\".",
+          "cevap": "assembled",
+          "aciklama": "3. paragrafta 'assembled' (monte edilen, bir araya getirilen) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Buildings are responsible for nearly forty percent of global energy-related carbon emissions.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta binaların küresel enerji kaynaklı karbon emisyonlarının neredeyse yüzde kırkından sorumlu olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Green roofs make summer urban heat-island temperatures worse by trapping sunlight.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta yeşil çatıların kentsel ısı adası etkisini azaltarak çevredeki sokakları serinlettiği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why is mass timber considered environmentally promising in paragraph 3?",
+          "secenekler": [
+            "Growing trees absorb carbon and engineered wood can replace high-emission steel and concrete",
+            "Wooden buildings never require insulation or windows",
+            "Timber beams last longer than stone bridges without any maintenance",
+            "Cement factories produce clean oxygen during manufacturing"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta ağaçların büyürken karbon emmesi ve yüksek basınçla üretilen masif ahşabın çelik ile betonarmeye alternatif olarak uzun vadeli karbon deposu işlevi görmesi anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does paragraph 4 emphasize about making green architecture truly effective?",
+          "secenekler": [
+            "Cities must upgrade older buildings and enforce responsible sourcing alongside new projects",
+            "Every historic apartment should be replaced by a glass skyscraper",
+            "High-efficiency systems never reduce monthly utility bills",
+            "Only luxury landmarks can afford solar panels"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta gerçek etki için yalnızca yeni simge yapılar değil, eski apartmanların da iyileştirilmesi (retrofitting) ve ahşabın sürdürülebilir ormanlardan sağlanması gerektiği vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-urban-noise-pollution",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "The Invisible Burden: Fighting Noise Pollution in Modern Cities",
+      "metin": [
+        "A bustling city often celebrates its energetic soundtrack—the lively hum of sidewalk cafes, acoustic street musicians, and cheerful market chatter. Yet persistent mechanical noise from highway traffic, roaring leaf blowers, heavy construction jackhammers, and low-flying aircraft is far more than a minor urban annoyance. Public health agencies, including the World Health Organization, now classify chronic environmental noise as a serious health hazard linked to disrupted sleep, elevated stress hormones, high blood pressure, and learning difficulties in children attending schools near busy roads.",
+        "Unlike thick industrial smog or overflowing street trash, noise leaves no visible physical residue, which caused many city governments to overlook it for decades. However, human ears and brains never truly switch off while we sleep. Even when sleepers do not fully wake up, sudden bursts of nighttime traffic noise trigger sharp spikes in heart rate and blood pressure, preventing the deep restorative rest the body needs. Epidemiological studies have repeatedly found that residents along major freight routes suffer noticeably higher rates of cardiovascular illness than people living in quieter neighborhoods nearby.",
+        "Fortunately, urban planners and acoustic engineers have proven tools to turn down the volume without silencing vibrant city life. Laying porous, noise-absorbing asphalt can lower rolling tire roar on urban roads by several decibels, while lowering neighborhood speed limits from fifty to thirty kilometers per hour reduces both traffic noise and pedestrian fatalities. Planting dense belts of shrubs and trees alongside highways softens harsh sound reflections, and switching municipal buses and delivery vans to electric motors eliminates the low diesel rumble that rattles apartment windows.",
+        "Thoughtful architectural choices inside residential buildings matter just as much. Placing bedrooms toward quiet interior courtyards rather than busy avenues, installing acoustic double-pane glazing, and designing serene pocket parks shielded by surrounding buildings give city residents essential pockets of relief. Just as clean drinking water and breathable air became basic rights of modern city planning, protecting acoustic calm is emerging as a crucial measure of urban fairness."
+      ],
+      "kelimeler": [
+        {
+          "en": "persistent",
+          "tr": "sürekli, dinmeyen"
+        },
+        {
+          "en": "residue",
+          "tr": "kalıntı, iz"
+        },
+        {
+          "en": "restorative",
+          "tr": "yenileyici, dinlendirici"
+        },
+        {
+          "en": "porous",
+          "tr": "gözenekli"
+        },
+        {
+          "en": "serene",
+          "tr": "sakin, huzurlu"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 2 ('caused many city governments to overlook it for decades') refer to?",
+          "secenekler": [
+            "Noise pollution",
+            "Thick industrial smog",
+            "Overflowing street trash",
+            "Freight train scheduling"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'it' zamiri görünür bir kalıntı bırakmadığı için belediyelerin onlarca yıl göz ardı ettiği gürültüyü (noise) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"full of busy activity and movement\".",
+          "cevap": "bustling",
+          "aciklama": "1. paragrafta 'bustling' (hareketli, cıvıl cıvıl) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"a deep, continuous vibrating sound\".",
+          "cevap": "rumble",
+          "aciklama": "3. paragrafta 'rumble' (uğultu, gürültülü titreşim) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Traffic noise during sleep can elevate heart rate even if a person does not wake up completely.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta uyuyan kişi tamamen uyanmasa bile ani trafik gürültüsünün kalp atış hızını ve tansiyonu yükselttiği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "London banned all gas-powered leaf blowers across its boroughs in 2019.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Londra’nın 2019 yılında benzinli yaprak üfleyicileri yasakladığına dair bir bilgi bulunmuyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "According to paragraph 3, what is one dual benefit of lowering urban speed limits from 50 to 30 km/h?",
+          "secenekler": [
+            "It cuts down road noise while also reducing deaths among pedestrians",
+            "It eliminates the need for electric delivery vans",
+            "It prevents aircraft from flying over school buildings",
+            "It doubles the lifespan of double-pane windows"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta hız sınırını 50’den 30 km/saate düşürmenin hem trafik gürültüsünü hem de yaya ölümlerini azalttığı ifade ediliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How can architects reduce noise exposure inside urban apartments according to paragraph 4?",
+          "secenekler": [
+            "By positioning bedrooms away from main roads toward interior courtyards and using acoustic glazing",
+            "By removing all windows facing pocket parks",
+            "By building highways directly beneath residential courtyards",
+            "By replacing air-conditioning systems with open street vents"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta yatak odalarını işlek caddeler yerine sakin iç avlulara yönlendirmenin ve akustik çift cam kullanmanın gürültü maruziyetini azalttığı anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-street-art-cities",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Walls That Speak: From Underground Graffiti to Civic Street Art",
+      "metin": [
+        "Only a generation ago, spray paint on an urban brick wall was almost universally dismissed by city officials as an unsightly eyesore and a clear sign of neighborhood decay. Today, however, soaring murals cover multi-story building facades in cities such as Bogotá, Melbourne, and Bristol, drawing international visitors and sparking lively debates about public space. The remarkable journey of street art from illegal underground tags to celebrated civic landmarks reveals shifting attitudes toward who gets to shape a city’s shared visual identity.",
+        "Modern street art grew largely out of the vibrant graffiti movements of New York and Philadelphia in the late twentieth century, when young artists used subway cars and concrete overpasses as unauthorized public galleries. Over time, many creators expanded beyond stylized signatures into intricate layered stencils, tile mosaics, and large-scale narrative murals addressing local history, migration, and environmental justice. When community groups realized that blank gray concrete walls often felt cold and alienating, they began commissioning muralists to celebrate neighborhood heroes and cultural traditions.",
+        "Well-executed public art can genuinely revitalize neglected corners of a city. In Valparaíso, Chile, brightly painted outdoor staircases and hillside murals turned steep residential alleys into beloved walking routes that support local family cafes and independent printmakers. Similarly, annual mural festivals in post-industrial towns frequently bring neighbors outdoors, turning empty factory districts into lively gathering places. For underserved neighborhoods long ignored by major art museums, open-air galleries make visual culture free and accessible without intimidating marble entrances.",
+        "Yet mainstream acceptance also brings thorny contradictions for urban communities. Property developers sometimes pay famous outside artists to paint trendy murals on warehouse walls as a quick marketing tool to raise rents—a process critics call \"artwashing\" when longtime residents are priced out soon after. Meanwhile, spontaneous political graffiti is still heavily policed even while commissioned murals win municipal tourism awards. Navigating this tension requires cities to support authentic local artists rather than treating street culture solely as commercial decoration."
+      ],
+      "kelimeler": [
+        {
+          "en": "eyesore",
+          "tr": "göz zevkini bozan çirkin şey"
+        },
+        {
+          "en": "intricate",
+          "tr": "karmaşık, ince işlenmiş"
+        },
+        {
+          "en": "revitalize",
+          "tr": "canlandırmak, yeniden hayat vermek"
+        },
+        {
+          "en": "intimidating",
+          "tr": "ürkütücü, çekindiren"
+        },
+        {
+          "en": "spontaneous",
+          "tr": "kendiliğinden gelişen, doğaçlama"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'this tension' in paragraph 4 ('Navigating this tension requires cities') refer to?",
+          "secenekler": [
+            "The contrast between commercialized mural praise and the displacement or policing of local street culture",
+            "The argument over whether brick walls are better than concrete overpasses",
+            "The competition between museums in Bogotá and Melbourne",
+            "The debate about using mosaics instead of spray paint on staircases"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta 'this tension' ifadesi duvar resimlerinin kiraları artıran ticari bir araca dönüşmesi ile spontane siyasi grafitinin cezalandırılması arasındaki çelişkiyi ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"tall and rising high into the air\".",
+          "cevap": "soaring",
+          "aciklama": "1. paragrafta 'soaring' (göğe yükselen, çok yüksek) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"causing someone to feel isolated or disconnected\".",
+          "cevap": "alienating",
+          "aciklama": "2. paragrafta 'alienating' (yabancılaştıran) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Open-air murals allow people to experience visual art without paying admission or entering formal museum buildings.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta açık hava galerilerinin ürkütücü mermer girişler olmadan sanatı ücretsiz ve erişilebilir kıldığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "In Valparaíso, city officials banned all brightly painted staircases to protect historic brick walls.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta Şili’nin Valparaíso kentinde parlak boyalı merdivenlerin ve yamaç duvar resimlerinin yerel kafeleri ve basım atölyelerini destekleyen sevilen yürüyüş rotalarına dönüştüğü yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did street art evolve beyond its early graffiti roots according to paragraph 2?",
+          "secenekler": [
+            "Artists moved from stylized signatures to detailed murals reflecting history and social themes",
+            "New York subway companies hired graffiti writers to paint station signs",
+            "Muralists stopped painting outdoors and shifted exclusively to digital screens",
+            "Neighborhood groups covered every mural in plain gray paint"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta sanatçıların zamanla stilize imzaların ötesine geçip yerel tarihi, göçü ve çevre adaletini ele alan ayrıntılı şablonlara, mozaiklere ve büyük duvar resimlerine yöneldiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What does the term \"artwashing\" in paragraph 4 describe?",
+          "secenekler": [
+            "Using fashionable murals to boost property values and rents while displacing older residents",
+            "Washing unauthorized tags off historic monuments every morning",
+            "Funding municipal awards for student painters in public schools",
+            "Replacing old museum collections with modern street photography"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta \"artwashing\" kavramının müteahhitlerin kiraları yükseltmek için popüler duvar resimleri yaptırıp ardından eski mahalle sakinlerinin yerinden edilmesini tanımladığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-historic-preservation",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Stone and Skyline: Preserving Historic Districts Without Freezing Cities",
+      "metin": [
+        "Walking through a centuries-old neighborhood of carved stone facades, narrow cobble lanes, and shaded stone courtyards offers an immediate, tactile connection to a city’s collective memory. Historic preservation movements gained widespread public support largely during the mid-twentieth century after aggressive highway projects and sweeping urban renewal schemes tore down beloved train stations and entire working-class quarters. Preserving architectural heritage protects irreplaceable hand-built craftsmanship that modern industrial construction rarely replicates, giving cities a distinctive sense of place in an era of look-alike glass towers.",
+        "Yet rigid preservation rules also bring genuine social dilemmas in rapidly growing cities facing severe housing shortages. If heritage regulations prevent every old building in a central district from being thoughtfully modified or expanded, local housing supply stagnates while population demand climbs, driving monthly rents far beyond what schoolteachers, nurses, or local artisans can afford. Historic neighborhoods then risk turning into picturesque open-air museums inhabited mainly by wealthy outside investors and short-term tourists rather than vibrant everyday communities.",
+        "To avoid choosing blindly between bulldozing irreplaceable history and freezing a neighborhood permanently in amber, many architects champion \"adaptive reuse.\" Rather than demolishing sturdy old structures or leaving them empty to decay, planners convert former textile mills into bright loft apartments, turn abandoned brick post offices into lively neighborhood food halls, and transform historic dockside warehouses into university research labs. Adaptive reuse keeps both authentic cultural character and the embodied carbon already locked inside existing brick and timber walls, avoiding wasteful demolition.",
+        "Sensitive infill architecture offers another constructive middle path for historic streets. New buildings inserted onto empty urban lots do not need to mimic nineteenth-century ornaments artificially; instead, thoughtful architects carefully echo the roof height, street rhythm, and local stone or brick materials of neighboring buildings while meeting modern energy and wheelchair accessibility standards. When heritage protection works alongside social housing policies and respectful contemporary design, historic districts remain living chapters of a city’s story rather than fragile stage sets."
+      ],
+      "kelimeler": [
+        {
+          "en": "sweeping",
+          "tr": "kapsamlı, köklü"
+        },
+        {
+          "en": "replicates",
+          "tr": "tekrarlar, aynısını yapar"
+        },
+        {
+          "en": "stagnates",
+          "tr": "durgunlaşır, yerinde sayar"
+        },
+        {
+          "en": "picturesque",
+          "tr": "resim gibi, pitoresk"
+        },
+        {
+          "en": "infill",
+          "tr": "mevcut doku içi yeni yapılaşma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 3 ('leaving them empty') refer to?",
+          "secenekler": [
+            "Sturdy old structures",
+            "Housing shortages",
+            "Wealthy investors",
+            "University labs"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta 'them' zamiri yıkılmak veya boş bırakılmak yerine dönüştürülen sağlam eski yapıları (sturdy old structures) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"clearly different and easy to recognize\".",
+          "cevap": "distinctive",
+          "aciklama": "1. paragrafta 'distinctive' (ayırt edici, özgün) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"tearing down a building completely\".",
+          "cevap": "demolition",
+          "aciklama": "3. paragrafta 'demolition' (yıkım) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Historic preservation gained momentum partly as a reaction against mid-twentieth-century demolitions for highways and renewal.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta tarihi koruma hareketlerinin büyük ölçüde 20. yüzyıl ortasındaki otoyol projeleri ve kentsel yenileme yıkımlarına tepki olarak güç kazandığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Adaptive reuse uses more carbon than demolishing old brick buildings and constructing brand-new towers.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta uyarlanabilir yeniden kullanımın mevcut tuğla ve ahşap duvarlarda hapsolmuş karbonu koruyarak israf yaratan yıkımdan kaçındığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What risk does paragraph 2 warn about when historic centers forbid all change?",
+          "secenekler": [
+            "Rising rents can push out ordinary residents and leave neighborhoods mainly for tourists",
+            "Stone facades quickly crumble without highway vibrations",
+            "Old textile mills automatically become university laboratories",
+            "Modern glass towers become cheaper than suburban homes"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta konut arzı durgunlaştığında kiraların yükseldiği ve tarihi mahallelerin sıradan sakinler yerine zengin yatırımcılarla turistlerin kaldığı açık hava müzelerine dönüşme riski taşıdığı anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How should new infill buildings fit into historic streets according to paragraph 4?",
+          "secenekler": [
+            "By respecting the scale and materials of nearby structures while meeting modern standards",
+            "By copying nineteenth-century decorations down to every carved detail",
+            "By rising at least twice as tall as every historic roof nearby",
+            "By avoiding accessibility features such as elevators or ramps"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta yeni yapıların geçmiş süslemeleri yapay biçimde taklit etmek yerine çevre binaların yüksekliğine, sokak ritmine ve yerel malzemelerine uyum sağlarken modern enerji ve erişilebilirlik standartlarını karşılaması gerektiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b2-micro-homes",
+      "seviye": "B2",
+      "konu": "Toplum, Şehir & Mimarlık",
+      "baslik": "Living Large in Small Spaces: The Rise and Reality of Micro-Homes",
+      "metin": [
+        "In densely populated global cities like Tokyo, Hong Kong, and New York, skyrocketing housing prices have pushed architects to reimagine how little floor space a person actually needs to live comfortably. Micro-apartments—often measuring well under thirty square meters—pack full kitchens, bathrooms, sleeping areas, and quiet workspaces into compact footprints once reserved for modest hotel rooms. Driven by rising single-person households, remote work flexibility, and environmental concerns about oversized suburban homes, small-space living has steadily evolved from an emergency financial compromise into a deliberate architectural movement.",
+        "Making a tiny apartment feel breathable and calm rather than claustrophobic demands remarkable architectural ingenuity. Designers rely heavily on fold-down Murphy beds, sliding wooden partitions, and deep built-in storage tucked neatly beneath raised floors or staircase steps. High ceilings and oversized windows pull natural daylight deep into narrow rooms, creating the persuasive illusion of spaciousness. Strategic mirror placements, light neutral color palettes, and custom dual-purpose furniture—such as dining tables that fold flush against walls—ensure that every square centimeter works double duty.",
+        "Beyond clever interior carpentry, the neighborhood surrounding a micro-home often determines whether residents truly thrive. Tokyo’s compact apartments work smoothly largely because vibrant streets outside offer affordable neighborhood diners, public bathhouses, corner laundromats, and pocket parks that act as everyday extensions of the private home. Similarly, modern micro-housing developments in Europe and North America frequently pair tiny private units with generous shared lounges, sunny rooftop terraces, and communal kitchens where residents can host dinner parties without crowding their own rooms.",
+        "Still, micro-living is clearly not a universal cure-all for the urban housing affordability crisis. Housing advocates warn that commercial developers may shrink apartments simply to charge steep prices per square meter if minimum space, noise, and daylight regulations are weakened. Families with children or partners working full-time from home also face genuine daily stress when quiet privacy is scarce. When built to high standards of natural light, ventilation, and shared amenities, however, micro-homes offer an intelligent, low-footprint option for solo city dwellers."
+      ],
+      "kelimeler": [
+        {
+          "en": "skyrocketing",
+          "tr": "hızla fırlayan, çok yükselen"
+        },
+        {
+          "en": "ingenuity",
+          "tr": "yaratıcılık, pratik zekâ"
+        },
+        {
+          "en": "partitions",
+          "tr": "bölme panelleri"
+        },
+        {
+          "en": "amenities",
+          "tr": "sosyal olanaklar, imkânlar"
+        },
+        {
+          "en": "scarce",
+          "tr": "kıt, yetersiz"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'that' in paragraph 2 ('that fold flush against walls') refer to?",
+          "secenekler": [
+            "Dining tables (an example of custom dual-purpose furniture)",
+            "Oversized windows",
+            "Light neutral color palettes",
+            "Raised staircase steps"
+          ],
+          "dogru": 0,
+          "aciklama": "2. paragrafta 'that' ilgi zamiri duvarlara sıfır katlanabilen yemek masalarını (dining tables) niteliyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"small, neatly organized, and taking up very little space\".",
+          "cevap": "compact",
+          "aciklama": "1. paragrafta 'compact' (kompakt, az yer kaplayan) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 4 that means \"very high or unreasonably expensive\".",
+          "cevap": "steep",
+          "aciklama": "4. paragrafta 'steep' (aşırı yüksek, fahiş) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "High ceilings and large windows help small apartments feel less cramped by bringing in natural light.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta yüksek tavanların ve büyük pencerelerin dar odalara doğal gün ışığı çekerek ferahlık hissi yarattığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Tokyo has banned the construction of apartments larger than fifty square meters.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Tokyo’nun elli metrekareden büyük dairelerin inşasını yasakladığına dair bir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do micro-apartments often function well in Tokyo according to paragraph 3?",
+          "secenekler": [
+            "Neighborhood diners, bathhouses, and parks act as shared extensions of small private rooms",
+            "Every resident is required to eat all meals inside their bedroom",
+            "Japanese apartments never include indoor plumbing or windows",
+            "Private rooftops are reserved strictly for commercial restaurants"
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta Tokyo’daki uygun fiyatlı yerel lokantaların, hamamların, çamaşırhanelerin ve cep parklarının küçük dairelerin bir uzantısı gibi işlev gördüğü anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What warning do housing advocates express in paragraph 4?",
+          "secenekler": [
+            "Weakening space and daylight rules could let developers sell tiny units at excessive prices per square meter",
+            "Micro-homes consume twice as much heating energy as suburban mansions",
+            "Solo dwellers refuse to use communal kitchens or rooftop terraces",
+            "Fold-down beds are unsafe for modern apartment buildings"
+          ],
+          "dogru": 0,
+          "aciklama": "4. paragrafta konut savunucularının asgari alan, gürültü ve gün ışığı kuralları zayıflatılırsa müteahhitlerin küçük daireleri metrekare başına fahiş fiyatlarla satabileceği konusunda uyardığı belirtiliyor."
+        }
+      ]
     }
   ]
 }
