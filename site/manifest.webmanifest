@@ -1,12 +1,12 @@
 {
-  "name": "eng-study — Pilot Takip",
-  "short_name": "eng-study",
-  "description": "12 haftalık kanıta dayalı İngilizce öğrenme pilotu takip sitesi.",
+  "name": "Enng — Kanıta Dayalı İngilizce",
+  "short_name": "Enng",
+  "description": "12 haftalık kanıta dayalı İngilizce öğrenme platformu: görevler, okuma parçaları, SRS kelime kartları ve bulut senkronizasyonu.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f5f1",
-  "theme_color": "#1d4ed8",
+  "background_color": "#f3f5f9",
+  "theme_color": "#4f46e5",
   "lang": "tr",
   "icons": [
     {
