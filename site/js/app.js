@@ -97,6 +97,8 @@ async function baslat() {
   temaUygula(durum.ayar.tema);
 
   let bulutZamanlayici = null;
+  let bulutMesgul = false;
+  let tekrarGonder = false;
 
   function bulutRozet(metin, sinif = '') {
     if (!bulutDurumEl) return;
@@ -110,12 +112,34 @@ async function baslat() {
     bulutDurumEl.className = `hap${sinif ? ' ' + sinif : ''}`;
   }
 
+  async function guvenliGonder(token, gistId) {
+    if (bulutMesgul) {
+      tekrarGonder = true;
+      return;
+    }
+    bulutMesgul = true;
+    try {
+      await gistGonder(token, gistId, durum);
+      bulutRozet('☁ Eşitlendi', 'ok');
+    } catch {
+      bulutRozet('☁ Hata', 'err');
+    } finally {
+      bulutMesgul = false;
+      if (tekrarGonder) {
+        tekrarGonder = false;
+        guvenliGonder(token, gistId);
+      }
+    }
+  }
+
   async function bulutEsitle(sessiz = false) {
     const { token, gistId } = bulutAyarYukle();
     if (!token || !gistId) {
       bulutRozet('');
       return;
     }
+    if (bulutMesgul) return;
+    bulutMesgul = true;
     bulutRozet('☁ Eşitleniyor…', 'mavi');
     try {
       const bulut = await gistCek(token, gistId);
@@ -136,6 +160,12 @@ async function baslat() {
     } catch (err) {
       bulutRozet('☁ Hata', 'err');
       if (!sessiz) bildir(`Eşitleme hatası: ${err.message}`);
+    } finally {
+      bulutMesgul = false;
+      if (tekrarGonder) {
+        tekrarGonder = false;
+        guvenliGonder(token, gistId);
+      }
     }
   }
 
@@ -144,14 +174,7 @@ async function baslat() {
     if (!token || !gistId) return;
     bulutRozet('☁ Kaydediliyor…', 'warn');
     clearTimeout(bulutZamanlayici);
-    bulutZamanlayici = setTimeout(async () => {
-      try {
-        await gistGonder(token, gistId, durum);
-        bulutRozet('☁ Eşitlendi', 'ok');
-      } catch {
-        bulutRozet('☁ Hata', 'err');
-      }
-    }, 1800);
+    bulutZamanlayici = setTimeout(() => guvenliGonder(token, gistId), 1800);
   }
 
   const kaydet = () => {
