@@ -8,3 +8,6 @@ ogrenci/ses/
 
 # Yerel Claude ayarları
 .claude/settings.local.json
+
+# Kişisel / telifli PDF kaynakları repoya girmez (ADR-0003)
+*.pdf
