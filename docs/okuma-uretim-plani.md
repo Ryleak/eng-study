@@ -1,6 +1,6 @@
 # Okuma Kütüphanesi Üretim Planı (Hedef: 150 Özgün Parça, A1–C1)
 
-> **Durum:** 55 / 150 parça hazır (Paket 05 tamam).
+> **Durum:** 65 / 150 parça hazır (Paket 06 tamam).
 > **Amaç:** Yeni bir sohbette (hafif/hızlı bir ajanla) az token harcayarak her seferinde **1 paket (10 parça)** üretip `site/veri/okuma.json` dosyasına eklemek, otomatik testten geçirmek ve yayına almak.
 
 ---
@@ -93,7 +93,7 @@ docs/okuma-uretim-plani.md dosyasını oku. Sıradaki ilk boş [ ] paketteki 10 
 | [x] | **Paket 03** | 10 | **A1–A2** | Kültür, Spor, Teknoloji, Doğa (çay kültürü, maraton koşmak, akıllı saatler, arıların önemi, gece trenleri, dünya mutfakları, ikinci el kitapçılar, müzik ve yürüyüş, güneş enerjisi, şehir parkları) |
 | [x] | **Paket 04** | 10 | **A2** | Tarih, Biyografi, Keşif (matbaanın icadı, ilk posta pulu, pusula, kağıdın yolculuğu, ilk sinema gösterimi, deniz fenerleri, tuz ticareti, olimpik oyunların kökeni, ilk bisikletler, saat kuleleri) |
 | [x] | **Paket 05** | 10 | **A2–B1** | Sağlık & Beden (yürüyüşün beyne etkisi, su içme miti, mavi ışık ve uyku, kahkaha ve stres, el yıkamanın tarihi, müzik ve odaklanma, renklerin ruh haline etkisi, esnemenin bulaşıcılığı, tat ve koku ilişkisi, soğuk duş) |
-| [ ] | **Paket 06** | 10 | **B1** | Tarih & Gizem (Voynich El Yazması, D.B. Cooper vakası, Kayıp Roanoke Kolonisi, Tunguska olayı, Paskalya Adası heykelleri, Antikythera mekanizması, Nazca çizgileri, Pompeii’nin son günü, İpek Yolu kervanları, Terra Cotta ordusu) |
+| [x] | **Paket 06** | 10 | **B1** | Tarih & Gizem (Voynich El Yazması, D.B. Cooper vakası, Kayıp Roanoke Kolonisi, Tunguska olayı, Paskalya Adası heykelleri, Antikythera mekanizması, Nazca çizgileri, Pompeii’nin son günü, İpek Yolu kervanları, Terra Cotta ordusu) |
 | [ ] | **Paket 07** | 10 | **B1** | Doğa & Hayvanlar (ahtapot zekâsı, göçmen kuşların yön bulması, mantar ağları, kutup ayılarının kürkü, mercan resifleri, karınca kolonileri, balinaların şarkıları, çöl bitkileri, uyuyan yanardağlar, derin deniz canlıları) |
 | [ ] | **Paket 08** | 10 | **B1** | İş, Ekonomi & Günlük Hayat (dört günlük çalışma haftası, minimalist yaşam, takas ekonomisinden paraya, kredi kartının doğuşu, hızlı moda, gıda israfı, küçük esnafın dönüşü, freelancer ekonomisi, reklam psikolojisi, abonelik tuzağı) |
 | [ ] | **Paket 09** | 10 | **B1–B2** | Psikoloji & Zihin (Hafıza Sarayı tekniği, Dunning-Kruger etkisi, Zeigarnik etkisi, doğrulama yanlılığı, çerçeveleme etkisi, akış/flow hali, alışkanlık döngüsü, sahtekâr sendromu, seçici dikkat/görünmez goril, uyku ve yaratıcılık) |

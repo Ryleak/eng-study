@@ -5444,6 +5444,1056 @@
           "aciklama": "3. paragrafta normal sıcak duşu otuz saniyelik serin suyla bitirmenin genellikle güvenli ve yeterli olduğu belirtiliyor."
         }
       ]
+    },
+    {
+      "id": "b1-voynich-manuscript",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Unread Pages of the Voynich Manuscript",
+      "metin": [
+        "In a quiet library vault at Yale University sits a small, worn book that nobody on Earth can read. Named after the Polish-American book dealer Wilfrid Voynich, who bought it in Italy in 1912, this medieval volume contains more than two hundred parchment pages filled with flowing handwriting and strange drawings. Radiocarbon testing has dated the animal skin used for its pages to the early fifteenth century, yet its true author and homeland remain unknown.",
+        "Flipping through the manuscript feels like entering a dream garden. Hundreds of pages display colorful illustrations of plants that do not match any known species, alongside charts of stars, moons, and tiny figures bathing in green pools. Every word is written in an unfamiliar alphabet with no obvious punctuation or corrections, suggesting the scribe wrote quickly and confidently without translating from another draft.",
+        "For more than a century, military codebreakers, linguists, and modern computer algorithms have tried to unlock its secret. Some researchers argue that it is a clever hoax created to impress a wealthy collector, while others believe it hides a genuine medical guide written in a lost language or personal cipher. Until a key is found, the manuscript remains one of history's most stubborn puzzles."
+      ],
+      "kelimeler": [
+        {
+          "en": "vault",
+          "tr": "kasa, mahzen"
+        },
+        {
+          "en": "parchment",
+          "tr": "parşömen"
+        },
+        {
+          "en": "species",
+          "tr": "tür (canlı türü)"
+        },
+        {
+          "en": "scribe",
+          "tr": "kâtip, yazıcı"
+        },
+        {
+          "en": "hoax",
+          "tr": "aldatmaca, uydurma"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('who bought it in Italy in 1912') refer to?",
+          "secenekler": [
+            "Yale University",
+            "The medieval manuscript",
+            "A library vault",
+            "Animal skin"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'it' zamiri Wilfrid Voynich'in 1912'de İtalya'da satın aldığı el yazması kitabı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"a person who made copies of manuscripts before printing was invented\".",
+          "cevap": "scribe",
+          "aciklama": "2. paragrafta 'scribe' (kâtip) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"a secret way of writing messages\".",
+          "cevap": "cipher",
+          "aciklama": "3. paragrafta 'cipher' (şifre) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Scientific testing showed that the parchment of the book dates back to the early 1400s.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta radyokarbon testinin sayfaları 15. yüzyılın başlarına (early fifteenth century) tarihlediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Wilfrid Voynich sold the manuscript directly to Yale University before his death.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde kitabın şu anda Yale Üniversitesi'nde olduğu yazıyor ancak Voynich'in kendisinin mi sattığı belirtilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why do experts think the writer did not translate the text slowly from another draft?",
+          "secenekler": [
+            "The ink was too expensive to waste.",
+            "The handwriting is fast and shows almost no corrections.",
+            "The author signed a note explaining the speed.",
+            "Computer algorithms proved it was printed."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta yazının hızlı ve kendinden emin biçimde, düzeltme yapılmadan yazılmış göründüğü belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main topic of paragraph 3?",
+          "secenekler": [
+            "How parchment was prepared in medieval Italy",
+            "Which plants in the book are used as medicine today",
+            "Competing theories and failed attempts to decode the book",
+            "Why Yale University keeps the book locked away"
+          ],
+          "dogru": 2,
+          "aciklama": "3. paragraf bir asırdan uzun süredir yapılan şifre çözme girişimlerini ve aldatmaca/kayıp dil teorilerini anlatıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-db-cooper-case",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Vanishing Skyjacker: D.B. Cooper",
+      "metin": [
+        "On a rainy afternoon in November 1971, a quiet man in a dark business suit boarded a short passenger flight from Portland to Seattle. After ordering a drink, he handed a polite note to a flight attendant claiming he had a live bomb inside his black briefcase. Using the name Dan Cooper—later misprinted by newspaper journalists as D.B. Cooper—he demanded two hundred thousand dollars in cash and four parachutes.",
+        "Once the plane landed in Seattle, the airline delivered the money and parachutes, and all thirty-six passengers were safely released onto the runway. Cooper then ordered the pilots to fly toward Mexico City at a low altitude and slow speed. Somewhere over the dense, freezing forests of southwestern Washington, he lowered the rear staircase of the Boeing 727 and jumped into the dark stormy night.",
+        "For forty-five years, the FBI investigated hundreds of suspects, searched rugged mountains, and interviewed dozens of witnesses, yet no trace of Cooper was ever confirmed. In 1980, a young boy digging along the sandy Columbia River discovered three bundles of decaying twenty-dollar bills matching the ransom serial numbers. How the money reached that riverbank—and whether Cooper survived the dangerous leap—remains the only unsolved skyjacking mystery in American history."
+      ],
+      "kelimeler": [
+        {
+          "en": "briefcase",
+          "tr": "evrak çantası"
+        },
+        {
+          "en": "altitude",
+          "tr": "irtifa, yükseklik"
+        },
+        {
+          "en": "rugged",
+          "tr": "engebeli, sarp"
+        },
+        {
+          "en": "decaying",
+          "tr": "çürüyen, bozulan"
+        },
+        {
+          "en": "ransom",
+          "tr": "fidye"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'he' in paragraph 1 ('he demanded two hundred thousand dollars') refer to?",
+          "secenekler": [
+            "A journalist",
+            "The pilot",
+            "Dan Cooper",
+            "An FBI agent"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'he' zamiri fidye ve paraşüt talep eden uçak korsanı Dan Cooper'ı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"thickly crowded with trees or plants\".",
+          "cevap": "dense",
+          "aciklama": "2. paragrafta 'dense' (sık, yoğun) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"people who saw an event happen\".",
+          "cevap": "witnesses",
+          "aciklama": "3. paragrafta 'witnesses' (tanıklar) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The passengers stayed on the plane during the flight toward Mexico City.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta uçak Seattle’a indiğinde yolcuların güvenli biçimde serbest bırakıldığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Part of the ransom money was eventually found near a river years later.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta 1980'de bir çocuğun Columbia Nehri kıyısında fidye seri numaralarıyla eşleşen banknot desteleri bulduğu yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did Cooper ask the pilots to fly low and slowly?",
+          "secenekler": [
+            "To save fuel before reaching Mexico",
+            "To make it possible to jump out with a parachute",
+            "To avoid radar near Portland Airport",
+            "To allow the boy on the riverbank to see him"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragraftan düşük irtifa ve yavaş hız istemesinin gece karanlığında uçaktan paraşütle atlamayı mümkün kılmak için olduğu anlaşılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What makes the D.B. Cooper case unique in U.S. aviation history?",
+          "secenekler": [
+            "It was the first flight to use a Boeing 727.",
+            "It is the only American skyjacking that has never been solved.",
+            "The hijackers returned all the cash to the airline.",
+            "The FBI stopped investigating after one week."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafın son cümlesinde bunun Amerikan tarihindeki çözülmemiş tek uçak kaçırma gizemi olduğu vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-roanoke-colony",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Lost Colony of Roanoke",
+      "metin": [
+        "In 1587, a group of more than one hundred English men, women, and children sailed across the Atlantic Ocean to establish a permanent settlement on Roanoke Island, off the coast of present-day North Carolina. Shortly after arriving on the wooded island, their governor and leader, John White, sailed back to England to gather desperately needed tools, fresh food, and winter supplies. Unfortunately, a fierce naval war between England and Spain delayed his return for three long years.",
+        "When White finally stepped ashore in August 1590, the small village stood completely empty and silent. There were no signs of a violent battle, no human remains, and the wooden houses had been carefully dismantled rather than burned. The only clue left behind was the single word \"CROATOAN\" carved clearly into a wooden fence post, along with the letters \"CRO\" etched neatly onto a nearby tree trunk.",
+        "Before leaving in 1587, White had agreed with the settlers that they would carve a small cross above a message if they were forced to leave in danger, yet no cross appeared anywhere. Croatoan was the name of a nearby island and a friendly Indigenous tribe. Many modern historians believe the colonists did not vanish into thin air, but split up and joined local Native communities to survive."
+      ],
+      "kelimeler": [
+        {
+          "en": "settlement",
+          "tr": "yerleşim yeri"
+        },
+        {
+          "en": "dismantled",
+          "tr": "sökülmüş, parçalanmış"
+        },
+        {
+          "en": "carved",
+          "tr": "oyulmuş, kazınmış"
+        },
+        {
+          "en": "etched",
+          "tr": "kazınmış, işlenmiş"
+        },
+        {
+          "en": "vanish",
+          "tr": "ortadan kaybolmak"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'his' in paragraph 1 ('delayed his return') refer to?",
+          "secenekler": [
+            "A Spanish sailor",
+            "John White",
+            "A Croatoan leader",
+            "One of the children"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'his' zamiri malzeme almak için İngiltere'ye dönen lider John White'ı ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"lasting for a long time or forever\".",
+          "cevap": "permanent",
+          "aciklama": "1. paragrafta 'permanent' (kalıcı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"a piece of information that helps solve a mystery\".",
+          "cevap": "clue",
+          "aciklama": "2. paragrafta 'clue' (ipucu) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "John White returned to Roanoke Island just a few weeks after leaving for England.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta İngiltere ile İspanya arasındaki deniz savaşı yüzünden dönüşünün üç yıl geciktiği yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Archaeologists have found written letters from the colonists on Croatoan Island.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde Croatoan Adası’nda kolonistlere ait yazılı mektuplar bulunduğuna dair bir bilgi yer almıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did the absence of a carved cross matter to John White?",
+          "secenekler": [
+            "It suggested the settlers were not driven away by an attack.",
+            "It proved the settlers had sailed back to England.",
+            "It meant the trees on the island were too hard to cut.",
+            "It showed a hurricane had destroyed the fence."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta tehlike altında kaçmak zorunda kalırlarsa mesajın üstüne haç kazıyacakları konusunda anlaştıkları, haç olmaması nedeniyle saldırı altında gitmediklerinin düşünüldüğü anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What explanation do many historians favor today?",
+          "secenekler": [
+            "The colonists were lost at sea in small boats.",
+            "The settlers integrated into nearby Indigenous groups.",
+            "Spanish soldiers captured the entire village.",
+            "John White forgot where he built the original houses."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafın sonunda tarihçilerin kolonistlerin hayatta kalmak için bölünerek yerel yerli topluluklara katıldığına inandığı belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-tunguska-event",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Silent Blast of Tunguska",
+      "metin": [
+        "Early on the quiet morning of June 30, 1908, a blinding column of blue light streaked rapidly across the sky over central Siberia. Moments later, a massive explosion shook the remote Podkamennaya Tunguska River region with a terrifying force hundreds of times stronger than an atomic bomb. Powerful shock waves knocked people off their wooden porches miles away, broke distant windows, and brightened night skies across Europe for several days.",
+        "Because the forested region was deeply isolated and Russia was facing severe political unrest, no scientific expedition reached the blast site until 1927. When researcher Leonid Kulik finally arrived with local guides, he expected to discover a giant impact crater from a fallen meteorite. Instead, he stared in amazement at roughly eighty million pine trees flattened outward in a strange butterfly pattern, while trees directly at the center still stood upright without branches.",
+        "Without a deep crater or large metal rock fragments, the mysterious event puzzled scientists for many decades. Today, most astronomers agree that a rocky asteroid or icy comet exploded suddenly in the air several kilometers above the ground before touching the forest. Although the powerful airburst left no visible crater, the Tunguska event remains the largest impact-related blast ever recorded in modern human history."
+      ],
+      "kelimeler": [
+        {
+          "en": "remote",
+          "tr": "uzak, ıssız"
+        },
+        {
+          "en": "expedition",
+          "tr": "keşif gezisi"
+        },
+        {
+          "en": "crater",
+          "tr": "krater, çukur"
+        },
+        {
+          "en": "flattened",
+          "tr": "dümdüz olmuş, devrilmiş"
+        },
+        {
+          "en": "fragments",
+          "tr": "parçalar, kırıntılar"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'he' in paragraph 2 ('he expected to discover') refer to?",
+          "secenekler": [
+            "A local resident in Siberia",
+            "Researcher Leonid Kulik",
+            "An European astronomer",
+            "A Russian soldier"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta 'he' zamiri 1927'de bölgeye ulaşan araştırmacı Leonid Kulik'i ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"far away from cities and other people\".",
+          "cevap": "remote",
+          "aciklama": "1. paragrafta 'remote' (uzak, ücra) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"standing straight up\".",
+          "cevap": "upright",
+          "aciklama": "2. paragrafta 'upright' (dik) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Scientists traveled to the Tunguska site within a few weeks of the explosion.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta bölgenin ıssız olması ve siyasi kargaşa yüzünden 1927'ye kadar hiçbir bilimsel keşif ekibinin bölgeye ulaşamadığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Tunguska explosion created a deep crater filled with water.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. ve 3. paragraflarda patlamanın krater bırakmadığı açıkça belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why were the trees at the very center of the blast still standing?",
+          "secenekler": [
+            "The blast occurred high in the air directly above them.",
+            "They were protected by a tall mountain range.",
+            "Local villagers tied them together before 1908.",
+            "The ice in the soil kept their roots frozen."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragrafta cismin yerden birkaç kilometre yüksekte havada patladığı (airburst) belirtiliyor; bu da merkezdeki ağaçların dalları kopmuş halde dik kalmasını açıklıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What do most astronomers think caused the 1908 event?",
+          "secenekler": [
+            "An underground volcanic eruption",
+            "An asteroid or comet exploding above the forest",
+            "A secret military test in Europe",
+            "A huge wildfire started by lightning"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta çoğu gökbilimcinin taşlı bir asteroit veya buzlu bir kuyruklu yıldızın yere çarpmadan havada patladığı konusunda hemfikir olduğu yazıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-easter-island-moai",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "How the Stone Giants of Easter Island Moved",
+      "metin": [
+        "Far out in the southeastern Pacific Ocean lies Rapa Nui, famously known around the world as Easter Island. The small island is celebrated for nearly one thousand towering volcanic stone statues called moai, carefully carved by the Rapa Nui people between 1250 and 1500. Many of these giant statues weigh more than a heavy school bus and stand several kilometers away from the volcanic rock quarry where they were shaped.",
+        "For generations, outside visitors wondered how an isolated island society without wheels, cranes, or large work animals could transport such enormous stones across hilly ground. Early theories suggested that islanders rolled the heavy statues over cut palm tree trunks, leading to the popular belief that the builders destroyed their own forest in the process. However, oral traditions among the Rapa Nui people always said something much simpler: the statues walked.",
+        "In 2012, archaeologists tested that traditional claim with a four-ton replica statue and three teams holding thick ropes. By rocking the statue rhythmically from side to side while pulling forward, eighteen people made the giant stone \"walk\" smoothly down a dirt road. While scholars still debate whether ropes or wooden sleds were used more often, the experiment proved that ancient engineering was far cleverer than outsiders once assumed."
+      ],
+      "kelimeler": [
+        {
+          "en": "towering",
+          "tr": "yükselen, devasa"
+        },
+        {
+          "en": "quarry",
+          "tr": "taş ocağı"
+        },
+        {
+          "en": "isolated",
+          "tr": "izole, dünyadan kopuk"
+        },
+        {
+          "en": "replica",
+          "tr": "kopya, birebir model"
+        },
+        {
+          "en": "engineering",
+          "tr": "mühendislik"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('where they were shaped') refer to?",
+          "secenekler": [
+            "The Rapa Nui people",
+            "School buses",
+            "The moai statues",
+            "Volcanic islands"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'they' zamiri taş ocağında şekillendirilen moai heykellerini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"a place where stone is dug from the ground\".",
+          "cevap": "quarry",
+          "aciklama": "1. paragrafta 'quarry' (taş ocağı) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"to argue or discuss a subject with different views\".",
+          "cevap": "debate",
+          "aciklama": "3. paragrafta 'debate' (tartışmak) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Rapa Nui builders used wheeled carts and horses to carry the moai.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 2. paragrafta adalıların tekerlekleri, vinçleri veya büyük iş hayvanları olmadığı belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "A 2012 test showed that a small group with ropes could move a heavy statue upright.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 3. paragrafta 2012 yılında on sekiz kişinin kalın halatlarla dört tonluk bir kopya heykeli sağa sola sallayarak yürüttüğü anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What did local Rapa Nui oral traditions say about the statues?",
+          "secenekler": [
+            "They fell from the sky during a storm.",
+            "They walked from the quarry to their final spots.",
+            "They were brought to the island by European sailors.",
+            "They were built directly on the beaches."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta Rapa Nui sözlü geleneklerinin her zaman heykellerin yürüdüğünü söylediği belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main conclusion of paragraph 3?",
+          "secenekler": [
+            "The 2012 experiment failed to move the replica statue.",
+            "Ancient Rapa Nui builders possessed impressive practical ingenuity.",
+            "Wooden sleds have been completely ruled out by all scientists.",
+            "Every moai statue weighs less than four tons."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafın sonunda bu deneyin kadim mühendisliğin dışarıdakilerin sandığından çok daha zekice olduğunu kanıtladığı vurgulanıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-antikythera-mechanism",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "An Ancient Computer From the Seafloor",
+      "metin": [
+        "In the spring of 1900, Greek sponge divers sheltering from a fierce storm near the tiny island of Antikythera spotted an ancient Roman-era shipwreck resting on the seabed. Among bronze statues, coins, and delicate glass bowls brought carefully to the surface sat a corroded lump of green metal no larger than a wooden shoebox. At first, archaeologists paid little attention to it until the hard crust cracked open to reveal finely cut bronze gears.",
+        "For many decades, experts struggled to understand what such a complex gear system was doing aboard a merchant ship from roughly two thousand years ago. Eventually, modern X-ray imaging finally allowed scientists to peer inside the fragile fragments without damaging them. Under high-resolution scans, they counted at least thirty interlocking toothed gears engraved with tiny Greek astronomical terms, eclipse warnings, and calendar numbers.",
+        "Researchers now recognize the remarkable Antikythera mechanism as the world's oldest known analog computer. By turning a small hand crank on its side, a skilled user could predict the exact positions of the sun and moon, track lunar phases, and calculate official dates for the ancient Olympic Games. Nothing of comparable mechanical precision appeared again in Europe for more than a thousand years."
+      ],
+      "kelimeler": [
+        {
+          "en": "shipwreck",
+          "tr": "batık gemi"
+        },
+        {
+          "en": "corroded",
+          "tr": "paslanmış, aşınmış"
+        },
+        {
+          "en": "gears",
+          "tr": "dişliler, çarklar"
+        },
+        {
+          "en": "fragile",
+          "tr": "kırılgan, hassas"
+        },
+        {
+          "en": "precision",
+          "tr": "hassasiyet, kesinlik"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'them' in paragraph 2 ('without damaging them') refer to?",
+          "secenekler": [
+            "The Greek sponge divers",
+            "Modern X-ray machines",
+            "The fragile fragments of the device",
+            "Bronze statues"
+          ],
+          "dogru": 2,
+          "aciklama": "2. paragrafta 'them' zamiri X-ışını görüntülemesiyle zarar vermeden incelenen kırılgan parçaları (the fragile fragments) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"damaged by rust or chemical action over time\".",
+          "cevap": "corroded",
+          "aciklama": "1. paragrafta 'corroded' (aşınmış, paslanmış) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"to say what will happen in the future using calculation or evidence\".",
+          "cevap": "predict",
+          "aciklama": "3. paragrafta 'predict' (tahmin etmek, öngörmek) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Archaeologists immediately knew the green metal lump was a calendar computer in 1900.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta arkeologların başlangıçta bu yeşil metal parçasına pek dikkat etmediği belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The ship carrying the device was traveling to Alexandria when it sank.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde geminin Antikythera yakınlarında battığı yazıyor ancak İskenderiye'ye gittiğine dair bir bilgi yok."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did scientists finally inspect the inside of the mechanism safely?",
+          "secenekler": [
+            "By melting the green crust in acid",
+            "By using modern X-ray imaging",
+            "By rebuilding the ship underwater",
+            "By pulling the gears apart with pliers"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta modern X-ışını görüntülemesinin bilim insanlarına parçalara zarar vermeden içini görme imkânı verdiği yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which of the following could the Antikythera mechanism calculate?",
+          "secenekler": [
+            "Ocean tides and wind speeds",
+            "Lunar phases and Olympic Games dates",
+            "The weight of cargo on Roman ships",
+            "Earthquake warnings in Greece"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta ay evrelerini takip edebildiği ve antik Olimpiyat Oyunları tarihlerini hesaplayabildiği belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-nazca-lines",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "Desert Messages: The Nazca Lines",
+      "metin": [
+        "Across a dry coastal plain in southern Peru stretch hundreds of enormous geometric lines and animal figures etched directly into the desert floor. Created by the ancient Nazca culture between 500 BCE and 500 CE, these remarkable drawings—known as geoglyphs—depict graceful hummingbirds, monkeys, spiders, and long straight tracks that run for kilometers. Because the figures are so vast, they can only be appreciated fully from high in the air.",
+        "Surprisingly, the ancient construction technique was remarkably simple and practical. The desert surface is covered with dark, reddish-brown pebbles naturally coated in iron oxide. By carefully scraping away this thin top layer of stones, ancient artists exposed the pale, yellowish earth underneath. Because the coastal plateau receives almost no rain or strong winds, the sharp lines have survived nearly untouched for two millennia.",
+        "Why the Nazca people made giant desert pictures they could never see from an airplane has sparked vivid debate among scholars. Early popular writers offered wild fantasies about alien landing strips, yet modern archaeologists have uncovered far more grounded clues. Broken pottery shards and sea shells found along the lines suggest the geoglyphs were ceremonial pathways used during religious processions to pray for water in an unforgiving desert."
+      ],
+      "kelimeler": [
+        {
+          "en": "depict",
+          "tr": "tasvir etmek, resmetmek"
+        },
+        {
+          "en": "pebbles",
+          "tr": "çakıl taşları"
+        },
+        {
+          "en": "plateau",
+          "tr": "plato, yayla"
+        },
+        {
+          "en": "millennia",
+          "tr": "binyıllar"
+        },
+        {
+          "en": "ceremonial",
+          "tr": "törensel, ayine özgü"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'they' in paragraph 1 ('they can only be appreciated fully') refer to?",
+          "secenekler": [
+            "Hummingbirds and spiders",
+            "The giant desert figures",
+            "Ancient Nazca artists",
+            "Southern Peruvian cities"
+          ],
+          "dogru": 1,
+          "aciklama": "1. paragrafta 'they' zamiri yalnızca yüksekten tam olarak görülebilen dev çöl figürlerini ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"removing a surface layer by rubbing or pushing with a tool\".",
+          "cevap": "scraping",
+          "aciklama": "2. paragrafta 'scraping' (kazıma) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"broken pieces of ceramic or clay pots\".",
+          "cevap": "shards",
+          "aciklama": "3. paragrafta 'shards' (çömlek kırıkları) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Nazca drawings have lasted so long mainly because the desert climate is extremely dry and calm.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta kıyı platosunun neredeyse hiç yağmur ve sert rüzgâr almadığı, bu sayede çizgilerin iki bin yıl boyunca bozulmadan kaldığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Modern archaeologists still support the theory that the lines were runways for spacecraft.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta bunun çılgınca bir hayal olduğu ve arkeologların daha gerçekçi ipuçları (töresel yürüyüş yolları) bulduğu belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "How did the Nazca people create the light-colored lines?",
+          "secenekler": [
+            "By painting white chalk over boulders",
+            "By removing dark surface stones to reveal pale soil below",
+            "By planting rows of desert grass",
+            "By stacking bright bricks in straight tracks"
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta koyu kırmızımsı kahverengi çakıl tabakasını kazıyarak altındaki açık sarımsı toprağı ortaya çıkardıkları anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What purpose do researchers now link to the geoglyphs?",
+          "secenekler": [
+            "Training runners for long races",
+            "Religious ceremonies asking for water",
+            "Marking borders between farming towns",
+            "Guiding ships along the ocean coast"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta çizgilerin su için dua edilen dini tören yürüyüşlerinde kullanılan törensel yollar olduğunun düşünüldüğü belirtiliyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-pompeii-final-day",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "Ash and Memory: Pompeii's Final Hours",
+      "metin": [
+        "In the year 79 CE, Pompeii was a lively Roman port town filled with busy bakeries, public baths, grand theaters, and brightly painted villas. Its citizens farmed rich volcanic soil on the green slopes of Mount Vesuvius without realizing the quiet mountain above them was an active volcano. Although small earthquakes had shaken the area days earlier, minor tremors were common enough in southern Italy that most residents stayed in town.",
+        "When Vesuvius finally erupted around noon on an autumn day, a towering cloud of ash, gas, and lightweight rock shot kilometers into the sky. Within just a few hours, falling stones darkened the midday sun and crushed weak roofs across the frightened city. Many residents fled southward toward the open sea, while others sheltered inside stone rooms, hoping the heavy storm of ash would pass before nightfall.",
+        "The deadliest moment came overnight as fast, scorching clouds of gas and volcanic ash raced rapidly down the mountainside, burying the entire city in several meters of debris. Ironically, that thick blanket of ash preserved Pompeii like a silent time capsule. Centuries later, archaeologists uncovered loaves of bread still sitting inside ovens and plaster casts showing the final moments of ordinary Roman daily life."
+      ],
+      "kelimeler": [
+        {
+          "en": "tremors",
+          "tr": "sarsıntılar, küçük depremler"
+        },
+        {
+          "en": "erupted",
+          "tr": "püskürdü, patladı"
+        },
+        {
+          "en": "scorching",
+          "tr": "yakıcı, kavurucu"
+        },
+        {
+          "en": "debris",
+          "tr": "moloz, enkaz"
+        },
+        {
+          "en": "preserved",
+          "tr": "korudu, muhafaza etti"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'Its' in paragraph 1 ('Its citizens farmed rich volcanic soil') refer to?",
+          "secenekler": [
+            "Mount Vesuvius",
+            "Roman bakeries",
+            "Pompeii",
+            "The sea"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'Its' iyelik zamiri canlı bir Roma liman kenti olan Pompeii'yi ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"people who live in a particular place\".",
+          "cevap": "residents",
+          "aciklama": "1. paragrafta 'residents' (sakinler, oturanlar) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"escaped from a dangerous place\".",
+          "cevap": "fled",
+          "aciklama": "2. paragrafta 'fled' (kaçtı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "People in Pompeii ignored early small earthquakes because mild shaking happened often.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 1. paragrafta hafif sarsıntıların yeterince yaygın olması nedeniyle çoğu sakinin şehirde kaldığı yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every single person who stayed inside a stone room survived the eruption.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 3. paragrafta gece hızla gelen yakıcı gaz ve kül bulutlarının tüm şehri metrelerce enkaz altına gömdüğü anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why did the author describe the ash as acting \"like a time capsule\"?",
+          "secenekler": [
+            "Because it melted every metal object into liquid",
+            "Because it protected everyday items and buildings for centuries",
+            "Because it cooled down Mount Vesuvius forever",
+            "Because Roman clocks stopped at noon"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta kalın kül örtüsünün fırındaki ekmekler ve sıradan Roma günlük yaşamının izlerini yüzyıllarca koruduğu vurgulanıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happened first after Vesuvius erupted around noon?",
+          "secenekler": [
+            "Archaeologists started digging up plaster casts.",
+            "Ash and stones darkened the sky and broke weak roofs.",
+            "Residents built a wall to stop the lava.",
+            "All boats returned safely from Rome."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta patlamadan sonraki saatler içinde düşen taşların güneşi kararttığı ve zayıf çatıları çökerttiği anlatılıyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-silk-road-caravans",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "Crossing the Sands: Caravans of the Silk Road",
+      "metin": [
+        "For more than fifteen centuries, a vast network of ancient trails linked East Asia to the distant Mediterranean world. Although modern writers commonly call this trade system the Silk Road, it was never a single paved highway running in a straight line. Instead, brave merchants traveled slowly along shifting desert paths and high mountain passes, trading Chinese silk, fragrant Indian spices, Roman glassware, and precious metals across thousands of kilometers.",
+        "Traveling alone through harsh landscapes such as the dry Taklamakan Desert was nearly fatal, so traders formed long, organized camel caravans for mutual safety. Strong Bactrian camels, with two humps and thick winter coats, could carry heavy loads of goods for days without drinking fresh water. Along the main route, fortified roadside inns called caravanserais offered weary travelers locked stone courtyards, clean drinking water, and warm evening meals after sunset.",
+        "Far more than commercial goods moved steadily along those dusty overland tracks. Traveling monks, curious scholars, and wandering musicians carried major religions, paper-making techniques, and advanced mathematical ideas from one continent to another. Even mysterious diseases occasionally followed the same busy trade corridors, proving that ancient overland commerce connected distant human civilizations closely long before modern airplanes or the internet existed."
+      ],
+      "kelimeler": [
+        {
+          "en": "merchants",
+          "tr": "tüccarlar"
+        },
+        {
+          "en": "fatal",
+          "tr": "ölümcül"
+        },
+        {
+          "en": "fortified",
+          "tr": "surlarla güçlendirilmiş"
+        },
+        {
+          "en": "courtyards",
+          "tr": "avlular"
+        },
+        {
+          "en": "corridors",
+          "tr": "koridorlar, geçitler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'it' in paragraph 1 ('it was never a single paved highway') refer to?",
+          "secenekler": [
+            "The Mediterranean world",
+            "Chinese silk",
+            "The Silk Road",
+            "A desert path"
+          ],
+          "dogru": 2,
+          "aciklama": "1. paragrafta 'it' zamiri tek bir asfalt yol olmayan İpek Yolu ağını ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"valuable and rare\".",
+          "cevap": "precious",
+          "aciklama": "1. paragrafta 'precious' (değerli, kıymetli) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 2 that means \"groups of travelers and animals moving together across a desert\".",
+          "cevap": "caravans",
+          "aciklama": "2. paragrafta 'caravans' (kervanlar) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The Silk Road consisted of one straight stone road built by Roman engineers.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta tek bir döşenmiş yol değil, değişen çöl patikaları ve yüksek dağ geçitlerinden oluşan bir ağ olduğu belirtiliyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Caravanserais charged merchants ten gold coins for every camel.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 2,
+          "aciklama": "Not Given — metinde kervansarayların su, yemek ve güvenli avlu sunduğu yazıyor ancak ücret miktarından bahsedilmiyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why were Bactrian camels ideal for Silk Road journeys?",
+          "secenekler": [
+            "They could run faster than horses in cities.",
+            "They endured cold weather, heavy packs, and little water.",
+            "They frightened away bandits with loud cries.",
+            "They were small enough to sleep inside tents."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta Baktriya develerinin kalın kış tüyleriyle ağır yükleri günlerce su içmeden taşıyabildiği anlatılıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What is the main point of paragraph 3?",
+          "secenekler": [
+            "Silk Road travelers exchanged ideas, culture, and even illnesses alongside goods.",
+            "Paper-making was invented inside caravanserais.",
+            "Only merchants were allowed to use mountain passes.",
+            "Airplanes completely replaced ancient land routes."
+          ],
+          "dogru": 0,
+          "aciklama": "3. paragraf bu yollardan yalnızca ticari malların değil dinlerin, teknolojilerin, fikirlerin ve bazen hastalıkların da taşındığını vurguluyor."
+        }
+      ]
+    },
+    {
+      "id": "b1-terracotta-army",
+      "seviye": "B1",
+      "konu": "Tarih & Gizem",
+      "baslik": "The Clay Guardians of China's First Emperor",
+      "metin": [
+        "In March 1974, local farmers digging a water well near the Chinese city of Xi'an struck something much harder than soil: the baked clay head of a life-sized ancient warrior. When archaeologists quickly began excavating the site, they uncovered an astonishing underground army. More than eight thousand clay soldiers, along with terracotta horses and wooden war chariots, stood silently in battle formation just over a kilometer from the tomb of Qin Shi Huang, China's first emperor.",
+        "What shocked historians even more was the incredible artistic attention to detail. No two clay soldiers share the exact same face; master artists crafted distinct noses, beards, hairstyles, and heavy armor according to each figure's exact military rank. Originally, the life-sized warriors were painted in bright reds, blues, and purples, though sudden exposure to dry air caused most of the vivid pigments to fade within minutes of excavation.",
+        "Strangely, the central tomb mound of the first emperor himself has never been opened to this day. Ancient historical texts claim the underground palace contains flowing rivers of liquid mercury and hidden traps designed to shoot arrows at intruders. Today, archaeologists choose to leave the main chamber sealed so future scientists with gentler tools can explore its secrets without destroying fragile treasures inside."
+      ],
+      "kelimeler": [
+        {
+          "en": "excavating",
+          "tr": "kazı yapmak, çıkarmak"
+        },
+        {
+          "en": "chariots",
+          "tr": "savaş arabaları"
+        },
+        {
+          "en": "distinct",
+          "tr": "farklı, belirgin"
+        },
+        {
+          "en": "pigments",
+          "tr": "boya maddeleri, pigmentler"
+        },
+        {
+          "en": "intruders",
+          "tr": "izinsiz girenler"
+        }
+      ],
+      "sorular": [
+        {
+          "tur": "referans",
+          "soru": "What does 'its' in paragraph 3 ('explore its secrets') refer to?",
+          "secenekler": [
+            "The clay horse",
+            "The main tomb chamber",
+            "Dry air",
+            "An ancient text"
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta 'its' zamiri henüz açılmamış olan ana mezar odasını (the main chamber) ifade ediyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 1 that means \"very surprising or amazing\".",
+          "cevap": "astonishing",
+          "aciklama": "1. paragrafta 'astonishing' (şaşırtıcı, hayret verici) kelimesi geçiyor."
+        },
+        {
+          "tur": "kelime_bul",
+          "soru": "Find a word in paragraph 3 that means \"closed tightly so nothing can enter\".",
+          "cevap": "sealed",
+          "aciklama": "3. paragrafta 'sealed' (mühürlü, kapalı) kelimesi geçiyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "The terracotta warriors were originally discovered by professional university archaeologists.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 1,
+          "aciklama": "False — 1. paragrafta heykellerin 1974'te su kuyusu kazan çiftçiler tarafından bulunduğu yazıyor."
+        },
+        {
+          "tur": "dy",
+          "soru": "Every clay soldier looks slightly different from the others in facial features and armor.",
+          "secenekler": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "dogru": 0,
+          "aciklama": "True — 2. paragrafta hiçbir iki askerin birebir aynı yüze sahip olmadığı, rütbeye göre farklı burun, sakal, saç ve zırh yapıldığı belirtiliyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What happened to the bright colors on the clay statues during excavation?",
+          "secenekler": [
+            "Rain washed the paint onto the dirt floor.",
+            "Contact with dry air quickly faded the pigments.",
+            "Farmers scrubbed the paint off with brushes.",
+            "Only the horses kept their purple paint."
+          ],
+          "dogru": 1,
+          "aciklama": "2. paragrafta kuru havaya maruz kalmanın canlı boyaların kazıdan dakikalar içinde solmasına yol açtığı yazıyor."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Why haven't archaeologists opened the emperor's central chamber yet?",
+          "secenekler": [
+            "They cannot locate where the mound is.",
+            "They want to protect fragile items until better technology exists.",
+            "Chinese law permanently forbids any research near Xi'an.",
+            "The clay soldiers block every possible entrance."
+          ],
+          "dogru": 1,
+          "aciklama": "3. paragrafta arkeologların içindeki kırılgan hazineleri yok etmeden inceleyebilecek daha hassas araçlara sahip gelecek bilim insanları için odayı kapalı tutmayı seçtiği belirtiliyor."
+        }
+      ]
     }
   ]
 }
