@@ -9,6 +9,11 @@ import { yolCiz } from './sayfalar/yol.js';
 import { kartlarCiz } from './sayfalar/kartlar.js';
 import { okumaCiz } from './sayfalar/okuma.js';
 import { gramerCiz } from './sayfalar/gramer.js';
+import { yazmaCiz } from './sayfalar/yazma.js';
+import { konuCiz } from './sayfalar/konu.js';
+import { gunlukCiz } from './sayfalar/gunluk.js';
+import { phrasalCiz } from './sayfalar/phrasal.js';
+import { isCiz } from './sayfalar/is.js';
 import {
   dahaCiz,
   taramaCiz,
@@ -85,7 +90,7 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri] = await Promise.all([
+  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
@@ -93,6 +98,11 @@ async function baslat() {
     fetch('./veri/havuz.json').then((r) => r.json()),
     fetch('./veri/okuma.json').then((r) => r.json()),
     fetch('./veri/gramer.json').then((r) => r.json()),
+    fetch('./veri/yazma.json').then((r) => r.json()),
+    fetch('./veri/konular.json').then((r) => r.json()),
+    fetch('./veri/gunluk.json').then((r) => r.json()),
+    fetch('./veri/phrasal.json').then((r) => r.json()),
+    fetch('./veri/is.json').then((r) => r.json()),
   ]);
 
   let durum = durumYukle();
@@ -209,6 +219,11 @@ async function baslat() {
     havuzVeri,
     okumaVeri,
     gramerVeri,
+    yazmaVeri,
+    konularVeri,
+    gunlukVeri,
+    phrasalVeri,
+    isVeri,
     get durum() {
       return durum;
     },
@@ -280,15 +295,20 @@ async function baslat() {
     tarama: 'Kelime taraması',
     kartlar: 'Kelime kartları',
     okuma: 'Okuma parçaları',
+    yazma: 'Yazma stüdyosu',
+    konu: 'Rastgele konu',
+    gunluk: 'Günlük konuşma',
+    is: 'İş İngilizcesi',
+    phrasal: 'Phrasal verbs & kalıplar',
     gramer: 'Gramer',
-    promptlar: 'Promptlar',
-    kaynaklar: 'Kaynaklar',
-    rehber: 'Rehber ve sözlük',
-    ilerleme: 'İlerleme',
-    ayarlar: 'Ayarlar',
+    promptlar: 'Yapay zekâ promptları',
+    kaynaklar: 'Dizi ve video kaynakları',
+    rehber: 'Nasıl çalışılır?',
+    ilerleme: 'İlerleme ve ölçümler',
+    ayarlar: 'Ayarlar ve yedek',
   };
 
-  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
   function ustBilgiGuncelle(sayfa) {
     const k = konum(plan, baglam.bugunTarih(), durum.ayar);
@@ -326,6 +346,11 @@ async function baslat() {
     else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam);
     else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam);
     else if (sayfa === 'okuma') okumaCiz(icerikEl, baglam, param);
+    else if (sayfa === 'yazma') yazmaCiz(icerikEl, baglam, param);
+    else if (sayfa === 'konu') konuCiz(icerikEl, baglam);
+    else if (sayfa === 'gunluk') gunlukCiz(icerikEl, baglam, param);
+    else if (sayfa === 'is') isCiz(icerikEl, baglam, param);
+    else if (sayfa === 'phrasal') phrasalCiz(icerikEl, baglam);
     else if (sayfa === 'gramer') gramerCiz(icerikEl, baglam, param);
     else if (sayfa === 'promptlar') promptlarCiz(icerikEl, baglam);
     else if (sayfa === 'kaynaklar') kaynaklarCiz(icerikEl, baglam);
@@ -334,7 +359,10 @@ async function baslat() {
     else if (sayfa === 'ayarlar') ayarlarCiz(icerikEl, baglam);
   }
 
-  window.addEventListener('hashchange', rotaCiz);
+  window.addEventListener('hashchange', () => {
+    rotaCiz();
+    window.scrollTo(0, 0);
+  });
   rotaCiz();
 
   // Bulut senkronizasyonu ayarlıysa açılışta sessizce eşitle

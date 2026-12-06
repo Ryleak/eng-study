@@ -1,5 +1,6 @@
-// Daha menüsü ve alt sayfalar:
-// Kelime taraması (NGSL), Promptlar, Kaynaklar, Rehber & sözlük, İlerleme & ölçümler, Ayarlar & yedek.
+// Daha menüsü ve Araçlar alt sayfaları:
+// Kelime taraması (NGSL), Yapay zekâ promptları, Dizi & video kaynakları,
+// Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
 import { haftaDurumuAl, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
@@ -9,31 +10,52 @@ import { kacir } from '../lib/md.js';
 export function dahaCiz(kok) {
   const bas = document.createElement('section');
   bas.className = 'kart';
-  bas.innerHTML = `<h1 class="sayfa-baslik">Araçlar ve kaynaklar</h1><p class="alt-yazi">Sürecin bütün yardımcı araçları burada.</p>`;
+  bas.innerHTML = `
+    <h1 class="sayfa-baslik">Tüm Modüller ve Araçlar</h1>
+    <p class="alt-yazi">Çalışma alanlarına ve yardımcı araçlara buradan tek tıkla ulaşabilirsin.</p>
+  `;
   kok.appendChild(bas);
 
-  const ogeler = [
-    ['#gramer', 'Gramer (A1–C1)', 'Baştan sona 30 gramer konusu: gerund/infinitive, zamanlar, kipler, vurgulu örnekler, sık hatalar ve konu testleri.'],
-    ['#okuma', 'Okuma parçaları (A1–C1)', 'Özgün seviyeli metinler, okuma hızı ölçer (WPM), anahtar kelime kartları ve açıklamalı sorular.'],
-    ['#kartlar', 'Kelime kartları (SRS)', 'Anki yerine yerleşik aralıklı tekrar kartları: rastgele bağlam cümlesi, Again/Good, A1–C2 havuz.'],
-    ['#tarama', 'Kelime taraması (NGSL)', '1.200 kelimelik etkileşimli başlangıç taraması; yazarak cevapla, tek tıkla kontrol et.'],
-    ['#promptlar', 'Prompt şablonları', 'Gemini ve Claude konuşma prompt’ları, haftaya göre otomatik doldurma ve tek tık kopyalama.'],
-    ['#kaynaklar', 'Kaynak havuzu', 'The Good Place bölümleri, VOA model dersleri, shadowing ve tüm araç bağlantıları.'],
-    ['#rehber', 'Rehber ve sözlük', 'Nasıl çalışıyoruz, telafi kuralları özeti ve aranabilir terim sözlüğü.'],
-    ['#ilerleme', 'İlerleme ve ölçümler', '0., 6. ve 12. hafta karşılaştırma tablosu ve can-do hedefleri.'],
-    ['#ayarlar', 'Ayarlar ve yedek', 'Başlangıç tarihi, tema, cihazlar arası yedek indir/yükle ve sıfırlama.'],
+  const calisma = [
+    ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', 'Restoran, kafe, havaalanı, otel, alışveriş, doktor, tanışma ve sosyal senaryolar — anlık kalıp arama ve sesli rol yapma.'],
+    ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
+    ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'En sık kullanılan 60 phrasal verb, 24 eşdizim/deyim, Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
+    ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma ve 2 turlu geri bildirim.'],
+    ['#konu', '🎲 Rastgele Konu & Doğaçlama', 'Rastgele konu çek, 30 sn düşün; ister 1-2-2 / 4-3-2 zamanlayıcıyla konuş ister 5 dk hızlı paragraf yaz.'],
+    ['#okuma', '📖 Okuma Parçaları (A1–C1)', '160 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
+    ['#kartlar', '🗂 Kelime Kartları (SRS)', 'Unutmak üzere olduğun kelimeleri otomatik hatırlatan akıllı kartlar ve A1–C2 seviye havuzu.'],
+    ['#gramer', '📘 Gramer (A1–C1)', '48 konu: sade Türkçe mantık, tablolar, sık yapılan Türkçe hataları ve karışık testler.'],
+    ['#tarama', '📋 Başlangıç Kelime Taraması', 'En sık 1.200 İngilizce kelimeden hangilerini zaten bildiğini ölç; bilmediklerini karta çevir.'],
   ];
 
-  const iz = document.createElement('div');
-  iz.className = 'menu-izgara';
-  for (const [href, ad, aciklama] of ogeler) {
-    const a = document.createElement('a');
-    a.className = 'menu-kart';
-    a.href = href;
-    a.innerHTML = `<strong>${kacir(ad)}</strong><span>${kacir(aciklama)}</span>`;
-    iz.appendChild(a);
-  }
-  kok.appendChild(iz);
+  const araclar = [
+    ['#promptlar', '🤖 Yapay Zekâ Promptları', 'Yazını kontrol ettirmek veya sesli konuşma pratiği yapmak için Gemini ve Claude’a hazır metinler.'],
+    ['#kaynaklar', '🎬 Dizi ve Video Kaynakları', 'Hangi hafta hangi The Good Place bölümü ve hangi ücretsiz VOA konuşma dersi izlenecek.'],
+    ['#rehber', '🧭 Nasıl Çalışılır? & Sözlük', 'Günlük düzen, bir gün kaçırırsan ne yapacağın ve terimlerin sade Türkçe açıklamaları.'],
+    ['#ilerleme', '📈 İlerleme ve Ölçümler', 'Tüm modüllerdeki canlı istatistiklerin ve 0 / 6 / 12. hafta seviye kıyaslama tablon.'],
+    ['#ayarlar', '⚙️ Ayarlar ve Yedek', 'Başlangıç tarihi, açık/koyu tema, yedek indir/yükle ve isteğe bağlı bulut eşitleme.'],
+  ];
+
+  const bolumEkle = (baslik, ogeler) => {
+    const h = document.createElement('div');
+    h.className = 'bolum-baslik';
+    h.textContent = baslik;
+    kok.appendChild(h);
+
+    const iz = document.createElement('div');
+    iz.className = 'menu-izgara';
+    for (const [href, ad, aciklama] of ogeler) {
+      const a = document.createElement('a');
+      a.className = 'menu-kart';
+      a.href = href;
+      a.innerHTML = `<strong>${kacir(ad)}</strong><span>${kacir(aciklama)}</span>`;
+      iz.appendChild(a);
+    }
+    kok.appendChild(iz);
+  };
+
+  bolumEkle('Çalışma Modülleri', calisma);
+  bolumEkle('Yardımcı Araçlar', araclar);
 }
 
 // ---- 1. Etkileşimli NGSL Kelime Taraması (yazarak cevaplama + hızlı Enter akışı) ----
@@ -74,7 +96,7 @@ export function taramaCiz(kok, baglam) {
       <div class="kart-baslik">
         <div>
           <h1 class="sayfa-baslik">NGSL kelime taraması</h1>
-          <p class="alt-yazi">İngilizcesini yazıp <strong>Enter</strong>’a basarak sıradakine geç; bilmediklerini boş bırak. Blok bitince <strong>Bloku kontrol et</strong>’e bas.</p>
+          <p class="alt-yazi">İngilizcesini yazıp <strong>Enter</strong>’a basarak sıradakine geç; bilmediklerini boş bırak. Blok bitince <strong>Bloku kontrol et</strong>’e bas. Bilmediklerini sonra tek tıkla Kelime Kartları’na aktarabilirsin.</p>
         </div>
       </div>
       <div class="alan">
@@ -214,39 +236,133 @@ export function taramaCiz(kok, baglam) {
   ciz();
 }
 
-// ---- 2. Prompt Şablonları ----
+// ---- 2. Yapay Zekâ Promptları (Sadeleştirilmiş, hedef odaklı) ----
+const PROMPT_REHBER = {
+  p1: {
+    grup: 'yazi',
+    ad: '1. Tur — Yazımdaki Hatalara İpucu Ver',
+    ozet: 'Yazını bitirdikten sonra Gemini’de yeni sohbet aç, bunu yapıştır ve en alta kendi metnini ekle. Doğrudan cevabı vermez, en fazla 3 hata türüne Türkçe ipucu verir.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: 'Salı · Yazı görevi sonrası',
+  },
+  p1b: {
+    grup: 'yazi',
+    ad: '2. Tur — Yeniden Yazdığım Metni Kontrol Et',
+    ozet: 'İpuçlarına göre metnini baştan yazıp AYNI Gemini sohbetine yapıştır. Neyin düzeldiğini ve hata defteri özetini verir.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: 'Salı · Yeniden yazım sonrası',
+  },
+  'claude-konusma': {
+    grup: 'konusma',
+    ad: 'Sesli Konuşma Partneri Başlat (Rol Yapma)',
+    ozet: 'Telefonunda Claude uygulamasını aç, bunu yapıştır ve sesli konuşma moduna geç. Bitirmek istediğinde "Let’s finish" de.',
+    uygulama: { ad: 'Claude’u Aç', url: 'https://claude.ai' },
+    neZaman: 'Perşembe · Konuşma pratiği',
+  },
+  'claude-tekrar': {
+    grup: 'konusma',
+    ad: 'Cumartesi Tekrar Turu Eki (Aynı Senaryo, Yeni Sürpriz)',
+    ozet: 'Cumartesi günü aynı senaryoyu ezbere dönmeden tekrar etmek için yukarıdaki konuşma şablonunun en altına bu satırı ekle.',
+    uygulama: { ad: 'Claude’u Aç', url: 'https://claude.ai' },
+    neZaman: 'Cumartesi · Konuşma tekrarı',
+  },
+  p2: {
+    grup: 'konusma',
+    ad: '1. Tur — Konuşma Dökümümü İncele',
+    ozet: 'Sesli konuşma bitince sohbet metnini kopyala, Gemini’de yeni sohbete bu şablonla birlikte yapıştır. En önemli 3 hata türüne ipucu verir.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: 'Perşembe · Konuşma sonrası',
+  },
+  p2b: {
+    grup: 'konusma',
+    ad: '2. Tur — Düzelttiğim 3 Cümleyi Kontrol Et',
+    ozet: 'İpuçlarına göre düzelttiğin 3 cümleyi AYNI Gemini sohbetine yapıştır. Ayrıca daha doğal İngilizce alternatifler önerir.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: 'Perşembe · Düzeltme sonrası',
+  },
+  p3: {
+    grup: 'kart',
+    ad: 'Kelime Kartı (SRS) İçin Bağlam Cümlesi Üret',
+    ozet: 'Seçtiğin kelimeler için 4’er farklı günlük örnek cümle ürettir. Çıktıyı doğrudan Kelime Kartları → Kart Ekle sekmesine yapıştırabilirsin.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: 'Pazar · Yeni kart eklerken',
+  },
+  p5: {
+    grup: 'olcum',
+    ad: 'Seviye Ölçümü Puanlatma (Yalnız 0., 6. ve 12. Hafta)',
+    ozet: 'Sadece ölçüm haftalarında kullanılır. Metnini düzeltmeden CEFR seviyesine (A2 / A2+ / B1) göre puanlar.',
+    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
+    neZaman: '0., 6. ve 12. hafta',
+  },
+};
+
 export function promptlarCiz(kok, baglam) {
   const { promptlarVeri, haftalarVeri, panoyaKopyala } = baglam;
   let seciliHafta = 1;
+  let grupFiltre = 'hepsi'; // 'hepsi' | 'yazi' | 'konusma' | 'kart' | 'olcum'
 
   const ust = document.createElement('section');
   ust.className = 'kart';
   const liste = document.createElement('div');
-  liste.style.display = 'flex';
-  liste.style.flexDirection = 'column';
-  liste.style.gap = '12px';
+  liste.className = 'sutun-yigin';
   kok.appendChild(ust);
   kok.appendChild(liste);
 
   function ciz() {
     const h = haftalarVeri.haftalar.find((x) => x.no === seciliHafta);
     ust.innerHTML = `
-      <h1 class="sayfa-baslik">Prompt şablonları</h1>
-      <p class="alt-yazi">Hafta seçtiğinde <code>[HAFTANIN YAPISI]</code>, <code>[SENARYO]</code> ve <code>[ODAK HATA]</code> alanları otomatik dolar. Her prompt için yeni sohbet aç.</p>
-      <div class="alan">
-        <label for="prompt-hafta">Haftaya göre doldur</label>
-        <select id="prompt-hafta">
-          ${haftalarVeri.haftalar.map((x) => `<option value="${x.no}"${x.no === seciliHafta ? ' selected' : ''}>Hafta ${String(x.no).padStart(2, '0')} — ${kacir(x.yapi)}</option>`).join('')}
-        </select>
+      <div class="kart-baslik">
+        <div>
+          <h1 class="sayfa-baslik">🤖 Yapay Zekâ Promptları</h1>
+          <p class="alt-yazi">Gemini veya Claude’a ne yazacağını düşünme. <strong>1) Haftanı seç</strong> → <strong>2) Yapacağın işe göre Kopyala’ya bas</strong> → <strong>3) Yeni bir sohbette yapıştır.</strong> (İpucu: Yazma Stüdyosu’nda yazını yazınca prompt zaten senin metninle otomatik hazır gelir!)</p>
+        </div>
+        <a href="#yazma" class="btn ince">✍️ Yazma Stüdyosu →</a>
+      </div>
+
+      <div class="kayit-izgara" style="margin-top:12px">
+        <div class="alan">
+          <label for="prompt-hafta">Hangi haftadasın? (Konu ve dil bilgisi otomatik dolar)</label>
+          <select id="prompt-hafta">
+            ${haftalarVeri.haftalar.map((x) => `<option value="${x.no}"${x.no === seciliHafta ? ' selected' : ''}>Hafta ${String(x.no).padStart(2, '0')} — ${kacir(x.yapi)}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+
+      <div class="hafta-secici" style="margin:14px 0 0">
+        ${[
+          ['hepsi', 'Tümü'],
+          ['yazi', '✍️ Yazı Kontrolü'],
+          ['konusma', '🎙️ Sesli Konuşma'],
+          ['kart', '🃏 Kelime Kartı'],
+          ['olcum', '📏 Ölçüm (0/6/12)'],
+        ].map(([id, ad]) => `<button type="button" class="hafta-hap${grupFiltre === id ? ' aktif' : ''}" data-pg="${id}" style="cursor:pointer">${ad}</button>`).join('')}
       </div>
     `;
+
     ust.querySelector('#prompt-hafta').addEventListener('change', (e) => {
       seciliHafta = Number(e.target.value);
       ciz();
     });
+    ust.querySelectorAll('[data-pg]').forEach((b) => {
+      b.addEventListener('click', () => {
+        grupFiltre = b.dataset.pg;
+        ciz();
+      });
+    });
 
     liste.innerHTML = '';
-    for (const pr of promptlarVeri.promptlar) {
+    const gorunen = promptlarVeri.promptlar.filter((pr) => {
+      const r = PROMPT_REHBER[pr.id] || { grup: 'yazi' };
+      return grupFiltre === 'hepsi' || r.grup === grupFiltre;
+    });
+
+    for (const pr of gorunen) {
+      const r = PROMPT_REHBER[pr.id] || {
+        ad: pr.baslik,
+        ozet: pr.aciklama,
+        neZaman: pr.neZaman,
+        uygulama: { ad: pr.arac, url: 'https://gemini.google.com' },
+      };
       const dolu = pr.metin
         .replaceAll('[HAFTANIN YAPISI]', h.yapi)
         .replaceAll('[SENARYO]', h.senaryo)
@@ -257,18 +373,28 @@ export function promptlarCiz(kok, baglam) {
       kart.innerHTML = `
         <div class="kart-baslik">
           <div>
-            <h3>${kacir(pr.baslik)}</h3>
-            <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(pr.aciklama)}</p>
+            <div class="gorev-meta" style="margin:0 0 6px">
+              <span class="hap mavi">${kacir(pr.arac)}</span>
+              <span class="hap">${kacir(r.neZaman)}</span>
+            </div>
+            <h3>${kacir(r.ad)}</h3>
+            <p class="alt-yazi" style="margin:4px 0 0">${kacir(r.ozet)}</p>
           </div>
-          <span class="hap mavi">${kacir(pr.arac)}</span>
         </div>
-        <div class="kod-kutu">
-          <button type="button" class="kopyala-btn" data-pr>Kopyala</button>
-          <pre><code>${kacir(dolu)}</code></pre>
+        <div class="satir-btn" style="margin-top:12px">
+          <button type="button" class="btn birincil ince" data-pr>📋 Prompt’u Kopyala</button>
+          <a href="${kacir(r.uygulama.url)}" target="_blank" rel="noopener noreferrer" class="btn ince">${kacir(r.uygulama.ad)} ↗</a>
         </div>
+        <details class="gramer-detay" style="margin-top:12px">
+          <summary>Kopyalanacak tam metni incele</summary>
+          <div class="kod-kutu" style="margin-top:10px">
+            <button type="button" class="kopyala-btn" data-kopyala>Kopyala</button>
+            <pre><code>${kacir(dolu)}</code></pre>
+          </div>
+        </details>
       `;
       kart.querySelector('[data-pr]').addEventListener('click', () => {
-        panoyaKopyala(dolu, `${pr.baslik.split('—')[0].trim()} kopyalandı`);
+        panoyaKopyala(dolu, `Kopyalandı: ${r.ad}`);
       });
       liste.appendChild(kart);
     }
@@ -277,89 +403,142 @@ export function promptlarCiz(kok, baglam) {
   ciz();
 }
 
-// ---- 3. Kaynak Havuzu ----
+// ---- 3. Dizi ve Video Kaynakları (Sadeleştirilmiş) ----
 export function kaynaklarCiz(kok, baglam) {
-  const { plan, haftalarVeri } = baglam;
+  const { haftalarVeri } = baglam;
 
-  const diziKart = document.createElement('section');
-  diziKart.className = 'kart';
-  diziKart.innerHTML = `
-    <div class="kart-baslik">
-      <div>
-        <h1 class="sayfa-baslik">Kaynak havuzu</h1>
-        <p class="alt-yazi">Sıfır arama kuralı: 12 hafta boyunca kullanılacak dizi, model dersler ve araçlar burada.</p>
-      </div>
-      <a class="btn birincil ince" href="https://www.netflix.com/tr/title/80113701" target="_blank" rel="noopener noreferrer">The Good Place ↗</a>
+  const disAraclar = [
+    {
+      ad: 'Netflix — The Good Place',
+      neZaman: 'Çarşamba ve Cuma · Haftada 2 bölüm',
+      aciklama: 'İngilizce ses + İngilizce altyazıyla izle. Bitince 3–5 cümle özet yaz ve hoşuna giden 3 kalıbı not al.',
+      url: 'https://www.netflix.com/tr/title/80113701',
+      btn: 'Diziyi Aç ↗',
+    },
+    {
+      ad: 'VOA Learning English (Ücretsiz)',
+      neZaman: 'Salı (Shadowing) ve Perşembe (Model ders)',
+      aciklama: 'Reklamsız, tam metinli ve kamu malı İngilizce ders videoları. Aşağıdaki tabloda her haftanın doğrudan bağlantısı hazır.',
+      url: 'https://learningenglish.voanews.com',
+      btn: 'VOA’ya Git ↗',
+    },
+    {
+      ad: 'Write & Improve (Cambridge)',
+      neZaman: 'İstediğin zaman · Ücretsiz yazı puanlama',
+      aciklama: 'Yazdığın İngilizce paragrafı yapıştır, saniyeler içinde ücretsiz CEFR seviye (A2/B1/B2) puanı ve ipucu al.',
+      url: 'https://writeandimprove.com',
+      btn: 'Write & Improve ↗',
+    },
+    {
+      ad: 'EF SET 50 dk Seviye Testi',
+      neZaman: '0., 6. ve 12. hafta ölçümlerinde',
+      aciklama: 'Ücretsiz ve güvenilir okuma + dinleme seviye testi. Gelişimini net rakamla görmek için kullanılır.',
+      url: 'https://efset.org/ef-set-50',
+      btn: 'Testi Aç ↗',
+    },
+    {
+      ad: 'Gemini & Claude',
+      neZaman: 'Salı (Yazı kontrolü) ve Perşembe (Sesli konuşma)',
+      aciklama: 'Yazılarını 2 turlu kontrol ettirmek için Gemini’yi, telefonunda sesli rol yapma pratiği için Claude’u kullan.',
+      url: 'https://gemini.google.com',
+      btn: 'Gemini’yi Aç ↗',
+    },
+  ];
+
+  const ust = document.createElement('section');
+  ust.className = 'kart';
+  ust.innerHTML = `
+    <h1 class="sayfa-baslik">🎬 Dizi, Video ve Dış Kaynaklar</h1>
+    <p class="alt-yazi">İnternette "ne izlesem, nereden çalışsam" diye araman gerekmez. 12 hafta boyunca kullanacağın bütün dizi bölümleri, ücretsiz ders videoları ve yardımcı siteler burada tek yerde hazır.</p>
+    <div class="hafta-ozet-izgara" style="margin-top:14px">
+      ${disAraclar.map((a) => `
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">${kacir(a.neZaman)}</div>
+          <div class="ho-deger">${kacir(a.ad)}</div>
+          <div class="ho-alt">${kacir(a.aciklama)}</div>
+          <div style="margin-top:8px">
+            <a class="btn ince" href="${kacir(a.url)}" target="_blank" rel="noopener noreferrer">${kacir(a.btn)}</a>
+          </div>
+        </div>
+      `).join('')}
     </div>
-    <p class="kucuk-yazi"><strong>Dizi kuralı:</strong> İngilizce ses + İngilizce altyazı. Çarşamba görev 5, Cuma görev 11. Sıra bölüme bağlıdır, haftaya değil. Yedek dizi: Parks and Recreation.</p>
   `;
-  kok.appendChild(diziKart);
+  kok.appendChild(ust);
 
   const tabloKart = document.createElement('section');
   tabloKart.className = 'kart';
   tabloKart.innerHTML = `
-    <h2>12 haftalık ders ve bölüm tablosu</h2>
+    <h2>12 Haftalık Dizi ve Ders Programı</h2>
+    <p class="kucuk-yazi" style="margin:3px 0 12px">Dizi her zaman kaldığın bölümden sırayla gider (Yedek dizi: Parks and Recreation). Model dersler Perşembe konuşması öncesi ~5 dk izlemek içindir.</p>
     <div class="tablo-sar">
       <table>
-        <thead><tr><th>Hf</th><th>Dizi (G5 / G11)</th><th>Model ders (G7–8)</th><th>Shadowing (G10)</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Hafta</th>
+            <th>Dizi Bölümleri (Çar / Cum)</th>
+            <th>Örnek Konuşma Dersi (Perşembe)</th>
+            <th>Telaffuz &amp; Taklit (Salı Shadowing)</th>
+          </tr>
+        </thead>
         <tbody>
           ${haftalarVeri.haftalar.map((h) => `
             <tr>
-              <td><a href="#hafta/${h.no}"><strong>${String(h.no).padStart(2, '0')}</strong></a></td>
-              <td>${kacir(h.dizi.gorev5)} / ${kacir(h.dizi.gorev11)}</td>
-              <td>${h.model ? `<a href="${kacir(h.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.model.kod)} · ${kacir(h.model.baslik)} ↗</a>` : '<span class="kucuk-yazi">Ölçüm (model yok)</span>'}</td>
-              <td>${h.shadowing ? `<a href="${kacir(h.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.shadowing.kod)} ↗</a>` : '—'}</td>
+              <td><a href="#hafta/${h.no}"><strong>Hafta ${String(h.no).padStart(2, '0')}</strong></a></td>
+              <td>${kacir(h.dizi.gorev5)} · ${kacir(h.dizi.gorev11)}</td>
+              <td>${h.model ? `<a href="${kacir(h.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.model.baslik)} ↗</a>` : '<span class="kucuk-yazi">Ölçüm haftası (serbest)</span>'}</td>
+              <td>${h.shadowing ? `<a href="${kacir(h.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(h.shadowing.baslik)} ↗</a>` : '—'}</td>
             </tr>
           `).join('')}
         </tbody>
       </table>
     </div>
-    <p class="kucuk-yazi" style="margin-top:8px">VOA Learning English içerikleri kamu malı atfıyla (voanews.com) bağlantı olarak verilir.</p>
   `;
   kok.appendChild(tabloKart);
-
-  const aracKart = document.createElement('section');
-  aracKart.className = 'kart';
-  aracKart.innerHTML = `
-    <h2>Araçlar</h2>
-    <div class="tablo-sar">
-      <table>
-        <thead><tr><th>Araç</th><th>Ne işe yarar</th></tr></thead>
-        <tbody>
-          ${plan.araclar.map((a) => `<tr><td><a href="${kacir(a.url)}" target="_blank" rel="noopener noreferrer"><strong>${kacir(a.ad)} ↗</strong></a></td><td>${kacir(a.ne)}</td></tr>`).join('')}
-        </tbody>
-      </table>
-    </div>
-  `;
-  kok.appendChild(aracKart);
 }
 
-// ---- 4. Rehber ve Sözlük ----
+// ---- 4. Nasıl Çalışılır? ve Terim Sözlüğü (Sadeleştirilmiş) ----
 export function rehberCiz(kok, baglam) {
   const { plan } = baglam;
 
   const nasil = document.createElement('section');
   nasil.className = 'kart';
   nasil.innerHTML = `
-    <h1 class="sayfa-baslik">Rehber ve terim sözlüğü</h1>
-    <p class="alt-yazi">Sürecin nasıl işlediği, telafi kuralları ve terimlerin anlamları.</p>
-    <h2 style="margin-top:14px">Nasıl çalışıyoruz?</h2>
-    <ol class="gorev-adimlar">
-      <li><strong>Her gün Bugün sekmesini aç:</strong> Önce tabanı (Anki + temas), sonra o günün görevlerini yapıp işaretle.</li>
-      <li><strong>Yazı ve dökümleri kutulara yapıştır:</strong> Verilerin tarayıcında otomatik saklanır.</li>
-      <li><strong>Pazar kapanışı:</strong> Hafta sekmesinden <em>Kapanış raporunu kopyala</em> düğmesine bas, Claude/Antigravity sohbetine yapıştır; yeni haftanın paketi siteye eklenir.</li>
-    </ol>
-    <h2 style="margin-top:16px">Telafi özeti (06-takvim-telafi)</h2>
-    <div class="tablo-sar">
+    <h1 class="sayfa-baslik">🧭 Nasıl Çalışılır?</h1>
+    <p class="alt-yazi">Ulter, sadece kelime ezberletmek yerine <strong>okuma, dinleme, yazma ve konuşmayı</strong> birlikte geliştirir. Sistemin tüm mantığı aşağıdaki 4 basit kurala dayanır:</p>
+
+    <div class="hafta-ozet-izgara" style="margin-top:14px">
+      <div class="hafta-ozet-kutu">
+        <div class="ho-etiket">1. Günlük Düzen</div>
+        <div class="ho-deger">Her gün ~10 dk Kart + Günün Görevi</div>
+        <div class="ho-alt">Sabah veya akşam fark etmez. Dashboard’ı aç, günlük kelime kartlarını bitir ve o günün görevlerini yap.</div>
+      </div>
+      <div class="hafta-ozet-kutu">
+        <div class="ho-etiket">2. Kötü / Yoğun Gün</div>
+        <div class="ho-deger">Sadece Taban Yeterli (~15 dk)</div>
+        <div class="ho-alt">Çok yorgunsan <strong>Kötü gün</strong> düğmesine bas: yalnız Kelime Kartları + 10 dk İngilizce dinleme/okuma yap, gün kurtulur.</div>
+      </div>
+      <div class="hafta-ozet-kutu">
+        <div class="ho-etiket">3. Kaçırılan Günler</div>
+        <div class="ho-deger">Zincir Kırıldı Stresi Yok!</div>
+        <div class="ho-alt">Bir günü kaçırırsan ertesi günün önüne eklenir (günde en fazla 2 günlük iş). Kalanı Cumartesi yetişme gününe gider, bitmezse affedilir.</div>
+      </div>
+      <div class="hafta-ozet-kutu">
+        <div class="ho-etiket">4. Dört Beceriyi Parlat</div>
+        <div class="ho-deger">Girdi + Çıktı + Dil + Akıcılık</div>
+        <div class="ho-alt">Okuma için <strong>Okuma Parçaları</strong>, yazma için <strong>Yazma Stüdyosu</strong>, doğaçlama konuşma için <strong>Rastgele Konu</strong> modüllerini kullan.</div>
+      </div>
+    </div>
+
+    <h2 style="margin-top:20px">Bir Aksama Olursa Ne Yapılır?</h2>
+    <div class="tablo-sar" style="margin-top:8px">
       <table>
-        <thead><tr><th>Durum</th><th>Ne yapılır</th></tr></thead>
+        <thead><tr><th>Durum</th><th>Sistemin Kuralı</th></tr></thead>
         <tbody>
-          <tr><td>Kötü gün</td><td>Yalnız taban (Anki + ~10 dk girdi). Gün yapıldı sayılır.</td></tr>
-          <tr><td>1 gün geride</td><td>Geride kalan gün bugünün önüne eklenir (günde en çok 2 günlük iş).</td></tr>
-          <tr><td>2+ gün geride</td><td>En eski gün bugüne birleşir, kalanı Cumartesiye → Pazar telafisine (≤ 60 dk) → affedilir.</td></tr>
-          <tr><td>Taban 2 gün üst üste yok</td><td>3. gün birleştirme askıda; yalnız bugünün satırı + engel planı.</td></tr>
-          <tr><td>Kapanışta &lt; 6/12 görev</td><td>İskelet bir hafta kayar; içerik sıkıştırılmaz.</td></tr>
-          <tr><td>Ölçüm görevi kaçtı</td><td>Affedilmez; kapanışta ya da sonraki haftanın ilk 2 gününde yapılır.</td></tr>
+          <tr><td><strong>Yoğun / kötü gün</strong></td><td>Sadece Kelime Kartları + 10 dk İngilizce temas yap. Gün tamam sayılır.</td></tr>
+          <tr><td><strong>1 gün kaçırdın</strong></td><td>Kaçan gün ertesi günün önüne eklenir (bir günde en fazla 2 günlük iş).</td></tr>
+          <tr><td><strong>2+ gün kaçırdın</strong></td><td>Sadece en eski 1 gün bugüne eklenir; kalanlar Cumartesi yetişme gününe bırakılır.</td></tr>
+          <tr><td><strong>Hafta yarım kaldı (&lt; 6/12 görev)</strong></td><td>Sıkıştırma yapılmaz; plan 1 hafta kayar ve aynı haftayı rahatça tamamlarsın.</td></tr>
+          <tr><td><strong>Ölçüm günü kaçtı</strong></td><td>Seviye ölçümleri (0., 6., 12. hafta) atlanmaz; sonraki 2 gün içinde tamamlanır.</td></tr>
         </tbody>
       </table>
     </div>
@@ -369,10 +548,10 @@ export function rehberCiz(kok, baglam) {
   const sozlukKart = document.createElement('section');
   sozlukKart.className = 'kart';
   sozlukKart.innerHTML = `
-    <h2>Terim sözlüğü</h2>
+    <h2>Sade Terim Sözlüğü</h2>
+    <p class="kucuk-yazi" style="margin:3px 0 10px">Sitede gördüğün yabancı veya teknik bir kavramı merak edersen buraya yaz:</p>
     <div class="alan">
-      <label for="sozluk-ara">Terim ara</label>
-      <input id="sozluk-ara" type="text" placeholder="Örn: shadowing, NGSL, can-do, telafi…">
+      <input id="sozluk-ara" type="text" placeholder="Örn: shadowing, 4/3/2, NGSL, can-do, SRS…">
     </div>
     <div id="sozluk-liste" style="margin-top:12px"></div>
   `;
@@ -389,7 +568,7 @@ export function rehberCiz(kok, baglam) {
       listeEl.innerHTML = '<div class="bos-durum">Eşleşen terim bulunamadı.</div>';
       return;
     }
-    listeEl.innerHTML = `<div class="tablo-sar"><table><tbody>${eslesen.map(([t, a]) => `<tr><th style="width:160px;background:transparent;text-transform:none;color:var(--ink)">${kacir(t)}</th><td>${kacir(a)}</td></tr>`).join('')}</tbody></table></div>`;
+    listeEl.innerHTML = `<div class="tablo-sar"><table><tbody>${eslesen.map(([t, a]) => `<tr><th style="width:170px;background:transparent;text-transform:none;color:var(--ink)">${kacir(t)}</th><td>${kacir(a)}</td></tr>`).join('')}</tbody></table></div>`;
   }
 
   araEl.addEventListener('input', filtrele);
@@ -409,26 +588,46 @@ export function ilerlemeCiz(kok, baglam) {
     return taranan || hSay > 0 ? `${1000 - hSay}/1000` : '';
   })();
 
+  // Canlı çalışma istatistikleri
+  const yaziSay = Object.values(durum.yazma?.taslaklar || {}).filter((t) => t?.ilkTur?.trim() || t?.ikinciTur?.trim()).length
+    + (durum.yazma?.serbest?.length || 0);
+  const konuSay = (durum.konular?.gecmis || []).length;
+  const okumaSay = Object.keys(durum.okuma || {}).length;
+  const gramerSay = Object.values(durum.gramer || {}).filter((g) => g?.okundu || g?.toplam > 0).length;
+  const kartSay = (durum.kartlar?.liste || []).length;
+
+  const canliKpi = document.createElement('section');
+  canliKpi.className = 'kpi-izgara';
+  canliKpi.innerHTML = `
+    <div class="kpi-kart"><div class="kpi-etiket">Yazma üretimi</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay}</div><div class="kpi-alt">Yazı &amp; serbest tur</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Doğaçlama konu</div><div class="kpi-deger" style="color:var(--ok)">${konuSay}</div><div class="kpi-alt">Konuşma &amp; hızlı yazı</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Okuma &amp; Gramer</div><div class="kpi-deger">${okumaSay} · ${gramerSay}</div><div class="kpi-alt">Çözülen parça · konu</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Kelime destesi</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">Kayıtlı SRS kartı</div></div>
+  `;
+  kok.appendChild(canliKpi);
+
   const metrikler = [
-    ['efset', 'EF SET puanı (seviye)', h0.kayit.efToplam ? `${h0.kayit.efToplam} (${h0.kayit.efSeviye || '?'})` : ''],
-    ['yazi', 'Yazı seviyesi (rubrik)', ''],
-    ['konusma', 'Konuşma seviyesi (rubrik)', ''],
-    ['hiz', '2 dk konuşmada kelime sayısı', ''],
-    ['kelime', 'Bilinen kelime (en sık 1.000’den)', bilinen1000],
+    ['efset', 'EF SET puanı (Okuma + Dinleme)', h0.kayit.efToplam ? `${h0.kayit.efToplam} (${h0.kayit.efSeviye || '?'})` : ''],
+    ['yazi', 'Yazma seviyesi (Write & Improve / Rubrik)', ''],
+    ['konusma', 'Konuşma seviyesi (CEFR)', ''],
+    ['hiz', '2 dk konuşmada kelime sayısı (Akıcılık)', ''],
+    ['kelime', 'En sık 1.000 kelimeden bildiklerin', bilinen1000],
   ];
 
   const olcumKart = document.createElement('section');
   olcumKart.className = 'kart';
   olcumKart.innerHTML = `
-    <h1 class="sayfa-baslik">İlerleme ve ölçümler</h1>
-    <p class="alt-yazi">0., 6. ve 12. hafta ölçümlerini burada yan yana takip edebilirsin. Kutulara yazdığın değerler tarayıcında saklanır.</p>
-    <div class="tablo-sar">
+    <h1 class="sayfa-baslik">📈 İlerleme ve Seviye Ölçümleri</h1>
+    <p class="alt-yazi">Başlangıç (Hafta 0), ara kontrol (Hafta 6) ve final (Hafta 12) sonuçlarını burada yan yana görürsün. Testleri yaptıkça kutulara yazman yeterli; tarayıcında otomatik saklanır.</p>
+    <div class="tablo-sar" style="margin-top:12px">
       <table>
-        <thead><tr><th>Ölçüm</th><th>Hafta 0</th><th>Hafta 6</th><th>Hafta 12</th></tr></thead>
+        <thead><tr><th>Ölçüm</th><th>Hafta 0 (Başlangıç)</th><th>Hafta 6 (Ara)</th><th>Hafta 12 (Final)</th></tr></thead>
         <tbody id="olcum-govde"></tbody>
       </table>
     </div>
-    <p class="kucuk-yazi" style="margin-top:8px"><strong>12. hafta başarı ölçütü:</strong> Dört can-do hedefinin hepsinde görev başarısı ≥ B1, diğer ölçütler ≥ A2+.</p>
+    <div class="uyari mavi" style="margin-top:12px">
+      <strong>12. hafta hedefi:</strong> Aşağıdaki 4 gerçek hayat becerisinin hepsinde <strong>B1</strong> seviyesine ulaşmak.
+    </div>
   `;
 
   const tb = olcumKart.querySelector('#olcum-govde');
@@ -439,7 +638,7 @@ export function ilerlemeCiz(kok, baglam) {
       const anahtar = `${id}_h${hf}`;
       const deger = durum.olcumler?.[anahtar] ?? (hf === 0 ? h0Oto : '');
       const td = document.createElement('td');
-      td.innerHTML = `<input type="text" value="${kacir(deger)}" placeholder="—" style="width:100%;min-width:84px;padding:6px 8px;border:1px solid var(--border);border-radius:7px;background:var(--bg)">`;
+      td.innerHTML = `<input type="text" value="${kacir(deger)}" placeholder="—" style="width:100%;min-width:84px;padding:7px 10px;border:1.5px solid var(--border);border-radius:9px;background:var(--bg)">`;
       td.querySelector('input').addEventListener('input', (e) => {
         durumDegistir((d) => {
           d.olcumler[anahtar] = e.target.value;
@@ -451,35 +650,34 @@ export function ilerlemeCiz(kok, baglam) {
   }
   kok.appendChild(olcumKart);
 
-  // Can-do hedefleri
   const cdKart = document.createElement('section');
   cdKart.className = 'kart';
   cdKart.innerHTML = `
-    <h2>Dört B1 can-do hedefi</h2>
-    <div class="tablo-sar">
+    <h2>12 Haftanın Sonunda Neler Yapabileceksin? (B1 Hedefleri)</h2>
+    <div class="tablo-sar" style="margin-top:10px">
       <table>
-        <thead><tr><th>Kod</th><th>Hedef</th><th>12. hafta ölçüm görevi</th></tr></thead>
+        <thead><tr><th>Hedef</th><th>Gerçek Hayat Becerisi</th><th>12. Hafta Sınavı</th></tr></thead>
         <tbody>
-          ${haftalarVeri.cando.map((c) => `<tr><td><strong>${kacir(c.kod)}</strong></td><td>${kacir(c.metin)}</td><td class="kucuk-yazi">${kacir(c.olcumGorevi)}</td></tr>`).join('')}
+          ${haftalarVeri.cando.map((c) => `<tr><td><span class="hap mavi">${kacir(c.kod)}</span></td><td>${kacir(c.metin)}</td><td class="kucuk-yazi">${kacir(c.olcumGorevi)}</td></tr>`).join('')}
         </tbody>
       </table>
     </div>
   `;
   kok.appendChild(cdKart);
 
-  // Haftalık bitme özeti
   const ozetKart = document.createElement('section');
   ozetKart.className = 'kart';
   ozetKart.innerHTML = `
-    <h2>Haftalık görev özeti</h2>
-    <div class="tablo-sar">
+    <h2>Haftalık Tamamlanma Özeti</h2>
+    <div class="tablo-sar" style="margin-top:10px">
       <table>
-        <thead><tr><th>Hafta</th><th>Biten</th><th>Karar</th></tr></thead>
+        <thead><tr><th>Hafta</th><th>Tamamlanan Görev</th><th>Durum</th></tr></thead>
         <tbody>
           ${Array.from({ length: plan.pilot.sonHafta + 1 }, (_, p) => {
             const tk = planHaftasininTakvimi(plan, p);
             const b = bitmeDurumu(plan, p, haftaDurumuAl(durum, tk).yapilan);
-            return `<tr><td><a href="#hafta/${p}">Hafta ${String(p).padStart(2, '0')}</a></td><td>${b.biten}/${b.toplam}</td><td>${b.biten === 0 ? '—' : b.karar}</td></tr>`;
+            const durumEtiket = b.biten === 0 ? 'Başlanmadı' : b.karar === 'ilerler' ? '✓ Eşikte (İlerler)' : 'Devam ediyor';
+            return `<tr><td><a href="#hafta/${p}"><strong>Hafta ${String(p).padStart(2, '0')}</strong></a></td><td>${b.biten} / ${b.toplam}</td><td>${durumEtiket}</td></tr>`;
           }).join('')}
         </tbody>
       </table>
@@ -488,115 +686,44 @@ export function ilerlemeCiz(kok, baglam) {
   kok.appendChild(ozetKart);
 }
 
-// ---- 6. Ayarlar ve Yedek ----
+// ---- 6. Ayarlar ve Yedek (Temel ayarlar üstte, teknik bulut eşitleme katlanır alanda) ----
 export function ayarlarCiz(kok, baglam) {
   const { plan, durum, durumDegistir, durumYenile, bildir, panoyaKopyala, bulutEsitle } = baglam;
   const basTarih = durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi;
   const bulut = bulutAyarYukle();
   const bagli = !!(bulut.token && bulut.gistId);
 
-  // Bulut senkronizasyonu kartı (isteğe bağlı)
-  const bulutKart = document.createElement('section');
-  bulutKart.className = 'kart';
-  bulutKart.innerHTML = `
-    <div class="kart-baslik">
-      <div>
-        <h2>Otomatik bulut senkronizasyonu (İsteğe bağlı)</h2>
-        <p class="alt-yazi">Telefon ve bilgisayar arasında dosya taşımadan otomatik eşitleme için kendi GitHub hesabında gizli bir Gist kullanır. Başka kullanıcıların buna ihtiyacı yoktur; token yalnız bu tarayıcıda durur.</p>
-      </div>
-      <span class="hap ${bagli ? 'ok' : ''}">${bagli ? '☁ Bağlı' : 'Kapalı'}</span>
-    </div>
-    <ol class="gorev-adimlar" style="margin-bottom:12px">
-      <li><a href="https://github.com/settings/tokens/new?scopes=gist&description=eng-study-sync" target="_blank" rel="noopener noreferrer">GitHub Token sayfasını aç ↗</a>, yalnız <code>gist</code> kutusunu işaretleyip token üret.</li>
-      <li>İlk cihazda yalnız token’ı yapıştırıp <strong>Bağla</strong>’ya bas; gizli Gist kodu otomatik oluşur.</li>
-      <li>İkinci cihazda (ör. telefon) aynı token ve Gist kodunu gir — sonrası tamamen otomatik.</li>
-    </ol>
-    <div class="kayit-izgara">
-      <div class="alan">
-        <label for="b-token">GitHub Token (yalnız <code>gist</code> izinli)</label>
-        <input id="b-token" type="password" value="${kacir(bulut.token)}" placeholder="ghp_...">
-      </div>
-      <div class="alan">
-        <label for="b-gist">Gist Kodu (ilk cihazda boş bırak)</label>
-        <input id="b-gist" type="text" value="${kacir(bulut.gistId)}" placeholder="İlk cihaz otomatik oluşturur">
-      </div>
-    </div>
-    <div class="satir-btn" style="margin-top:14px">
-      <button type="button" class="btn birincil" id="b-bagla">${bagli ? 'Ayarları güncelle ve eşitle' : 'Bağla ve eşitle'}</button>
-      ${bagli ? '<button type="button" class="btn" id="b-esitle">Şimdi eşitle</button>' : ''}
-      ${bulut.gistId ? '<button type="button" class="btn" id="b-kopyala">Gist kodunu kopyala</button>' : ''}
-      ${bagli ? '<button type="button" class="btn tehlike" id="b-kes">Bağlantıyı kes</button>' : ''}
-    </div>
-  `;
-
-  bulutKart.querySelector('#b-bagla').addEventListener('click', async () => {
-    const token = bulutKart.querySelector('#b-token').value.trim();
-    let gistId = bulutKart.querySelector('#b-gist').value.trim();
-    if (!token) {
-      bildir('Önce GitHub token’ını yapıştır');
-      return;
-    }
-    try {
-      if (!gistId) {
-        bildir('Gizli Gist oluşturuluyor…');
-        gistId = await gistOlustur(token, baglam.durum);
-      }
-      bulutAyarKaydet({ token, gistId });
-      await bulutEsitle(false);
-      ayarlarCizYenile();
-    } catch (err) {
-      bildir(`Hata: ${err.message}`);
-    }
-  });
-  bulutKart.querySelector('#b-esitle')?.addEventListener('click', () => bulutEsitle(false));
-  bulutKart.querySelector('#b-kopyala')?.addEventListener('click', () => panoyaKopyala(bulut.gistId, 'Gist kodu kopyalandı'));
-  bulutKart.querySelector('#b-kes')?.addEventListener('click', () => {
-    bulutAyarSil();
-    bildir('Bulut bağlantısı kesildi (yerel verilerin duruyor)');
-    ayarlarCizYenile();
-  });
-
-  function ayarlarCizYenile() {
-    kok.innerHTML = '';
-    ayarlarCiz(kok, baglam);
-  }
-
-  kok.appendChild(bulutKart);
-
   const kart = document.createElement('section');
   kart.className = 'kart';
   kart.innerHTML = `
-    <h1 class="sayfa-baslik">Ayarlar ve yedek</h1>
-    <p class="alt-yazi">Tüm işaretlerin, yazıların ve tarama sonuçların bu tarayıcıda (<code>localStorage</code>) saklanır. Telefon ve bilgisayar arasında taşımak için yedeği indirip diğer cihazda yükleyebilirsin.</p>
+    <h1 class="sayfa-baslik">⚙️ Ayarlar ve Yedek</h1>
+    <p class="alt-yazi">Tüm işaretlerin, yazıların, kelime kartların ve ilerlemen bu cihazdaki tarayıcıda otomatik saklanır. Başka bir cihaza geçmek istersen aşağıdan tek tıkla yedek alabilirsin.</p>
 
-    <div class="alan" style="margin-top:14px">
-      <label for="bas-tarih">Hafta 0 başlangıç tarihi (Pazartesi olmalı)</label>
-      <input id="bas-tarih" type="date" value="${kacir(basTarih)}">
-      <div class="kucuk-yazi" id="bas-uyari">Varsayılan (plan.json): ${kacir(plan.pilot.hafta0Pazartesi)}</div>
+    <div class="kayit-izgara" style="margin-top:16px">
+      <div class="alan">
+        <label for="bas-tarih">Program başlangıç tarihi (Pazartesi seçmen önerilir)</label>
+        <input id="bas-tarih" type="date" value="${kacir(basTarih)}">
+        <div class="kucuk-yazi" id="bas-uyari">Varsayılan: ${kacir(plan.pilot.hafta0Pazartesi)}</div>
+      </div>
+
+      <div class="alan">
+        <label for="tema-sec">Görünüm teması</label>
+        <select id="tema-sec">
+          <option value="sistem"${durum.ayar.tema === 'sistem' ? ' selected' : ''}>Sistemle aynı (Otomatik)</option>
+          <option value="acik"${durum.ayar.tema === 'acik' ? ' selected' : ''}>Açık tema</option>
+          <option value="koyu"${durum.ayar.tema === 'koyu' ? ' selected' : ''}>Koyu tema</option>
+        </select>
+      </div>
     </div>
 
-    <div class="alan" style="margin-top:14px">
-      <label for="tema-sec">Görünüm teması</label>
-      <select id="tema-sec">
-        <option value="sistem"${durum.ayar.tema === 'sistem' ? ' selected' : ''}>Sistem</option>
-        <option value="acik"${durum.ayar.tema === 'acik' ? ' selected' : ''}>Açık</option>
-        <option value="koyu"${durum.ayar.tema === 'koyu' ? ' selected' : ''}>Koyu</option>
-      </select>
-    </div>
-
-    <h2 style="margin-top:20px">Yedekleme (cihazlar arası taşıma)</h2>
-    <div class="satir-btn" style="margin-top:10px">
+    <h2 style="margin-top:22px">💾 Yedekleme (Cihazlar Arası Taşıma)</h2>
+    <p class="kucuk-yazi" style="margin:3px 0 10px">Verilerini dosya olarak bilgisayarına/telefonuna indirebilir, istediğin başka bir cihazda geri yükleyebilirsin.</p>
+    <div class="satir-btn">
       <button type="button" class="btn birincil" id="yedek-indir">Yedeği indir (JSON)</button>
       <label class="btn" style="cursor:pointer">
-        Yedek yükle
+        Yedek dosyası yükle
         <input type="file" id="yedek-yukle" accept="application/json,.json" hidden>
       </label>
-    </div>
-
-    <h2 style="margin-top:22px">Sıfırlama</h2>
-    <p class="kucuk-yazi">Önce yedek alman önerilir. Bu işlem yalnız bu tarayıcıdaki işaret ve kayıtları siler.</p>
-    <div class="satir-btn" style="margin-top:8px">
-      <button type="button" class="btn tehlike" id="sifirla-btn">Tüm yerel veriyi sıfırla</button>
     </div>
   `;
 
@@ -606,7 +733,7 @@ export function ayarlarCiz(kok, baglam) {
     const v = basEl.value;
     if (!v) return;
     if (haftaGunu(v) !== 1) {
-      basUyari.textContent = `Uyarı: ${v} bir ${plan.gunAdlari[haftaGunu(v)]}. Yine de kaydedildi ama Pazartesi seçmen önerilir.`;
+      basUyari.textContent = `Not: ${v} bir ${plan.gunAdlari[haftaGunu(v)]}. Kaydedildi ama Pazartesi seçmen önerilir.`;
     } else {
       basUyari.textContent = `Kaydedildi: ${v} (Pazartesi)`;
     }
@@ -648,11 +775,80 @@ export function ayarlarCiz(kok, baglam) {
     e.target.value = '';
   });
 
-  kart.querySelector('#sifirla-btn').addEventListener('click', () => {
+  kok.appendChild(kart);
+
+  // Gelişmiş: Bulut eşitleme (isteğe bağlı, katlanır kutu içinde)
+  const bulutKart = document.createElement('section');
+  bulutKart.className = 'kart';
+  bulutKart.innerHTML = `
+    <details class="gramer-detay" style="margin-top:0"${bagli ? ' open' : ''}>
+      <summary>☁ Gelişmiş: Telefon ve Bilgisayar Arasında Otomatik Eşitleme (${bagli ? 'Bağlı' : 'İsteğe bağlı · Kapalı'})</summary>
+      <p class="alt-yazi" style="margin-top:10px">Dosya taşımadan telefon ve bilgisayarı otomatik eşitlemek istersen kendi GitHub hesabında gizli bir Gist kullanabilirsin. Tek cihazdan çalışıyorsan bunu kurmana hiç gerek yok.</p>
+      <ol class="gorev-adimlar" style="margin:10px 0 12px">
+        <li><a href="https://github.com/settings/tokens/new?scopes=gist&description=eng-study-sync" target="_blank" rel="noopener noreferrer">GitHub Token sayfasını aç ↗</a>, yalnız <code>gist</code> kutusunu işaretleyip şifre üret.</li>
+        <li>İlk cihazda yalnız token’ı yapıştırıp <strong>Bağla</strong>’ya bas; gizli eşitleme kodu otomatik oluşur.</li>
+        <li>İkinci cihazda aynı token ve eşitleme kodunu gir.</li>
+      </ol>
+      <div class="kayit-izgara">
+        <div class="alan">
+          <label for="b-token">GitHub Token (yalnız <code>gist</code> izinli)</label>
+          <input id="b-token" type="password" value="${kacir(bulut.token)}" placeholder="ghp_...">
+        </div>
+        <div class="alan">
+          <label for="b-gist">Eşitleme Kodu (ilk cihazda boş bırak)</label>
+          <input id="b-gist" type="text" value="${kacir(bulut.gistId)}" placeholder="İlk cihaz otomatik oluşturur">
+        </div>
+      </div>
+      <div class="satir-btn" style="margin-top:14px">
+        <button type="button" class="btn birincil ince" id="b-bagla">${bagli ? 'Güncelle ve eşitle' : 'Bağla ve eşitle'}</button>
+        ${bagli ? '<button type="button" class="btn ince" id="b-esitle">Şimdi eşitle</button>' : ''}
+        ${bulut.gistId ? '<button type="button" class="btn ince" id="b-kopyala">Eşitleme kodunu kopyala</button>' : ''}
+        ${bagli ? '<button type="button" class="btn tehlike ince" id="b-kes">Bağlantıyı kes</button>' : ''}
+      </div>
+    </details>
+  `;
+
+  bulutKart.querySelector('#b-bagla').addEventListener('click', async () => {
+    const token = bulutKart.querySelector('#b-token').value.trim();
+    let gistId = bulutKart.querySelector('#b-gist').value.trim();
+    if (!token) {
+      bildir('Önce GitHub token’ını yapıştır');
+      return;
+    }
+    try {
+      if (!gistId) {
+        bildir('Gizli eşitleme alanı oluşturuluyor…');
+        gistId = await gistOlustur(token, baglam.durum);
+      }
+      bulutAyarKaydet({ token, gistId });
+      await bulutEsitle(false);
+      kok.innerHTML = '';
+      ayarlarCiz(kok, baglam);
+    } catch (err) {
+      bildir(`Hata: ${err.message}`);
+    }
+  });
+  bulutKart.querySelector('#b-esitle')?.addEventListener('click', () => bulutEsitle(false));
+  bulutKart.querySelector('#b-kopyala')?.addEventListener('click', () => panoyaKopyala(bulut.gistId, 'Eşitleme kodu kopyalandı'));
+  bulutKart.querySelector('#b-kes')?.addEventListener('click', () => {
+    bulutAyarSil();
+    bildir('Bulut bağlantısı kesildi (yerel verilerin duruyor)');
+    kok.innerHTML = '';
+    ayarlarCiz(kok, baglam);
+  });
+  kok.appendChild(bulutKart);
+
+  const sifirKart = document.createElement('section');
+  sifirKart.className = 'kart';
+  sifirKart.innerHTML = `
+    <h3>Verileri Sıfırla</h3>
+    <p class="kucuk-yazi" style="margin:4px 0 10px">Önce yukarıdan JSON yedeği alman önerilir. Bu düğme yalnızca bu tarayıcıdaki işaret, yazı ve kartlarını siler.</p>
+    <button type="button" class="btn tehlike ince" id="sifirla-btn">Tüm yerel veriyi sıfırla</button>
+  `;
+  sifirKart.querySelector('#sifirla-btn').addEventListener('click', () => {
     if (!confirm('Bu tarayıcıdaki bütün işaretler, yazılar ve tarama kayıtları silinecek. Emin misin?')) return;
     durumYenile(bosDurum());
     bildir('Yerel veriler sıfırlandı');
   });
-
-  kok.appendChild(kart);
+  kok.appendChild(sifirKart);
 }

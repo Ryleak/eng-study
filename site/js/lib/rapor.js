@@ -33,7 +33,7 @@ export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvi
     const oGunBiten = gorevler.filter((g) => hd.yapilan[g.id] === t).map((g) => g.id);
     const tabanOk = tabanYapildi(gk, oGunBiten.length > 0, planHaftasi >= 1);
     const bayraklar = [];
-    if (planHaftasi >= 1) bayraklar.push(`Anki:${gk.anki ? 'evet' : 'hayır'}`);
+    if (planHaftasi >= 1) bayraklar.push(`Kartlar:${gk.anki ? 'evet' : 'hayır'}`);
     bayraklar.push(`Temas:${gk.temas || oGunBiten.length > 0 ? 'evet' : 'hayır'}`);
     if (gk.kotuGun) bayraklar.push('kötü gün');
     const gorevMetin = oGunBiten.length ? `görevler: ${oGunBiten.join(', ')}` : 'görev yok';

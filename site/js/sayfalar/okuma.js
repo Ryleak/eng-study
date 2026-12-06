@@ -269,6 +269,7 @@ function okuyucuCiz(kok, baglam, parca) {
   let dinlemeHiz = 1;
   let dinlemeDurum = 'bosta'; // 'bosta' | 'caliyor' | 'duraklatildi'
   let aktifParagraf = -1;
+  let metinGizli = false;
 
   function paragrafVurgula(idx) {
     aktifParagraf = idx;
@@ -390,9 +391,10 @@ function okuyucuCiz(kok, baglam, parca) {
         <select id="dinle-hiz" aria-label="Okuma hızı">
           ${[0.8, 0.9, 1, 1.15, 1.3, 1.5, 1.75, 2].map((r) => `<option value="${r}"${dinlemeHiz === r ? ' selected' : ''}>${r}× hız</option>`).join('')}
         </select>
+        <button type="button" class="btn ince${metinGizli ? ' aktif-secim' : ''}" id="metin-gizle-btn" title="Önce kulakla anlamayı dene, sonra metni aç">${metinGizli ? '👁 Metni Göster' : '🎧 Dinleme Modu (Metni Gizle)'}</button>
         <span class="dinle-durum" id="dinle-durum">P1, P2… numarasına tıklayarak istediğin paragraftan dinleyebilirsin.</span>
       </div>` : ''}
-      <div class="okuma-metin" style="font-size:${yaziBoyut}px">
+      <div class="okuma-metin${metinGizli ? ' gizli' : ''}" style="font-size:${yaziBoyut}px">
         ${parca.metin.map((p, i) => `<p class="${i === aktifParagraf ? 'okunan-paragraf' : ''}"><button type="button" class="paragraf-no" data-dinle-p="${i}" title="Bu paragraftan dinle">P${i + 1}</button>${kacir(p)}</p>`).join('')}
       </div>
     `;
@@ -414,6 +416,15 @@ function okuyucuCiz(kok, baglam, parca) {
         }
       });
       metinKart.querySelector('#dinle-dur-btn')?.addEventListener('click', dinlemeyiDurdur);
+      metinKart.querySelector('#metin-gizle-btn')?.addEventListener('click', () => {
+        metinGizli = !metinGizli;
+        metinKart.querySelector('.okuma-metin')?.classList.toggle('gizli', metinGizli);
+        const btn = metinKart.querySelector('#metin-gizle-btn');
+        if (btn) {
+          btn.textContent = metinGizli ? '👁 Metni Göster' : '🎧 Dinleme Modu (Metni Gizle)';
+          btn.classList.toggle('aktif-secim', metinGizli);
+        }
+      });
       metinKart.querySelector('#dinle-hiz')?.addEventListener('change', (e) => {
         dinlemeHiz = Number(e.target.value) || 1;
         if (dinlemeDurum === 'caliyor' && aktifParagraf >= 0) {

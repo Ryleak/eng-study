@@ -1,0 +1,906 @@
+{
+  "_not": "Ulter Günlük Konuşma & Gerçek Hayat Senaryoları (%100 özgün içerik, ADR-0003). 16 mekan ve sosyal beceri senaryosu: doğal diyalog, temel kalıplar, kibarlık ipuçları ve durum quizi.",
+  "senaryolar": [
+    {
+      "id": "restoran",
+      "seviye": "A2",
+      "kategori": "Mekânlar & Sipariş",
+      "ikon": "🍽️",
+      "baslik": "Restoranda Masa, Sipariş ve Hesap",
+      "enBaslik": "At a Restaurant: Ordering & Paying",
+      "ozet": "Masa isteme, menüden öneri sorma, alerji/malzeme belirtme, yemek siparişi ve hesabı bölüşme.",
+      "etiketler": ["restoran", "yemek", "sipariş", "hesap", "menü", "alerji", "rezervasyon", "garson", "bahşiş"],
+      "diyalog": [
+        { "kisi": "Host", "en": "Good evening! Welcome to Olive Kitchen. Do you have a reservation?", "tr": "İyi akşamlar! Olive Kitchen'a hoş geldiniz. Rezervasyonunuz var mı?" },
+        { "kisi": "Sen", "en": "Hi! Yes, a table for two under the name Deniz.", "tr": "Merhaba! Evet, Deniz adına iki kişilik masa." },
+        { "kisi": "Host", "en": "Right this way, please. Here are your menus. Your server will be right with you.", "tr": "Bu taraftan lütfen. Buyurun menüleriniz. Garsonunuz hemen gelecek." },
+        { "kisi": "Garson", "en": "Hi there! Can I start you off with something to drink?", "tr": "Merhaba! İçecek bir şeyle başlamak ister misiniz?" },
+        { "kisi": "Sen", "en": "Could we get a bottle of sparkling water first, and a few more minutes to look at the menu?", "tr": "Önce bir şişe maden suyu alabilir miyiz ve menüye bakmak için birkaç dakika daha?" },
+        { "kisi": "Garson", "en": "Of course, take your time. Are you ready to order now?", "tr": "Tabii, rahatınıza bakın. Şimdi sipariş vermeye hazır mısınız?" },
+        { "kisi": "Sen", "en": "Yes. What do you recommend? Also, does the grilled salmon come with a side dish?", "tr": "Evet. Ne önerirsiniz? Ayrıca ızgara somonun yanında garnitür geliyor mu?" },
+        { "kisi": "Garson", "en": "The salmon is our bestseller, and it comes with roasted vegetables and rice.", "tr": "Somon en çok tercih edilen yemeğimiz, közlenmiş sebze ve pilavla geliyor." },
+        { "kisi": "Sen", "en": "That sounds great. I'll have the salmon, please — could I get the sauce on the side?", "tr": "Harika görünüyor. Somonu alayım lütfen — sosunu ayrı alabilir miyim?" },
+        { "kisi": "Sen", "en": "Excuse me, could we have the check, please? And is it possible to split the bill?", "tr": "Affedersiniz, hesabı alabilir miyiz lütfen? Ve hesabı bölmek mümkün mü?" }
+      ],
+      "kaliplar": [
+        { "en": "A table for two, please.", "tr": "İki kişilik bir masa lütfen.", "not": "Rezervasyonun varsa: 'under the name ...' ekle." },
+        { "en": "Could we have a few more minutes?", "tr": "Birkaç dakika daha alabilir miyiz?", "not": "Henüz karar vermediğinde en doğal ifade." },
+        { "en": "What do you recommend?", "tr": "Ne önerirsiniz?", "not": "Alternatif: 'What's popular here?'" },
+        { "en": "I'll have the ..., please.", "tr": "... alayım lütfen.", "not": "'I want...' yerine her zaman 'I'll have...' veya 'Could I get...' kullan." },
+        { "en": "Could I get that without onions?", "tr": "Onu soğansız alabilir miyim?", "not": "Sos ayrı demek için: 'with the sauce on the side'." },
+        { "en": "Does this contain nuts / dairy?", "tr": "Bunun içinde kuruyemiş / süt ürünü var mı?", "not": "Alerji için: 'I'm allergic to ...'." },
+        { "en": "Could we have the bill / check, please?", "tr": "Hesabı alabilir miyiz lütfen?", "not": "İngiltere'de 'bill', ABD'de 'check' daha yaygındır." },
+        { "en": "Can we split the bill?", "tr": "Hesabı bölüşebilir miyiz?", "not": "Ayrı ödeme: 'Could we pay separately?'" }
+      ],
+      "ipuclari": [
+        "İngilizcede sipariş verirken 'I want steak' emir gibi duyulur; bunun yerine 'I'll have...', 'I'd like...' veya 'Could I get...' kullan.",
+        "Garsonun dikkatini çekmek için el sallamak veya 'Waiter!' demek yerine göz teması kurup yumuşakça 'Excuse me' de.",
+        "Yemekten kalanı paket yaptırmak için: 'Could I get a box for this?' veya 'Could you wrap this to go?'"
+      ],
+      "quiz": [
+        {
+          "soru": "Restoranda sipariş verirken hangisi en doğal ve kibar ifadedir?",
+          "secenekler": ["Give me the pasta.", "I'll have the pasta, please.", "I want eating pasta.", "Bring pasta to me."],
+          "dogru": 1,
+          "aciklama": "Sipariş verirken 'I'll have...' veya 'Could I get...' en doğal kalıptır."
+        },
+        {
+          "soru": "Menüye henüz karar veremedin. Garsona ne dersin?",
+          "secenekler": ["Could we have a few more minutes, please?", "Go away and come later.", "We don't know food.", "Stop asking us."],
+          "dogru": 0,
+          "aciklama": "'Could we have a few more minutes?' hem kibar hem de her restoranda standarttır."
+        },
+        {
+          "soru": "Arkadaşınla hesabı yarı yarıya ödemek istiyorsun. Ne sorarsın?",
+          "secenekler": ["Can we break the money?", "Can we split the bill?", "Do we cut the price?", "Can you divide the menu?"],
+          "dogru": 1,
+          "aciklama": "'Split the bill' hesabı bölüşmek demektir."
+        }
+      ]
+    },
+    {
+      "id": "kafe",
+      "seviye": "A2",
+      "kategori": "Mekânlar & Sipariş",
+      "ikon": "☕",
+      "baslik": "Kafede Kahve Siparişi ve Kişiselleştirme",
+      "enBaslik": "At a Cafe: Coffee Orders & Customizing",
+      "ozet": "Kahve boyutu, süt tercihi, burada mı paket mi (for here or to go), Wi-Fi şifresi ve boş yer sorma.",
+      "etiketler": ["kafe", "kahve", "latte", "sipariş", "paket", "takeaway", "wifi", "sandalyesi", "süt"],
+      "diyalog": [
+        { "kisi": "Barista", "en": "Hi! What can I get for you today?", "tr": "Merhaba! Bugün size ne hazırlayabilirim?" },
+        { "kisi": "Sen", "en": "Hi! Could I get a medium iced latte with oat milk, please?", "tr": "Merhaba! Yulaf sütlü orta boy buzlu latte alabilir miyim lütfen?" },
+        { "kisi": "Barista", "en": "Sure! Would you like any syrup or extra shot in that?", "tr": "Tabii! İçine şurup ya da ekstra shot ister misiniz?" },
+        { "kisi": "Sen", "en": "No thanks, just regular. And could I also have a plain croissant?", "tr": "Hayır teşekkürler, normal olsun. Bir de sade kruvasan alabilir miyim?" },
+        { "kisi": "Barista", "en": "For here or to go?", "tr": "Burada mı içeceksiniz yoksa paket mi?" },
+        { "kisi": "Sen", "en": "For here, please. Oh, and could you warm up the croissant?", "tr": "Burada lütfen. Bir de kruvasanı ısıtabilir misiniz?" },
+        { "kisi": "Barista", "en": "No problem! That'll be $8.50. Tap whenever you're ready.", "tr": "Sorun değil! Toplam 8,50 dolar. Hazır olunca kartı okutabilirsiniz." },
+        { "kisi": "Sen", "en": "Thanks! By the way, what's the Wi-Fi password?", "tr": "Teşekkürler! Bu arada Wi-Fi şifresi nedir?" },
+        { "kisi": "Sen", "en": "Excuse me, is this seat taken?", "tr": "Affedersiniz, bu sandalye/yer dolu mu?" }
+      ],
+      "kaliplar": [
+        { "en": "Could I get a medium latte, please?", "tr": "Orta boy bir latte alabilir miyim lütfen?", "not": "Kafede en sık kullanılan sipariş başlangıcı." },
+        { "en": "For here or to go? / To stay or takeaway?", "tr": "Burada mı yoksa paket mi?", "not": "ABD'de 'for here / to go', İngiltere'de 'have in / takeaway'." },
+        { "en": "Could you make that decaf / iced?", "tr": "Onu kafeinsiz / buzlu yapabilir misiniz?", "not": "İçeceği özelleştirmek için harika kalıp." },
+        { "en": "With oat milk / almond milk / no sugar.", "tr": "Yulaf sütlü / badem sütlü / şekersiz.", "not": "Az şekerli için: 'light on the sugar' veya 'less sweet'." },
+        { "en": "Could you warm this up?", "tr": "Bunu ısıtabilir misiniz?", "not": "Kruvasan, sandviç, kek için." },
+        { "en": "Is this seat taken?", "tr": "Bu yer dolu mu?", "not": "Kalabalık kafede sandalye veya masa sorarken." },
+        { "en": "Do you have the Wi-Fi password?", "tr": "Wi-Fi şifresini alabilir miyim?", "not": "Priz sormak için: 'Are there any power outlets nearby?'" }
+      ],
+      "ipuclari": [
+        "Barista 'What can I get started for you?' derse şaşırma — sadece 'Ne alırsınız?' demektir.",
+        "İngilizcede 'paket olsun' derken 'package' değil 'to go' (ABD) veya 'takeaway' (UK) denir.",
+        "Kartla temassız öderken kasiyer 'You can tap right there' diyebilir (tap = kartı/telefonu dokundurmak)."
+      ],
+      "quiz": [
+        {
+          "soru": "Kasiyer 'For here or to go?' diye sordu. Kahveni alıp dışarı çıkacaksan ne dersin?",
+          "secenekler": ["Package, please.", "To go, please.", "Outside coffee.", "Take box."],
+          "dogru": 1,
+          "aciklama": "'To go, please' (veya 'Takeaway, please') paket yaptırıp götüreceğini söyler."
+        },
+        {
+          "soru": "Kafede boş duran bir sandalyenin başkasına ait olup olmadığını nasıl sorarsın?",
+          "secenekler": ["Is this chair full?", "Excuse me, is this seat taken?", "Does someone sit here?", "Can I take your chair?"],
+          "dogru": 1,
+          "aciklama": "'Is this seat taken?' ana dili İngilizce olanların birebir kullandığı kalıptır."
+        },
+        {
+          "soru": "Kahveni buzlu yaptırmak istiyorsun. En doğal ifade hangisi?",
+          "secenekler": ["Put ice inside it.", "Could you make that iced, please?", "I want cold latte with water.", "Make it freezing."],
+          "dogru": 1,
+          "aciklama": "'Could you make that iced/decaf?' en kibar ve akıcı yoldur."
+        }
+      ]
+    },
+    {
+      "id": "havaalani",
+      "seviye": "A2+",
+      "kategori": "Seyahat & Ulaşım",
+      "ikon": "✈️",
+      "baslik": "Havaalanı: Check-in, Pasaport ve Bagaj",
+      "enBaslik": "At the Airport: Check-in, Security & Delays",
+      "ozet": "Biniş kartı alma, cam/koridor koltuk seçimi, pasaport kontrol soruları, kapı bulma ve geciken/kayıp bagaj.",
+      "etiketler": ["havaalanı", "uçuş", "pasaport", "bagaj", "check-in", "bilet", "kapı", "gate", "aktarma", "rötar"],
+      "diyalog": [
+        { "kisi": "Görevli", "en": "Good morning! Where are you flying to today?", "tr": "Günaydın! Bugün nereye uçuyorsunuz?" },
+        { "kisi": "Sen", "en": "Morning! I'm flying to London. Here's my passport and booking confirmation.", "tr": "Günaydın! Londra'ya uçuyorum. Buyurun pasaportum ve rezervasyon onayım." },
+        { "kisi": "Görevli", "en": "Are you checking any bags today, or just carry-on?", "tr": "Bugün uçağa vereceğiniz bagaj var mı, yoksa sadece kabin bagajı mı?" },
+        { "kisi": "Sen", "en": "Just one checked bag and this backpack. Also, is a window seat still available?", "tr": "Sadece bir kayıtlı valiz ve bu sırt çantası. Ayrıca cam kenarı koltuk hâlâ boş mu?" },
+        { "kisi": "Görevli", "en": "Let me check... Yes, I can put you in 14A. Your bag is checked all the way through to London.", "tr": "Bakayım... Evet, sizi 14A'ya verebilirim. Valiziniz doğrudan Londra'ya kadar etiketlendi." },
+        { "kisi": "Sen", "en": "Great, thank you! Which gate does my flight depart from, and what time is boarding?", "tr": "Harika, teşekkürler! Uçuşum hangi kapıdan kalkıyor ve biniş saat kaçta?" },
+        { "kisi": "Pasaport Polisi", "en": "What is the purpose of your visit, and how long will you be staying?", "tr": "Ziyaret amacınız nedir ve ne kadar kalacaksınız?" },
+        { "kisi": "Sen", "en": "I'm here on vacation for five days. I'm staying at a hotel near the city center.", "tr": "Beş günlüğüne tatil için buradayım. Şehir merkezine yakın bir otelde kalıyorum." }
+      ],
+      "kaliplar": [
+        { "en": "I'd like a window / aisle seat, please.", "tr": "Cam kenarı / koridor koltuğu isterim lütfen.", "not": "'aisle' kelimesi 'ayl' diye okunur (s sessiz!)." },
+        { "en": "Just carry-on / one checked bag.", "tr": "Sadece kabin bagajı / bir kayıtlı valiz.", "not": "Uçak altı valiz = checked bag, el bagajı = carry-on." },
+        { "en": "Is my luggage checked all the way through?", "tr": "Bagajım son varış noktasına kadar aktarmalı mı gidiyor?", "not": "Aktarmalı uçuşlarda hayati soru!" },
+        { "en": "Which gate does flight TK1985 depart from?", "tr": "TK1985 uçuşu hangi kapıdan kalkıyor?", "not": "Biniş saati: 'What time does boarding start?'" },
+        { "en": "I'm here for tourism / business for 5 days.", "tr": "5 günlüğüne turizm / iş için buradayım.", "not": "Pasaport kontrolünde kısa ve net cevap ver." },
+        { "en": "My flight has been delayed / cancelled. What are my options?", "tr": "Uçuşum rötar yaptı / iptal oldu. Seçeneklerim neler?", "not": "Yeni uçuş için: 'Could you rebook me on the next flight?'" },
+        { "en": "My suitcase didn't come out on the baggage carousel.", "tr": "Valizim bagaj bandından çıkmadı.", "not": "Kayıp eşya masasında (Lost & Found / Baggage Claim)." }
+      ],
+      "ipuclari": [
+        "Pasaport memuru 'What is the purpose of your trip?' dediğinde uzun hikâye anlatma: 'Vacation, five days' veya 'Attending a conference' gibi net cevap ver.",
+        "Uçakta ikramda 'Would you like chicken or pasta?' → 'I'll go with the chicken, please' çok doğal duyulur.",
+        "Bağlantı uçuşuna geç kalıyorsan güvenlik sırasındakilere: 'Excuse me, I have a tight connection — my flight boards in 20 minutes.'"
+      ],
+      "quiz": [
+        {
+          "soru": "Uçakta koridor kenarı koltuk istemek için hangisi doğru?",
+          "secenekler": ["I want corridor chair.", "I'd like an aisle seat, please.", "Give me walking seat.", "Can I sit on the street side?"],
+          "dogru": 1,
+          "aciklama": "Koridor koltuğu 'aisle seat', cam kenarı 'window seat' olarak adlandırılır."
+        },
+        {
+          "soru": "Uçak altına valiz vermeyeceksin, sadece sırt çantan var. Görevliye ne dersin?",
+          "secenekler": ["I have no big box.", "Just carry-on, no checked bags.", "Only pocket bag.", "I don't carry luggage."],
+          "dogru": 1,
+          "aciklama": "Kabin bagajı 'carry-on', uçak altı bagaj 'checked bag' demektir."
+        },
+        {
+          "soru": "Uçuşun iptal oldu ve bir sonraki uçağa alınmak istiyorsun. Ne sorarsın?",
+          "secenekler": ["Could you rebook me on the next available flight?", "Give me another airplane now.", "Where is my money back?", "Change my sky ticket."],
+          "dogru": 0,
+          "aciklama": "'Rebook me on the next available flight' havayolu görevlileriyle en etkili kalıptır."
+        }
+      ]
+    },
+    {
+      "id": "otel",
+      "seviye": "A2+",
+      "kategori": "Seyahat & Ulaşım",
+      "ikon": "🏨",
+      "baslik": "Otelde Check-in, İstekler ve Oda Sorunu",
+      "enBaslik": "At a Hotel: Check-in, Requests & Issues",
+      "ozet": "Giriş işlemleri, kahvaltı/check-out saatini sorma, ekstra havlu isteme ve klima/Wi-Fi sorunu çözme.",
+      "etiketler": ["otel", "resepsiyon", "check-in", "check-out", "oda", "havlu", "klima", "şikâyet", "valiz", "emanet"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hi! I'd like to check in, please. I have a reservation under Deniz Kaya.", "tr": "Merhaba! Check-in yapmak istiyorum lütfen. Deniz Kaya adına rezervasyonum var." },
+        { "kisi": "Resepsiyon", "en": "Welcome! Could I see your passport and a credit card for the deposit?", "tr": "Hoş geldiniz! Pasaportunuzu ve depozito için bir kredi kartı görebilir miyim?" },
+        { "kisi": "Sen", "en": "Sure, here you go. Is breakfast included, and what time is check-out?", "tr": "Tabii, buyurun. Kahvaltı dahil mi ve çıkış saati kaçta?" },
+        { "kisi": "Resepsiyon", "en": "Breakfast is served from 7 to 10 on the second floor, and check-out is at noon. Here's your key card — Room 412.", "tr": "Kahvaltı 2. katta 7–10 arası veriliyor, çıkış saat 12'de. Buyurun oda kartınız — Oda 412." },
+        { "kisi": "Sen", "en": "Hi, this is Room 412 calling. I'm afraid the air conditioning isn't cooling properly. Could someone take a look?", "tr": "Merhaba, 412 numaralı odadan arıyorum. Korkarım klima düzgün soğutmuyor. Biri bakabilir mi?" },
+        { "kisi": "Resepsiyon", "en": "I'm so sorry about that! I'll send maintenance right away, or we can move you to another room if you prefer.", "tr": "Bunun için çok üzgünüm! Hemen teknik ekibi gönderiyorum, isterseniz sizi başka odaya da alabiliriz." },
+        { "kisi": "Sen", "en": "That would be great, thank you. Also, could we leave our luggage here after check-out tomorrow?", "tr": "Harika olur, teşekkürler. Ayrıca yarın çıkış yaptıktan sonra valizlerimizi burada bırakabilir miyiz?" }
+      ],
+      "kaliplar": [
+        { "en": "I have a reservation under the name...", "tr": "... adına rezervasyonum var.", "not": "Hem otelde hem restoranda geçer." },
+        { "en": "What time is check-out?", "tr": "Çıkış saati kaçta?", "not": "Geç çıkış istemek için: 'Is late check-out possible?'" },
+        { "en": "Could I have an extra towel / pillow?", "tr": "Ekstra bir havlu / yastık alabilir miyim?", "not": "Oda servisini ararken." },
+        { "en": "I'm afraid the Wi-Fi / AC isn't working properly.", "tr": "Korkarım Wi-Fi / klima düzgün çalışmıyor.", "not": "'I'm afraid...' şikâyeti yumuşatır ve hızlı çözüm getirir." },
+        { "en": "Could someone come take a look?", "tr": "Biri gelip bakabilir mi?", "not": "Oda değişikliği için: 'Would it be possible to switch rooms?'" },
+        { "en": "Could you store our luggage for a few hours?", "tr": "Valizlerimizi birkaç saat emanete alabilir misiniz?", "not": "Uçağın akşam olduğunda çok işe yarar." }
+      ],
+      "ipuclari": [
+        "Bir sorunu bildirirken 'The AC is broken!' diye sert girmek yerine 'I'm afraid there's a small issue with the AC' demek çok daha iyi hizmet almanı sağlar.",
+        "Ücret çıkıp çıkmayacağını kibarca teyit etmek için: 'Just to confirm, is there any extra charge for that?'"
+      ],
+      "quiz": [
+        {
+          "soru": "Otelden çıkış yaptıktan sonra akşam uçağına kadar valizini bırakmak istiyorsun. Ne sorarsın?",
+          "secenekler": ["Can you hide my bags?", "Could you store our luggage for a few hours?", "Keep my suitcase in your pocket.", "Where is bag parking?"],
+          "dogru": 1,
+          "aciklama": "'Store luggage' veya 'leave our bags at reception' otellerde standart ifadedir."
+        },
+        {
+          "soru": "Odadaki klima çalışmıyor. Resepsiyonu aradığında en kibar ve net cümle hangisi?",
+          "secenekler": ["Your room is bad!", "I'm afraid the air conditioning isn't working properly. Could someone take a look?", "Fix cold machine now.", "Air is hot here."],
+          "dogru": 1,
+          "aciklama": "'I'm afraid ... isn't working properly' kibar ama net sorun bildirme kalıbıdır."
+        }
+      ]
+    },
+    {
+      "id": "alisveris",
+      "seviye": "A2",
+      "kategori": "Mekânlar & Sipariş",
+      "ikon": "🛍️",
+      "baslik": "Alışveriş: Beden Sorma, Deneme ve İade",
+      "enBaslik": "Shopping: Sizes, Fitting Rooms & Returns",
+      "ozet": "Sadece bakıyorum deme, farklı beden/renk sorma, deneme kabini, indirim ve fişle iade/değişim.",
+      "etiketler": ["alışveriş", "mağaza", "beden", "iade", "değişim", "fiş", "indirim", "deneme kabini", "fiyat"],
+      "diyalog": [
+        { "kisi": "Satış Danışmanı", "en": "Hi! Are you looking for anything in particular today?", "tr": "Merhaba! Bugün özellikle aradığınız bir şey var mı?" },
+        { "kisi": "Sen", "en": "Thanks, I'm just browsing for now.", "tr": "Teşekkürler, şimdilik sadece bakınıyorum." },
+        { "kisi": "Sen", "en": "Actually, excuse me — do you have this jacket in a medium?", "tr": "Aslında affedersiniz — bu ceketin M bedeni var mı?" },
+        { "kisi": "Satış Danışmanı", "en": "Let me check in the back for you... Here you go! The fitting rooms are right over there.", "tr": "Arka depodan sizin için bakayım... Buyurun! Deneme kabinleri hemen şurada." },
+        { "kisi": "Sen", "en": "It's a bit too tight around the shoulders. Could I try a size up?", "tr": "Omuzları biraz dar geldi. Bir büyük bedeni deneyebilir miyim?" },
+        { "kisi": "Sen", "en": "Hi, I'd like to return this shirt. It didn't fit quite right. Here's my receipt.", "tr": "Merhaba, bu gömleği iade etmek istiyorum. Tam oturmadı. Buyurun fişim." }
+      ],
+      "kaliplar": [
+        { "en": "I'm just browsing / looking, thanks.", "tr": "Sadece bakınıyorum, teşekkürler.", "not": "Mağaza görevlisi yaklaştığında en doğal cevap." },
+        { "en": "Do you have this in a medium / another color?", "tr": "Bunun M bedeni / başka rengi var mı?", "not": "Ayakkabı için: 'in a size 42 / US 9'." },
+        { "en": "Where are the fitting rooms?", "tr": "Deneme kabinleri nerede?", "not": "'Changing rooms' da kullanılır." },
+        { "en": "Can I try a size up / size down?", "tr": "Bir büyük / bir küçük bedeni deneyebilir miyim?", "not": "Kalıp dar ya da bol geldiğinde." },
+        { "en": "Is this on sale?", "tr": "Bu indirimde mi?", "not": "Fiyat etiketi yoksa: 'How much does this come to?'" },
+        { "en": "I'd like to return / exchange this. I have the receipt.", "tr": "Bunu iade etmek / değiştirmek istiyorum. Fişim var.", "not": "'receipt' kelimesinde 'p' okunmaz: 'risiit'!" }
+      ],
+      "ipuclari": [
+        "İngilizcede 'receipt' (fiş) kelimesindeki 'p' harfi okunmaz; 'risiit' diye telaffuz edilir.",
+        "Hediye alıyorsan kasada değişim kartı istemek için: 'Could I get a gift receipt, please?'"
+      ],
+      "quiz": [
+        {
+          "soru": "Mağazada görevli 'Can I help you?' dedi. Sadece geziniyorsan ne dersin?",
+          "secenekler": ["No, go.", "I'm just browsing, thank you.", "I don't buy.", "Only eyes."],
+          "dogru": 1,
+          "aciklama": "'I'm just browsing, thank you' mağazada en yaygın ve kibar yanıttır."
+        },
+        {
+          "soru": "Denediğin pantolon biraz dar geldi, bir büyük bedenini istemek için ne dersin?",
+          "secenekler": ["Could I try a size up, please?", "Give me more fat pants.", "Make it bigger.", "I need tall size."],
+          "dogru": 0,
+          "aciklama": "'A size up' bir büyük beden, 'a size down' bir küçük beden demektir."
+        }
+      ]
+    },
+    {
+      "id": "tanisma",
+      "seviye": "A2",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🤝",
+      "baslik": "Yeni Biriyle Tanışma ve Sohbeti İlerletme (Small Talk)",
+      "enBaslik": "Meeting New People & Natural Small Talk",
+      "ozet": "Buzları eritme, kendini ve işini anlatma, ortak nokta bulma, üçüncü birini tanıştırma ve nazikçe vedalaşma.",
+      "etiketler": ["tanışma", "small talk", "arkadaş", "sohbet", "kendini tanıtma", "iş", "hobi", "vedalaşma"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hi there! I'm Deniz. Are you new to this workshop too?", "tr": "Merhaba! Ben Deniz. Bu atölyede sen de mi yenisin?" },
+        { "kisi": "Alex", "en": "Yeah, it's my first time! I'm Alex. Nice to meet you. What brought you here?", "tr": "Evet, ilk kez geliyorum! Ben Alex. Tanıştığıma memnun oldum. Seni buraya ne getirdi?" },
+        { "kisi": "Sen", "en": "I've been trying to get into photography lately, and a friend recommended this group.", "tr": "Son zamanlarda fotoğrafçılığa merak sardım, bir arkadaşım bu grubu önerdi." },
+        { "kisi": "Alex", "en": "That's awesome! What do you do outside of photography?", "tr": "Harika! Fotoğrafçılık dışında neler yapıyorsun (mesleğin ne)?" },
+        { "kisi": "Sen", "en": "I work in software / design. How about you? Have you lived in this city long?", "tr": "Yazılım / tasarım alanında çalışıyorum. Ya sen? Bu şehirde uzun süredir mi yaşıyorsun?" },
+        { "kisi": "Alex", "en": "About three years now. Oh, let me introduce you to Sam — Sam, this is Deniz!", "tr": "Yaklaşık üç yıl oldu. Aa, seni Sam ile tanıştırayım — Sam, bu Deniz!" },
+        { "kisi": "Sen", "en": "It was really great talking to you both! I have to run, but let's stay in touch.", "tr": "İkinizle de sohbet etmek çok güzeldi! Gitmem gerekiyor ama iletişimde kalalım." }
+      ],
+      "kaliplar": [
+        { "en": "What brought you here today?", "tr": "Bugün seni buraya ne getirdi?", "not": "Etkinlik, kurs veya partide sohbet başlatmak için altın soru." },
+        { "en": "What do you do for a living? / What do you do?", "tr": "Ne iş yapıyorsun?", "not": "'What is your job?' yerine çok daha doğal." },
+        { "en": "How long have you lived around here?", "tr": "Ne zamandır buralarda yaşıyorsun?", "not": "Sohbeti uzatmak için açık uçlu soru." },
+        { "en": "Let me introduce you to...", "tr": "Seni ... ile tanıştırayım.", "not": "Ortak nokta ekleyebilirsin: 'You two both love hiking!'" },
+        { "en": "It was really nice meeting you, but I have to run.", "tr": "Tanıştığımıza çok memnun oldum ama gitmem gerek.", "not": "Kibarca sohbetten ayrılma kalıbı." },
+        { "en": "Let's stay in touch / keep in touch!", "tr": "İletişimde kalalım!", "not": "Sosyal medya/numara için: 'Are you on LinkedIn / Instagram?'" }
+      ],
+      "ipuclari": [
+        "Yeni tanıştığın birine 'What is your job?' yerine 'What do you do?' demek çok daha doğal ve samimidir.",
+        "Sohbetin tıkanmaması için 'Evet/Hayır' soruları yerine 'How did you get into...?' (Buna nasıl başladın?) gibi açık sorular sor."
+      ],
+      "quiz": [
+        {
+          "soru": "Bir etkinlikte yeni tanıştığın birine mesleğini en doğal şekilde nasıl sorarsın?",
+          "secenekler": ["Tell me your work.", "What do you do?", "Which salary do you have?", "Where is your office?"],
+          "dogru": 1,
+          "aciklama": "'What do you do?' İngilizcede 'Ne iş yapıyorsun?' demenin en doğal yoludur."
+        },
+        {
+          "soru": "Sohbeti bitirip kibarca ayrılmak istiyorsun. Hangisi en uygun?",
+          "secenekler": ["Finished, bye.", "It was great talking to you, but I have to run. Let's stay in touch!", "I am leaving you now.", "Stop talking, I go."],
+          "dogru": 1,
+          "aciklama": "Sıcak bir kapanış + 'I have to run' + 'Let's stay in touch' mükemmel bir bitiriştir."
+        }
+      ]
+    },
+    {
+      "id": "davet",
+      "seviye": "A2+",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "📅",
+      "baslik": "Davet Etme, Kabul Etme ve Kibarca Reddetme",
+      "enBaslik": "Inviting & Politely Declining Plans",
+      "ozet": "Kahveye veya etkinliğe davet etme, sevinçle kabul etme ya da kırmadan reddedip alternatif gün önerme.",
+      "etiketler": ["davet", "plan", "reddetme", "kabul", "hafta sonu", "buluşma", "müsait", "kibar"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey Maya! Are you free this Friday evening? A few of us are grabbing dinner downtown.", "tr": "Selam Maya! Bu Cuma akşamı müsait misin? Birkaç kişi şehir merkezinde yemek yiyeceğiz." },
+        { "kisi": "Maya", "en": "Oh, that's so kind of you to ask! I'd love to come, but I already have plans with my family.", "tr": "Aa, sorman çok nazik! Gelmeyi çok isterdim ama ailemle önceden planım var." },
+        { "kisi": "Sen", "en": "No worries at all! Maybe we can catch up over coffee next week instead?", "tr": "Hiç sorun değil! Belki gelecek hafta kahve içip hasret gideririz?" },
+        { "kisi": "Maya", "en": "That sounds like a plan! Does Tuesday afternoon work for you?", "tr": "Harika plan! Salı öğleden sonra sana uyar mı?" },
+        { "kisi": "Sen", "en": "Tuesday works great for me. I'll text you the place closer to the day.", "tr": "Salı bana süper uyar. Gün yaklaşınca mekânı mesaj atarım." }
+      ],
+      "kaliplar": [
+        { "en": "Are you free this weekend? / Are you up for...?", "tr": "Bu hafta sonu müsait misin? / ... yapmaya var mısın?", "not": "Örn: 'Are you up for grabbing coffee?'" },
+        { "en": "I'd love to, but I already have plans.", "tr": "Çok isterdim ama başka planım var.", "not": "Kibarca reddetmenin altın formülü: İstek + ama + gerekçe." },
+        { "en": "I'll have to take a rain check.", "tr": "Bunu başka zamana ertelemek zorundayım.", "not": "Çok doğal, samimi bir erteleme deyimi." },
+        { "en": "Does Tuesday work for you?", "tr": "Salı günü sana uyar mı?", "not": "Tarih/saat ayarlarken en pratik soru." },
+        { "en": "Sounds like a plan! / Count me in!", "tr": "Harika plan! / Beni de yaz!", "not": "Daveti hevesle kabul ederken." },
+        { "en": "Let's catch up soon!", "tr": "Yakında görüşüp konuşalım!", "not": "'catch up' uzun süredir görüşmediğin biriyle güncelleme sohbeti." }
+      ],
+      "ipuclari": [
+        "İngilizcede bir daveti sadece 'No, I can't' diye reddetmek soğuk duyulur. Önce teşekkür/istek ('I'd love to, thanks for asking'), sonra kısa neden, sonra alternatif ('Maybe next week?') ekle.",
+        "'Catch up' fiili arkadaş buluşmalarında en sık kullanılan phrasal verb'lerden biridir."
+      ],
+      "quiz": [
+        {
+          "soru": "Bir arkadaşının akşam yemeği davetini kırmadan nasıl reddedersin?",
+          "secenekler": ["No, I don't want.", "I'd love to, but I already have plans. Maybe next week?", "I am busy, bye.", "Don't invite me Friday."],
+          "dogru": 1,
+          "aciklama": "'I'd love to, but...' + alternatif gün önerisi hem samimi hem kibardır."
+        },
+        {
+          "soru": "'Does Thursday afternoon work for you?' sorusu ne anlama gelir?",
+          "secenekler": ["Perşembe öğleden sonra çalışıyor musun?", "Perşembe öğleden sonra sana uyar mı?", "Perşembe işin ne?", "Perşembe ofiste misin?"],
+          "dogru": 1,
+          "aciklama": "'Work for you' burada 'sana uygun mu / uyar mı' anlamında kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "istek-yardim",
+      "seviye": "A2+",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🙋",
+      "baslik": "Kibar İstek, İzin İsteme ve Yardım Teklifi",
+      "enBaslik": "Polite Requests, Favors & Offering Help",
+      "ozet": "Birinden iyilik isteme, ödünç alma, izin isteme (Do you mind if...?) ve karşındakine içtenlikle yardım teklif etme.",
+      "etiketler": ["istek", "yardım", "rica", "ödünç", "izin", "favor", "kibar", "teşekkür"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey, do you have a quick minute? Could I ask you a huge favor?", "tr": "Selam, bir dakikan var mı? Senden büyük bir ricada bulunabilir miyim?" },
+        { "kisi": "Arkadaş", "en": "Of course! What do you need help with?", "tr": "Tabii ki! Hangi konuda yardıma ihtiyacın var?" },
+        { "kisi": "Sen", "en": "If it's not too much trouble, could you look over this email before I send it?", "tr": "Çok zahmet olmayacaksa, göndermeden önce bu e-postaya bir göz atabilir misin?" },
+        { "kisi": "Arkadaş", "en": "Not at all, I'd be happy to! Send it over.", "tr": "Ne zahmeti, memnuniyetle! Gönder gelsin." },
+        { "kisi": "Sen", "en": "You're a lifesaver — I really appreciate it! Oh, and do you mind if I borrow your charger?", "tr": "Hayat kurtardın — gerçekten çok minnettarım! Bu arada şarj aletini ödünç almamın bir sakıncası var mı?" },
+        { "kisi": "Arkadaş", "en": "Go right ahead! Just let me know if you need anything else.", "tr": "Tabii, hiç çekinme! Başka bir şeye ihtiyacın olursa haber ver." }
+      ],
+      "kaliplar": [
+        { "en": "Could I ask you a quick favor?", "tr": "Senden küçük bir ricada bulunabilir miyim?", "not": "Yardım istemeden önce kibar bir giriş." },
+        { "en": "If it's not too much trouble, could you...?", "tr": "Zahmet olmazsa ... yapabilir misin?", "not": "Büyük veya nazik isteklerde harika yumuşatıcı." },
+        { "en": "Do you mind if I open the window?", "tr": "Pencereyi açmamın bir sakıncası var mı?", "not": "DİKKAT: Sakıncası yoksa cevap 'No, not at all / Go ahead' olur!" },
+        { "en": "I'd be happy to help. / Let me give you a hand.", "tr": "Yardım etmekten mutluluk duyarım. / Bir el atayım.", "not": "Gönüllü yardım teklifi." },
+        { "en": "You're a lifesaver! / I really appreciate it.", "tr": "Hayat kurtardın! / Gerçekten çok teşekkür ederim.", "not": "'Thank you'yu bir üst seviyeye taşır." },
+        { "en": "Feel free to reach out anytime.", "tr": "İstediğin zaman çekinmeden ulaş.", "not": "İş ve arkadaşlıkta sıcak kapanış." }
+      ],
+      "ipuclari": [
+        "Kritik Tuzak: 'Do you mind if I sit here?' ('Sakıncası var mı?') sorusuna izin veriyorsan 'Yes' DEME! 'No, not at all' veya 'Of course not, go ahead' de ('Hayır, hiç sakıncası yok').",
+        "Türkçedeki 'Şunu yapabilir misin?' için 'Can you...?' samimi, 'Could you...?' veya 'Would you mind ...-ing?' daha kibardır."
+      ],
+      "quiz": [
+        {
+          "soru": "Biri sana 'Do you mind if I borrow your pen?' diye sordu. Kalemini vermekte sorun yoksa nasıl cevap verirsin?",
+          "secenekler": ["Yes, I mind.", "Not at all, go right ahead!", "No, don't take it.", "Yes, please take."],
+          "dogru": 1,
+          "aciklama": "'Mind' = sakınca görmek. Sakıncası yoksa 'Not at all' (Hiç değil) denir."
+        },
+        {
+          "soru": "Arkadaşın tam vaktinde yetişip işini çözdü. En doğal teşekkür hangisi?",
+          "secenekler": ["You saved my biology.", "You're a lifesaver, I really appreciate it!", "Thanks for your human.", "I like your help much."],
+          "dogru": 1,
+          "aciklama": "'You're a lifesaver!' günlük İngilizcede çok yaygın, sıcak bir teşekkürdür."
+        }
+      ]
+    },
+    {
+      "id": "doktor-eczane",
+      "seviye": "A2+",
+      "kategori": "Mekânlar & Sipariş",
+      "ikon": "🩺",
+      "baslik": "Doktor, Eczane ve Sağlık Şikâyeti Anlatma",
+      "enBaslik": "At the Doctor & Pharmacy: Explaining Symptoms",
+      "ozet": "Belirtileri (boğaz ağrısı, ateş, baş dönmesi) tarif etme, ne zamandır sürdüğünü söyleme ve eczaneden reçetesiz ilaç isteme.",
+      "etiketler": ["doktor", "eczane", "hasta", "ilaç", "ağrı", "ateş", "alerji", "randevu", "sağlık", "reçete"],
+      "diyalog": [
+        { "kisi": "Doktor", "en": "Hello! What brings you in today?", "tr": "Merhaba! Bugün hangi şikâyetle geldiniz?" },
+        { "kisi": "Sen", "en": "Hi Doctor. I've been feeling under the weather since Monday. I have a sore throat and a mild fever.", "tr": "Merhaba Doktor. Pazartesiden beri kendimi kırgın hissediyorum. Boğaz ağrım ve hafif ateşim var." },
+        { "kisi": "Doktor", "en": "Any coughing or body aches? And are you allergic to any medication?", "tr": "Öksürük veya vücut ağrısı var mı? Herhangi bir ilaca alerjiniz var mı?" },
+        { "kisi": "Sen", "en": "Yes, a dry cough at night, and my muscles feel achy. No known drug allergies.", "tr": "Evet, geceleri kuru öksürüğüm var ve kaslarım ağrıyor. Bilinen ilaç alerjim yok." },
+        { "kisi": "Doktor", "en": "It looks like a viral infection. Stay hydrated, get plenty of rest, and take this twice a day after meals.", "tr": "Viral bir enfeksiyona benziyor. Bol su için, iyice dinlenin ve bunu günde iki kez yemeklerden sonra alın." },
+        { "kisi": "Sen", "en": "Hi, at the pharmacy — could you recommend something over-the-counter for a sore throat?", "tr": "Merhaba (eczanede) — boğaz ağrısı için reçetesiz bir şey önerebilir misiniz?" }
+      ],
+      "kaliplar": [
+        { "en": "I've been feeling under the weather.", "tr": "Kendimi biraz kırgın/hasta hissediyorum.", "not": "Hafif hastalık hissi için en yaygın deyim." },
+        { "en": "I have a sore throat / runny nose / headache.", "tr": "Boğaz ağrım / burun akıntım / baş ağrım var.", "not": "Yüksek ateş için: 'I'm running a fever.'" },
+        { "en": "I've had this pain since yesterday.", "tr": "Dünden beri bu ağrım var.", "not": "Süre belirtirken 'since + başlangıç' veya 'for + süre' (for 3 days)." },
+        { "en": "I need something over-the-counter for...", "tr": "... için reçetesiz bir ilaca ihtiyacım var.", "not": "Reçeteli ilaç = prescription medicine." },
+        { "en": "How often should I take this?", "tr": "Bunu ne sıklıkla almalıyım?", "not": "Aç/tok sormak için: 'Should I take it with food?'" },
+        { "en": "I'm allergic to penicillin.", "tr": "Penisiline alerjim var.", "not": "Her muayenede sorulur, mutlaka bil." }
+      ],
+      "ipuclari": [
+        "Eczanede reçetesiz alınabilen ağrı kesici/pastil gibi ilaçlara 'over-the-counter (OTC) medicine' denir.",
+        "Belirtinin kaç gündür sürdüğünü söylerken 'I have headache for 2 days' değil, 'I've had a headache for 2 days' (Present Perfect) kullan."
+      ],
+      "quiz": [
+        {
+          "soru": "Eczaneden reçetesiz bir öksürük şurubu istemek için hangi kelime kullanılır?",
+          "secenekler": ["under-the-table medicine", "over-the-counter medicine", "free-market pill", "outside doctor syrup"],
+          "dogru": 1,
+          "aciklama": "'Over-the-counter (OTC)' reçetesiz satılan ilaç demektir."
+        },
+        {
+          "soru": "Kendini biraz kırgın/hasta hissediyorsun. Hangi doğal ifadeyi kullanırsın?",
+          "secenekler": ["I am under the sky.", "I'm feeling under the weather.", "I feel below the rain.", "I have bad climate."],
+          "dogru": 1,
+          "aciklama": "'Feel under the weather' kırgın/hafif hasta hissetmek demektir."
+        }
+      ]
+    },
+    {
+      "id": "ulasim-yol",
+      "seviye": "A2",
+      "kategori": "Seyahat & Ulaşım",
+      "ikon": "🚇",
+      "baslik": "Yol Tarifi, Metro, Taksi ve Şehir İçi Ulaşım",
+      "enBaslik": "Getting Around: Directions, Transit & Taxis",
+      "ozet": "Yol ve mesafe sorma, metro/otobüs bileti alma, doğru yöne mi gidiyorum teyidi ve takside varış noktası söyleme.",
+      "etiketler": ["yol tarifi", "metro", "taksi", "otobüs", "bilet", "durak", "adres", "ulaşım", "yürümek"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Excuse me, could you tell me how to get to the Central Museum from here?", "tr": "Affedersiniz, buradan Merkez Müze'ye nasıl gideceğimi söyleyebilir misiniz?" },
+        { "kisi": "Yolcu", "en": "Sure! Go straight down this street for two blocks, then take a left at the traffic lights. You can't miss it.", "tr": "Tabii! Bu caddeden iki blok dümdüz gidin, sonra trafik ışıklarından sola dönün. Kaçırmanız imkânsız." },
+        { "kisi": "Sen", "en": "Is it within walking distance, or should I take the subway?", "tr": "Yürüme mesafesinde mi, yoksa metroya mı binmeliyim?" },
+        { "kisi": "Yolcu", "en": "It's about a ten-minute walk, very easy.", "tr": "Yaklaşık 10 dakikalık yürüyüş, çok kolay." },
+        { "kisi": "Sen", "en": "Excuse me, does this train go toward the airport, or am I on the wrong platform?", "tr": "Affedersiniz, bu tren havaalanı yönüne mi gidiyor, yoksa yanlış peronda mıyım?" },
+        { "kisi": "Sen", "en": "Hi (taksiciye), could you drop me off right by the corner here? Keep the change, thanks!", "tr": "Merhaba, beni hemen şu köşede indirebilir misiniz? Üstü kalsın, teşekkürler!" }
+      ],
+      "kaliplar": [
+        { "en": "Could you tell me how to get to...?", "tr": "...'ya nasıl gideceğimi söyleyebilir misiniz?", "not": "Dolaylı kibar soru — 'Where is...?'ten daha nazik." },
+        { "en": "Is it within walking distance?", "tr": "Yürüme mesafesinde mi?", "not": "Harika ve çok doğal bir seyahat sorusu." },
+        { "en": "Does this bus / train stop at...?", "tr": "Bu otobüs / tren ... durağında duruyor mu?", "not": "Yanlış yöne binmemek için altın soru." },
+        { "en": "How many stops is it from here?", "tr": "Buradan kaç durak sonra?", "not": "Metro/otobüste ineceğin yeri takip etmek için." },
+        { "en": "Could you drop me off right here?", "tr": "Beni tam şurada indirebilir misiniz?", "not": "Taksi/Uber'de inmek istediğin noktayı söylerken." },
+        { "en": "You can't miss it.", "tr": "Gözden kaçırman imkânsız (hemen görürsün).", "not": "Yol tarifi alırken sık duyacağın ifade." }
+      ],
+      "ipuclari": [
+        "Yol sorarken 'Where is the station?' demek doğru ama biraz serttir; başına 'Excuse me, could you tell me how to get to...?' ekle.",
+        "Birine 'inmek' derken 'get down from the bus' değil 'get off the bus' kullanılır! (get on = binmek, get off = inmek)."
+      ],
+      "quiz": [
+        {
+          "soru": "Takside köşede inmek istiyorsun. Şoföre ne dersin?",
+          "secenekler": ["Throw me at the corner.", "Could you drop me off at the corner, please?", "I want down here.", "Open car door here."],
+          "dogru": 1,
+          "aciklama": "'Drop someone off' birini arabayla bir noktada bırakmak/indirmek demektir."
+        },
+        {
+          "soru": "Bir yerin yürüyerek gidilecek kadar yakın olup olmadığını nasıl sorarsın?",
+          "secenekler": ["Can my legs go there?", "Is it within walking distance?", "Is it foot road?", "Can I walk speed?"],
+          "dogru": 1,
+          "aciklama": "'Within walking distance' = yürüme mesafesinde."
+        }
+      ]
+    },
+    {
+      "id": "telefon",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "📞",
+      "baslik": "Telefon Görüşmesi, Teyit ve Randevu",
+      "enBaslik": "Phone Calls: Clarifying & Confirming Details",
+      "ozet": "Telefonu doğal açma, sesin kesildiğini söyleme, saat/adres teyit etme, not bırakma ve görüşmeyi kapatma.",
+      "etiketler": ["telefon", "arama", "randevu", "teyit", "hat", "mesaj", "saat", "konuşma"],
+      "diyalog": [
+        { "kisi": "Karşı Taraf", "en": "Hello, City Dental Clinic, Maya speaking. How can I help you?", "tr": "Merhaba, City Diş Kliniği, ben Maya. Nasıl yardımcı olabilirim?" },
+        { "kisi": "Sen", "en": "Hi Maya, this is Deniz calling. I'm calling to reschedule my appointment for Thursday.", "tr": "Merhaba Maya, ben Deniz. Perşembe günkü randevumu ertelemek için arıyorum." },
+        { "kisi": "Karşı Taraf", "en": "Sure! Hold on a second while I pull up your file... We have a slot open on Friday at 2:30.", "tr": "Tabii! Dosyanızı açarken bir saniye bekleyin... Cuma 14:30'da boş yerimiz var." },
+        { "kisi": "Sen", "en": "Sorry, you broke up for a second — did you say Friday at 2:30?", "tr": "Kusura bakmayın, sesiniz bir an kesildi — Cuma 14:30 mu dediniz?" },
+        { "kisi": "Karşı Taraf", "en": "Yes, Friday at 2:30 p.m. Does that work for you?", "tr": "Evet, Cuma öğleden sonra 2:30. Size uyar mı?" },
+        { "kisi": "Sen", "en": "That works perfectly. Just to confirm, I don't need to bring anything extra, right?", "tr": "Mükemmel uyar. Sadece teyit etmek için, ekstra bir şey getirmeme gerek yok, değil mi?" },
+        { "kisi": "Sen", "en": "Thanks so much for your help! Have a great day.", "tr": "Yardımınız için çok teşekkürler! İyi günler." }
+      ],
+      "kaliplar": [
+        { "en": "Hi, this is [Name] calling about...", "tr": "Merhaba, ben [Ad], ... hakkında arıyorum.", "not": "Telefonda 'I am Deniz' değil 'This is Deniz' denir!" },
+        { "en": "Sorry, you're breaking up / the line is bad.", "tr": "Kusura bakmayın, sesiniz kesiliyor / hat kötü.", "not": "Sinyal zayıfken hayat kurtarır." },
+        { "en": "Could you repeat that a bit slower?", "tr": "Bunu biraz daha yavaş tekrar edebilir misiniz?", "not": "Anlamadığında çekinmeden kullan." },
+        { "en": "Hold on a second / Bear with me a moment.", "tr": "Bir saniye bekleyin / Kısa bir an bekleteceğim.", "not": "Karşı taraf kontrol ederken sık duyarsın." },
+        { "en": "Just to confirm / Just making sure we're on the same page...", "tr": "Sadece teyit etmek için / Aynı noktada olduğumuzdan emin olmak için...", "not": "Saat, tarih ve adres teyidi için süper kalıp." },
+        { "en": "I'll get back to you later today.", "tr": "Bugün içinde size geri dönüş yapacağım.", "not": "Hemen cevabın yoksa." }
+      ],
+      "ipuclari": [
+        "Önemli kural: Yüz yüze 'I am Deniz' denir ama telefonda kendini tanıtırken İngilizcede 'This is Deniz' veya 'It's Deniz' kullanılır.",
+        "Hızlı konuşan birini durdurmaktan çekinme: 'Sorry, could you spell that for me?' (Harf harf kodlar mısınız?) çok doğaldır."
+      ],
+      "quiz": [
+        {
+          "soru": "Telefonda kendini tanıtırken hangisi İngilizcede en doğal kalıptır?",
+          "secenekler": ["I am Deniz on phone.", "Hi, this is Deniz calling.", "Me is Deniz here.", "My phone is Deniz."],
+          "dogru": 1,
+          "aciklama": "Telefonda 'This is [Name]' veya 'It's [Name]' standarttır."
+        },
+        {
+          "soru": "Telefonda karşı tarafın sesi kesik kesik geliyor. Ne dersin?",
+          "secenekler": ["Your voice is broken.", "Sorry, you're breaking up a bit.", "Your sound cut.", "Speak loud, bad wire."],
+          "dogru": 1,
+          "aciklama": "'You're breaking up' telefonda sesin kesildiğini söylemenin birebir karşılığıdır."
+        }
+      ]
+    },
+    {
+      "id": "ozur-soz",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🙏",
+      "baslik": "Özür Dileme, Sorumluluk Alma ve Telafi Etme",
+      "enBaslik": "Making Sincere Apologies & Promises",
+      "ozet": "Geç kalınca, bir şeyi unutunca veya hata yapınca samimi özür dileme, bahane üretmeden sorumluluk alma ve telafi sözü verme.",
+      "etiketler": ["özür", "hata", "geç kalmak", "unutmak", "söz", "telafi", "sorumluluk", "sorry"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey Sam, I'm really sorry for being late — traffic was a nightmare, and I should have left earlier.", "tr": "Selam Sam, geç kaldığım için gerçekten çok üzgünüm — trafik berbattı ve daha erken çıkmalıydım." },
+        { "kisi": "Sam", "en": "No worries, it happens! I just grabbed a table.", "tr": "Hiç dert etme, olur öyle! Ben de yeni masa kaptım." },
+        { "kisi": "Sen", "en": "Also, I totally owe you an apology about yesterday's file. It completely slipped my mind.", "tr": "Ayrıca dünkü dosya için sana bir özür borçluyum. Tamamen aklımdan çıktı." },
+        { "kisi": "Sam", "en": "Honestly, I was a bit stressed waiting for it, so thanks for letting me know.", "tr": "Açıkçası onu beklerken biraz gerildim, o yüzden haber verdiğin için sağ ol." },
+        { "kisi": "Sen", "en": "That's completely on me. To make it up to you, I'll finish it tonight and send it first thing tomorrow — you have my word.", "tr": "Tamamen benim hatam. Telafi etmek için bu akşam bitirip yarın ilk iş göndereceğim — söz veriyorum." }
+      ],
+      "kaliplar": [
+        { "en": "It completely slipped my mind.", "tr": "Tamamen aklımdan çıktı.", "not": "Bir şeyi unuttuğunu doğal ve dürüstçe söylemek için." },
+        { "en": "That's completely on me / My bad.", "tr": "Tamamen benim hatam / Benim kusurum.", "not": "'My bad' arkadaş arası samimi; 'I take full responsibility' iş ortamı." },
+        { "en": "I apologize for the inconvenience.", "tr": "Verdiğim rahatsızlık için özür dilerim.", "not": "Resmî ve iş ortamında altın kalıp." },
+        { "en": "Let me make it up to you.", "tr": "Bunu sana telafi etmeme izin ver.", "not": "Özürden sonra çözüm/telafi sunmak için." },
+        { "en": "You have my word / It won't happen again.", "tr": "Sana söz veriyorum / Bir daha olmayacak.", "not": "Güven tazelemek için." }
+      ],
+      "ipuclari": [
+        "Özür dilerken sürekli 'I'm sorry, I'm sorry' tekrar etmek yerine 3 adım uygula: (1) Özür + sorumluluk, (2) Kısa açıklama, (3) Somut telafi ('I'll send it by 5').",
+        "Türkçedeki 'Kusura bakma, aklımdan çıkmış' için 'I forgot' yerine 'It completely slipped my mind' çok daha akıcı duyulur."
+      ],
+      "quiz": [
+        {
+          "soru": "Bir arkadaşını aramayı tamamen unuttun. En doğal İngilizce ifade hangisi?",
+          "secenekler": ["It fell out of my brain.", "It completely slipped my mind.", "My memory deleted it.", "I lost my head."],
+          "dogru": 1,
+          "aciklama": "'Slip one's mind' = aklından çıkmak."
+        },
+        {
+          "soru": "Yaptığın hatayı telafi etmek istediğini nasıl söylersin?",
+          "secenekler": ["Let me make it up to you.", "Let me pay your mistake.", "I will fix your mood.", "Give me second error."],
+          "dogru": 0,
+          "aciklama": "'Make it up to someone' = birine hatasını telafi etmek."
+        }
+      ]
+    },
+    {
+      "id": "fikir-tartisma",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "💬",
+      "baslik": "Görüş Belirtme ve Kibarca Katılmama",
+      "enBaslik": "Expressing Opinions & Disagreeing Politely",
+      "ozet": "Karşındakini kırmadan farklı fikir sunma, ortak zemin bulma, 'Haklısın ama...' deme ve tartışmayı sakin yürütme.",
+      "etiketler": ["fikir", "görüş", "tartışma", "katılmamak", "haklısın", "iş", "toplantı", "argüman"],
+      "diyalog": [
+        { "kisi": "Meslektaş", "en": "I think we should launch the app next week even if a few small features aren't ready.", "tr": "Bence birkaç küçük özellik hazır olmasa bile uygulamayı gelecek hafta yayınlamalıyız." },
+        { "kisi": "Sen", "en": "I see where you're coming from, and speed definitely matters. That said, I'm not sure rushing is the best move.", "tr": "Nereden baktığını anlıyorum ve hız kesinlikle önemli. Bununla birlikte, acele etmenin en iyi hamle olduğundan emin değilim." },
+        { "kisi": "Meslektaş", "en": "Fair enough, what's your main concern?", "tr": "Mantıklı, asıl endişen ne?" },
+        { "kisi": "Sen", "en": "From my perspective, a buggy launch could hurt user trust. Wouldn't it make sense to wait just five more days?", "tr": "Benim açımdan hatalı bir çıkış kullanıcı güvenini zedeler. Sadece beş gün daha beklemek mantıklı olmaz mı?" },
+        { "kisi": "Meslektaş", "en": "You make a valid point. I guess we both want a smooth launch.", "tr": "Çok haklı bir noktaya değindin. Sanırım ikimiz de sorunsuz bir çıkış istiyoruz." },
+        { "kisi": "Sen", "en": "Exactly! Let's find a middle ground and release a beta to 20 testers first.", "tr": "Kesinlikle! Orta yolu bulalım ve önce 20 test kullanıcısına beta açalım." }
+      ],
+      "kaliplar": [
+        { "en": "I see where you're coming from, but...", "tr": "Nereden baktığını anlıyorum ama...", "not": "'You are wrong' demeden karşı görüşe geçmenin en kibar yolu!" },
+        { "en": "That's a fair point. / You make a valid point.", "tr": "Mantıklı / geçerli bir nokta.", "not": "Karşı tarafı dinlediğini ve saygı duyduğunu gösterir." },
+        { "en": "That said, I tend to think...", "tr": "Bununla birlikte, ... diye düşünme eğilimindeyim.", "not": "Yumuşak geçiş bağlacı (B1–B2 seviye atlatır)." },
+        { "en": "I'm not sure I fully agree with that.", "tr": "Buna tamamen katıldığımdan emin değilim.", "not": "Doğrudan 'I disagree'den çok daha diplomatik." },
+        { "en": "Let's find a middle ground.", "tr": "Orta bir yol bulalım.", "not": "Uzlaşma ve çözüm odaklı kapanış." },
+        { "en": "The pros far outweigh the cons.", "tr": "Artıları eksilerine ağır basıyor.", "not": "Karşılaştırma yaparken çok güçlü bir kalıp." }
+      ],
+      "ipuclari": [
+        "İngilizce iş ve sosyal kültüründe 'You are wrong' çok sert karşılanır. Önce karşı tarafı anladığını göster ('I see your point'), sonra 'but / however / that said' ile kendi fikrini ekle.",
+        "Tartışma gerilirse ortamı yumuşatmak için: 'I think we both want the same thing here.'"
+      ],
+      "quiz": [
+        {
+          "soru": "Toplantıda arkadaşının fikrine katılmıyorsun ama kırıcı olmak istemiyorsun. En iyi giriş hangisi?",
+          "secenekler": ["That is totally wrong.", "I see where you're coming from, but I see it a bit differently.", "No, listen to me.", "Your idea is bad."],
+          "dogru": 1,
+          "aciklama": "Önce empati ('I see where you're coming from'), sonra yumuşak karşı görüş en profesyonel yaklaşımdır."
+        },
+        {
+          "soru": "'Let's find a middle ground' ne demektir?",
+          "secenekler": ["Orta yolu bulalım / uzlaşalım.", "Odanın ortasına geçelim.", "Yere bakalım.", "Konuyu kapatalım."],
+          "dogru": 0,
+          "aciklama": "'Middle ground' iki tarafın da kabul edebileceği orta yol / uzlaşma demektir."
+        }
+      ]
+    },
+    {
+      "id": "iltifat-geribildirim",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🌟",
+      "baslik": "İltifat Etme, Takdir ve Yapıcı Geri Bildirim",
+      "enBaslik": "Giving Compliments & Constructive Feedback",
+      "ozet": "Birinin işini veya tarzını içtenlikle övme, iltifatı doğal kabul etme ve kırmadan geliştirme önerisi sunma.",
+      "etiketler": ["iltifat", "övgü", "geri bildirim", "feedback", "iş", "tebrik", "eleştiri", "sunum"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey, you really nailed that presentation! The way you explained the numbers was spot on.", "tr": "Selam, o sunumu gerçekten harika yaptın! Rakamları anlatma şeklin tam isabetti." },
+        { "kisi": "Arkadaş", "en": "Thanks so much! I was honestly pretty nervous about how it would come across.", "tr": "Çok teşekkürler! Açıkçası nasıl algılanacağı konusunda epey gergindim." },
+        { "kisi": "Sen", "en": "It didn't show at all! You did a great job keeping everyone engaged.", "tr": "Hiç belli olmadı! Herkesin ilgisini canlı tutmakta harika iş çıkardın." },
+        { "kisi": "Arkadaş", "en": "Anything you think I could tweak for next time?", "tr": "Bir dahaki sefere düzeltebileceğimi düşündüğün bir şey var mı?" },
+        { "kisi": "Sen", "en": "Honestly it was strong. That said, we could make it even clearer by cutting down a bit of text on slide 4.", "tr": "Açıkçası çok güçlüydü. Bununla birlikte, 4. slayttaki metni biraz azaltarak daha da net hale getirebiliriz." }
+      ],
+      "kaliplar": [
+        { "en": "You nailed it! / You did an amazing job!", "tr": "Harika başardın / Tam on ikiden vurdun!", "not": "Sunum, sınav veya yemek sonrası samimi övgü." },
+        { "en": "That was spot on.", "tr": "Tam isabetti / Mükemmeldi.", "not": "Doğru analiz veya harika öneri için." },
+        { "en": "I love your jacket — it really suits you!", "tr": "Ceketine bayıldım — sana çok yakışmış!", "not": "Günlük hayatta sıcak iltifat." },
+        { "en": "We could make it even stronger by...", "tr": "... yaparak bunu daha da güçlü kılabiliriz.", "not": "Eleştiri yerine yapıcı öneri kalıbı." },
+        { "en": "Thanks, that really means a lot!", "tr": "Teşekkürler, bunu duymak benim için çok değerli!", "not": "İltifat aldığında utanıp reddetmek yerine en doğal karşılık." }
+      ],
+      "ipuclari": [
+        "İngilizcede iltifat aldığında Türkçedeki gibi 'Yok canım, bir şey değil' diye küçümsemek yerine sıcakça 'Thank you, that means a lot!' veya 'I'm glad you liked it!' demek daha doğal karşılanır.",
+        "Yapıcı eleştiride 'sandviç tekniği' işe yarar: Somut övgü → 'That said, we could improve...' → Cesaretlendirme."
+      ],
+      "quiz": [
+        {
+          "soru": "Arkadaşın iş görüşmesini çok iyi geçirdi. En doğal tebrik hangisi?",
+          "secenekler": ["You hit the hammer.", "You nailed it!", "You made good speak.", "Your interview was big."],
+          "dogru": 1,
+          "aciklama": "'You nailed it!' = Harika iş çıkardın / Mükemmel başardın."
+        },
+        {
+          "soru": "Birinin raporunda özetin fazla uzun olduğunu kırmadan nasıl söylersin?",
+          "secenekler": ["Your summary is too boring.", "Great research! That said, we could make it even stronger by shortening the summary.", "Delete page one.", "You wrote too much."],
+          "dogru": 1,
+          "aciklama": "Önce güçlü yanı övüp 'we could make it even stronger by...' demek en yapıcı yoldur."
+        }
+      ]
+    },
+    {
+      "id": "duygular-destek",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "💛",
+      "baslik": "Duyguları Paylaşma ve Arkadaşına Destek Olma",
+      "enBaslik": "Sharing Feelings & Supporting a Friend",
+      "ozet": "Biri üzgün veya stresliyken halini sorma, empati gösterme, moral verme ve destek sunma.",
+      "etiketler": ["duygu", "stres", "destek", "moral", "empati", "arkadaş", "üzgün", "dertleşmek"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey, you've been a bit quiet today. Everything okay? What's on your mind?", "tr": "Selam, bugün biraz sessizsin. Her şey yolunda mı? Aklında ne var?" },
+        { "kisi": "Arkadaş", "en": "Honestly, I'm just feeling burnt out. Work has been nonstop and I feel like I'm falling behind.", "tr": "Açıkçası tükenmiş hissediyorum. İşler hiç durmadı ve geride kalıyormuşum gibi geliyor." },
+        { "kisi": "Sen", "en": "I hear you — that sounds really tough. You've been juggling a lot lately, so cut yourself some slack.", "tr": "Seni anlıyorum — gerçekten çok zor geliyor kulağa. Son zamanlarda çok şeye yetişmeye çalışıyorsun, kendine biraz anlayış göster." },
+        { "kisi": "Arkadaş", "en": "Thanks... I guess I've been putting too much pressure on myself.", "tr": "Sağ ol... Sanırım kendime fazla baskı yapıyormuşum." },
+        { "kisi": "Sen", "en": "Take it one step at a time. You've got this, and I'm always here if you need to vent.", "tr": "Adım adım ilerle. Bunu halledeceksin, içini dökmek istersen ben hep buradayım." }
+      ],
+      "kaliplar": [
+        { "en": "What's on your mind?", "tr": "Aklında ne var / Canını sıkan ne?", "not": "Biri düşünceli görünürken nazikçe sormak için." },
+        { "en": "I hear you. / That sounds really tough.", "tr": "Seni anlıyorum. / Gerçekten zor olmalı.", "not": "Hemen akıl vermeden önce empati göstermek için." },
+        { "en": "Cut yourself some slack.", "tr": "Kendine bu kadar yüklenme / biraz anlayış göster.", "not": "Çok sık kullanılan doğal bir moral kalıbı." },
+        { "en": "You've got this!", "tr": "Bunu yaparsın / Halledeceksin!", "not": "Sınav, sunum ya da zor gün öncesi cesaret verme." },
+        { "en": "I'm here if you need to vent.", "tr": "İçini dökmek istersen buradayım.", "not": "'vent' = biriken stresi/öfkeyi konuşup rahatlamak." }
+      ],
+      "ipuclari": [
+        "İngilizcede bir arkadaşın dert yandığında hemen 'You should...' (Şöyle yapmalısın) demek yerine önce 'That sounds really exhausting' diye duygusunu onaylamak çok daha sıcak karşılanır.",
+        "Birine 'Sakin ol' demek için 'Calm down' yerine 'Take a deep breath' veya 'Take it one step at a time' demek çok daha naziktir."
+      ],
+      "quiz": [
+        {
+          "soru": "Kendine çok yüklenen bir arkadaşına 'Kendine bu kadar sert davranma' demek için hangisini kullanırsın?",
+          "secenekler": ["Cut yourself some slack.", "Break your rope.", "Don't hit your head.", "Take off your stress."],
+          "dogru": 0,
+          "aciklama": "'Cut yourself some slack' kendine biraz müsamaha/anlayış göster demektir."
+        },
+        {
+          "soru": "Zor bir sınava girecek arkadaşına cesaret vermek için en doğal ifade hangisi?",
+          "secenekler": ["You have this thing!", "You've got this!", "You take exam!", "Do not fail!"],
+          "dogru": 1,
+          "aciklama": "'You've got this!' İngilizcede en samimi 'Başaracaksın!' ifadesidir."
+        }
+      ]
+    },
+    {
+      "id": "sorun-sikayet",
+      "seviye": "B1",
+      "kategori": "Mekânlar & Sipariş",
+      "ikon": "🛠️",
+      "baslik": "Hizmette Sorun Çözme ve Kibar Şikâyet (Kargo / Ürün)",
+      "enBaslik": "Solving a Service Problem & Polite Complaints",
+      "ozet": "Yanlış/hasarlı kargo, hatalı fatura veya bozuk hizmet durumunda sakin ama kararlı şekilde çözüm veya iade isteme.",
+      "etiketler": ["şikâyet", "kargo", "iade", "müşteri hizmetleri", "hata", "fatura", "çözüm", "değişim"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hi, I'm calling regarding my online order #5420. Unfortunately, the wrong item was delivered today.", "tr": "Merhaba, #5420 numaralı online siparişimle ilgili arıyorum. Maalesef bugün yanlış ürün teslim edildi." },
+        { "kisi": "Temsilci", "en": "I'm really sorry for the mix-up! Could you confirm your order details for me?", "tr": "Karışıklık için gerçekten çok üzgünüm! Sipariş bilgilerinizi teyit edebilir misiniz?" },
+        { "kisi": "Sen", "en": "Sure. I ordered the wireless mouse, but I received a keyboard instead. I'd like to get a replacement as soon as possible.", "tr": "Tabii. Kablosuz fare sipariş etmiştim ama yerine klavye geldi. Mümkün olan en kısa sürede değişim istiyorum." },
+        { "kisi": "Temsilci", "en": "No problem at all. I'll email you a free return label and ship out the correct item today.", "tr": "Hiç sorun değil. Size ücretsiz iade etiketi e-postayla göndereceğim ve doğru ürünü bugün kargolayacağım." },
+        { "kisi": "Sen", "en": "Just to confirm, there won't be any shipping fee on my end, right? Thanks for sorting this out so quickly!", "tr": "Sadece teyit etmek için, benden herhangi bir kargo ücreti çıkmayacak, değil mi? Bunu bu kadar hızlı çözdüğünüz için teşekkürler!" }
+      ],
+      "kaliplar": [
+        { "en": "I'm calling / writing regarding...", "tr": "... ile ilgili arıyorum / yazıyorum.", "not": "Müşteri hizmetlerinde profesyonel açılış." },
+        { "en": "Unfortunately, there seems to be a mix-up.", "tr": "Maalesef bir karışıklık olmuş gibi görünüyor.", "not": "Suçlayıcı olmadan sorunu ortaya koyar." },
+        { "en": "I'd like to request a refund / replacement.", "tr": "Ücret iadesi / ürün değişimi talep etmek istiyorum.", "not": "Ne istediğini net söylemek çözümü hızlandırır." },
+        { "en": "Just to confirm, is there any extra fee?", "tr": "Sadece teyit etmek için, ek bir ücret var mı?", "not": "Sürpriz masrafları önlemek için harika soru." },
+        { "en": "Thanks for sorting this out so quickly.", "tr": "Bunu bu kadar hızlı çözdüğünüz için teşekkürler.", "not": "'sort out' = bir sorunu/karmaşayı çözmek." }
+      ],
+      "ipuclari": [
+        "Şikâyet konuşmasında 3 şey net olmalı: (1) Sipariş/oda bilgisi, (2) Sorunun kısa özeti, (3) İstediğin çözüm (refund / replacement / repair).",
+        "Öfkeli bir ton yerine 'Unfortunately, there seems to be a mix-up' gibi sakin ve net bir giriş karşı tarafı çok daha hızlı iş birliğine çeker."
+      ],
+      "quiz": [
+        {
+          "soru": "Yanlış gelen ürünün yenisiyle değiştirilmesini istemek için hangi kelime kullanılır?",
+          "secenekler": ["a replacement", "a repeat", "a replay", "a return money"],
+          "dogru": 0,
+          "aciklama": "'Replacement' yeni ürünle değişim, 'refund' ise para iadesi demektir."
+        },
+        {
+          "soru": "Müşteri temsilcisine 'Bunu hızlıca çözdüğünüz için teşekkürler' derken hangi phrasal verb kullanılır?",
+          "secenekler": ["break out", "sort out", "run away", "give off"],
+          "dogru": 1,
+          "aciklama": "'Sort something out' bir sorunu veya karışıklığı çözüme kavuşturmak demektir."
+        }
+      ]
+    },
+    {
+      "id": "ikna-pazarlik",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "⚖️",
+      "baslik": "Birini İkna Etme ve Ortak Plan Kurma",
+      "enBaslik": "Persuading Someone & Making a Win-Win Plan",
+      "ozet": "Kararsız bir arkadaşını bir etkinliğe/fikre ikna etme, endişesini giderme ve kazan-kazan önerisi sunma.",
+      "etiketler": ["ikna", "pazarlık", "öneri", "plan", "karar", "win-win", "tavsiye"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hey, how about we go for a morning hike on Sunday? The weather is supposed to be gorgeous.", "tr": "Selam, Pazar sabahı doğa yürüyüşüne ne dersin? Hava harika olacakmış." },
+        { "kisi": "Arkadaş", "en": "I don't know... I've been exhausted all week and kind of wanted to sleep in.", "tr": "Bilmiyorum ki... Bütün hafta çok yoruldum, biraz geç uyanmak istiyordum." },
+        { "kisi": "Sen", "en": "I totally get that. We don't have to leave early — say 10:30, an easy 1-hour trail, nothing intense.", "tr": "Seni tamamen anlıyorum. Erken çıkmak zorunda değiliz — 10:30 diyelim, kolay 1 saatlik parkur, hiç yorucu değil." },
+        { "kisi": "Sen", "en": "Plus, we can grab a great brunch right after. It's a win-win — fresh air and good food!", "tr": "Üstelik hemen ardından harika bir kahvaltı yaparız. Kazan-kazan — temiz hava ve güzel yemek!" },
+        { "kisi": "Arkadaş", "en": "Brunch, huh? Alright, you've convinced me. Let's do it!", "tr": "Kahvaltı mı? Tamam, beni ikna ettin. Yapalım!" }
+      ],
+      "kaliplar": [
+        { "en": "How about we...?", "tr": "... yapmaya ne dersin?", "not": "Öneri sunmanın en rahat yolu." },
+        { "en": "Nothing intense / Nothing too fancy.", "tr": "Yorucu bir şey değil / Çok abartılı değil.", "not": "Karşı tarafın gözünü korkutmamak için." },
+        { "en": "Trust me, it's worth it / you won't regret it.", "tr": "Güven bana, buna değer / pişman olmayacaksın.", "not": "İkna cümlesi." },
+        { "en": "It's a win-win!", "tr": "İki taraf için de kazançlı (kazan-kazan)!", "not": "Hem günlük hem iş İngilizcesinde çok popüler." },
+        { "en": "Alright, you've convinced me!", "tr": "Tamam, beni ikna ettin!", "not": "İkna olduğunda doğal tepki." }
+      ],
+      "ipuclari": [
+        "İkna ederken karşı tarafın itirazını yok sayma; önce 'I totally get that' de, sonra çözümünü ('We can go at 10:30 instead') sun.",
+        "Bir fikri yumuşakça önerirken 'Why don't we...' veya 'How about we...' kalıpları 'We must...' demekten çok daha etkilidir."
+      ],
+      "quiz": [
+        {
+          "soru": "Kararsız arkadaşına yürüyüşün çok yorucu olmadığını nasıl söylersin?",
+          "secenekler": ["It is zero power.", "It's an easy trail, nothing intense.", "No tired walking.", "It's very weak sport."],
+          "dogru": 1,
+          "aciklama": "'Nothing intense' = ağır/yorucu bir şey değil."
+        },
+        {
+          "soru": "Her iki taraf için de faydalı bir anlaşmayı nasıl özetlersin?",
+          "secenekler": ["It's a double-lose.", "It's a win-win!", "It is two-side money.", "It makes both full."],
+          "dogru": 1,
+          "aciklama": "'It's a win-win' iki tarafın da kazandığı durumlar için en doğal kalıptır."
+        }
+      ]
+    },
+    {
+      "id": "acil-durum",
+      "seviye": "B1",
+      "kategori": "Seyahat & Ulaşım",
+      "ikon": "🚨",
+      "baslik": "Acil Durum: Yardım Çağırma ve Kayıp Eşya",
+      "enBaslik": "Emergencies: Asking for Urgent Help & Lost Items",
+      "ozet": "Yurt dışında pasaport/cüzdan kaybolduğunda, kaza veya ani sağlık durumunda net ve sakin şekilde yardım isteme.",
+      "etiketler": ["acil", "yardım", "polis", "ambulans", "kayıp", "pasaport", "cüzdan", "kaza", "güvenlik"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Excuse me, could you help me? I think my wallet was stolen on the train.", "tr": "Affedersiniz, bana yardım edebilir misiniz? Sanırım trende cüzdanım çalındı." },
+        { "kisi": "Görevli", "en": "Stay calm. Where did you last see it, and was your passport inside?", "tr": "Sakin olun. En son nerede gördünüz ve pasaportunuz içinde miydi?" },
+        { "kisi": "Sen", "en": "Luckily I still have my passport, just my bank cards and some cash were in the wallet. Where is the nearest police station?", "tr": "Neyse ki pasaportum hâlâ bende, cüzdanda sadece banka kartlarım ve biraz nakit vardı. En yakın polis karakolu nerede?" },
+        { "kisi": "Görevli", "en": "I'll help you file a police report right now, and you should call your bank to freeze your cards.", "tr": "Hemen polis tutanağı tutmanıza yardım edeyim, kartlarınızı dondurmak için bankanızı da aramalısınız." },
+        { "kisi": "Sen", "en": "If someone is injured: 'Please call an ambulance! We're at the corner of Oak Street and 5th Avenue.'", "tr": "Biri yaralandıysa: 'Lütfen ambulans çağırın! Oak Caddesi ile 5. Bulvar köşesindeyiz.'" }
+      ],
+      "kaliplar": [
+        { "en": "Please call an ambulance / the police!", "tr": "Lütfen ambulans / polis çağırın!", "not": "Acil durumda kısa, net, yüksek sesle." },
+        { "en": "I've lost my passport / wallet.", "tr": "Pasaportumu / cüzdanımı kaybettim.", "not": "Çalındıysa: 'My bag was stolen.'" },
+        { "en": "I need to file a police report.", "tr": "Polis tutanağı tutturmam gerekiyor.", "not": "Sigorta ve yeni pasaport için gereklidir." },
+        { "en": "I need to freeze / cancel my bank card.", "tr": "Banka kartımı dondurmam / iptal ettirmem gerek.", "not": "Bankayı ararken." },
+        { "en": "We're right near the intersection of...", "tr": "... kavşağının hemen yanındayız.", "not": "Acil servise net konum tarif ederken." }
+      ],
+      "ipuclari": [
+        "Acil bir durumda uzun gramer kurmaya çalışma; 3 bilgi hayati önem taşır: Ne oldu? + Tam konum? + Yaralı var mı?",
+        "Çalınma için 'was stolen' (My wallet was stolen), unutma/kaybetme için 'I lost / I've lost' kullan."
+      ],
+      "quiz": [
+        {
+          "soru": "Çantan çalındı ve sigorta için poliste tutanak tutturman gerekiyor. Ne dersin?",
+          "secenekler": ["I want police paper.", "I need to file a police report.", "Write my thief story.", "Give me crime note."],
+          "dogru": 1,
+          "aciklama": "'File a police report' = polis tutanağı / raporu tutturmak."
+        },
+        {
+          "soru": "Bankanı arayıp kayıp kartını dondurmak istiyorsun. Hangisi doğru?",
+          "secenekler": ["I need to freeze my bank card.", "I want to ice my money plastic.", "Please sleep my card.", "Stop my bank paper."],
+          "dogru": 0,
+          "aciklama": "'Freeze a card' kartı geçici olarak işleme kapatmak/dondurmak demektir."
+        }
+      ]
+    },
+    {
+      "id": "gecmis-gelecek",
+      "seviye": "B1",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🗣️",
+      "baslik": "Gündem, Anılar ve Gelecek Hedefleri Sohbeti",
+      "enBaslik": "Catching Up: Stories, News & Future Plans",
+      "ozet": "Uzun süredir görmediğin biriyle sohbet etme: 'Hiç anlattım mı?', gündemden konuşma ve gelecek hayallerini paylaşma.",
+      "etiketler": ["sohbet", "anı", "gelecek", "hedef", "gündem", "haber", "hayal", "plan", "catch up"],
+      "diyalog": [
+        { "kisi": "Arkadaş", "en": "It's been ages! How have you been? What's new in your life?", "tr": "Yıllar oldu! Nasılsın? Hayatında ne var ne yok?" },
+        { "kisi": "Sen", "en": "I've been keeping busy! Actually, I'm weighing my options about changing roles next year.", "tr": "Epey yoğunum! Aslında gelecek yıl pozisyon değiştirme konusunda seçeneklerimi tartıyorum." },
+        { "kisi": "Arkadaş", "en": "Oh wow, that sounds exciting! Do you have a timeline in mind?", "tr": "Vay canına, çok heyecanlı! Aklında bir zaman planı var mı?" },
+        { "kisi": "Sen", "en": "Ideally within six months. By the way, have I ever told you about the time I almost missed my train in Rome?", "tr": "İdeal olarak altı ay içinde. Bu arada, sana Roma'da neredeyse treni kaçırdığım anı hiç anlatmış mıydım?" },
+        { "kisi": "Arkadaş", "en": "No way! Tell me everything — and did you see the news about the new high-speed train line?", "tr": "Hadi canım! Her şeyi anlat — bir de yeni hızlı tren hattıyla ilgili haberi gördün mü?" },
+        { "kisi": "Sen", "en": "Yeah, I came across an article about it yesterday! Visiting Japan is still on my bucket list too.", "tr": "Evet, dün onunla ilgili bir makaleye denk geldim! Japonya'ya gitmek de hâlâ yapılacaklar listemde." }
+      ],
+      "kaliplar": [
+        { "en": "It's been ages! / Long time no see!", "tr": "Görüşmeyeli çok uzun zaman oldu!", "not": "Eski bir arkadaşı görünce doğal açılış." },
+        { "en": "I'm weighing my options / leaning toward...", "tr": "Seçeneklerimi tartıyorum / ... tarafına daha yakınım.", "not": "Karar aşamasındaki planlar için çok doğal (B1–B2)." },
+        { "en": "Have I ever told you about the time...?", "tr": "Sana ... olduğum zamanı hiç anlatmış mıydım?", "not": "Sohbette hikâye anlatmaya başlamak için." },
+        { "en": "I came across an interesting article about...", "tr": "... hakkında ilginç bir makaleye denk geldim.", "not": "Gündem veya haber paylaşırken." },
+        { "en": "It's been on my bucket list forever.", "tr": "Ölmeden önce yapılacaklar listemde hep var.", "not": "Büyük seyahat veya yaşam hayalleri için." }
+      ],
+      "ipuclari": [
+        "Hikâye anlatırken ses tonun kadar giriş kalıbın da önemlidir: 'Funny story...' veya 'Have I ever told you about...' dinleyiciyi anında içine çeker.",
+        "Uzun süre görüşmediğin biriyle sohbet ederken 'How have you been?' (present perfect) demek 'How are you?'dan çok daha doğaldır."
+      ],
+      "quiz": [
+        {
+          "soru": "İki iş teklifi arasında karar vermeye çalışıyorsun. Bunu en doğal nasıl ifade edersin?",
+          "secenekler": ["I am measuring my choices with kilo.", "I'm still weighing my options.", "I think heavy about work.", "I check two roads."],
+          "dogru": 1,
+          "aciklama": "'Weigh one's options' = seçeneklerini tartmak / değerlendirmek."
+        },
+        {
+          "soru": "Bir yeri ömür boyu mutlaka görmek istediğini nasıl söylersin?",
+          "secenekler": ["It's on my bucket list.", "It is inside my water cup.", "It is on my life paper.", "I put it in my basket."],
+          "dogru": 0,
+          "aciklama": "'Bucket list' hayatta mutlaka yapılmak istenen şeyler listesi demektir."
+        }
+      ]
+    },
+    {
+      "id": "is-tanisma-toplanti",
+      "seviye": "B1",
+      "kategori": "İş & Günlük",
+      "ikon": "💼",
+      "baslik": "İş Ortamı: Online Toplantı ve Kısa Güncelleme",
+      "enBaslik": "At Work: Online Meetings & Quick Updates",
+      "ozet": "Zoom/Teams toplantısında ses/ekran kontrolü, söz alma, özet geçme ve 'sonra döneyim' deme.",
+      "etiketler": ["toplantı", "iş", "zoom", "online", "ekran", "mikrofon", "güncelleme", "sunum", "kariyer"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Morning everyone! Can you hear me okay? Let me share my screen.", "tr": "Günaydın herkese! Sesim düzgün geliyor mu? Ekranımı paylaşayım." },
+        { "kisi": "Ekip", "en": "Loud and clear! Yes, we can see your slides.", "tr": "Net ve yüksek geliyor! Evet, slaytlarını görebiliyoruz." },
+        { "kisi": "Sen", "en": "Quick update on my side: we wrapped up the testing phase yesterday, and we're on track for Friday.", "tr": "Benim tarafımdan kısa güncelleme: dün test aşamasını tamamladık ve Cuma için plana uygun gidiyoruz." },
+        { "kisi": "Ekip", "en": "Sorry to jump in, but did we get feedback from the design team yet?", "tr": "Araya girdiğim için kusura bakma ama tasarım ekibinden geri bildirim aldık mı?" },
+        { "kisi": "Sen", "en": "Good question — I'm still waiting on one detail. I'll follow up with them right after this call and keep everyone posted.", "tr": "Güzel soru — hâlâ bir detayı bekliyorum. Bu görüşmeden hemen sonra onlarla takip yapıp herkesi haberdar edeceğim." }
+      ],
+      "kaliplar": [
+        { "en": "Can you hear me okay? / You're on mute!", "tr": "Sesim geliyor mu? / Mikrofonun kapalı!", "not": "Online toplantıların olmazsa olmazı." },
+        { "en": "We're on track for Friday.", "tr": "Cuma için plana uygun ilerliyoruz.", "not": "Gecikiyorsan: 'We're running slightly behind schedule.'" },
+        { "en": "Sorry to jump in, but...", "tr": "Araya girdiğim için kusura bakmayın ama...", "not": "Toplantıda kibarca söz almak için." },
+        { "en": "I'll follow up and keep you posted.", "tr": "Takip edip sizi bilgilendireceğim.", "not": "'keep someone posted' = gelişmelerden haberdar etmek." },
+        { "en": "Let's wrap up here.", "tr": "Burada toparlayıp bitirelim.", "not": "Toplantıyı kapatırken." }
+      ],
+      "ipuclari": [
+        "Online toplantıda uzun açıklamalar yerine 'Quick update on my side...' (Benim tarafımdan kısa güncelleme) ile başlamak çok profesyonel duyulur.",
+        "Sözünü bilmediğin bir soruda panik yapma: 'Good question — let me double-check and get back to you after the call' her toplantıda seni kurtarır."
+      ],
+      "quiz": [
+        {
+          "soru": "Online toplantıda arkadaşın konuşuyor ama mikrofonu kapalı. Ne dersin?",
+          "secenekler": ["Your mouth is closed!", "Hey, you're on mute!", "Open your voice!", "No sound from your mic button!"],
+          "dogru": 1,
+          "aciklama": "'You're on mute' online görüşmelerde standart ifadedir."
+        },
+        {
+          "soru": "Toplantıyı toparlayıp kapatırken hangi phrasal verb kullanılır?",
+          "secenekler": ["Let's wrap up here.", "Let's fold down here.", "Let's close out the room.", "Let's cut off the table."],
+          "dogru": 0,
+          "aciklama": "'Wrap up' bir toplantıyı veya işi toparlayıp sonlandırmak demektir."
+        }
+      ]
+    }
+  ]
+}

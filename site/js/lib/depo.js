@@ -32,6 +32,28 @@ export function bosDurum() {
     okuma: {},
     // Gramer modülü ilerlemesi: { [konuId]: { okundu, dogru, toplam, enIyi, tarih } }
     gramer: {},
+    // Yazma Stüdyosu: { taslaklar: { [id]: { ilkTur, ikinciTur, tarih } }, serbest: [...] }
+    yazma: {
+      taslaklar: {},
+      serbest: [],
+    },
+    // Rastgele Konu & Doğaçlama geçmişi: { gecmis: [...] }
+    konular: {
+      gecmis: [],
+    },
+    // Günlük Konuşma senaryo ilerlemesi: { [senaryoId]: { tamam, dogru, toplam, tarih } }
+    gunluk: {},
+    // Phrasal Verbs & Kalıplar ilerlemesi: { ogrenilen: { [id]: true }, quizSayi, enIyiSkor }
+    phrasal: {
+      ogrenilen: {},
+      quizSayi: 0,
+      enIyiSkor: 0,
+    },
+    // İş İngilizcesi (Business English) ilerlemesi: { senaryolar: { [id]: { tamam, dogru, toplam, tarih } }, ogrenilen: { [id]: true } }
+    is: {
+      senaryolar: {},
+      ogrenilen: {},
+    },
   };
 }
 
@@ -100,6 +122,39 @@ export function gocEt(ham) {
   }
   if (ham.gramer && typeof ham.gramer === 'object') {
     temel.gramer = { ...ham.gramer };
+  }
+  if (ham.yazma && typeof ham.yazma === 'object') {
+    if (ham.yazma.taslaklar && typeof ham.yazma.taslaklar === 'object') {
+      temel.yazma.taslaklar = { ...ham.yazma.taslaklar };
+    }
+    if (Array.isArray(ham.yazma.serbest)) {
+      temel.yazma.serbest = ham.yazma.serbest.map((s) => ({ ...s }));
+    }
+  }
+  if (ham.konular && typeof ham.konular === 'object' && Array.isArray(ham.konular.gecmis)) {
+    temel.konular.gecmis = ham.konular.gecmis.map((g) => ({ ...g }));
+  }
+  if (ham.gunluk && typeof ham.gunluk === 'object') {
+    temel.gunluk = { ...ham.gunluk };
+  }
+  if (ham.phrasal && typeof ham.phrasal === 'object') {
+    if (ham.phrasal.ogrenilen && typeof ham.phrasal.ogrenilen === 'object') {
+      temel.phrasal.ogrenilen = { ...ham.phrasal.ogrenilen };
+    }
+    if (typeof ham.phrasal.quizSayi === 'number' && ham.phrasal.quizSayi >= 0) {
+      temel.phrasal.quizSayi = ham.phrasal.quizSayi;
+    }
+    if (typeof ham.phrasal.enIyiSkor === 'number' && ham.phrasal.enIyiSkor >= 0 && ham.phrasal.enIyiSkor <= 100) {
+      temel.phrasal.enIyiSkor = ham.phrasal.enIyiSkor;
+    }
+  }
+  if (ham.is && typeof ham.is === 'object') {
+    if (ham.is.senaryolar && typeof ham.is.senaryolar === 'object') {
+      temel.is.senaryolar = { ...ham.is.senaryolar };
+    }
+    if (ham.is.ogrenilen && typeof ham.is.ogrenilen === 'object') {
+      temel.is.ogrenilen = { ...ham.is.ogrenilen };
+    }
   }
   return temel;
 }

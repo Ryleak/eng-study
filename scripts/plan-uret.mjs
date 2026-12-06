@@ -195,7 +195,7 @@ export function promptlarUret() {
     {
       id: 'p3',
       arac: 'Gemini',
-      baslik: 'Prompt 3 — Anki bağlam cümleleri (Pazar kapanış)',
+      baslik: 'Prompt 3 — Kelime kartı (SRS) bağlam cümleleri (Pazar kapanış)',
       neZaman: 'Pazar · Paket hazırlığı',
       aciklama: 'Claude\'un verdiği öğe listesini yapıştır, çıktıyı geri ver.',
       metin: kodBlok(gemini, /^Prompt 3:/),

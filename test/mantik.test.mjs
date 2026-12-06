@@ -182,6 +182,15 @@ test('depo: kaydet, yükle, yedek dışa/içe aktarım birebir korunur', () => {
     cando: { CD1: 3 },
   };
   d.tarama.bilmediklerim[12] = true;
+  d.yazma.taslaklar['h01-rutin'] = { ilkTur: 'I wake up at 7.', ikinciTur: 'I usually wake up at 7.', tarih: '2026-12-21' };
+  d.yazma.serbest.push({ id: 's-1', tarih: '2026-12-21', konu: 'Test', metin: 'Hello world', kelime: 2, sureSn: 60 });
+  d.konular.gecmis.push({ id: 'k-1', konuId: 'k01-sabah-rutini', baslik: 'Sunday', seviye: 'A2', mod: 'konus', kelime: 40, not: 'Nice', tarih: '2026-12-21' });
+  d.gunluk.restoran = { tamam: true, dogru: 3, toplam: 3, tarih: '2026-12-21' };
+  d.phrasal.ogrenilen['pv-figure-out'] = true;
+  d.phrasal.quizSayi = 2;
+  d.phrasal.enIyiSkor = 90;
+  d.is.senaryolar['toplanti-yonetimi'] = { tamam: true, dogru: 2, toplam: 2, tarih: '2026-12-21' };
+  d.is.ogrenilen['biz-on-same-page'] = true;
 
   assert.equal(durumKaydet(d, sahteStorage), true);
   const yuklenen = durumYukle(sahteStorage);

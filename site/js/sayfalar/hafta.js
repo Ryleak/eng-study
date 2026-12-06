@@ -1,4 +1,4 @@
-// Hafta sayfası: üst künye + 3 ayrı alt sekme (Görevler | Haftalık Paket | Pazar Kapanışı).
+// Hafta sayfası: üst künye, açıklayıcı hafta rehberi ve 3 alt sekme (Görevler | Paket | Kapanış).
 
 import {
   konum,
@@ -12,6 +12,7 @@ import {
 import { haftaDurumuAl } from '../lib/depo.js';
 import { kapanisRaporuUret } from '../lib/rapor.js';
 import { mdToHtml, kacir } from '../lib/md.js';
+import { MODUL_REHBERI, KOL_ACIKLAMA, HAFTA_REHBERI } from '../lib/haftaRehber.js';
 import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
@@ -27,51 +28,177 @@ export function haftaCiz(kok, baglam, param) {
   const hd = haftaDurumuAl(durum, tk);
   const gunler = haftaGunleri(plan, tk, durum.ayar);
   const haftaBilgi = p === 0 ? null : haftalarVeri.haftalar.find((h) => h.no === p);
+  const rehber = HAFTA_REHBERI[p];
+  const modul = MODUL_REHBERI.find((m) => m.haftalar.includes(p));
   const bitme = bitmeDurumu(plan, p, hd.yapilan);
+  const yuzde = bitme.toplam ? Math.round((bitme.biten / bitme.toplam) * 100) : 0;
 
-  // 0. Doğrudan hafta seçici şeridi (H00 – H12, tek tıkla istediğin haftaya git)
+  // 0. Doğrudan hafta seçici şeridi (H00 – H12)
   const secici = document.createElement('nav');
   secici.className = 'hafta-secici';
   secici.setAttribute('aria-label', 'Hafta seç');
   for (let i = 0; i <= plan.pilot.sonHafta; i++) {
     const olcumMu = i === 0 || i === 4 || i === 6 || i === 8 || i === 12;
+    const iTk = planHaftasininTakvimi(plan, i);
+    const iBitme = bitmeDurumu(plan, i, haftaDurumuAl(durum, iTk).yapilan);
+    const tamam = iBitme.biten >= iBitme.esik;
+    const iRehber = HAFTA_REHBERI[i];
     const a = document.createElement('a');
     a.href = `#hafta/${i}`;
-    a.className = `hafta-hap${i === p ? ' aktif' : ''}${olcumMu ? ' olcum' : ''}`;
+    a.className = `hafta-hap${i === p ? ' aktif' : ''}${olcumMu ? ' olcum' : ''}${tamam && i !== p ? ' tamam' : ''}`;
     a.textContent = `H${String(i).padStart(2, '0')}`;
-    a.title = i === 0 ? 'Hafta 00 — Başlangıç' : `Hafta ${String(i).padStart(2, '0')}`;
+    a.title = `Hafta ${String(i).padStart(2, '0')} — ${iRehber ? iRehber.kisaBaslik : ''} (${iBitme.biten}/${iBitme.toplam})`;
     secici.appendChild(a);
   }
   kok.appendChild(secici);
 
-  // 1. Üst hafta başlığı + hafta seçici
+  // 1. Üst hafta başlığı ve amaç özeti
   const ust = document.createElement('section');
   ust.className = 'kart hero';
   ust.innerHTML = `
     <div class="kart-baslik">
       <div>
-        <div class="kucuk-yazi">${tarihGoster(gunler[0])} – ${tarihGoster(gunler[6])}</div>
-        <h1 class="sayfa-baslik">Hafta ${String(p).padStart(2, '0')} — ${kacir(p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi)}</h1>
+        <div class="gorev-meta" style="margin-top:0;margin-bottom:8px">
+          ${modul ? `<span class="hap mavi">${kacir(modul.ad)}</span>` : ''}
+          <span class="hap">${tarihGoster(gunler[0])} – ${tarihGoster(gunler[6])}</span>
+          ${haftaBilgi?.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
+          ${p === 0 ? '<span class="hap warn">📏 Başlangıç ölçümü</span>' : ''}
+        </div>
+        <h1 class="sayfa-baslik">Hafta ${String(p).padStart(2, '0')} — ${kacir(rehber ? rehber.kisaBaslik : (p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi))}</h1>
+        ${rehber ? `<p class="alt-yazi">${kacir(rehber.amac)}</p>` : ''}
       </div>
       <div class="satir-btn">
-        ${p > 0 ? `<a class="btn ince" href="#hafta/${p - 1}">← Hafta ${String(p - 1).padStart(2, '0')}</a>` : ''}
-        ${p < plan.pilot.sonHafta ? `<a class="btn ince" href="#hafta/${p + 1}">Hafta ${String(p + 1).padStart(2, '0')} →</a>` : ''}
+        ${p > 0 ? `<a class="btn ince" href="#hafta/${p - 1}">← H${String(p - 1).padStart(2, '0')}</a>` : ''}
+        ${p < plan.pilot.sonHafta ? `<a class="btn ince" href="#hafta/${p + 1}">H${String(p + 1).padStart(2, '0')} →</a>` : ''}
       </div>
     </div>
-    ${haftaBilgi ? `
-      <div class="gorev-meta" style="margin-bottom:12px">
-        <span class="hap mavi">${kacir(haftaBilgi.candoMetin)}</span>
-        <span class="hap">Yeni kart: ${haftaBilgi.yeniKart}/gün</span>
-        <span class="hap">Bağlama: ${kacir(haftaBilgi.baglama)}</span>
-        ${haftaBilgi.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
-      </div>
-    ` : ''}
-    <div class="cubuk-sar"><div class="cubuk-ic" style="width:${Math.round((bitme.biten / bitme.toplam) * 100)}%"></div></div>
-    <div class="kucuk-yazi" style="margin-top:8px">Biten görev: <strong>${bitme.biten}/${bitme.toplam}</strong> · İskelet kararı: <strong>${bitme.karar}</strong> (eşik ${bitme.esik}/${bitme.toplam})</div>
+    <div class="cubuk-sar"><div class="cubuk-ic" style="width:${yuzde}%"></div></div>
+    <div class="kucuk-yazi" style="margin-top:8px">
+      Biten görev: <strong>${bitme.biten}/${bitme.toplam}</strong> (%${yuzde}) ·
+      Hafta sonu kararı: <strong>${bitme.karar}</strong> (eşik ${bitme.esik}/${bitme.toplam})
+      ${haftaBilgi ? ` · Hedef: <strong>${kacir(haftaBilgi.candoMetin)}</strong> · Günlük yeni kart: <strong>${haftaBilgi.yeniKart}</strong>` : ''}
+    </div>
   `;
   kok.appendChild(ust);
 
-  // 2. Üç ayrı alt sekme — hiçbir şey alt alta sıkışmaz
+  // 2. Açıklayıcı Hafta Rehberi (Bu haftanın 6 temel taşı + kazanım + Türkçe tuzağı)
+  const rehberKart = document.createElement('section');
+  rehberKart.className = 'kart';
+  if (p === 0) {
+    rehberKart.innerHTML = `
+      <div class="kart-baslik" style="margin-bottom:10px">
+        <div>
+          <h2>Bu Hafta Neler Yapacaksın?</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Hafta 0, 12 haftalık pilotun temelini atar. Her gün tek bir kısa görev vardır.</p>
+        </div>
+        <a href="#yol" class="btn ince">Tüm yol haritası</a>
+      </div>
+      <div class="hafta-ozet-izgara">
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">1. Seviye Tespiti (Salı)</div>
+          <div class="ho-deger">EF SET 50 dk test</div>
+          <div class="ho-alt">Okuma ve dinleme puanını başlangıç referansı olarak kaydedersin.</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">2. Kelime Taraması (Çar–Per)</div>
+          <div class="ho-deger">NGSL 1.200 kelime</div>
+          <div class="ho-alt">3 saniyede İngilizcesini söyleyemediklerini işaretlersin; bildiğin kelimeye kart yapılmaz.</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">3. İlk Üretim (Cuma)</div>
+          <div class="ho-deger">Yazı + 2 dk konuşma</div>
+          <div class="ho-alt">Yardımsız ilk örneğin; 6. ve 12. haftadaki kayıtlarınla yan yana kıyaslanacak.</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">4. Araç Kurulumu (Pzt &amp; Cmt)</div>
+          <div class="ho-deger">Site + Kelime kartları</div>
+          <div class="ho-alt">Siteyi telefona ekler, yerleşik SRS kelime kartlarını ve günlük limitini hazır edersin.</div>
+        </div>
+      </div>
+      ${rehber ? `
+        <div class="uyari mavi" style="margin-top:12px">
+          <strong>Hafta sonu kazanımı:</strong> ${kacir(rehber.kazanim)}<br>
+          <span class="kucuk-yazi" style="display:inline-block;margin-top:4px"><strong>İpucu:</strong> ${kacir(rehber.ipucu)}</span>
+        </div>
+      ` : ''}
+    `;
+  } else {
+    const gramerLinkler = (rehber?.gramerIds || [])
+      .map((g) => `<a class="btn ince" href="#gramer/${kacir(g.id)}">📘 ${kacir(g.ad)}</a>`)
+      .join('');
+    rehberKart.innerHTML = `
+      <div class="kart-baslik" style="margin-bottom:10px">
+        <div>
+          <h2>Bu Haftanın İçeriği ve Hedefleri</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Aşağıdaki 6 parça bu haftaki 12 görevin tamamını besler.</p>
+        </div>
+        <a href="#yol" class="btn ince">Yol haritası</a>
+      </div>
+      <div class="hafta-ozet-izgara">
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Dil bilgisi yapısı (Görev 1)</div>
+          <div class="ho-deger">${kacir(haftaBilgi.yapi)}</div>
+          ${gramerLinkler ? `<div class="satir-btn" style="margin-top:8px">${gramerLinkler}</div>` : ''}
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Bağlama adımı (Cümle birleştirme)</div>
+          <div class="ho-deger">${kacir(haftaBilgi.baglama === '—' ? 'Önceki haftaların tüm bağlaçları' : haftaBilgi.baglama)}</div>
+          <div class="ho-alt">Görev 1’de alıştırmasını yapar, Görev 3 yazısında ve konuşmada kullanırsın.</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Türkçe aktarım odağı (Dikkat!)</div>
+          <div class="ho-deger">${kacir(haftaBilgi.aktarim)}</div>
+          ${rehber ? `<div class="ho-alt">${kacir(rehber.ipucu)}</div>` : ''}
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Yazı görevi (Görev 3 &amp; 4)</div>
+          <div class="ho-deger">${kacir(haftaBilgi.yazi)}</div>
+          <div class="ho-alt">Salı günü yazar, Gemini Prompt 1 ile ipucu alıp kendin yeniden yazarsın.</div>
+          <div class="satir-btn" style="margin-top:8px">
+            <a class="btn ince" href="#yazma">✍️ Yazma Stüdyosu</a>
+          </div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Konuşma senaryosu (Görev 7 &amp; 8)</div>
+          <div class="ho-deger">${kacir(haftaBilgi.senaryo)}</div>
+          ${haftaBilgi.model ? `
+            <div class="ho-alt">
+              <strong>Model ders:</strong> <a href="${kacir(haftaBilgi.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.model.kod)} · ${kacir(haftaBilgi.model.baslik)} ↗</a>
+              ${haftaBilgi.modelNeden && haftaBilgi.modelNeden !== '—' ? ` — ${kacir(haftaBilgi.modelNeden)}` : ''}
+            </div>
+          ` : '<div class="ho-alt">Ölçüm haftası olduğu için model ders verilmez; kendi doğal üretimin ölçülür.</div>'}
+          <div class="satir-btn" style="margin-top:8px">
+            <a class="btn ince" href="#konu">🎲 Doğaçlama &amp; 4/3/2</a>
+          </div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Okuma, Dizi &amp; Kelime Kartları</div>
+          <div class="ho-deger">${kacir(haftaBilgi.okuma)}</div>
+          <div class="ho-alt">
+            Dizi: <strong>The Good Place ${kacir(haftaBilgi.dizi.gorev5)} &amp; ${kacir(haftaBilgi.dizi.gorev11)}</strong> ·
+            Kart: <strong>${haftaBilgi.yeniKart} yeni/gün</strong>
+          </div>
+          <div class="satir-btn" style="margin-top:8px">
+            <a class="btn ince" href="#okuma">📖 Okuma parçaları</a>
+            <a class="btn ince" href="#kartlar">🗂 Kelime kartları</a>
+          </div>
+        </div>
+      </div>
+      ${haftaBilgi.olcum ? `
+        <div class="uyari sari" style="margin-top:12px">
+          <strong>📏 ${kacir(haftaBilgi.olcum.tur)}:</strong> ${kacir(haftaBilgi.olcum.ayrinti)}
+        </div>
+      ` : ''}
+      ${rehber ? `
+        <div class="uyari yesil" style="margin-top:12px">
+          <strong>Hafta sonu kazanımı:</strong> ${kacir(rehber.kazanim)}
+        </div>
+      ` : ''}
+    `;
+  }
+  kok.appendChild(rehberKart);
+
+  // 3. Üç ayrı alt sekme
   let altSekme = 'gorevler'; // 'gorevler' | 'paket' | 'kapanis'
   const sekmeBar = document.createElement('div');
   sekmeBar.className = 'sekme-bar';
@@ -84,8 +211,8 @@ export function haftaCiz(kok, baglam, param) {
   function sekmeleriCiz() {
     const sekmeler = [
       ['gorevler', `Görevler (${bitme.biten}/${bitme.toplam})`],
-      ['paket', 'Paket'],
-      ['kapanis', 'Kapanış'],
+      ['paket', 'Haftalık Paket'],
+      ['kapanis', 'Pazar Kapanışı'],
     ];
     sekmeBar.innerHTML = sekmeler
       .map(([id, ad]) => `<button type="button" role="tab" aria-selected="${altSekme === id}" class="sekme-btn${altSekme === id ? ' aktif' : ''}" data-s="${id}">${ad}</button>`)
@@ -110,16 +237,28 @@ export function haftaCiz(kok, baglam, param) {
     const listeKap = document.createElement('div');
     listeKap.className = 'sutun-yigin';
 
+    // 4 Kol açıklaması (küçük rehber şeridi)
+    if (p >= 1) {
+      const kolBar = document.createElement('div');
+      kolBar.className = 'kol-serit';
+      kolBar.innerHTML = KOL_ACIKLAMA
+        .map((kol) => `<span class="kol-serit-oge"><span class="hap kol-${kacir(kol.kod)}">${kacir(kol.kod)}</span><span>${kacir(kol.ad)}</span></span>`)
+        .join('');
+      icerikKap.appendChild(kolBar);
+    }
+
     function gunListesiCiz() {
       serit.innerHTML = '';
+      const tumGorevler = haftaGorevleri(plan, p);
       for (const t of gunler) {
         const gNo = haftaGunu(t);
         const ids = gunGorevleri(plan, p, gNo);
         const bitenSayi = ids.filter((id) => hd.yapilan[id]).length;
+        const gunDk = tumGorevler.filter((g) => g.gun === gNo).reduce((top, g) => top + (g.dk || 0), 0);
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = `gun-kutu${seciliGun === t ? ' secili' : ''}${t === simdi ? ' bugun' : ''}`;
-        const nokta = gNo === 0 ? 'Paz' : ids.length === 0 ? '—' : bitenSayi === ids.length ? '✓' : `${bitenSayi}/${ids.length}`;
+        btn.className = `gun-kutu${seciliGun === t ? ' secili' : ''}${t === simdi ? ' bugun' : ''}${ids.length > 0 && bitenSayi === ids.length ? ' tamam' : ''}`;
+        const nokta = gNo === 0 ? 'Kapanış' : ids.length === 0 ? '—' : bitenSayi === ids.length ? '✓ Bitti' : `${bitenSayi}/${ids.length} · ~${gunDk}dk`;
         btn.innerHTML = `<span class="gk-ad">${plan.gunKisa[gNo]}</span><span class="gk-no">${Number(t.slice(8))}</span><span class="gk-nokta">${nokta}</span>`;
         btn.addEventListener('click', () => {
           seciliGun = seciliGun === t ? 'hepsi' : t;
@@ -148,7 +287,7 @@ export function haftaCiz(kok, baglam, param) {
       if (gosterilecek.length === 0) {
         const bos = document.createElement('div');
         bos.className = 'uyari';
-        bos.innerHTML = 'Pazar kapanış günü. <strong>Pazar Kapanışı & Rapor</strong> sekmesine geçip formu doldurabilirsin.';
+        bos.innerHTML = 'Pazar kapanış günü (~20 dk). <strong>Pazar Kapanışı</strong> sekmesine geçip haftalık değerlendirme formunu doldurabilirsin.';
         listeKap.appendChild(bos);
       } else {
         for (const g of gosterilecek) {
@@ -195,22 +334,33 @@ export function haftaCiz(kok, baglam, param) {
         durumEl.className = 'hap ok';
         govdeEl.innerHTML = mdToHtml(md);
       } else {
-        durumEl.textContent = 'Henüz yazılmadı';
+        durumEl.textContent = 'Pazar kapanışında üretilir';
+        durumEl.className = 'hap mavi';
         govdeEl.innerHTML = `
-          <p class="alt-yazi">Bu haftanın ayrıntılı okuma metinleri ve doldurulmuş prompt’ları bir önceki Pazar kapanışında hazırlanır (<code>site/icerik/hafta-${String(p).padStart(2, '0')}.md</code>).</p>
+          <div class="uyari mavi">
+            <strong>Haftalık paket nedir?</strong> Bu haftaya özel seviyelendirilmiş okuma metni, alıştırmalar, hata defterine göre seçilmiş odak hata ve doldurulmuş Gemini/Claude prompt’ları bir önceki Pazar kapanışında üretilip <code>site/icerik/hafta-${String(p).padStart(2, '0')}.md</code> olarak buraya eklenir.
+          </div>
           ${haftaBilgi ? `
-            <div class="tablo-sar" style="margin-top:14px">
+            <h3 style="margin-top:16px">Bu haftanın kesinleşmiş kaynakları</h3>
+            <div class="tablo-sar" style="margin-top:10px">
               <table>
                 <tbody>
-                  <tr><th>Yapı (Görev 1)</th><td>${kacir(haftaBilgi.yapi)}</td></tr>
+                  <tr><th>Dil bilgisi (Görev 1)</th><td>${kacir(haftaBilgi.yapi)}</td></tr>
                   <tr><th>Bağlama adımı</th><td>${kacir(haftaBilgi.baglama)}</td></tr>
                   <tr><th>Aktarım odağı</th><td>${kacir(haftaBilgi.aktarim)}</td></tr>
                   <tr><th>Yazı (Görev 3)</th><td>${kacir(haftaBilgi.yazi)}</td></tr>
                   <tr><th>Senaryo (Görev 7–8)</th><td>${kacir(haftaBilgi.senaryo)}</td></tr>
-                  <tr><th>Okuma (Görev 2)</th><td>${kacir(haftaBilgi.okuma)}</td></tr>
-                  <tr><th>Dizi (Görev 5 / 11)</th><td>${kacir(haftaBilgi.dizi.gorev5)} / ${kacir(haftaBilgi.dizi.gorev11)}</td></tr>
+                  <tr><th>Okuma konusu (Görev 2)</th><td>${kacir(haftaBilgi.okuma)}</td></tr>
+                  <tr><th>Dizi (Görev 5 / 11)</th><td>The Good Place · ${kacir(haftaBilgi.dizi.gorev5)} / ${kacir(haftaBilgi.dizi.gorev11)}</td></tr>
+                  ${haftaBilgi.model ? `<tr><th>Model ders (Görev 7)</th><td><a href="${kacir(haftaBilgi.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.model.kod)} · ${kacir(haftaBilgi.model.baslik)} ↗</a>${haftaBilgi.modelNeden ? ` — ${kacir(haftaBilgi.modelNeden)}` : ''}</td></tr>` : ''}
+                  ${haftaBilgi.modelYedek ? `<tr><th>Yedek model ders</th><td><a href="${kacir(haftaBilgi.modelYedek.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.modelYedek.kod)} · ${kacir(haftaBilgi.modelYedek.baslik)} ↗</a></td></tr>` : ''}
+                  ${haftaBilgi.shadowing ? `<tr><th>Shadowing (Görev 10)</th><td><a href="${kacir(haftaBilgi.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.shadowing.kod)} · ${kacir(haftaBilgi.shadowing.baslik)} ↗</a></td></tr>` : ''}
                 </tbody>
               </table>
+            </div>
+            <div class="satir-btn" style="margin-top:14px">
+              <a href="#promptlar" class="btn ince">Prompt şablonlarını aç</a>
+              <a href="#kaynaklar" class="btn ince">Tüm kaynak havuzu</a>
             </div>
           ` : ''}
         `;
@@ -222,9 +372,15 @@ export function haftaCiz(kok, baglam, param) {
     const kapanisKart = document.createElement('section');
     kapanisKart.className = 'kart';
     kapanisKart.innerHTML = `
-      <h2>Pazar kapanış formu</h2>
-      <p class="alt-yazi">Formu doldur, <strong>Kapanış raporunu kopyala</strong> düğmesine bas ve Claude/Antigravity sohbetine yapıştır.</p>
-      <div id="kapanis-alanlar"></div>
+      <h2>Pazar kapanış formu (~20 dk)</h2>
+      <p class="alt-yazi">Hafta bittiğinde bu formu doldur, <strong>Kapanış raporunu kopyala</strong> düğmesine bas ve sohbete yapıştır. Böylece bir sonraki haftanın paketi ve kelime kartları hata defterine göre hazırlanır.</p>
+      <div class="uyari" style="margin-top:12px">
+        <strong>Hafta sonu karar kuralları:</strong>
+        ${p === 0
+          ? `Hafta 0 için en az ${bitme.esik}/${bitme.toplam} görev bittiğinde 1. haftaya geçilir.`
+          : '9–12 görev bitti → sonraki haftaya devam · 6–8 görev → 60 dk telafiyle devam · 6’dan az → plan 1 hafta kayar, içerik sıkıştırılmaz.'}
+      </div>
+      <div id="kapanis-alanlar" style="margin-top:12px"></div>
       <div class="satir-btn" style="margin-top:18px">
         <button type="button" class="btn birincil" id="rapor-kopyala">Kapanış raporunu kopyala</button>
         <button type="button" class="btn" id="rapor-onizle">Raporu göster</button>

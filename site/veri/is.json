@@ -1,0 +1,815 @@
+{
+  "_not": "Ulter İş İngilizcesi (Business English) veri havuzu (%100 özgün içerik, ADR-0003). 10 iş yeri konuşma senaryosu, 12 e-posta/mesaj şablonu, 18 diplomatik ton dönüşümü ve 36 iş terimi/deyimi.",
+  "senaryolar": [
+    {
+      "id": "toplanti-yonetimi",
+      "seviye": "B1",
+      "kategori": "Toplantılar",
+      "ikon": "📋",
+      "baslik": "Toplantı Açma, Gündem Yönetme ve Kapatma",
+      "enBaslik": "Leading a Meeting: Opening, Agenda & Action Items",
+      "ozet": "Toplantıyı profesyonelce başlatma, hedefleri netleştirme, konu dağılınca toparlama ve görev dağılımıyla kapatma.",
+      "etiketler": ["toplantı", "gündem", "agenda", "moderatör", "kapanış", "aksiyon", "liderlik", "zaman"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Thanks everyone for joining on time. Let's get started — our main goal today is to finalize the Q3 launch timeline.", "tr": "Zamanında katıldığınız için herkese teşekkürler. Başlayalım — bugünkü ana hedefimiz 3. çeyrek lansman takvimini netleştirmek." },
+        { "kisi": "Sen", "en": "We have three items on the agenda: design status, marketing milestones, and open risks. Does anyone want to add anything?", "tr": "Gündemde üç maddemiz var: tasarım durumu, pazarlama kilometre taşları ve açık riskler. Eklemek isteyen var mı?" },
+        { "kisi": "Katılımcı", "en": "Sounds good. Actually, I also wanted to ask about next year's office budget.", "tr": "Harika görünüyor. Aslında gelecek yılın ofis bütçesini de sormak istiyordum." },
+        { "kisi": "Sen", "en": "Good point — let's park that topic for now so we stay on track, and I'll follow up with you separately after this call.", "tr": "Güzel nokta — konudan sapmamak için onu şimdilik kenara alalım, bu görüşmeden sonra seninle ayrı konuşayım." },
+        { "kisi": "Katılımcı", "en": "Makes sense. On the design side, all screens will be ready by Thursday.", "tr": "Mantıklı. Tasarım tarafında tüm ekranlar Perşembe gününe kadar hazır olacak." },
+        { "kisi": "Sen", "en": "Great. To wrap up, let's quickly recap our action items: Deniz will share final designs on Thursday, and I'll send out the meeting notes by end of day.", "tr": "Harika. Toparlamak için aksiyon maddelerimizi özetleyelim: Deniz son tasarımları Perşembe paylaşacak, ben de gün sonuna kadar toplantı notlarını göndereceğim." }
+      ],
+      "kaliplar": [
+        { "en": "Thanks everyone for making the time today.", "tr": "Bugün vakit ayırdığınız için herkese teşekkürler.", "not": "Sıcak ve profesyonel toplantı açılışı." },
+        { "en": "Our main objective today is to...", "tr": "Bugünkü ana hedefimiz ...", "not": "Toplantının neden yapıldığını ilk 30 saniyede netleştirir." },
+        { "en": "Let's park that for now and come back to it later.", "tr": "Bunu şimdilik kenara alalım ve sonra dönelim.", "not": "Konu dağıldığında kimseyi kırmadan gündeme dönme kalıbı ('parking lot')." },
+        { "en": "Mindful of the time, let's move on to the next item.", "tr": "Zamana dikkat ederek bir sonraki maddeye geçelim.", "not": "Süreyi kontrol altında tutmak için." },
+        { "en": "Let's quickly recap the action items and owners.", "tr": "Aksiyon maddelerini ve sorumlularını hızlıca özetleyelim.", "not": "Toplantının havada kalmaması için altın kapanış." },
+        { "en": "I'll send out a brief summary after the call.", "tr": "Görüşmeden sonra kısa bir özet göndereceğim.", "not": "Takip sorumluluğunu netleştirir." }
+      ],
+      "ipuclari": [
+        "İyi bir toplantı açılışı 3 parçadan oluşur: Teşekkür + Amaç (goal) + Gündem (agenda).",
+        "Konu dağıldığında 'Stop talking about that' yerine her zaman 'Let's take that offline' veya 'Let's park that for now' kalıplarını kullan."
+      ],
+      "quiz": [
+        {
+          "soru": "Toplantıda biri gündem dışı bir konuya girdi. Nazikçe konuya dönmek için ne dersin?",
+          "secenekler": ["Don't talk about this here.", "Let's park that for now so we stay on track.", "That topic is useless today.", "Close that subject immediately."],
+          "dogru": 1,
+          "aciklama": "'Park a topic' / 'take it offline' iş İngilizcesinde gündem dışı konuyu kırmadan erteleme kalıbıdır."
+        },
+        {
+          "soru": "Toplantıyı kapatırken kimin ne yapacağını özetlemek için hangisi en profesyoneldir?",
+          "secenekler": ["Let's quickly recap the action items and next steps.", "Everyone remember your homework.", "Finish now and do your jobs.", "Bye, don't forget anything."],
+          "dogru": 0,
+          "aciklama": "'Recap the action items and next steps' küresel iş toplantılarında standart kapanıştır."
+        }
+      ]
+    },
+    {
+      "id": "toplanti-katilim",
+      "seviye": "B1",
+      "kategori": "Toplantılar",
+      "ikon": "🎙️",
+      "baslik": "Toplantıda Söz Alma, Fikir Belirtme ve Nazik İtiraz",
+      "enBaslik": "Speaking Up: Interrupting Politely & Disagreeing",
+      "ozet": "Hızlı akan bir toplantıda araya girip söz alma, bir fikri destekleme veya karşı çıkarken diplomatik kalma.",
+      "etiketler": ["söz alma", "itiraz", "fikir", "katılma", "interrupt", "tartışma", "görüş", "toplantı"],
+      "diyalog": [
+        { "kisi": "Meslektaş", "en": "I think we should launch the mobile app next Monday, even if the analytics dashboard isn't finished yet.", "tr": "Analitik paneli henüz bitmemiş olsa bile mobil uygulamayı önümüzdeki Pazartesi yayına almalıyız bence." },
+        { "kisi": "Sen", "en": "Sorry to jump in — could I add a quick perspective on that?", "tr": "Araya girdiğim için kusura bakmayın — buna kısa bir bakış açısı ekleyebilir miyim?" },
+        { "kisi": "Meslektaş", "en": "Sure, go ahead.", "tr": "Tabii, buyur." },
+        { "kisi": "Sen", "en": "I see the urgency of hitting Monday's target, and I agree we shouldn't delay unnecessarily. However, I'm a bit concerned that launching without basic tracking will leave us blind during week one.", "tr": "Pazartesi hedefinin aciliyetini anlıyorum ve gereksiz gecikmememiz gerektiğine katılıyorum. Ancak temel ölçümleme olmadan çıkmak ilk hafta bizi kör bırakır diye biraz endişeliyim." },
+        { "kisi": "Meslektaş", "en": "Fair point. What would you suggest instead?", "tr": "Haklı bir nokta. Onun yerine ne önerirsin?" },
+        { "kisi": "Sen", "en": "What if we ship a lightweight tracking setup by Tuesday and launch Wednesday morning? That gives us visibility with just a two-day shift.", "tr": "Salı gününe kadar hafif bir ölçüm kurulumu yapıp Çarşamba sabahı çıksak nasıl olur? Sadece iki günlük bir kaymayla görünürlük kazanırız." }
+      ],
+      "kaliplar": [
+        { "en": "Sorry to jump in, but could I add something here?", "tr": "Araya girdiğim için kusura bakmayın, buraya bir şey ekleyebilir miyim?", "not": "Online toplantılarda söz almanın en doğal yolu." },
+        { "en": "To build on what [Name] just said...", "tr": "[İsim]'in az önce söylediğinin üzerine eklemek gerekirse...", "not": "Başkasının fikrini sahiplenip genişletmek için çok şık kalıp." },
+        { "en": "I see where you're coming from, however...", "tr": "Nereden baktığını anlıyorum, ancak...", "not": "'I disagree' yerine en diplomatik itiraz başlangıcı." },
+        { "en": "I have a slight concern about...", "tr": "... konusunda küçük bir endişem var.", "not": "Riski sertleşmeden dile getirir." },
+        { "en": "What if we tried... instead?", "tr": "Bunun yerine ... denesek nasıl olur?", "not": "İtirazın arkasına mutlaka alternatif ekle." },
+        { "en": "Just to clarify, are we saying that...?", "tr": "Sadece netleştirmek için, şunu mu söylüyoruz: ...?", "not": "Yanlış anlamaları anında önler." }
+      ],
+      "ipuclari": [
+        "İngilizce toplantılarda sadece itiraz etmek yerine 'Onayla → Endişeni söyle → Alternatif öner' 3'lü formülünü kullan.",
+        "Sözün bölündüyse sakin ama kararlı biçimde 'If I could just finish this quick point...' diyerek sözünü geri alabilirsin."
+      ],
+      "quiz": [
+        {
+          "soru": "Bir iş arkadaşının önerisine katılmıyorsun. En profesyonel giriş hangisi?",
+          "secenekler": ["No, that's a bad idea.", "I see your point, however I have a slight concern about the timeline.", "You are totally wrong about this.", "I don't accept your plan."],
+          "dogru": 1,
+          "aciklama": "Önce karşı tarafın bakışını kabul edip ('I see your point') sonra endişeyi yumuşakça belirtmek diplomatik altın kuraldır."
+        },
+        {
+          "soru": "Arkadaşının söylediği iyi bir fikrin üstüne ekleme yapmak istiyorsun. Nasıl başlarsın?",
+          "secenekler": ["To build on what Alex just said...", "Alex finished, now listen to me...", "I copy Alex's sentence...", "More than Alex said..."],
+          "dogru": 0,
+          "aciklama": "'To build on what [Name] said' ekip içi iş birliğini güçlendiren çok doğal bir ifadedir."
+        }
+      ]
+    },
+    {
+      "id": "gunluk-standup",
+      "seviye": "B1",
+      "kategori": "Toplantılar",
+      "ikon": "⚡",
+      "baslik": "Günlük Stand-up & Durum Güncellemesi (Online/Hibrit)",
+      "enBaslik": "Daily Stand-up & Status Updates",
+      "ozet": "1–2 dakikada dün yaptığını, bugünkü önceliğini ve engelini (blocker) net anlatma; online bağlantı sorunlarını yönetme.",
+      "etiketler": ["standup", "daily", "güncelleme", "status", "blocker", "remote", "zoom", "teams", "gecikme"],
+      "diyalog": [
+        { "kisi": "Takım Lideri", "en": "Morning everyone! Ready for a quick round of updates? Go ahead whenever you're ready.", "tr": "Günaydın herkese! Hızlı bir güncelleme turuna hazır mıyız? Hazır olunca başlayabilirsin." },
+        { "kisi": "Sen", "en": "Morning! Quick update on my end: yesterday I wrapped up the client onboarding checklist and sent it over for review.", "tr": "Günaydın! Benim tarafımdan kısa güncelleme: dün müşteri başlangıç kontrol listesini tamamladım ve incelemeye gönderdim." },
+        { "kisi": "Sen", "en": "Today my main focus is finalizing the pricing table. Everything is on track for Friday.", "tr": "Bugün ana odağım fiyatlandırma tablosunu sonlandırmak. Cuma için her şey plana uygun gidiyor." },
+        { "kisi": "Sen", "en": "One small blocker though — I'm still waiting on the updated tax numbers from Finance. Could someone help nudge them?", "tr": "Küçük bir engelim var ama — Finanstan güncel vergi rakamlarını hâlâ bekliyorum. Birisi onlara hatırlatma yapmama destek olabilir mi?" },
+        { "kisi": "Takım Lideri", "en": "Got it, I'll ping them right after stand-up. You broke up slightly at the end, did you say Friday?", "tr": "Anladım, stand-up sonrası hemen yazayım. Sonunda sesin biraz kesildi, Cuma mı dedin?" },
+        { "kisi": "Sen", "en": "Yes, Friday afternoon. Sorry about my connection — I'll turn off my camera for a second if it happens again.", "tr": "Evet, Cuma öğleden sonra. Bağlantım için kusura bakmayın — tekrar olursa kameramı bir saniyeliğine kapatırım." }
+      ],
+      "kaliplar": [
+        { "en": "Quick update on my end: ...", "tr": "Benim tarafımdan kısa güncelleme: ...", "not": "Stand-up'ta en temiz başlangıç." },
+        { "en": "Yesterday I wrapped up... / Today I'm focusing on...", "tr": "Dün ... tamamladım / Bugün ... üzerine odaklanıyorum.", "not": "Stand-up'ın standart akışı." },
+        { "en": "We're on track for [Friday].", "tr": "[Cuma] için plana uygun ilerliyoruz.", "not": "Gecikme varsa: 'We're running slightly behind schedule.'" },
+        { "en": "I'm currently blocked on / waiting on...", "tr": "Şu an ... nedeniyle takıldım / ... bekliyorum.", "not": "Engeli suçlamadan, çözüm odaklı bildirir." },
+        { "en": "You're breaking up a little — could you repeat that?", "tr": "Sesin biraz kesik kesik geliyor — tekrar edebilir misin?", "not": "Online görüşmelerde internet kesintisi için." },
+        { "en": "No blockers from my side — over to you, [Name].", "tr": "Benim tarafımda engel yok — söz sende, [İsim].", "not": "Sırayı akıcı şekilde sonraki kişiye devretme." }
+      ],
+      "ipuclari": [
+        "Stand-up 90 saniyeyi geçmemeli: (1) Biten iş, (2) Bugünkü öncelik, (3) Engel (varsa).",
+        "Bir iş gecikecekse son gün söylemek yerine erkenden 'Just a heads-up, this might slip by a day' demek güven kazandırır."
+      ],
+      "quiz": [
+        {
+          "soru": "Karşı tarafın sesi Zoom'da kesik kesik geliyor. En doğal nasıl söylersin?",
+          "secenekler": ["Your voice is broken into pieces.", "You're breaking up a little — could you repeat the last part?", "Your internet died completely.", "Stop talking, bad sound."],
+          "dogru": 1,
+          "aciklama": "'You're breaking up' telefon ve görüntülü aramalarda sesin kesik gelmesi için standart ifadedir."
+        },
+        {
+          "soru": "İşin başka bir ekipten gelecek veriyi beklediği için ilerlemiyor. Nasıl ifade edersin?",
+          "secenekler": ["I'm currently blocked on the data from the analytics team.", "Analytics team is lazy and stopped me.", "I have wall because of data.", "No work because they sleep."],
+          "dogru": 0,
+          "aciklama": "'Blocked on [something]' profesyonel ortamlarda engeli nesnel ve suçlamadan ifade eder."
+        }
+      ]
+    },
+    {
+      "id": "sunum-veriler",
+      "seviye": "B1+",
+      "kategori": "Sunumlar",
+      "ikon": "📊",
+      "baslik": "Sunum Yapma, Grafik Anlatma ve Soru-Cevap (Q&A)",
+      "enBaslik": "Presentations: Signposting, Charts & Handling Q&A",
+      "ozet": "Güçlü giriş yapma, slaytlar arasında köprü kurma (signposting), artış/düşüş verisi okuma ve zor soruları yönetme.",
+      "etiketler": ["sunum", "presentation", "grafik", "slayt", "veri", "trend", "soru cevap", "qa", "pitch"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Good morning everyone. Today I'll walk you through our customer retention results and three changes we recommend for next quarter.", "tr": "Günaydın herkese. Bugün size müşteri tutma sonuçlarımızı ve gelecek çeyrek için önerdiğimiz üç değişikliği anlatacağım." },
+        { "kisi": "Sen", "en": "Feel free to jot down questions — we'll leave ten minutes at the end for Q&A.", "tr": "Sorularınızı not alabilirsiniz — sonunda soru-cevap için on dakika ayıracağız." },
+        { "kisi": "Sen", "en": "Turning now to slide 4: as you can see from this chart, monthly active users rose steadily by 18% between January and April.", "tr": "Şimdi 4. slayta geçelim: bu grafikte gördüğünüz gibi aylık aktif kullanıcılar Ocak–Nisan arasında istikrarlı biçimde %18 arttı." },
+        { "kisi": "Sen", "en": "However, there was a sharp drop in May, mainly due to the checkout redesign. That brings me to our key takeaway.", "tr": "Ancak Mayıs ayında, ağırlıklı olarak ödeme ekranı yenilemesinden kaynaklanan keskin bir düşüş oldu. Bu da beni temel çıkarımımıza getiriyor." },
+        { "kisi": "Dinleyici", "en": "Thanks! Do we know the exact conversion rate for mobile users in Germany?", "tr": "Teşekkürler! Almanya'daki mobil kullanıcıların tam dönüşüm oranını biliyor muyuz?" },
+        { "kisi": "Sen", "en": "That's a great question. I don't have the country-level breakdown in front of me, but I'll pull the exact figure and send it over this afternoon.", "tr": "Harika bir soru. Ülke bazlı kırılım şu an önümde yok ama tam rakamı çekip bu öğleden sonra paylaşacağım." }
+      ],
+      "kaliplar": [
+        { "en": "Today I'll walk you through...", "tr": "Bugün size adım adım ... anlatacağım.", "not": "Modern ve akıcı sunum açılışı." },
+        { "en": "Turning now to... / Moving on to...", "tr": "Şimdi ... konusuna geçelim.", "not": "Slayt geçişinde dinleyiciyi kaybetmemek için 'signposting'." },
+        { "en": "As you can see from this chart, X rose steadily / dropped sharply.", "tr": "Bu grafikten de görebileceğiniz gibi X istikrarlı arttı / keskin düştü.", "not": "Trend anlatımı: steadily (istikrarlı), sharply (keskin), leveled off (yatay seyretti)." },
+        { "en": "The key takeaway here is that...", "tr": "Buradaki en önemli çıkarım şu ki...", "not": "Dinleyicinin aklında kalması gereken ana mesajı vurgular." },
+        { "en": "That brings me to the end of my presentation.", "tr": "Bu da beni sunumumun sonuna getiriyor.", "not": "Temiz kapanış geçişi." },
+        { "en": "I don't have that exact figure on hand, but I'll follow up today.", "tr": "Tam rakam şu an elimde yok ama bugün dönüş yapacağım.", "not": "Bilmediğin soruda panik yapmadan güven koruma kalıbı." }
+      ],
+      "ipuclari": [
+        "Her slayt geçişinde 1 yönlendirme cümlesi (signpost) kullan: dinleyici nereye gittiğini bilirse çok daha kolay takip eder.",
+        "Soru-cevapta zor bir soru geldiğinde 'That's a great question' diyerek kendine 3 saniye düşünme payı kazan."
+      ],
+      "quiz": [
+        {
+          "soru": "Sunumda bir sonraki konuya akıcı biçimde geçmek için hangisi en iyidir?",
+          "secenekler": ["Next slide now.", "This brings me to my next point, which is our Q4 budget.", "Finished this page, look other page.", "Now stop that and look here."],
+          "dogru": 1,
+          "aciklama": "'This brings me to my next point...' dinleyiciyi taşıyan profesyonel geçiş (signposting) kalıbıdır."
+        },
+        {
+          "soru": "Q&A kısmında cevabını anlık bilmediğin bir rakam soruldu. Ne dersin?",
+          "secenekler": ["I have no idea, sorry.", "I don't have that exact figure on hand, but I'll check and email you this afternoon.", "Why are you asking this?", "Maybe around 50%, I'm guessing."],
+          "dogru": 1,
+          "aciklama": "Tahmin yürütmek yerine tam veriyi sonradan paylaşacağını söylemek çok daha güvenilirdir."
+        }
+      ]
+    },
+    {
+      "id": "is-mulakati",
+      "seviye": "B1+",
+      "kategori": "Kariyer & Mülakat",
+      "ikon": "🎯",
+      "baslik": "İş Görüşmesi (Mülakat) ve STAR Yöntemi",
+      "enBaslik": "Job Interviews: Introducing Yourself & STAR Stories",
+      "ozet": "'Tell me about yourself' açılışı, STAR (Durum-Görev-Aksiyon-Sonuç) ile başarı anlatma ve görüşmeciye akıllı sorular sorma.",
+      "etiketler": ["mülakat", "interview", "iş görüşmesi", "star", "kariyer", "cv", "maaş", "kendini tanıtma", "güçlü yön"],
+      "diyalog": [
+        { "kisi": "İK / Yönetici", "en": "Thanks for coming in! To kick us off, could you tell me a little about yourself?", "tr": "Geldiğiniz için teşekkürler! Başlamak için kendinizden biraz bahsedebilir misiniz?" },
+        { "kisi": "Sen", "en": "Of course. I'm a product specialist with four years of experience helping B2B teams simplify their workflows. Currently, I lead onboarding projects for mid-size clients.", "tr": "Tabii. B2B ekiplerinin iş akışlarını sadeleştirmesine yardımcı olan dört yıllık deneyime sahip bir ürün uzmanıyım. Şu an orta ölçekli müşterilerin başlangıç projelerini yönetiyorum." },
+        { "kisi": "İK / Yönetici", "en": "Great. Can you tell me about a time you solved a difficult problem under a tight deadline?", "tr": "Harika. Sıkışık bir teslim tarihinde zor bir sorunu çözdüğünüz bir zamandan bahseder misiniz?" },
+        { "kisi": "Sen", "en": "Sure. Last year, a key client needed a custom report ready in 48 hours (Situation). My task was to coordinate data from three teams (Task). I created a shared tracker and cut out manual steps (Action). As a result, we delivered four hours early and renewed their annual contract (Result).", "tr": "Tabii. Geçen yıl önemli bir müşteri 48 saat içinde özel bir rapor istedi (Durum). Görevim üç ekipten veriyi koordine etmekti (Görev). Ortak bir takip tablosu kurdum ve manuel adımları kaldırdım (Aksiyon). Sonuç olarak dört saat erken teslim ettik ve yıllık sözleşmelerini yenilediler (Sonuç)." },
+        { "kisi": "İK / Yönetici", "en": "Impressive! Do you have any questions for us?", "tr": "Etkileyici! Bize sormak istediğiniz bir şey var mı?" },
+        { "kisi": "Sen", "en": "Yes — what would success look like in the first 90 days for the person stepping into this role?", "tr": "Evet — bu pozisyona başlayan kişi için ilk 90 günde başarı nasıl tanımlanır?" }
+      ],
+      "kaliplar": [
+        { "en": "I have [X] years of experience in..., specializing in...", "tr": "... alanında [X] yıllık deneyimim var, özellikle ... konusunda uzmanlaşıyorum.", "not": "'Tell me about yourself' için Present → Past → Future yapısı kullan." },
+        { "en": "In my previous role, we faced a challenge where...", "tr": "Önceki rolümde şöyle bir zorlukla karşılaştık...", "not": "STAR yönteminde Situation (Durum) açılışı." },
+        { "en": "I took the initiative to... / My specific responsibility was to...", "tr": "... konusunda inisiyatif aldım / Benim özel sorumluluğum ... idi.", "not": "Ekibin değil, SENİN ne yaptığını net gösterir (Action)." },
+        { "en": "As a result, we reduced errors by 25% / saved 5 hours a week.", "tr": "Sonuç olarak hataları %25 azalttık / haftada 5 saat kazandık.", "not": "Sayısal sonuç (Result) cevabı 2 kat güçlendirir." },
+        { "en": "One area I've been actively improving is...", "tr": "Aktif olarak geliştirdiğim bir alan ...", "not": "Zayıf yön sorusunu gelişim odaklı cevaplama." },
+        { "en": "What does success look like in the first 90 days?", "tr": "İlk 90 günde başarı nasıl görünür?", "not": "Mülakat sonunda en çok beğeni toplayan sorulardan." }
+      ],
+      "ipuclari": [
+        "'Tell me about yourself' sorusunda çocukluğundan başlama: Şu an ne yapıyorsun (30 sn) → Geçmişte öne çıkan 1 başarı (30 sn) → Neden bu rol (20 sn).",
+        "Mülakat sonunda asla 'No questions' deme; rol, ekip kültürü veya ilk 90 gün hedefiyle ilgili en az 2 soru hazırla."
+      ],
+      "quiz": [
+        {
+          "soru": "Davranışsal mülakat sorularında (Tell me about a time...) kullanılan STAR kısaltması neyi ifade eder?",
+          "secenekler": ["Start, Talk, Answer, Repeat", "Situation, Task, Action, Result", "Skill, Team, Ability, Role", "Salary, Title, Agreement, Review"],
+          "dogru": 1,
+          "aciklama": "STAR (Durum, Görev, Aksiyon, Sonuç) hikayeni dağılmadan ve ölçülebilir sonuçla anlatmanı sağlar."
+        },
+        {
+          "soru": "'What is your biggest weakness?' sorusuna en olgun yaklaşım hangisidir?",
+          "secenekler": ["I have no weaknesses.", "I work too hard and I am too perfect.", "I used to struggle with delegating, so I started using clear weekly checklists and it's improved a lot.", "I am always late to meetings."],
+          "dogru": 2,
+          "aciklama": "Gerçek ama yönetilebilir bir alan seçip onu geliştirmek için ne yaptığını anlatmak en inandırıcı yöntemdir."
+        }
+      ]
+    },
+    {
+      "id": "pazarlik-anlasma",
+      "seviye": "B2",
+      "kategori": "Müzakere & Paydaşlar",
+      "ikon": "🤝",
+      "baslik": "Pazarlık, Fiyat/Süre Müzakeresi ve Uzlaşma",
+      "enBaslik": "Negotiations: Trade-offs, Pushing Back & Closing",
+      "ozet": "Bütçe, teslim süresi veya kapsam müzakeresinde koşullu teklif sunma, karşılıksız taviz vermeme ve ortak zeminde buluşma.",
+      "etiketler": ["pazarlık", "müzakere", "negotiation", "fiyat", "indirim", "sözleşme", "bütçe", "teklif", "anlaşma"],
+      "diyalog": [
+        { "kisi": "Müşteri", "en": "We really like your proposal, but $18,000 is above our Q2 budget. Could you do it for $13,000?", "tr": "Teklifinizi gerçekten beğendik ama 18.000 dolar 2. çeyrek bütçemizin üzerinde. 13.000 dolara yapabilir misiniz?" },
+        { "kisi": "Sen", "en": "I appreciate you being upfront about your budget. Given the full scope and six-week timeline, we wouldn't be able to go down to $13,000 without cutting quality.", "tr": "Bütçeniz konusunda açık olduğunuz için teşekkür ederim. Tam kapsam ve altı haftalık takvim göz önüne alındığında kaliteden ödün vermeden 13.000 dolara inemeyiz." },
+        { "kisi": "Sen", "en": "However, we can explore two options: if we move Phase 2 reporting to next quarter, we could bring Phase 1 to $14,500. Alternatively, if you sign an annual retainer, we can offer a 10% discount on the full scope.", "tr": "Ancak iki seçeneği değerlendirebiliriz: 2. faz raporlamayı gelecek çeyreğe alırsak 1. fazı 14.500 dolara çekebiliriz. Alternatif olarak yıllık anlaşma yaparsanız tam kapsamda %10 indirim sunabiliriz." },
+        { "kisi": "Müşteri", "en": "Splitting it into two phases actually works much better for our cash flow. Could we lock in the Phase 2 rate now?", "tr": "İki faza bölmek nakit akışımız için aslında çok daha iyi olur. 2. faz ücretini şimdiden sabitleyebilir miyiz?" },
+        { "kisi": "Sen", "en": "Yes, provided that we sign the Phase 1 agreement by Friday, I'm happy to lock in the Phase 2 rate for six months. Sounds like we have a workable deal!", "tr": "Evet, 1. faz sözleşmesini Cuma gününe kadar imzalamamız koşuluyla 2. faz fiyatını altı ay boyunca sabitlemekten memnuniyet duyarım. İşleyen bir anlaşmaya vardık gibi görünüyor!" }
+      ],
+      "kaliplar": [
+        { "en": "I appreciate you being upfront about...", "tr": "... konusunda açık olduğunuz için teşekkür ederim.", "not": "Savunmaya geçmeden profesyonel başlangıç." },
+        { "en": "We'd be happy to offer X, provided that...", "tr": "... koşuluyla X sunmaktan memnuniyet duyarız.", "not": "Altın müzakere kuralı: Asla karşılıksız taviz verme ('If you..., we can...')." },
+        { "en": "We could meet you halfway on...", "tr": "... konusunda orta noktada buluşabiliriz.", "not": "Uzlaşma isteğini gösterir." },
+        { "en": "That's a bit outside our budget / scope at the moment.", "tr": "Bu şu an bütçemizin / kapsamımızın biraz dışında.", "not": "'Too expensive' yerine profesyonel red." },
+        { "en": "Let's put these terms in writing so we're aligned.", "tr": "Aynı çizgide olmak için bu şartları yazılı hâle getirelim.", "not": "Sözlü mutabakatı sözleşmeye bağlar." }
+      ],
+      "ipuclari": [
+        "Müzakerede her zaman 'If / Provided that' (koşullu teklif) kullan: fiyat düşüyorsan karşılığında kapsam küçült, süreyi uzat veya uzun vadeli sözleşme iste.",
+        "İlk tekliften sonra 3–4 saniye sessiz kalabilmek büyük avantaj sağlar; boşluğu doldurmak için hemen kendiliğinden indirim yapma."
+      ],
+      "quiz": [
+        {
+          "soru": "Müşteri indirim istedi. Karşılığında yıllık sözleşme talep ederek koşullu teklif nasıl sunarsın?",
+          "secenekler": ["Okay take discount now.", "We can offer a 10% discount, provided that we sign a 12-month agreement.", "No discount ever for you.", "Give me 12 months first then maybe."],
+          "dogru": 1,
+          "aciklama": "'Provided that...' (= şartıyla) profesyonel müzakerelerin en güçlü bağlacıdır."
+        },
+        {
+          "soru": "'Meet someone halfway' iş dünyasında ne anlama gelir?",
+          "secenekler": ["Yolun ortasında kafede buluşmak", "Her iki tarafın biraz taviz vererek orta noktada uzlaşması", "Toplantıyı yarıda kesmek", "Ödemeyi yarım bırakmak"],
+          "dogru": 1,
+          "aciklama": "'Meet halfway' iki tarafın da adım atarak uzlaşması demektir."
+        }
+      ]
+    },
+    {
+      "id": "geribildirim",
+      "seviye": "B1+",
+      "kategori": "Müzakere & Paydaşlar",
+      "ikon": "💬",
+      "baslik": "Yapıcı Geri Bildirim Verme ve Alma (1-on-1)",
+      "enBaslik": "Giving & Receiving Constructive Feedback",
+      "ozet": "Kişiyi değil davranışı hedef alarak net geri bildirim verme ve eleştiri alırken savunmaya geçmeden profesyonel tepki verme.",
+      "etiketler": ["geri bildirim", "feedback", "eleştiri", "1-on-1", "performans", "yönetici", "ekip"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Thanks for making time for our 1-on-1. First, great job on the client demo yesterday — your product walkthrough was super clear.", "tr": "Bire bir görüşmemize vakit ayırdığın için sağ ol. Önce dünkü müşteri demosu için harika iş çıkardın — ürün anlatımın çok netti." },
+        { "kisi": "Sen", "en": "There's one small area where I think we can make future demos even stronger. During the Q&A, the technical deep-dive ran a bit long, and we ran out of time for pricing.", "tr": "Gelecek demoları daha da güçlendirebileceğimiz küçük bir alan var. Soru-cevap kısmında teknik detaylar biraz uzun sürdü ve fiyatlandırmaya zamanımız kalmadı." },
+        { "kisi": "Ekip Arkadaşı", "en": "Thanks for pointing that out — I didn't realize I spent ten minutes on that slide. Next time I'll keep it to two minutes and offer a follow-up doc.", "tr": "Buna dikkat çektiğin için teşekkürler — o slaytta on dakika harcadığımı fark etmemiştim. Bir dahakine iki dakikada tutup takip dokümanı öneririm." },
+        { "kisi": "Sen", "en": "That's a great plan. Also, I'd love your honest feedback on my side — is there anything I can do differently to support you better?", "tr": "Harika bir plan. Ayrıca benim tarafım için de dürüst geri bildirimini duymak isterim — seni daha iyi desteklemek için farklı yapabileceğim bir şey var mı?" }
+      ],
+      "kaliplar": [
+        { "en": "One thing that worked really well was...", "tr": "Gerçekten çok iyi işleyen bir şey şuydu...", "not": "Spesifik övgü (sadece 'Good job' demekten çok daha etkili)." },
+        { "en": "One area we could sharpen next time is...", "tr": "Bir dahaki sefere keskinleştirebileceğimiz bir alan...", "not": "Yargılamadan gelişim alanını açar." },
+        { "en": "Moving forward, it would help if we...", "tr": "İleriye dönük olarak ... yapmamız çok yardımcı olur.", "not": "Geçmişi suçlamak yerine geleceğe odaklanır." },
+        { "en": "Thanks for flagging that — I appreciate the candid feedback.", "tr": "Bunu paylaştığın için sağ ol — açık sözlü geri bildirimini takdir ediyorum.", "not": "Eleştiri alırken savunmaya geçmeden olgun tepki." },
+        { "en": "Let me make sure I understood correctly...", "tr": "Doğru anladığımdan emin olayım...", "not": "Geri bildirimi netleştirir." }
+      ],
+      "ipuclari": [
+        "SBI yöntemini kullan: Situation (Hangi toplantıda?) → Behavior (Tam olarak ne oldu?) → Impact (Etkisi ne oldu?). Kişilik etiketlerinden ('always', 'never') kaçın.",
+        "Geri bildirim alırken ilk cümlen savunma ('Yes, but...') yerine teşekkür ('Thanks for sharing that') olsun."
+      ],
+      "quiz": [
+        {
+          "soru": "Yöneticinden geliştirmen gereken bir konu hakkında geri bildirim aldın. En profesyonel ilk tepki hangisi?",
+          "secenekler": ["It wasn't my fault, everyone else was late.", "Thanks for flagging that — let me make sure I address it in the next sprint.", "You are being too strict with me.", "Okay whatever, I'll try."],
+          "dogru": 1,
+          "aciklama": "Teşekkür edip sonraki adımı söylemek yüksek profesyonel olgunluk göstergesidir."
+        },
+        {
+          "soru": "Geri bildirim verirken 'Moving forward...' kalıbı ne işe yarar?",
+          "secenekler": ["Geçmiş hataları tek tek saymaya", "Konuyu geleceğe ve çözüm adımına odaklamaya", "Toplantıyı aniden bitirmeye", "Maaş zammı istemeye"],
+          "dogru": 1,
+          "aciklama": "'Moving forward' (= bundan böyle / ileriye dönük) yapıcı ve çözüm odaklı bir ton kurar."
+        }
+      ]
+    },
+    {
+      "id": "hayir-deme",
+      "seviye": "B1+",
+      "kategori": "Müzakere & Paydaşlar",
+      "ikon": "🛡️",
+      "baslik": "İş Yükü Yönetimi: Nazikçe 'Hayır' Deme ve Önceliklendirme",
+      "enBaslik": "Saying No Diplomatically & Managing Priorities",
+      "ozet": "Yoğunlukta yeni bir iş geldiğinde kaba görünmeden sınır koyma, takas (trade-off) sorma ve gerçekçi tarih verme.",
+      "etiketler": ["hayır demek", "yoğunluk", "öncelik", "deadline", "sınır", "iş yükü", "trade-off", "capacity"],
+      "diyalog": [
+        { "kisi": "Yönetici", "en": "Hey, could you also put together a competitor analysis deck by tomorrow afternoon?", "tr": "Selam, yarın öğleden sonraya kadar bir rakip analizi sunumu da hazırlayabilir misin?" },
+        { "kisi": "Sen", "en": "I'd love to help with that. Right now, I'm at full capacity with the Q3 client report and the onboarding audit, both due tomorrow.", "tr": "Buna yardımcı olmayı çok isterim. Şu an yarın teslim edilmesi gereken 3. çeyrek müşteri raporu ve başlangıç denetimi yüzünden tam kapasite doluyum." },
+        { "kisi": "Sen", "en": "If the competitor deck is higher priority, I can pause the onboarding audit and deliver the deck tomorrow. Otherwise, I can get it to you by Thursday noon. Which would you prefer?", "tr": "Rakip analizi daha yüksek öncelikliyse başlangıç denetimini durdurup sunumu yarın teslim edebilirim. Aksi hâlde Perşembe öğlene kadar yetiştirebilirim. Hangisini tercih edersin?" },
+        { "kisi": "Yönetici", "en": "Good call — definitely keep the client report first. Thursday noon for the deck is completely fine!", "tr": "İyi dedin — müşteri raporu kesinlikle ilk sırada kalsın. Sunum için Perşembe öğlen tamamen uygun!" }
+      ],
+      "kaliplar": [
+        { "en": "I'm currently at full capacity / I have a lot on my plate this week.", "tr": "Şu an tam kapasite doluyum / Bu hafta elimde çok iş var.", "not": "'I'm too busy' yerine profesyonel kapasite bildirimi." },
+        { "en": "To make sure I give this the attention it deserves...", "tr": "Bu işe hak ettiği özeni verebilmek için...", "not": "Kaliteyi önemsediğini gösterir." },
+        { "en": "Which of these should take priority?", "tr": "Bunlardan hangisi öncelik almalı?", "not": "Sorumluluğu tek başına sırtlanmak yerine yöneticiyle önceliklendirir." },
+        { "en": "I won't be able to hit Tuesday, but I can realistically deliver by Thursday.", "tr": "Salıya yetiştiremem ama gerçekçi olarak Perşembe teslim edebilirim.", "not": "Net alternatif tarih sunar." },
+        { "en": "I'd love to help, though my bandwidth is quite tight right now.", "tr": "Yardım etmeyi çok isterim ama şu an zaman kapasitem epey sıkışık.", "not": "'bandwidth' = iş dünyasında zaman/kapasite." }
+      ],
+      "ipuclari": [
+        "İş yerinde çıplak 'No, I can't' yerine 'Evet, ama şu şartla / şu tarihte' formülünü kullan: 'I can do X by Thursday, OR pause Y to finish X tomorrow.'",
+        "Öncelik kararını karşı tarafa bırakmak ('Which would you prefer?') seni hem çözüm odaklı hem de sınırlarını koruyan biri gösterir."
+      ],
+      "quiz": [
+        {
+          "soru": "Üst üste acil iş verildi. Kaba olmadan öncelik sormanın en iyi yolu hangisi?",
+          "secenekler": ["I am not a robot, stop giving tasks.", "I have A and B due tomorrow — should I pause B to prioritize this, or is Thursday okay?", "I refuse to do this task.", "Okay I'll do everything (ve yetiştirememek)."],
+          "dogru": 1,
+          "aciklama": "Mevcut yükü şeffafça gösterip takas (trade-off) sormak en sağlıklı iş yükü yönetimidir."
+        },
+        {
+          "soru": "İş İngilizcesinde 'My bandwidth is limited this week' ne demektir?",
+          "secenekler": ["İnternet hızım yavaş", "Bu hafta yeni iş alacak zaman/enerji kapasitem kısıtlı", "Hafta sonu tatile çıkıyorum", "Bilgisayarım bozuldu"],
+          "dogru": 1,
+          "aciklama": "'Bandwidth' modern iş İngilizcesinde kişinin zaman ve iş yükü kapasitesi anlamında çok sık kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "networking-pitch",
+      "seviye": "B1",
+      "kategori": "Kariyer & Mülakat",
+      "ikon": "☕",
+      "baslik": "Networking, 30 Saniyelik Tanıtım ve Toplantı Öncesi Sohbet",
+      "enBaslik": "Networking, Elevator Pitch & Pre-Meeting Small Talk",
+      "ozet": "Konferans veya uluslararası toplantı öncesi doğal buz kırma (small talk), kendini 30 saniyede anlatma ve bağlantıyı sürdürme.",
+      "etiketler": ["networking", "small talk", "tanıtım", "elevator pitch", "konferans", "linkedin", "sohbet"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Hi! While we wait for everyone else to join, how's your week going so far?", "tr": "Selam! Diğerlerinin katılmasını beklerken, haftan şimdiye kadar nasıl gidiyor?" },
+        { "kisi": "Yeni Kişi", "en": "Pretty busy, actually — we just wrapped up a product release in Berlin. How about you? What's your role on the project?", "tr": "Aslında epey yoğun — Berlin'de yeni bir ürün sürümünü yeni bitirdik. Ya sen? Projedeki rolün nedir?" },
+        { "kisi": "Sen", "en": "Congrats on the release! I'm on the operations side — basically, I help bridge the gap between our engineering team and enterprise clients so launches go smoothly.", "tr": "Yeni sürüm için tebrikler! Ben operasyon tarafındayım — özetle lansmanların sorunsuz gitmesi için yazılım ekibimizle kurumsal müşteriler arasında köprü kuruyorum." },
+        { "kisi": "Yeni Kişi", "en": "Oh, that's awesome! We should definitely swap notes sometime.", "tr": "Aa harika! Kesinlikle bir ara fikir alışverişi yapmalıyız." },
+        { "kisi": "Sen", "en": "I'd love that — let's connect on LinkedIn right after this call and grab a virtual coffee next week!", "tr": "Çok isterim — bu görüşmeden hemen sonra LinkedIn'den bağlanalım ve haftaya kısa bir online kahve sohbeti yapalım!" }
+      ],
+      "kaliplar": [
+        { "en": "How's your week treating you so far?", "tr": "Haftan şimdiye kadar nasıl geçiyor?", "not": "Toplantı başındaki o garip 2 dakikalık sessizliği kırar." },
+        { "en": "Basically, I help [who] do [what] so that [result].", "tr": "Özetle [kime] [ne] konusunda yardımcı oluyorum ki [sonuç] olsun.", "not": "Jargonsuz, herkesin anlayacağı 30 saniyelik asansör tanıtımı." },
+        { "en": "What brought you to this event / project?", "tr": "Seni bu etkinliğe / projeye ne getirdi?", "not": "Konferansta veya yeni ekipte sohbet açıcı." },
+        { "en": "It was great chatting with you — let's stay in touch!", "tr": "Seninle sohbet etmek harikaydı — iletişimde kalalım!", "not": "Sohbeti kibarca sonlandırıp bağlantıyı koruma." },
+        { "en": "Let's grab a quick virtual coffee sometime next week.", "tr": "Haftaya bir ara kısa bir online kahve sohbeti yapalım.", "not": "Uzaktan çalışan uluslararası ekiplerde çok yaygın." }
+      ],
+      "ipuclari": [
+        "Kendini tanıtırken sadece unvanını ('I'm an operations specialist') söyleyip durma; 1 cümleyle kime nasıl değer ürettiğini ekle.",
+        "Toplantı öncesi small talk için güvenli konular: hava/şehir, hafta sonu, proje temposu veya ortak etkinlik."
+      ],
+      "quiz": [
+        {
+          "soru": "Zoom toplantısına 2 dakika erken girdin ve bir kişi daha var. Doğal buz kırıcı hangisidir?",
+          "secenekler": ["Why are others late?", "Hi! While we wait for the others, how's your week going so far?", "Let's sit silently until 10:00.", "How much salary do you make?"],
+          "dogru": 1,
+          "aciklama": "'While we wait for the others, how's your week going?' uluslararası toplantılarda en sıcak ve doğal açılıştır."
+        },
+        {
+          "soru": "Yeni tanıştığın biriyle ileride fikir alışverişi yapmak istiyorsun. Hangisi en doğal?",
+          "secenekler": ["We should definitely stay in touch and swap notes sometime!", "Give me your secrets later.", "We must make business brain meeting.", "Call me when you want."],
+          "dogru": 0,
+          "aciklama": "'Swap notes' = deneyim/fikir paylaşmak; networking'de çok samimi bir kalıptır."
+        }
+      ]
+    },
+    {
+      "id": "telefon-musteri",
+      "seviye": "B1+",
+      "kategori": "Müşteri & Telefon",
+      "ikon": "📞",
+      "baslik": "İş Telefonu ve Zor Müşteri Eskalasyonu Yönetme",
+      "enBaslik": "Business Calls & De-escalating an Upset Client",
+      "ozet": "Profesyonel telefon açma/aktarma, bilgi teyit etme ve sinirli bir müşteriyi sakinleştirip çözüme yönlendirme.",
+      "etiketler": ["telefon", "müşteri", "eskalasyon", "şikayet", "destek", "call", "client", "kriz"],
+      "diyalog": [
+        { "kisi": "Sen", "en": "Good afternoon, Atlas Solutions, this is Deniz speaking. How may I help you today?", "tr": "İyi günler, Atlas Solutions, ben Deniz. Bugün size nasıl yardımcı olabilirim?" },
+        { "kisi": "Müşteri", "en": "We've been waiting three days for our shipment update and nobody has called us back! This is holding up our entire launch.", "tr": "Kargo güncellememiz için üç gündür bekliyoruz ve kimse bizi geri aramadı! Bu bütün lansmanımızı aksatıyor." },
+        { "kisi": "Sen", "en": "I completely understand why you're frustrated, and I sincerely apologize for the delay in getting back to you.", "tr": "Neden hayal kırıklığına uğradığınızı tamamen anlıyorum ve size geri dönmedeki gecikme için içtenlikle özür dilerim." },
+        { "kisi": "Sen", "en": "Let me take full ownership of this right now. Could you confirm your order reference number so I can trace it immediately?", "tr": "Bunun sorumluluğunu şu an bizzat üstleneyim. Hemen takip edebilmem için sipariş referans numaranızı teyit edebilir misiniz?" },
+        { "kisi": "Müşteri", "en": "It's B-4092. When will I actually hear back?", "tr": "B-4092. Gerçekten ne zaman geri dönüş alacağım?" },
+        { "kisi": "Sen", "en": "Just to repeat that back: B as in Bravo, 4-0-9-2. I'll speak with our logistics lead right now and call you back with a concrete delivery time by 3 p.m. today.", "tr": "Teyit etmek için tekrarlıyorum: Bravo'nun B'si, 4-0-9-2. Hemen lojistik liderimizle görüşüp bugün saat 15:00'e kadar kesin teslimat saatiyle sizi geri arayacağım." }
+      ],
+      "kaliplar": [
+        { "en": "Good morning, [Company], this is [Name] speaking.", "tr": "Günaydın, [Şirket], ben [İsim].", "not": "Telefonda asla 'I am Deniz' değil, 'This is Deniz speaking' kullanılır." },
+        { "en": "I completely understand why you're frustrated.", "tr": "Neden bu kadar gerildiğinizi tamamen anlıyorum.", "not": "Öfkeli müşterinin tansiyonunu anında düşürür." },
+        { "en": "Let me take ownership of this and look into it right away.", "tr": "Bunun sorumluluğunu ben alayım ve hemen inceleyeyim.", "not": "'Başka departmana sorun' demekten 10 kat daha güven verir." },
+        { "en": "Just to confirm I got that right...", "tr": "Doğru aldığımdan emin olmak için teyit edeyim...", "not": "Kod, saat veya isim teyidi." },
+        { "en": "I'll call you back with an update by [3 p.m.] today.", "tr": "Bugün saat [15:00]'e kadar bir güncellemeyle sizi geri arayacağım.", "not": "'As soon as possible' yerine net saat ver." }
+      ],
+      "ipuclari": [
+        "Kriz çağrısında 3 adım: Empati kur → Sorumluluk al → Kesin dönüş saati ver.",
+        "İngilizce telefonda harf kodlarken (B as in Bravo, M as in Mike) kullanmak özellikle uluslararası hatlarda hataları sıfırlar."
+      ],
+      "quiz": [
+        {
+          "soru": "İş telefonunu açarken kendini tanıtmanın doğru ve doğal yolu hangisidir?",
+          "secenekler": ["Hello, I am Deniz.", "Good afternoon, [Company], this is Deniz speaking.", "Hey, Deniz here, what do you want?", "Yes, speaking Deniz."],
+          "dogru": 1,
+          "aciklama": "İngilizce telefon protokolünde kendini tanıtırken 'This is [Name] speaking' kullanılır."
+        },
+        {
+          "soru": "Sinirli müşteriyi sakinleştirmek için hangi yaklaşım en etkilidir?",
+          "secenekler": ["Calm down, it's not my department.", "I completely understand your frustration — let me look into this right now and call you back by 3 p.m.", "Wait until tomorrow, we are busy.", "You should have emailed earlier."],
+          "dogru": 1,
+          "aciklama": "Empati + sahiplik + net geri dönüş saati öfkeyi hızla güvene çevirir."
+        }
+      ]
+    }
+  ],
+  "mailler": [
+    {
+      "id": "mail-toplanti-talebi",
+      "tur": "E-posta",
+      "ton": "Yarı Resmî",
+      "baslik": "Toplantı Talebi & Takvim Önerisi",
+      "kullanim": "Bir müşteri, yönetici veya iş arkadaşından net gündem ve saat seçenekleriyle toplantı isterken.",
+      "konu": "Quick sync on [Project Name] — 20 min this week?",
+      "govde": "Hi [Name],\n\nI hope your week is going well.\n\nI'd love to schedule a brief 20-minute call to align on [Topic / Next Steps] and make sure we're on the same page before [Milestone].\n\nWould any of the following times work for you? (All times in [Timezone]):\n- Tuesday, [Date], 10:00–11:30\n- Wednesday, [Date], 14:00–16:00\n\nIf neither works, feel free to suggest a slot that fits your calendar.\n\nBest regards,\n[Your Name]",
+      "trOzet": "Süreyi (20 dk), amacı ve 2-3 somut saat seçeneğini tek seferde verir; 5 kez gidip gelen e-posta trafiğini bitirir.",
+      "altinKural": "Asla 'When are you free?' deyip bırakma; her zaman saat dilimiyle birlikte 2–3 somut seçenek öner.",
+      "degistirilebilirKaliplar": [
+        "Would you have 15 minutes this week to discuss...?",
+        "Let me know what time works best on your end.",
+        "I've sent a tentative calendar invite — feel free to adjust it."
+      ]
+    },
+    {
+      "id": "mail-toplanti-ozeti",
+      "tur": "E-posta",
+      "ton": "Yarı Resmî",
+      "baslik": "Toplantı Özeti & Aksiyon Maddeleri (Recap)",
+      "kullanim": "Toplantı bittikten hemen sonra alınan kararları ve kimin neyi ne zamana kadar yapacağını belgelemek için.",
+      "konu": "Recap & Action Items: [Meeting Name] ([Date])",
+      "govde": "Hi team,\n\nThanks again for a productive session today. Here is a quick summary of what we agreed on:\n\nKey Decisions:\n- We will prioritize [Feature / Goal] for this sprint.\n- The target launch date is confirmed as [Date].\n\nAction Items:\n- [Owner 1]: Share updated draft by [Day/Time].\n- [Owner 2]: Confirm budget approval with Finance by [Day/Time].\n- [Your Name]: Schedule follow-up review for next week.\n\nPlease let me know if I missed anything.\n\nBest,\n[Your Name]",
+      "trOzet": "Kararları ve sorumlu + tarih içeren aksiyon maddelerini madde madde özetler.",
+      "altinKural": "Her aksiyon maddesinde mutlaka 3 şey olsun: KİM + NE + NE ZAMAN.",
+      "degistirilebilirKaliplar": [
+        "Here are the key takeaways from our call:",
+        "Flagging anything I might have missed — please jump in.",
+        "Looking forward to catching up next Tuesday."
+      ]
+    },
+    {
+      "id": "mail-nazik-takip",
+      "tur": "E-posta",
+      "ton": "Yarı Resmî",
+      "baslik": "Kibar Hatırlatma / Takip (Follow-up)",
+      "kullanim": "Önceki e-postana birkaç gündür cevap gelmediğinde baskı yapmadan nazikçe hatırlatmak için.",
+      "konu": "Following up: [Original Subject]",
+      "govde": "Hi [Name],\n\nHope you're having a good week! Just gently bumping this to the top of your inbox in case it got buried.\n\nWhenever you have a moment, could you let me know your thoughts on [Topic / Proposal]? If we can confirm by [Day], we'll be able to keep our [Target Date] timeline on track.\n\nNo rush if priorities have shifted — just let me know how you'd like to proceed.\n\nBest regards,\n[Your Name]",
+      "trOzet": "'Neden cevap vermedin?' tonuna düşmeden, nezaketle hatırlatır ve cevabın neden önemli olduğunu takvime bağlar.",
+      "altinKural": "'As per my last email' pasif-agresif duyulabilir; bunun yerine 'Just bumping this to the top of your inbox' çok daha sıcak karşılanır.",
+      "degistirilebilirKaliplar": [
+        "Just checking in to see if you had a chance to review...",
+        "Any updates on your side regarding...?",
+        "Happy to hop on a 5-minute call if that's easier."
+      ]
+    },
+    {
+      "id": "mail-durum-guncelleme",
+      "tur": "E-posta",
+      "ton": "Kısa & Net",
+      "baslik": "Haftalık Proje Durum Güncellemesi",
+      "kullanim": "Yöneticiye veya müşteriye projenin gidişatını taranabilir (scannable) biçimde raporlamak için.",
+      "konu": "[Project Name] — Weekly Status Update ([Date])",
+      "govde": "Hi [Name],\n\nHere's a quick snapshot of where things stand on [Project Name] this week (Status: On Track):\n\nCompleted:\n- Finalized [Deliverable 1] and shared with the design team.\n- Resolved [Issue / Bug] raised during testing.\n\nUp Next (Next Week):\n- Complete [Deliverable 2] by Wednesday.\n- Run user acceptance testing with [Team].\n\nRisks / Needs:\n- Waiting on final sign-off for [Item] by Tuesday to stay on schedule.\n\nLet me know if you'd like to dive deeper into any of these.\n\nBest,\n[Your Name]",
+      "trOzet": "3 net başlıkta (Tamamlanan, Sırada Ne Var, Risk/İhtiyaç) yöneticinin 20 saniyede okuyabileceği rapor sunar.",
+      "altinKural": "Üst yöneticiler uzun paragrafları okumaz; en önemli durumu (On Track / At Risk) ilk satıra koy.",
+      "degistirilebilirKaliplar": [
+        "Quick status snapshot as of Friday:",
+        "One item requiring your input:",
+        "Everything else is progressing smoothly."
+      ]
+    },
+    {
+      "id": "mail-sure-uzatma",
+      "tur": "E-posta",
+      "ton": "Yarı Resmî",
+      "baslik": "Teslim Tarihi Uzatma / Erken Gecikme Bildirimi",
+      "kullanim": "Bir teslim tarihine yetişemeyeceğini fark ettiğinde son dakikayı beklemeden proaktif bildirmek için.",
+      "konu": "Quick heads-up on [Deliverable] timeline",
+      "govde": "Hi [Name],\n\nI wanted to give you an early heads-up regarding [Deliverable], currently scheduled for [Original Date].\n\nWhile reviewing the final data, we uncovered [Brief Reason] that needs a bit more attention to make sure the report is accurate. Rather than rushing out an incomplete version, would it be okay to shift the delivery to [New Date, Time]?\n\nIf you need an interim summary before then, I'd be happy to send over the completed sections today.\n\nThanks so much for your flexibility!\n\nBest,\n[Your Name]",
+      "trOzet": "Gecikmeyi erken haber verir, kalite odaklı kısa neden sunar, net yeni tarih verir ve ara çözüm önerir.",
+      "altinKural": "Erken bildirilen 1 günlük gecikme profesyoneldir; teslim saatinden sonra bildirilen gecikme güven kaybettirir.",
+      "degistirilebilirKaliplar": [
+        "I want to flag a small adjustment to our timeline.",
+        "I can share a work-in-progress draft today if helpful.",
+        "Appreciate your understanding on this."
+      ]
+    },
+    {
+      "id": "mail-kibar-red",
+      "tur": "E-posta",
+      "ton": "Resmî",
+      "baslik": "Kibar Reddetme (Teklif, Davet veya Ek İstek)",
+      "kullanim": "Bir satış teklifini, toplantı davetini veya ek görevi köprüleri yakmadan nazikçe reddetmek için.",
+      "konu": "Re: [Original Subject]",
+      "govde": "Hi [Name],\n\nThank you so much for reaching out and thinking of us for [Opportunity / Request].\n\nAfter reviewing our current priorities for this quarter, we unfortunately won't be able to take this on right now. We want to stay fully focused on our existing commitments rather than stretch the team too thin.\n\nThat said, I really appreciate your time and would be glad to revisit this later in the year if things open up.\n\nWishing you all the best with the project!\n\nWarm regards,\n[Your Name]",
+      "trOzet": "Teşekkür → Net ama kibar ret → Geleceğe açık kapı ve iyi dilekle sonlandırma.",
+      "altinKural": "Reddederken aşırı bahane sıralama; kısa, net ve saygılı bir gerekçe çok daha profesyoneldir.",
+      "degistirilebilirKaliplar": [
+        "Unfortunately, the timing doesn't quite align on our end.",
+        "While this looks interesting, it isn't a fit for our current roadmap.",
+        "Please do keep us in mind for future collaborations."
+      ]
+    },
+    {
+      "id": "mail-dosya-inceleme",
+      "tur": "E-posta",
+      "ton": "Yarı Resmî",
+      "baslik": "Dosya Paylaşma ve Geri Bildirim İsteme",
+      "kullanim": "Ekli dokümanı, sunumu veya sözleşmeyi incelemeye gönderirken karşı tarafa tam olarak neye bakacağını söylemek için.",
+      "konu": "For Review: [Document Name] (Feedback needed by [Day])",
+      "govde": "Hi [Name],\n\nPlease find attached [or linked below] the latest draft of [Document Name].\n\nI'd really appreciate your eyes on two specific sections:\n1. [Section A] — does the messaging align with our brand tone?\n2. [Section B] — are the budget numbers accurate?\n\nCould you share any comments directly in the doc by [Day, Time]? If everything looks good as-is, a quick 'approved' reply works great.\n\nThanks in advance!\n\nBest,\n[Your Name]",
+      "trOzet": "'Ekteki dosyaya bak' demek yerine tam hangi bölümlere bakılacağını ve son tarihi netleştirir.",
+      "altinKural": "Konu satırına 'For Review:' veya 'Action Required:' yazmak e-postanın açılma hızını ciddi biçimde artırır.",
+      "degistirilebilirKaliplar": [
+        "Attached please find...",
+        "I'd value your input on...",
+        "No need for a full edit — high-level feedback is plenty."
+      ]
+    },
+    {
+      "id": "mail-profesyonel-ozur",
+      "tur": "E-posta",
+      "ton": "Resmî",
+      "baslik": "Hata veya Gecikme İçin Profesyonel Özür",
+      "kullanim": "Yanlış dosya gönderme, toplantı kaçırma veya hizmet aksaması sonrası güveni hızla onarmak için.",
+      "konu": "Apologies & Updated [File / Schedule] — [Topic]",
+      "govde": "Dear [Name],\n\nPlease accept my sincere apologies for [brief, honest description of mistake — e.g., sending the outdated version earlier today].\n\nHere is the corrected [Document / Solution], and I've double-checked all figures to ensure everything is accurate. Moving forward, I've updated our checklist so this doesn't happen again.\n\nThank you for your patience, and please let me know if there's anything else I can clarify.\n\nBest regards,\n[Your Name]",
+      "trOzet": "Bahane üretmeden özür diler, hemen düzeltilmiş çözümü sunar ve tekrarlanmaması için alınan önlemi paylaşır.",
+      "altinKural": "İyi bir iş özrü = Net özür + Hızlı çözüm + Gelecek önlemi. Asla başkasını suçlama.",
+      "degistirilebilirKaliplar": [
+        "My apologies for the oversight on my end.",
+        "Thank you for catching that so quickly.",
+        "I've already corrected this and attached the updated version."
+      ]
+    },
+    {
+      "id": "mail-is-basvurusu",
+      "tur": "Kariyer",
+      "ton": "Resmî",
+      "baslik": "İş Başvurusu / Kısa Ön Yazı E-postası",
+      "kullanim": "CV gönderirken işe alım uzmanının dikkatini ilk 3 satırda yakalamak için.",
+      "konu": "Application: [Role Title] — [Your Name]",
+      "govde": "Dear [Hiring Manager Name / Hiring Team],\n\nI'm excited to apply for the [Role Title] position at [Company Name]. With [X] years of experience in [Field], I've focused on [Key Strength] — most recently helping my team achieve [Concrete Result, e.g., 20% faster delivery].\n\nI've long admired [Company Name]'s work on [Specific Product/Initiative], and I would love to bring my background in [Skill 1] and [Skill 2] to support your upcoming goals.\n\nMy resume is attached for your review. Thank you for your time and consideration — I'd welcome the opportunity to speak further.\n\nBest regards,\n[Your Name]\n[LinkedIn / Portfolio URL]",
+      "trOzet": "Sıradan 'CV'm ektedir' yerine 1 somut başarı ve şirkete özel 1 ilgi noktasıyla fark yaratır.",
+      "altinKural": "3 kısa paragrafı geçme: (1) Hangi rol + en güçlü sonucun, (2) Neden bu şirket, (3) Teşekkür + görüşme isteği.",
+      "degistirilebilirKaliplar": [
+        "I'm writing to express my strong interest in...",
+        "In my current role, I led...",
+        "I'd be thrilled to discuss how my skills align with your team."
+      ]
+    },
+    {
+      "id": "mail-mulakat-tesekkur",
+      "tur": "Kariyer",
+      "ton": "Yarı Resmî",
+      "baslik": "Mülakat Sonrası Teşekkür E-postası",
+      "kullanim": "İş görüşmesinden sonraki 24 saat içinde olumlu izlenimi pekiştirmek için.",
+      "konu": "Thank you — [Role Title] Interview",
+      "govde": "Dear [Interviewer Name],\n\nThank you so much for taking the time to speak with me today about the [Role Title] role. I really enjoyed learning more about how your team approaches [Specific Topic Discussed in Interview].\n\nOur conversation made me even more enthusiastic about the opportunity, especially the challenge around [Project / Goal Mentioned]. I'm confident my experience with [Relevant Skill] would allow me to contribute quickly.\n\nPlease let me know if I can provide any additional details. Looking forward to hearing about the next steps!\n\nBest regards,\n[Your Name]",
+      "trOzet": "Görüşmede gerçekten konuşulan bir detaya atıf yaparak kalıplaşmış değil, samimi bir teşekkür bırakır.",
+      "altinKural": "Mülakattan sonraki 24 saat içinde gönder ve mutlaka görüşmede geçen 1 spesifik konuya değin.",
+      "degistirilebilirKaliplar": [
+        "It was a pleasure meeting you and learning about the team.",
+        "I'm very excited about the possibility of joining [Company].",
+        "Wishing you a great rest of the week."
+      ]
+    },
+    {
+      "id": "mail-izin-ooo",
+      "tur": "E-posta",
+      "ton": "Kısa & Net",
+      "baslik": "Ofis Dışı / İzin Otomatik Yanıtı (Out of Office)",
+      "kullanim": "Tatil veya izindeyken sana yazanlara ne zaman döneceğini ve acil durumda kime ulaşacaklarını bildirmek için.",
+      "konu": "Out of Office: Returning [Return Date]",
+      "govde": "Hi,\n\nThank you for your message. I am currently out of the office on annual leave from [Start Date] to [End Date], with limited access to email. I will respond to your message when I return on [Return Date].\n\nFor urgent matters related to [Project/Area], please reach out to [Colleague Name] ([Role]).\n\nBest regards,\n[Your Name]",
+      "trOzet": "Dönüş tarihini ve acil durum yedek kişisini netleştiren kısa, temiz OOO şablonu.",
+      "altinKural": "İzindeyken 'I will check emails occasionally' yazarsan insanlar cevap bekler; gerçekten dinleneceksen 'limited/no access' yaz.",
+      "degistirilebilirKaliplar": [
+        "I am currently away from the office until [Date].",
+        "If your request is time-sensitive, please contact...",
+        "Thank you for your patience."
+      ]
+    },
+    {
+      "id": "chat-slack-teams",
+      "tur": "Slack / Teams",
+      "ton": "Kısa & Net",
+      "baslik": "Slack / Teams Mesajları (No-Hello & Asenkron İletişim)",
+      "kullanim": "Sadece 'Hi' yazıp beklemek yerine tek mesajda bağlam + net istek + zaman çerçevesi paylaşmak için.",
+      "konu": "Slack / Teams Örnek Mesaj Seti",
+      "govde": "1) Yardım / Bilgi İsteme:\nHi [Name]! Quick question when you have a sec — do you know where the latest Q3 slide deck lives? No rush, anytime before 4 p.m. works!\n\n2) Görev Devretme / Hazır Bildirimi:\nHey [Name], just wrapped up the homepage copy — here's the link: [Link]. Ready for your review whenever you get a chance. Thanks!\n\n3) Engel (Blocker) Bildirme:\nQuick heads-up @team — the staging server is throwing a 500 error, so I'm pausing QA for now. Will drop an update here once it's back up.",
+      "trOzet": "Modern uzaktan çalışma kültüründe en sevilen asenkron (tek seferde anlaşılır) sohbet kalıpları.",
+      "altinKural": "Kural: 'No Hello'! Sadece 'Merhaba' yazıp karşı tarafın cevap vermesini bekleme; selamınla birlikte sorunu da tek mesajda yaz.",
+      "degistirilebilirKaliplar": [
+        "Quick question when you have a moment:",
+        "Just flagging this for visibility — no action needed.",
+        "Happy to hop on a quick huddle if easier!"
+      ]
+    }
+  ],
+  "tonDonusturucu": [
+    {
+      "id": "ton-01",
+      "kategori": "İtiraz & Fikir",
+      "sert": "You are wrong.",
+      "diplomatik": "I see where you're coming from, though I look at it slightly differently.",
+      "tr": "Nereden baktığını anlıyorum ama ben biraz farklı açıdan görüyorum.",
+      "neden": "Kişiyi değil fikri konuşur; savunma tepkisini önler."
+    },
+    {
+      "id": "ton-02",
+      "kategori": "İtiraz & Fikir",
+      "sert": "That's a bad idea.",
+      "diplomatik": "I have a few reservations about how scalable that approach would be.",
+      "tr": "Bu yaklaşımın ne kadar ölçeklenebilir olduğu konusunda birkaç çekincem var.",
+      "neden": "'Reservations' (çekinceler) iş İngilizcesinde çok zarif bir itiraz kelimesidir."
+    },
+    {
+      "id": "ton-03",
+      "kategori": "İtiraz & Fikir",
+      "sert": "This report is bad.",
+      "diplomatik": "This is a solid start — tightening the data section would make it even stronger.",
+      "tr": "Güzel bir başlangıç — veri bölümünü biraz sıkılaştırmak bunu daha da güçlendirir.",
+      "neden": "Önce emeği tanır, sonra somut geliştirme önerir."
+    },
+    {
+      "id": "ton-04",
+      "kategori": "Talep & Hatırlatma",
+      "sert": "Send me the file today.",
+      "diplomatik": "Would it be possible to share the file by end of day?",
+      "tr": "Dosyayı gün sonuna kadar paylaşmanız mümkün müdür?",
+      "neden": "Emir kipi yerine soru formu ('Would it be possible...') her düzeyde kibar duyulur."
+    },
+    {
+      "id": "ton-05",
+      "kategori": "Talep & Hatırlatma",
+      "sert": "Did you read my email?",
+      "diplomatik": "Just bumping this to the top of your inbox in case it got buried.",
+      "tr": "Diğer mailler arasında kaybolmuş olabileceği için bunu tekrar öne çıkarıyorum.",
+      "neden": "Suçlama yerine yoğunluğa anlayış gösterir."
+    },
+    {
+      "id": "ton-06",
+      "kategori": "Talep & Hatırlatma",
+      "sert": "Do this ASAP!",
+      "diplomatik": "If you could prioritize this before 3 p.m., that would be a huge help.",
+      "tr": "Buna saat 15:00'ten önce öncelik verebilirseniz çok büyük yardımı olur.",
+      "neden": "ASAP stres yaratır ve belirsizdir; net saat vermek çok daha etkilidir."
+    },
+    {
+      "id": "ton-07",
+      "kategori": "Talep & Hatırlatma",
+      "sert": "You forgot to attach the file.",
+      "diplomatik": "It looks like the attachment might have slipped off — could you resend it?",
+      "tr": "Görünüşe göre ek dosya eklenmemiş — tekrar gönderebilir misiniz?",
+      "neden": "'You forgot' yerine özneyi dosyaya çekerek nazikleştirir."
+    },
+    {
+      "id": "ton-08",
+      "kategori": "Gecikme & Sorun",
+      "sert": "I don't know.",
+      "diplomatik": "I don't have the exact details on hand, but I'll find out and get back to you today.",
+      "tr": "Kesin detaylar şu an elimde yok ama öğrenip bugün size geri döneceğim.",
+      "neden": "Bilmemeyi çözüme bağlar, güveni korur."
+    },
+    {
+      "id": "ton-09",
+      "kategori": "Gecikme & Sorun",
+      "sert": "We have a big problem.",
+      "diplomatik": "We've run into a challenge, and I'd like to walk through two possible solutions.",
+      "tr": "Bir zorlukla karşılaştık; iki olası çözümü birlikte değerlendirmek istiyorum.",
+      "neden": "Panik yerine çözüm odaklı liderlik tonu verir."
+    },
+    {
+      "id": "ton-10",
+      "kategori": "Gecikme & Sorun",
+      "sert": "You didn't explain it clearly.",
+      "diplomatik": "Just to make sure I'm on the same page, could you walk me through that part again?",
+      "tr": "Aynı noktada olduğumuzdan emin olmak için o kısmı bir kez daha geçebilir misiniz?",
+      "neden": "Suçu karşı tarafa atmak yerine netleştirme sorumluluğunu üstlenir."
+    },
+    {
+      "id": "ton-11",
+      "kategori": "Gecikme & Sorun",
+      "sert": "Sorry I'm late.",
+      "diplomatik": "Thank you so much for your patience — let's jump right in.",
+      "tr": "Sabrınız için çok teşekkür ederim — hemen başlayalım.",
+      "neden": "Özellikle küçük gecikmelerde karşı tarafın sabrına teşekkür etmek pozitif enerji yaratır."
+    },
+    {
+      "id": "ton-12",
+      "kategori": "Gecikme & Sorun",
+      "sert": "You made a mistake here.",
+      "diplomatik": "I noticed a small discrepancy in row 4 — could we double-check this figure?",
+      "tr": "4. satırda küçük bir tutarsızlık fark ettim — bu rakamı tekrar kontrol edebilir miyiz?",
+      "neden": "'Mistake' yerine 'discrepancy' (tutarsızlık) ve 'we' kullanmak utandırmadan düzeltir."
+    },
+    {
+      "id": "ton-13",
+      "kategori": "Sınır Koyma",
+      "sert": "That's not my job.",
+      "diplomatik": "That falls outside my area — [Name] would be the best person to help you with this.",
+      "tr": "Bu benim alanımın dışında kalıyor — bu konuda size en iyi [İsim] yardımcı olabilir.",
+      "neden": "Sınır koyarken doğru kişiye yönlendirir."
+    },
+    {
+      "id": "ton-14",
+      "kategori": "Sınır Koyma",
+      "sert": "I'm too busy right now.",
+      "diplomatik": "I'm at full capacity today, so the earliest I can pick this up is Thursday morning.",
+      "tr": "Bugün tam kapasite doluyum; buna en erken Perşembe sabahı başlayabilirim.",
+      "neden": "Kapasiteyi belirtip somut başlangıç zamanı sunar."
+    },
+    {
+      "id": "ton-15",
+      "kategori": "Sınır Koyma",
+      "sert": "This is impossible.",
+      "diplomatik": "That timeline will be quite challenging — here's what we can realistically deliver by Friday.",
+      "tr": "Bu takvim epey zorlayıcı olacak — Cuma gününe kadar gerçekçi olarak şunları teslim edebiliriz.",
+      "neden": "Kapıyı kapatmak yerine yapılabilir olanı masaya koyar."
+    },
+    {
+      "id": "ton-16",
+      "kategori": "Sınır Koyma",
+      "sert": "We can't afford that.",
+      "diplomatik": "That's slightly above our allocated budget — is there any flexibility on the scope?",
+      "tr": "Bu ayırdığımız bütçenin biraz üzerinde — kapsamda esneklik imkânı var mı?",
+      "neden": "Pazarlığa kapı açar."
+    },
+    {
+      "id": "ton-17",
+      "kategori": "İtiraz & Fikir",
+      "sert": "Wait, let me finish!",
+      "diplomatik": "If I could just finish this quick thought, I'd love to hear your take right after.",
+      "tr": "Bu kısa düşüncemi bitirmeme izin verirseniz hemen ardından sizin görüşünüzü duymayı çok isterim.",
+      "neden": "Sözün kesildiğinde gerginlik çıkarmadan kontrolü geri alır."
+    },
+    {
+      "id": "ton-18",
+      "kategori": "Talep & Hatırlatma",
+      "sert": "Tell me when you finish.",
+      "diplomatik": "Please keep me posted once that's wrapped up — appreciate it!",
+      "tr": "Tamamlandığında beni bilgilendirirseniz çok sevinirim — teşekkürler!",
+      "neden": "Takibi sıcak ve ekip ruhuyla ister."
+    }
+  ],
+  "sozluk": [
+    { "id": "biz-on-same-page", "ifade": "on the same page", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "aynı fikirde / aynı anlayışta olmak", "ornek": "Let's do a five-minute sync to make sure we're all on the same page.", "ornekTr": "Hepimizin aynı noktada olduğundan emin olmak için beş dakikalık kısa bir senkronizasyon yapalım.", "not": "Toplantı ve mail özetlerinin en sık deyimi." },
+    { "id": "biz-touch-base", "ifade": "touch base", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "kısaca iletişime geçmek, nabız yoklamak", "ornek": "I just wanted to touch base before tomorrow's client presentation.", "ornekTr": "Yarınki müşteri sunumundan önce kısaca bir konuşmak istedim.", "not": "'Touch base with [Name] about [Topic]' şeklinde kullanılır." },
+    { "id": "biz-circle-back", "ifade": "circle back", "kategori": "Toplantı & İletişim", "seviye": "B2", "tr": "bir konuya daha sonra tekrar dönmek", "ornek": "Let's circle back to pricing once we finalize the feature list.", "ornekTr": "Özellik listesini kesinleştirdikten sonra fiyatlandırmaya tekrar dönelim.", "not": "Toplantıda zamanı yönetmek için çok kullanılır." },
+    { "id": "biz-in-the-loop", "ifade": "keep someone in the loop", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "birini gelişmelerden haberdar tutmak", "ornek": "Please keep me in the loop on the vendor negotiations.", "ornekTr": "Tedarikçi görüşmelerindeki gelişmelerden beni haberdar tut lütfen.", "not": "Zıttı: 'out of the loop' (gelişmelerden habersiz)." },
+    { "id": "biz-heads-up", "ifade": "a quick heads-up", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "önceden haber verme / kısa uyarı", "ornek": "Just a quick heads-up: the office Wi-Fi will be under maintenance at 2 p.m.", "ornekTr": "Kısa bir bilgilendirme: ofis Wi-Fi ağı saat 14:00'te bakımda olacak.", "not": "Sürprizleri önlemek için mükemmel başlangıç." },
+    { "id": "biz-take-offline", "ifade": "take it offline", "kategori": "Toplantı & İletişim", "seviye": "B2", "tr": "konuyu toplantı dışında (ikili olarak) konuşmak", "ornek": "That's a detailed technical question — let's take it offline after this call.", "ornekTr": "Bu detaylı bir teknik soru — görüşme sonrası ikimiz ayrı konuşalım.", "not": "Kalabalık toplantıyı gereksiz uzatmamak için." },
+    { "id": "biz-follow-up", "ifade": "follow up (on)", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "takip etmek, geri dönüş yapmak", "ornek": "I'll follow up with the legal team tomorrow morning.", "ornekTr": "Yarın sabah hukuk ekibiyle takip yapacağım.", "not": "İsim hâli: 'a follow-up email' (takip e-postası)." },
+    { "id": "biz-action-item", "ifade": "action item", "kategori": "Toplantı & İletişim", "seviye": "B1", "tr": "toplantı sonrası yapılacak somut görev", "ornek": "Before we wrap up, let's assign owners to each action item.", "ornekTr": "Bitirmeden önce her aksiyon maddesine bir sorumlu atayalım.", "not": "Sorumlu kişiye 'owner' denir." },
+    { "id": "biz-escalate", "ifade": "escalate (an issue)", "kategori": "Toplantı & İletişim", "seviye": "B2", "tr": "sorunu bir üst yetkiliye/yönetime taşımak", "ornek": "If we don't hear back by noon, we'll need to escalate this to the account director.", "ornekTr": "Öğlene kadar dönüş almazsak bunu müşteri direktörüne taşımamız gerekecek.", "not": "Kriz veya gecikme yönetiminde standart fiil." },
+
+    { "id": "biz-deliverable", "ifade": "deliverable", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "teslim edilecek somut çıktı/ürün", "ornek": "Our main deliverable for Phase 1 is an interactive prototype.", "ornekTr": "1. faz için ana çıktımız etkileşimli bir prototip.", "not": "Rapor, tasarım, kod gibi elle tutulur proje çıktıları için." },
+    { "id": "biz-stakeholder", "ifade": "stakeholder", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "paydaş (projeden etkilenen veya karar veren kişi/ekip)", "ornek": "We need buy-in from all key stakeholders before changing the pricing.", "ornekTr": "Fiyatlandırmayı değiştirmeden önce tüm kilit paydaşların onayını almalıyız.", "not": "'buy-in' = destek / ikna olmuş onay." },
+    { "id": "biz-milestone", "ifade": "milestone", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "kilometre taşı, kritik proje aşaması", "ornek": "Reaching 10,000 active users was a major milestone for the team.", "ornekTr": "10.000 aktif kullanıcıya ulaşmak ekip için büyük bir kilometre taşıydı.", "not": "Proje takvimindeki ana dönüm noktaları." },
+    { "id": "biz-roadmap", "ifade": "roadmap", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "yol haritası (ürün/strateji planı)", "ornek": "Dark mode isn't on our Q2 roadmap, but we're considering it for Q3.", "ornekTr": "Koyu tema 2. çeyrek yol haritamızda yok ama 3. çeyrek için değerlendiriyoruz.", "not": "Stratejik öncelik planı." },
+    { "id": "biz-bottleneck", "ifade": "bottleneck", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "darboğaz (tüm süreci yavaşlatan tıkanma noktası)", "ornek": "Manual approval has become the biggest bottleneck in our publishing flow.", "ornekTr": "Manuel onay, yayın akışımızdaki en büyük darboğaz hâline geldi.", "not": "Süreç iyileştirmede çok sık geçer." },
+    { "id": "biz-scope-creep", "ifade": "scope creep", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "kapsam kayması (projeye sonradan kontrolsüz ek iş binmesi)", "ornek": "To avoid scope creep, let's log new feature requests for Phase 2.", "ornekTr": "Kapsam kaymasını önlemek için yeni özellik taleplerini 2. faza not edelim.", "not": "Proje yönetiminde kritik terim." },
+    { "id": "biz-trade-off", "ifade": "trade-off", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "ödünleşim / bir şey için diğerinden vazgeçme dengesi", "ornek": "There's always a trade-off between shipping fast and adding extra polish.", "ornekTr": "Hızlı yayına almakla ekstra ince ayar yapmak arasında her zaman bir denge vardır.", "not": "Karar alma ve önceliklendirmede çok doğal." },
+    { "id": "biz-benchmark", "ifade": "benchmark", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "kıyaslama ölçütü / sektör standardı", "ornek": "We used last year's conversion rate as our benchmark.", "ornekTr": "Geçen yılın dönüşüm oranını kıyaslama ölçütümüz olarak kullandık.", "not": "Fiil olarak da kullanılır: 'benchmark against competitors'." },
+    { "id": "biz-leverage", "ifade": "leverage", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "kaldıraç olarak kullanmak, mevcut güçten maksimum fayda sağlamak", "ornek": "We can leverage our existing customer base to test the new service.", "ornekTr": "Yeni hizmeti test etmek için mevcut müşteri tabanımızdan yararlanabiliriz.", "not": "İsim olarak müzakerede 'koz / pazarlık gücü' demektir." },
+    { "id": "biz-onboarding", "ifade": "onboarding", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "yeni çalışanı veya müşteriyi sisteme alıştırma süreci", "ornek": "A smooth onboarding process reduces customer churn significantly.", "ornekTr": "Sorunsuz bir başlangıç süreci müşteri kaybını ciddi biçimde azaltır.", "not": "İK ve SaaS ürünlerinde temel kavram." },
+    { "id": "biz-turnaround", "ifade": "turnaround time", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "işi teslim alma ile tamamlama arasındaki süre", "ornek": "Our standard turnaround time for translation requests is 48 hours.", "ornekTr": "Çeviri talepleri için standart teslim süremiz 48 saattir.", "not": "Müşteri beklentisini netleştirmede çok kullanışlı." },
+    { "id": "biz-bandwidth", "ifade": "bandwidth", "kategori": "Proje & Strateji", "seviye": "B2", "tr": "(iş yükü anlamında) zaman ve enerji kapasitesi", "ornek": "Do you have the bandwidth to review two extra slides before noon?", "ornekTr": "Öğleden önce fazladan iki slayta göz atacak vaktin var mı?", "not": "Kurumsal İngilizcede 'available time' yerine çok yaygın." },
+    { "id": "biz-take-ownership", "ifade": "take ownership of", "kategori": "Proje & Strateji", "seviye": "B1", "tr": "bir işin/sorunun sorumluluğunu tamamen üstlenmek", "ornek": "I'll take ownership of the client follow-up and report back tomorrow.", "ornekTr": "Müşteri takibinin sorumluluğunu ben alacağım ve yarın rapor vereceğim.", "not": "Mülakatlarda ve ekip içinde çok değer gören ifade." },
+
+    { "id": "biz-full-plate", "ifade": "have a lot on one's plate", "kategori": "İş Deyimleri", "seviye": "B1", "tr": "üzerinde çok fazla iş/sorumluluk olmak", "ornek": "I've got a lot on my plate this week, so I might need an extra day.", "ornekTr": "Bu hafta elimde çok fazla iş var, o yüzden fazladan bir güne ihtiyacım olabilir.", "not": "Alternatifi: 'my plate is full'." },
+    { "id": "biz-ballpark", "ifade": "ballpark figure", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "kabaca / yaklaşık tahminî rakam", "ornek": "Could you give me a ballpark figure for the event venue cost?", "ornekTr": "Etkinlik mekânı maliyeti için bana yaklaşık bir rakam verebilir misin?", "not": "Kesin bütçe çıkmadan önce ön fikir almak için." },
+    { "id": "biz-drawing-board", "ifade": "back to the drawing board", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "başa dönüp planı sıfırdan yeniden yapmak", "ornek": "The prototype didn't pass user testing, so it's back to the drawing board.", "ornekTr": "Prototip kullanıcı testini geçemedi, yani sıfırdan tekrar tasarlayacağız.", "not": "Bir plan işe yaramadığında yapıcı ifade." },
+    { "id": "biz-ahead-curve", "ifade": "ahead of the curve", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "rakiplerin / trendlerin bir adım önünde olmak", "ornek": "Investing early in automation kept the company ahead of the curve.", "ornekTr": "Otomasyona erken yatırım yapmak şirketi trendlerin önünde tuttu.", "not": "Strateji ve inovasyon konuşmalarında sık geçer." },
+    { "id": "biz-learning-curve", "ifade": "a steep learning curve", "kategori": "İş Deyimleri", "seviye": "B1", "tr": "başta zorlayıcı ama hızlı öğrenme gerektiren süreç", "ornek": "The new CRM tool has a steep learning curve, yet it saves hours later.", "ornekTr": "Yeni CRM aracına alışmak başta biraz zor ama sonrasında saatler kazandırıyor.", "not": "Yeni rol veya yazılım anlatırken harika kalıp." },
+    { "id": "biz-move-needle", "ifade": "move the needle", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "gerçek, ölçülebilir bir fark/etki yaratmak", "ornek": "Let's focus on the two initiatives that will actually move the needle on sales.", "ornekTr": "Satışlarda gerçekten ölçülebilir fark yaratacak iki girişime odaklanalım.", "not": "Önceliklendirme toplantılarının favori deyimi." },
+    { "id": "biz-ball-rolling", "ifade": "get the ball rolling", "kategori": "İş Deyimleri", "seviye": "B1", "tr": "bir projeyi/süreci başlatmak, ilk adımı atmak", "ornek": "I'll draft the kickoff agenda today to get the ball rolling.", "ornekTr": "Süreci başlatmak için bugün açılış gündemini taslak hâline getireceğim.", "not": "Proje başlangıçlarında çok doğal." },
+    { "id": "biz-cut-corners", "ifade": "cut corners", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "masraftan/zamandan kısayım derken kaliteden ödün vermek", "ornek": "We can reduce scope, but we should never cut corners on security.", "ornekTr": "Kapsamı daraltabiliriz ama güvenlikten asla ödün vermemeliyiz.", "not": "Genelde olumsuz bağlamda uyarı için kullanılır." },
+    { "id": "biz-bite-bullet", "ifade": "bite the bullet", "kategori": "İş Deyimleri", "seviye": "B2", "tr": "zor ama kaçınılmaz bir kararı/işi ertelemeden göğüslemek", "ornek": "We decided to bite the bullet and migrate the database over the weekend.", "ornekTr": "Zor kararı verip veritabanı geçişini hafta sonu halletmeye karar verdik.", "not": "Ertelenen zor kararları alırken." },
+
+    { "id": "biz-eod", "ifade": "EOD / COB", "kategori": "Kısaltmalar", "seviye": "B1", "tr": "End of Day / Close of Business (gün sonu / mesai bitimi)", "ornek": "I'll send the revised proposal by EOD Thursday.", "ornekTr": "Güncellenmiş teklifi Perşembe gün sonuna kadar göndereceğim.", "not": "Farklı saat dilimlerinde çalışırken 'by 5 p.m. CET' gibi saat dilimi eklemek daha nettir." },
+    { "id": "biz-fyi", "ifade": "FYI", "kategori": "Kısaltmalar", "seviye": "B1", "tr": "For Your Information (bilginize — aksiyon gerekmiyor)", "ornek": "FYI: the weekly sync has moved from Tuesday to Wednesday.", "ornekTr": "Bilginize: haftalık toplantı Salı'dan Çarşamba'ya alındı.", "not": "E-posta veya Slack'te sadece bilgi verirken." },
+    { "id": "biz-eta", "ifade": "ETA", "kategori": "Kısaltmalar", "seviye": "B1", "tr": "Estimated Time of Arrival (tahminî teslim/tamamlanma zamanı)", "ornek": "What's our ETA on the updated landing page?", "ornekTr": "Güncellenmiş açılış sayfasının tahminî teslim zamanı nedir?", "not": "Sadece seyahatte değil, iş teslimatlarında da çok sık kullanılır." },
+    { "id": "biz-ooo", "ifade": "OOO", "kategori": "Kısaltmalar", "seviye": "B1", "tr": "Out of Office (ofis dışında / izinli)", "ornek": "Just a reminder that I'll be OOO next Monday and Tuesday.", "ornekTr": "Önümüzdeki Pazartesi ve Salı izinli olacağımı hatırlatmak isterim.", "not": "Takvim başlıklarında ve Slack durumunda standart." },
+    { "id": "biz-asap", "ifade": "ASAP (ve kibar alternatifi)", "kategori": "Kısaltmalar", "seviye": "B1", "tr": "As Soon As Possible (mümkün olan en kısa sürede)", "ornek": "When you have a chance, could you share this by 2 p.m.?", "ornekTr": "Vaktiniz olduğunda bunu saat 14:00'e kadar paylaşabilir misiniz?", "not": "Uyarı: ASAP yöneticilere veya müşterilere sert gelebilir; net tarih/saat vermek daha profesyoneldir." }
+  ]
+}
