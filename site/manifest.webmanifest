@@ -1,7 +1,7 @@
 {
-  "name": "Enng — Kanıta Dayalı İngilizce",
-  "short_name": "Enng",
-  "description": "12 haftalık kanıta dayalı İngilizce öğrenme platformu: görevler, okuma parçaları, SRS kelime kartları ve bulut senkronizasyonu.",
+  "name": "Ulter — Kanıta Dayalı İngilizce",
+  "short_name": "Ulter",
+  "description": "Ulter: 12 haftalık kanıta dayalı İngilizce öğrenme platformu — görevler, okuma parçaları, SRS kelime kartları ve bulut senkronizasyonu.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

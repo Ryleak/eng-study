@@ -79,4 +79,4 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - ~~Telafi algoritmasının parametreleri~~ Kapandı: ADR-0013, `metot/06-takvim-telafi.md`.
 - ~~Konuşma pratiği hangi kanaldan yapılacak?~~ Kapandı: iOS Claude sesli senaryo + Gemini düzeltme (ADR-0011, `metot/04-uretim.md`).
 - ~~Pilotun başlangıç tarihi.~~ Kapandı: 2026-11-30 (`ogrenci/takvim.md`).
-- Metodun adı.
+- ~~Metodun adı.~~ Kapandı: **Ulter** (Latince *ulterius*: "öteye, sınırın ötesine"; 2026-12-06).

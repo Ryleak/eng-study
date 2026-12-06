@@ -1,21 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
   <defs>
-    <linearGradient id="enng-bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ulter-bg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#6366f1"/>
       <stop offset="55%" stop-color="#4f46e5"/>
       <stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
-    <linearGradient id="enng-shine" x1="20" y1="12" x2="108" y2="112" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+    <linearGradient id="ulter-ring" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="128" height="128" rx="30" fill="url(#enng-bg)"/>
-  <rect x="2" y="2" width="124" height="124" rx="28" stroke="url(#enng-shine)" stroke-width="3"/>
-  <!-- Stylized E + 4-strand progress bars + spark dot -->
-  <rect x="30" y="30" width="16" height="68" rx="8" fill="#ffffff"/>
-  <rect x="30" y="30" width="66" height="16" rx="8" fill="#ffffff"/>
-  <rect x="30" y="56" width="52" height="16" rx="8" fill="#ffffff" fill-opacity="0.92"/>
-  <rect x="30" y="82" width="66" height="16" rx="8" fill="#ffffff"/>
-  <circle cx="94" cy="64" r="8" fill="#38bdf8"/>
+  <rect width="128" height="128" rx="30" fill="url(#ulter-bg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="28" stroke="url(#ulter-ring)" stroke-width="3"/>
+  <!-- Minimal U whose right stroke rises into a forward/upward arrow ("beyond / further") -->
+  <path d="M36 36V70C36 85.464 48.536 98 64 98C79.464 98 92 85.464 92 70V38" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M77 45L92 30L107 45" stroke="#38bdf8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
