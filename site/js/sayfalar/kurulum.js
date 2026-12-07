@@ -45,11 +45,11 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
       </div>
 
-      <div class="filtre-serit" style="margin-top:14px" role="tablist" aria-label="Yol haritası kategorileri">
-        <button type="button" class="filtre-hap${aktifKategori === 'tumu' ? ' aktif' : ''}" data-kat="tumu">Tümü (${tumHaritalar.length})</button>
+      <div class="sekme-bar" style="margin-top:14px" role="tablist" aria-label="Yol haritası kategorileri">
+        <button type="button" role="tab" aria-selected="${aktifKategori === 'tumu'}" class="sekme-btn${aktifKategori === 'tumu' ? ' aktif' : ''}" data-kat="tumu">Tümü (${tumHaritalar.length})</button>
         ${kategoriler.map((k) => {
           const sayi = tumHaritalar.filter((h) => h.kategori === k.id).length;
-          return `<button type="button" class="filtre-hap${aktifKategori === k.id ? ' aktif' : ''}" data-kat="${kacir(k.id)}">${kacir(k.ad)} (${sayi})</button>`;
+          return `<button type="button" role="tab" aria-selected="${aktifKategori === k.id}" class="sekme-btn${aktifKategori === k.id ? ' aktif' : ''}" data-kat="${kacir(k.id)}">${kacir(k.ad)} (${sayi})</button>`;
         }).join('')}
       </div>
     `;
@@ -115,21 +115,21 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         ${seciliMeta.gramerSifirdanDestek ? `
           <div class="alan">
             <label>Gramer başlangıç modu</label>
-            <div class="gramer-mod-kutu">
-              <label class="gramer-mod-secenek${gramerSifirdan ? ' aktif' : ''}">
-                <input type="radio" name="gramer-mod" value="sifirdan"${gramerSifirdan ? ' checked' : ''}>
-                <div>
-                  <strong>Sıfırdan başlat (A1 → ${kacir(seciliMeta.hedefSeviye)})</strong>
+            <div class="gramer-mod-kutu" role="radiogroup" aria-label="Gramer başlangıç modu">
+              <button type="button" role="radio" aria-checked="${gramerSifirdan}" class="gramer-mod-secenek${gramerSifirdan ? ' aktif' : ''}" data-gramer-mod="sifirdan">
+                <span class="harita-secim-isaret" aria-hidden="true">${gramerSifirdan ? '✓' : ''}</span>
+                <div class="gramer-mod-metin">
+                  <div class="gramer-mod-baslik">Sıfırdan başlat (A1 → ${kacir(seciliMeta.hedefSeviye)})</div>
                   <div class="kucuk-yazi">Pratiğin var ama gramer temelin eksikse idealdir. Beceri görevleri seviyenden başlarken gramer A1’den eksiksiz taranır${seciliMeta.id === 'b1-c1' ? ' (48/48 konu)' : ''}.</div>
                 </div>
-              </label>
-              <label class="gramer-mod-secenek${!gramerSifirdan ? ' aktif' : ''}">
-                <input type="radio" name="gramer-mod" value="seviye"${!gramerSifirdan ? ' checked' : ''}>
-                <div>
-                  <strong>Seviyemden başlat (${kacir(seciliMeta.seviyeAraligi)})</strong>
+              </button>
+              <button type="button" role="radio" aria-checked="${!gramerSifirdan}" class="gramer-mod-secenek${!gramerSifirdan ? ' aktif' : ''}" data-gramer-mod="seviye">
+                <span class="harita-secim-isaret" aria-hidden="true">${!gramerSifirdan ? '✓' : ''}</span>
+                <div class="gramer-mod-metin">
+                  <div class="gramer-mod-baslik">Seviyemden başlat (${kacir(seciliMeta.seviyeAraligi)})</div>
                   <div class="kucuk-yazi">Temel A1–A2 gramerin sağlamsa doğrudan hedef bandın gramer konularıyla ilerlersin.</div>
                 </div>
-              </label>
+              </button>
             </div>
           </div>
         ` : `
@@ -169,9 +169,9 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
       });
     });
 
-    altKart.querySelectorAll('input[name="gramer-mod"]').forEach((r) => {
-      r.addEventListener('change', () => {
-        gramerSifirdan = r.value === 'sifirdan';
+    altKart.querySelectorAll('[data-gramer-mod]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        gramerSifirdan = btn.dataset.gramerMod === 'sifirdan';
         ciz();
       });
     });
