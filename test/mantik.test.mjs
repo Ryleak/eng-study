@@ -35,6 +35,17 @@ import { mdToHtml, kacir } from '../site/js/lib/md.js';
 import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil } from '../site/js/lib/bulut.js';
 import { haftaDiziBilgisi, aktifDiziBul } from '../site/js/lib/dizi.js';
 import { dictoglossKarsilastir } from '../site/js/sayfalar/okuma.js';
+import {
+  wpmHesapla,
+  konusmaEslestir,
+  enIyiKonusmaEslesmesi,
+  dolguKelimeAnaliz,
+  turkceAktarimTara,
+  hedefKalipTara,
+  konusmaOzetAnaliz,
+  tekrarZamaniGeldiMi,
+  vurguIsaretleHtml,
+} from '../site/js/lib/konusmaAnaliz.js';
 
 const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
 const plan = JSON.parse(readFileSync(join(KOK, 'site/veri/plan.json'), 'utf8'));
@@ -198,6 +209,13 @@ test('depo: kaydet, yükle, yedek dışa/içe aktarım birebir korunur', () => {
   d.phrasal.enIyiSkor = 90;
   d.is.senaryolar['toplanti-yonetimi'] = { tamam: true, dogru: 2, toplam: 2, tarih: '2026-12-21' };
   d.is.ogrenilen['biz-on-same-page'] = true;
+  d.konusma.shadowing['sh-a2-sabah-kahvesi'] = { tamam: true, enIyiSkor: 92, tarih: '2026-12-21' };
+  d.konusma.refleks.soruSayi = 3;
+  d.konusma.refleks.ceviriDogru = 4;
+  d.konusma.refleks.ceviriToplam = 5;
+  d.konusma.telaffuz['tel-th-s'] = { kulakDogru: 4, kulakToplam: 5, enIyiSkor: 88, tarih: '2026-12-21' };
+  d.konusma.akicilik.push({ id: 'f432-1', tarih: '2026-12-21', konu: 'Test', seviye: 'B1', turlar: [{ tur: 1, kelime: 200, wpm: 50 }], sonWpm: 95, dolguSayi: 2 });
+  d.konusma.analizler.push({ id: 'an-1', tarih: '2026-12-21', baslik: 'Otel', seviye: 'B1', metin: 'Hello', kelime: 1, wpm: 60, duzeltmeler: '', tekrarYapildi: false, tekrarTarih: null });
   d.yazma.birlestirme['cb-h01-1'] = 'I drink coffee, but I do not add sugar.';
   d.diziler.aktifDiziId = 'friends';
   d.diziler.ozelDiziler.push({ id: 'ozel-1', ad: 'Suits', seviye: 'B2', aksan: 'ABD', sureDk: 42, platform: 'Netflix', url: '', aciklama: 'İş İngilizcesi' });
@@ -397,4 +415,69 @@ test('haritalar: her yol haritasının ilerlemesi ve ölçümleri izole saklanı
   // JSON yedekleme/geri yükleme birebir korur
   const geri = yedekIceAktar(yedekDisaAktar(d, '2026-12-27T18:00:00Z'));
   assert.deepEqual(geri, d);
+});
+
+// ---- Konuşma Stüdyosu Analiz Motoru ----
+test('konusmaAnaliz: LCS eşleştirme sayıları (3,000↔three thousand), kısaltmaları ve yanlış/eksik kelime açıklamasını doğru verir', () => {
+  assert.equal(wpmHesapla(180, 120), 90);
+  const esl = konusmaEslestir("I'm going to leave early.", 'I am gonna leave early');
+  assert.equal(esl.yuzde, 100);
+  assert.equal(esl.gecti, true);
+
+  // Kullanıcının yakaladığı gerçek hata: Chrome STT "three thousand" yerine "3,000" yazar!
+  const sayiEsl = konusmaEslestir(
+    'I think three thousand people walked along this path.',
+    'I think 3,000 people walked along this path'
+  );
+  assert.equal(sayiEsl.yuzde, 100);
+  assert.equal(sayiEsl.eslesen, 9);
+  assert.deepEqual(sayiEsl.yanlislar, []);
+  assert.deepEqual(sayiEsl.eksikKelimeler, []);
+
+  // Yüzde, saat ve tireli sayı normalizasyonu
+  assert.equal(konusmaEslestir('Retention climbs by twelve percent in forty-eight hours.', 'Retention climbs by 12% in 48 hours').yuzde, 100);
+  assert.equal(konusmaEslestir("We are ready by three o'clock.", 'We are ready by 3:00').yuzde, 100);
+
+  // "think" yerine "sink" + cümle sonu kesilmesi -> açık yanlış & eksik tanısı
+  const tani = konusmaEslestir(
+    'I think three thousand people walked along this path.',
+    'I sink 3,000 people walked along'
+  );
+  assert.equal(tani.yanlislar.length, 1);
+  assert.equal(tani.yanlislar[0].hedef, 'think');
+  assert.equal(tani.yanlislar[0].algilanan, 'sink');
+  assert.match(tani.yanlislar[0].ipucu, /th/);
+  assert.deepEqual(tani.eksikKelimeler, ['this', 'path']);
+
+  const enIyi = enIyiKonusmaEslesmesi(
+    ['Could we put off the meeting until tomorrow?', 'Can we postpone the meeting until tomorrow?'],
+    'Can we postpone the meeting until tomorrow'
+  );
+  assert.equal(enIyi.yuzde, 100);
+});
+
+test('konusmaAnaliz: dolgu kelime, Türkçe aktarım hataları, hedef kalıp, Görev 8 ve güvenli vurgu HTML', () => {
+  const metin = 'Actually, um, I am agree with you because it depends to the weather, so I will make a photo and share informations.';
+  const dolgu = dolguKelimeAnaliz(metin);
+  assert.equal(dolgu.toplamDolgu, 2);
+  const aktarim = turkceAktarimTara(metin);
+  const kodlar = aktarim.map((x) => x.kod);
+  assert.ok(kodlar.includes('ZAMAN'));
+  assert.ok(kodlar.includes('EDAT'));
+  assert.ok(kodlar.includes('KELIME'));
+  assert.ok(kodlar.includes('COGUL'));
+  assert.ok(kodlar.includes('BAG'));
+
+  const kaliplar = hedefKalipTara('On the one hand it works, however it takes time.', ['on the one hand', 'however', 'in the end']);
+  assert.deepEqual(kaliplar.map((x) => x.kullanildi), [true, true, false]);
+
+  const ozet = konusmaOzetAnaliz(metin, 60, ['actually']);
+  assert.ok(ozet.kelimeler > 15 && ozet.wpm === ozet.kelimeler);
+  assert.equal(tekrarZamaniGeldiMi('2026-12-06', '2026-12-07'), true);
+  assert.equal(tekrarZamaniGeldiMi('2026-12-07', '2026-12-07'), false);
+
+  const html = vurguIsaretleHtml('We *worked* <script> / hard.', kacir);
+  assert.match(html, /<strong class="kn-vurgu">worked<\/strong>/);
+  assert.match(html, /&lt;script&gt;/);
+  assert.match(html, /kn-durak/);
 });

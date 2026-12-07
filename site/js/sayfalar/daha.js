@@ -18,6 +18,7 @@ export function dahaCiz(kok) {
   kok.appendChild(bas);
 
   const calisma = [
+    ['#konusma', '🎙️ Konuşma Stüdyosu (4 Modül)', 'Shadowing Lab (4 adım & A/B ses kıyası), Refleks & Sözlü Çeviri sprinti, Türkçeye özel 10 Telaffuz grubu ve 4/3/2 Akıcılık analizi.'],
     ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', 'Restoran, kafe, havaalanı, otel, alışveriş, doktor, tanışma ve sosyal senaryolar — anlık kalıp arama ve sesli rol yapma.'],
     ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
     ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'En sık kullanılan 60 phrasal verb, 24 eşdizim/deyim, Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
@@ -961,6 +962,10 @@ export function ilerlemeCiz(kok, baglam) {
     + (durum.yazma?.serbest?.length || 0);
   const birlestirmeSay = Object.values(durum.yazma?.birlestirme || {}).filter((v) => String(v || '').trim().length >= 8).length;
   const konuSay = (durum.konular?.gecmis || []).length;
+  const konusmaStSay = Object.values(durum.konusma?.shadowing || {}).filter((x) => x?.tamam).length
+    + (durum.konusma?.akicilik?.length || 0)
+    + (durum.konusma?.analizler?.length || 0)
+    + (durum.konusma?.refleks?.soruSayi || 0);
   const gunlukSay = Object.values(durum.gunluk || {}).filter((x) => x?.tamam).length;
   const isSay = Object.values(durum.is?.senaryolar || {}).filter((x) => x?.tamam).length;
   const pvSay = Object.keys(durum.phrasal?.ogrenilen || {}).length + Object.keys(durum.is?.ogrenilen || {}).length;
@@ -974,7 +979,7 @@ export function ilerlemeCiz(kok, baglam) {
   canliKpi.className = 'kpi-izgara';
   canliKpi.innerHTML = `
     <div class="kpi-kart"><div class="kpi-etiket">Yazma &amp; Birleştirme</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay} · ${birlestirmeSay}</div><div class="kpi-alt">Yazı/serbest · Cümle birleştirme</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Konuşma &amp; Senaryolar</div><div class="kpi-deger" style="color:var(--ok)">${gunlukSay + isSay + konuSay}</div><div class="kpi-alt">Günlük ${gunlukSay} · İş ${isSay} · Doğaçlama ${konuSay}</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Konuşma &amp; Senaryolar</div><div class="kpi-deger" style="color:var(--ok)">${konusmaStSay + gunlukSay + isSay + konuSay}</div><div class="kpi-alt">Stüdyo ${konusmaStSay} · Günlük ${gunlukSay} · İş ${isSay} · Konu ${konuSay}</div></div>
     <div class="kpi-kart"><div class="kpi-etiket">Okuma · Gramer · Dizi</div><div class="kpi-deger">${okumaSay} · ${gramerSay} · ${izlenenDiziSay}</div><div class="kpi-alt">Parça · Konu · İzlenen bölüm</div></div>
     <div class="kpi-kart"><div class="kpi-etiket">Kelime &amp; Kalıplar</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">SRS kartı · ${pvSay} öğrenilen kalıp/terim</div></div>
   `;

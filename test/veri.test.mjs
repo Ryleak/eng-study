@@ -437,3 +437,48 @@ test('haritalar.json: 9 yol haritası, modül bütünlüğü, gramer ID doğrula
   const kapsanan = new Set(b1c1.haftalar.flatMap((hf) => (hf.gramerIdsSifirdan || []).map((g) => g.id)));
   assert.equal(kapsanan.size, 48, `B1->C1 sıfırdan gramer 48/48 olmalı, bulunan: ${kapsanan.size}`);
 });
+
+// ---- Konuşma Stüdyosu (4 Modül) ----
+test('konusma.json: Shadowing (24), Refleks (40+40+20), Telaffuz (12) ve 4/3/2 (12+6) verileri eksiksiz ve benzersiz', () => {
+  const kn = JSON.parse(oku('site/veri/konusma.json'));
+  assert.ok(Array.isArray(kn.shadowing) && kn.shadowing.length >= 24);
+  for (const s of ['A2', 'B1', 'B2', 'C1']) {
+    assert.ok(kn.shadowing.filter((p) => p.seviye === s).length >= 5, `${s} shadowing eksik`);
+  }
+  const idler = new Set();
+  for (const p of kn.shadowing) {
+    assert.ok(p.id && /^[a-z0-9-]+$/.test(p.id) && !idler.has(p.id), `shadowing id: ${p.id}`);
+    idler.add(p.id);
+    assert.ok(p.baslik && p.trBaslik && p.kategori && p.sureSn >= 20);
+    assert.ok(Array.isArray(p.cumleler) && p.cumleler.length >= 4, `${p.id} cumleler`);
+    for (const c of p.cumleler) assert.ok(c.en && c.isaretli && c.tr, `${p.id} cumle`);
+    assert.ok(Array.isArray(p.anahtarKaliplar) && p.anahtarKaliplar.length >= 2, `${p.id} kalıplar`);
+  }
+
+  assert.ok(Array.isArray(kn.refleks?.kurtaricilar) && kn.refleks.kurtaricilar.length >= 20);
+  assert.ok(Array.isArray(kn.refleks?.hizliSorular) && kn.refleks.hizliSorular.length >= 40);
+  assert.ok(Array.isArray(kn.refleks?.sozluCeviri) && kn.refleks.sozluCeviri.length >= 40);
+  for (const q of kn.refleks.hizliSorular) {
+    assert.ok(q.id && !idler.has(q.id), `refleks soru id: ${q.id}`);
+    idler.add(q.id);
+    assert.ok(q.seviye && q.soru && q.tr && q.ornekBaslangic && q.takipSorusu);
+  }
+  for (const c of kn.refleks.sozluCeviri) {
+    assert.ok(c.id && !idler.has(c.id), `sözlü çeviri id: ${c.id}`);
+    idler.add(c.id);
+    assert.ok(c.seviye && c.tr && c.hedef && c.tuzak);
+  }
+
+  assert.ok(Array.isArray(kn.telaffuz?.minimalCiftler) && kn.telaffuz.minimalCiftler.length >= 12);
+  for (const g of kn.telaffuz.minimalCiftler) {
+    assert.ok(g.id && !idler.has(g.id), `telaffuz id: ${g.id}`);
+    idler.add(g.id);
+    assert.ok(g.baslik && g.ipa && g.turkceTuzak && g.altinKural);
+    assert.ok(Array.isArray(g.ciftler) && g.ciftler.length >= 4, `${g.id} ciftler`);
+    assert.ok(Array.isArray(g.okumaCumleleri) && g.okumaCumleleri.length >= 3, `${g.id} okumaCumleleri`);
+  }
+
+  assert.ok(Array.isArray(kn.akicilik?.konular432) && kn.akicilik.konular432.length >= 12);
+  assert.ok(Array.isArray(kn.akicilik?.senaryoAnaliz) && kn.akicilik.senaryoAnaliz.length >= 6);
+  assert.equal(kn.akicilik?.rubrikOlcutleri?.length, 5);
+});

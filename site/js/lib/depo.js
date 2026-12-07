@@ -59,6 +59,19 @@ export function bosDurum() {
       senaryolar: {},
       ogrenilen: {},
     },
+    // Konuşma Stüdyosu (Shadowing, Refleks, Telaffuz, 4/3/2 & Analiz — ses kaydı asla saklanmaz)
+    konusma: {
+      shadowing: {},
+      refleks: {
+        soruSayi: 0,
+        ceviriDogru: 0,
+        ceviriToplam: 0,
+        tamamlananlar: {},
+      },
+      telaffuz: {},
+      akicilik: [],
+      analizler: [],
+    },
     // Dizi seçimi, özel diziler, haftalık bölüm özelleştirme ve serbest izleme günlüğü
     diziler: {
       aktifDiziId: 'the-good-place',
@@ -242,6 +255,34 @@ export function gocEt(ham) {
     }
     if (ham.is.ogrenilen && typeof ham.is.ogrenilen === 'object') {
       temel.is.ogrenilen = { ...ham.is.ogrenilen };
+    }
+  }
+  if (ham.konusma && typeof ham.konusma === 'object') {
+    if (ham.konusma.shadowing && typeof ham.konusma.shadowing === 'object') {
+      temel.konusma.shadowing = { ...ham.konusma.shadowing };
+    }
+    if (ham.konusma.refleks && typeof ham.konusma.refleks === 'object') {
+      if (typeof ham.konusma.refleks.soruSayi === 'number' && ham.konusma.refleks.soruSayi >= 0) {
+        temel.konusma.refleks.soruSayi = ham.konusma.refleks.soruSayi;
+      }
+      if (typeof ham.konusma.refleks.ceviriDogru === 'number' && ham.konusma.refleks.ceviriDogru >= 0) {
+        temel.konusma.refleks.ceviriDogru = ham.konusma.refleks.ceviriDogru;
+      }
+      if (typeof ham.konusma.refleks.ceviriToplam === 'number' && ham.konusma.refleks.ceviriToplam >= 0) {
+        temel.konusma.refleks.ceviriToplam = ham.konusma.refleks.ceviriToplam;
+      }
+      if (ham.konusma.refleks.tamamlananlar && typeof ham.konusma.refleks.tamamlananlar === 'object') {
+        temel.konusma.refleks.tamamlananlar = { ...ham.konusma.refleks.tamamlananlar };
+      }
+    }
+    if (ham.konusma.telaffuz && typeof ham.konusma.telaffuz === 'object') {
+      temel.konusma.telaffuz = { ...ham.konusma.telaffuz };
+    }
+    if (Array.isArray(ham.konusma.akicilik)) {
+      temel.konusma.akicilik = ham.konusma.akicilik.map((x) => ({ ...x }));
+    }
+    if (Array.isArray(ham.konusma.analizler)) {
+      temel.konusma.analizler = ham.konusma.analizler.map((x) => ({ ...x }));
     }
   }
   if (ham.diziler && typeof ham.diziler === 'object') {
