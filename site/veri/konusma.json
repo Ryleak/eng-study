@@ -1,0 +1,3273 @@
+{
+  "surum": 2,
+  "shadowing": [
+    {
+      "id": "sh-a2-sabah-kahvesi",
+      "seviye": "A2",
+      "kategori": "Günlük Yaşam",
+      "baslik": "A Calm Morning Routine",
+      "trBaslik": "Sakin Bir Sabah Rutini",
+      "sureSn": 35,
+      "odak": "Geniş zaman vurgusu ve doğal duraklar",
+      "cumleler": [
+        {
+          "en": "I usually wake up around seven, even on weekends.",
+          "isaretli": "I *usually* wake *up* / around *seven*, / *even* on *weekends*.",
+          "tr": "Genellikle yedi civarı uyanırım, hafta sonları bile.",
+          "baglama": "wake up → way-kup (ünsüz + ünlü bağlanır)"
+        },
+        {
+          "en": "Before checking my phone, I drink a large glass of water.",
+          "isaretli": "Before *checking* my *phone*, / I *drink* a *large* glass of *water*.",
+          "tr": "Telefonuma bakmadan önce büyük bir bardak su içerim.",
+          "baglama": "glass of → gla-səv ('of' zayıf okunur)"
+        },
+        {
+          "en": "Then I make some fresh coffee and open the window for a minute.",
+          "isaretli": "Then I *make* some *fresh* coffee / and *open* the *window* / for a *minute*.",
+          "tr": "Sonra taze kahve yaparım ve bir dakikalığına pencereyi açarım.",
+          "baglama": "for a → fə-rə (hızlı ve yumuşak geçiş)"
+        },
+        {
+          "en": "Those quiet ten minutes help me start the day with a clear head.",
+          "isaretli": "Those *quiet* ten *minutes* / *help* me start the *day* / with a *clear* head.",
+          "tr": "O sessiz on dakika güne berrak bir zihinle başlamama yardımcı olur.",
+          "baglama": "with a → wi-thə"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "start the day with a clear head",
+          "tr": "güne berrak bir zihinle başlamak"
+        },
+        {
+          "en": "before checking my phone",
+          "tr": "telefonuma bakmadan önce"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-kafe-siparis",
+      "seviye": "A2",
+      "kategori": "Günlük Yaşam",
+      "baslik": "Ordering at a Busy Cafe",
+      "trBaslik": "Kalabalık Bir Kafede Sipariş",
+      "sureSn": 32,
+      "odak": "Kibar soru tonlaması ve 'could I / would you' ritmi",
+      "cumleler": [
+        {
+          "en": "Hi there, could I get a medium oat milk latte to go, please?",
+          "isaretli": "*Hi* there, / could I *get* a *medium* oat milk *latte* / to *go*, please?",
+          "tr": "Merhaba, paket olarak orta boy yulaf sütlü bir latte alabilir miyim lütfen?",
+          "baglama": "could I → ku-day (tek parça gibi akıt)"
+        },
+        {
+          "en": "Also, do you have anything warm to eat right now?",
+          "isaretli": "*Also*, / do you *have* anything *warm* to *eat* / right *now*?",
+          "tr": "Ayrıca şu an sıcak yiyecek bir şeyiniz var mı?",
+          "baglama": "do you → d'ya / du-yuh"
+        },
+        {
+          "en": "That cheese croissant looks great, I will take one of those as well.",
+          "isaretli": "That *cheese* croissant looks *great*, / I'll *take* *one* of those as *well*.",
+          "tr": "Şu peynirli kruvasan harika görünüyor, ondan da bir tane alacağım.",
+          "baglama": "one of → wa-nəv"
+        },
+        {
+          "en": "No need to heat it up, I am going to eat it in the park.",
+          "isaretli": "*No* need to *heat* it *up*, / I'm *going* to *eat* it / in the *park*.",
+          "tr": "Isıtmanıza gerek yok, parkta yiyeceğim.",
+          "baglama": "heat it up → hee-di-dup"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "could I get ... to go",
+          "tr": "paket olarak ... alabilir miyim"
+        },
+        {
+          "en": "no need to heat it up",
+          "tr": "ısıtmanıza gerek yok"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-hafta-sonu-plan",
+      "seviye": "A2",
+      "kategori": "Hikâye Anlatımı",
+      "baslik": "An Unexpected Rainy Saturday",
+      "trBaslik": "Beklenmedik Yağmurlu Bir Cumartesi",
+      "sureSn": 36,
+      "odak": "Geçmiş zaman (-ed) sonları ve hikâye ritmi",
+      "cumleler": [
+        {
+          "en": "Last Saturday, we planned to go for a long walk by the sea.",
+          "isaretli": "*Last* Saturday, / we *planned* to *go* / for a *long* walk by the *sea*.",
+          "tr": "Geçen Cumartesi deniz kenarında uzun bir yürüyüş yapmayı planladık.",
+          "baglama": "planned → /plænd/ ('d' sesi, 'plan-ned' değil)"
+        },
+        {
+          "en": "We packed some snacks and walked out of the building around noon.",
+          "isaretli": "We *packed* some *snacks* / and *walked* out of the *building* / around *noon*.",
+          "tr": "Biraz atıştırmalık hazırladık ve öğlen civarı binadan çıktık.",
+          "baglama": "packed & walked → sonu /t/ sesiyle biter"
+        },
+        {
+          "en": "Five minutes later, it suddenly started pouring with rain.",
+          "isaretli": "*Five* minutes *later*, / it *suddenly* started *pouring* with *rain*.",
+          "tr": "Beş dakika sonra aniden bardaktan boşanırcasına yağmur başladı.",
+          "baglama": "started → /ˈstɑːrtɪd/ ('t' sonrası -id)"
+        },
+        {
+          "en": "We ended up sitting in a tiny bookstore and laughing for two hours.",
+          "isaretli": "We *ended* up *sitting* in a *tiny* bookstore / and *laughing* for *two* hours.",
+          "tr": "Sonunda küçücük bir kitapçıda oturup iki saat boyunca güldük.",
+          "baglama": "ended up → en-di-dup"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "it started pouring with rain",
+          "tr": "bardaktan boşanırcasına yağmur başladı"
+        },
+        {
+          "en": "we ended up sitting in...",
+          "tr": "sonunda kendimizi ... otururken bulduk"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-uzaktan-calisma",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Finding Balance While Working Remotely",
+      "trBaslik": "Uzaktan Çalışırken Denge Kurmak",
+      "sureSn": 42,
+      "odak": "Karşıtlık bağlaçları (however / on the other hand) vurgusu",
+      "cumleler": [
+        {
+          "en": "Working from home saves me almost two hours of commuting every single day.",
+          "isaretli": "*Working* from *home* / *saves* me almost *two* hours of *commuting* / every *single* day.",
+          "tr": "Evden çalışmak bana her gün neredeyse iki saatlik yol süresi kazandırıyor.",
+          "baglama": "saves me → iki kelime arasında durma"
+        },
+        {
+          "en": "On the other hand, it can be surprisingly hard to switch off after six.",
+          "isaretli": "On the *other* hand, / it can be *surprisingly* *hard* / to *switch* off after *six*.",
+          "tr": "Öte yandan, saat altıdan sonra işten kopmak şaşırtıcı derecede zor olabiliyor.",
+          "baglama": "switch off → swi-choff"
+        },
+        {
+          "en": "Because my desk is right next to my sofa, work always feels within reach.",
+          "isaretli": "Because my *desk* is right *next* to my *sofa*, / *work* always feels within *reach*.",
+          "tr": "Masam tam koltuğumun yanında olduğu için iş hep elimin altında hissediliyor.",
+          "baglama": "right next to → 't' yumuşar"
+        },
+        {
+          "en": "So I created a simple rule: once I close my laptop, I go outside for twenty minutes.",
+          "isaretli": "So I *created* a *simple* rule: / once I *close* my *laptop*, / I go *outside* for *twenty* minutes.",
+          "tr": "Bu yüzden basit bir kural koydum: bilgisayarımı kapattığım an yirmi dakikalığına dışarı çıkıyorum.",
+          "baglama": "once I → wan-say"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "hard to switch off",
+          "tr": "işten/stresten kopması zor"
+        },
+        {
+          "en": "within reach",
+          "tr": "elin altında / ulaşılabilir mesafede"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-toplanti-guncelleme",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "A Clear Stand-Up Update",
+      "trBaslik": "Net Bir Günlük Toplantı Özeti",
+      "sureSn": 40,
+      "odak": "Kısa ve öz iş temposu, sayısal/zaman vurgusu",
+      "cumleler": [
+        {
+          "en": "Quick update from my side before we move on to the next item.",
+          "isaretli": "*Quick* update from *my* side / before we *move* on to the *next* item.",
+          "tr": "Bir sonraki maddeye geçmeden önce benden kısa bir güncelleme.",
+          "baglama": "move on → moo-von"
+        },
+        {
+          "en": "Yesterday I wrapped up the onboarding screen and sent it over for review.",
+          "isaretli": "*Yesterday* I *wrapped* up the *onboarding* screen / and *sent* it over for *review*.",
+          "tr": "Dün başlangıç ekranını bitirdim ve inceleme için gönderdim.",
+          "baglama": "wrapped up → rap-tup; sent it → sen-dit"
+        },
+        {
+          "en": "I ran into a small layout bug on smaller phones, so I am fixing that this morning.",
+          "isaretli": "I *ran* into a *small* layout *bug* / on *smaller* phones, / so I'm *fixing* that this *morning*.",
+          "tr": "Küçük telefonlarda ufak bir yerleşim hatasına rastladım, bu sabah onu düzeltiyorum.",
+          "baglama": "ran into → ra-nin-too"
+        },
+        {
+          "en": "If everything goes smoothly, we should be ready to test by three o'clock.",
+          "isaretli": "If *everything* goes *smoothly*, / we should be *ready* to *test* / by *three* o'clock.",
+          "tr": "Her şey yolunda giderse saat üç gibi teste hazır olmalıyız.",
+          "baglama": "three o'clock → /θriː/ dil dişlerin arasında"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "quick update from my side",
+          "tr": "benden kısa bir güncelleme"
+        },
+        {
+          "en": "ran into a small bug",
+          "tr": "küçük bir hataya rastladım"
+        },
+        {
+          "en": "if everything goes smoothly",
+          "tr": "her şey yolunda giderse"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-dil-ogrenme",
+      "seviye": "B1",
+      "kategori": "Fikir & Yorum",
+      "baslik": "Why Speaking Feels Scary at First",
+      "trBaslik": "Konuşmak Başta Neden Korkutucu Gelir?",
+      "sureSn": 44,
+      "odak": "Düşünce grupları ve vurguyla ikna edici ton",
+      "cumleler": [
+        {
+          "en": "Most learners can understand far more English than they can actually speak.",
+          "isaretli": "*Most* learners can *understand* / far *more* English / than they can *actually* *speak*.",
+          "tr": "Çoğu öğrenci aslında konuşabildiğinden çok daha fazla İngilizce anlayabilir.",
+          "baglama": "far more → karşılaştırmada vurgu 'far' üzerinde"
+        },
+        {
+          "en": "The problem is rarely grammar; it is the habit of editing every sentence in your head.",
+          "isaretli": "The *problem* is *rarely* grammar; / it's the *habit* of *editing* every *sentence* / in your *head*.",
+          "tr": "Sorun nadiren gramerdir; asıl mesele her cümleyi kafanda düzeltme alışkanlığıdır.",
+          "baglama": "habit of → ha-bi-dəv"
+        },
+        {
+          "en": "By the time you build a perfect sentence, the conversation has already moved on.",
+          "isaretli": "By the *time* you build a *perfect* sentence, / the *conversation* has *already* moved *on*.",
+          "tr": "Kusursuz bir cümle kurana kadar sohbet çoktan başka yere geçmiştir.",
+          "baglama": "moved on → moov-don"
+        },
+        {
+          "en": "That is why speaking imperfectly out loud beats studying silently for hours.",
+          "isaretli": "*That's* why speaking *imperfectly* out *loud* / *beats* studying *silently* for *hours*.",
+          "tr": "İşte bu yüzden kusurlu da olsa sesli konuşmak, saatlerce sessizce çalışmaktan üstündür.",
+          "baglama": "out loud → tek vurgu grubu"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "far more ... than",
+          "tr": "...'den çok daha fazla"
+        },
+        {
+          "en": "by the time you...",
+          "tr": "sen ... yapana kadar"
+        }
+      ]
+    },
+    {
+      "id": "sh-b2-bildirim-yorgunlugu",
+      "seviye": "B2",
+      "kategori": "Fikir & Yorum",
+      "baslik": "The Hidden Cost of Constant Notifications",
+      "trBaslik": "Sürekli Bildirimlerin Gizli Bedeli",
+      "sureSn": 48,
+      "odak": "Akademik olmayan ama akıcı B2 argüman ritmi",
+      "cumleler": [
+        {
+          "en": "We tend to think a five-second glance at our phone barely interrupts our focus.",
+          "isaretli": "We *tend* to think / a *five*-second glance at our *phone* / *barely* interrupts our *focus*.",
+          "tr": "Telefonumuza beş saniyelik bir bakışın odağımızı neredeyse hiç bölmediğini düşünme eğilimindeyiz.",
+          "baglama": "tend to → ten-tə"
+        },
+        {
+          "en": "In reality, your brain takes several minutes to get back into deep thinking.",
+          "isaretli": "In *reality*, / your *brain* takes *several* minutes / to get *back* into *deep* thinking.",
+          "tr": "Gerçekte beynin derin düşünmeye geri dönmesi birkaç dakika sürer.",
+          "baglama": "get back into → ge-bæ-kin-too"
+        },
+        {
+          "en": "What makes it trickier is that we rarely notice how tired those tiny switches make us.",
+          "isaretli": "What *makes* it *trickier* / is that we *rarely* notice / how *tired* those tiny *switches* make us.",
+          "tr": "Bunu daha kurnaz kılan şey, o minik geçişlerin bizi ne kadar yorduğunu nadiren fark etmemizdir.",
+          "baglama": "make us → may-kəs"
+        },
+        {
+          "en": "Turning off non-essential alerts for just two hours a day can feel like getting a brand-new brain.",
+          "isaretli": "*Turning* off non-essential *alerts* / for just *two* hours a *day* / can *feel* like getting a *brand*-new *brain*.",
+          "tr": "Günde sadece iki saatliğine gereksiz bildirimleri kapatmak yepyeni bir beyne kavuşmak gibi hissettirebilir.",
+          "baglama": "hours a day → aw-ərz-ə-day"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "we tend to think",
+          "tr": "... düşünme eğilimindeyiz"
+        },
+        {
+          "en": "what makes it trickier is that...",
+          "tr": "işi zorlaştıran şey şu ki..."
+        }
+      ]
+    },
+    {
+      "id": "sh-b2-mulakat-star",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Handling a Tight Deadline (STAR Answer)",
+      "trBaslik": "Sıkı Bir Teslim Tarihini Yönetmek (Mülakat)",
+      "sureSn": 50,
+      "odak": "Özgüvenli tonlama, sebep-sonuç geçişleri",
+      "cumleler": [
+        {
+          "en": "A few months ago, a key client moved our launch date forward by an entire week.",
+          "isaretli": "A *few* months ago, / a *key* client moved our *launch* date *forward* / by an *entire* *week*.",
+          "tr": "Birkaç ay önce önemli bir müşteri lansman tarihimizi tam bir hafta öne çekti.",
+          "baglama": "by an entire → bay-ən-en-tire"
+        },
+        {
+          "en": "Instead of panicking and cutting corners, I sat down with the team to reprioritize.",
+          "isaretli": "*Instead* of panicking and *cutting* corners, / I *sat* down with the *team* / to *reprioritize*.",
+          "tr": "Panikleyip işten kısmak yerine, öncelikleri yeniden sıralamak için ekiple masaya oturdum.",
+          "baglama": "instead of → in-ste-dəv"
+        },
+        {
+          "en": "We separated the must-have features from the nice-to-haves and shared a clear timeline with the client.",
+          "isaretli": "We *separated* the *must*-have features / from the *nice*-to-haves / and *shared* a *clear* timeline with the *client*.",
+          "tr": "Olmazsa olmaz özellikleri olsa iyi olur dediklerimizden ayırdık ve müşteriyle net bir takvim paylaştık.",
+          "baglama": "must-have / nice-to-haves → bileşik sıfatlarda ilk kelime vurgulu"
+        },
+        {
+          "en": "Not only did we ship on time, but the client also praised how transparent the process felt.",
+          "isaretli": "Not *only* did we *ship* on *time*, / but the *client* also *praised* / how *transparent* the *process* felt.",
+          "tr": "Sadece zamanında teslim etmekle kalmadık, müşteri sürecin ne kadar şeffaf hissettirdiğini de övdü.",
+          "baglama": "ship on time → shi-pon-time"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "cutting corners",
+          "tr": "kaliteden ödün verip kestirme yola gitmek"
+        },
+        {
+          "en": "not only did we ... but also ...",
+          "tr": "sadece ... değil aynı zamanda ..."
+        }
+      ]
+    },
+    {
+      "id": "sh-b2-sehir-tasarimi",
+      "seviye": "B2",
+      "kategori": "Fikir & Yorum",
+      "baslik": "Why Walkable Streets Change Mood",
+      "trBaslik": "Yürünebilir Sokaklar Ruh Hâlini Neden Değiştirir?",
+      "sureSn": 46,
+      "odak": "Doğal betimleme ve yumuşak geçişler",
+      "cumleler": [
+        {
+          "en": "Have you ever noticed how differently you feel in a neighborhood built for people rather than cars?",
+          "isaretli": "Have you *ever* noticed / how *differently* you *feel* / in a *neighborhood* built for *people* rather than *cars*?",
+          "tr": "Arabalardan çok insanlar için tasarlanmış bir mahallede ne kadar farklı hissettiğini hiç fark ettin mi?",
+          "baglama": "Have you ever → ha-vyoo-e-ver"
+        },
+        {
+          "en": "When sidewalks are wide and shaded by trees, everyday errands stop feeling like a chore.",
+          "isaretli": "When *sidewalks* are *wide* and *shaded* by *trees*, / everyday *errands* / stop *feeling* like a *chore*.",
+          "tr": "Kaldırımlar geniş ve ağaçlarla gölgeli olduğunda günlük işler angarya gibi gelmekten çıkar.",
+          "baglama": "feel like a → fee-lay-kə"
+        },
+        {
+          "en": "You bump into neighbors, notice small local shops, and naturally slow down your pace.",
+          "isaretli": "You *bump* into *neighbors*, / notice *small* local *shops*, / and *naturally* slow *down* your *pace*.",
+          "tr": "Komşularla karşılaşırsın, küçük yerel dükkânları fark edersin ve doğal olarak temponu düşürürsün.",
+          "baglama": "bump into → bum-pin-too"
+        },
+        {
+          "en": "Good urban design is not a luxury; it quietly shapes our daily mental health.",
+          "isaretli": "*Good* urban *design* is *not* a *luxury*; / it *quietly* shapes / our *daily* mental *health*.",
+          "tr": "İyi şehir tasarımı bir lüks değildir; günlük ruh sağlığımızı sessizce şekillendirir.",
+          "baglama": "not a → no-də (Amerikan aksanında flap t)"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "bump into someone",
+          "tr": "biriyle tesadüfen karşılaşmak"
+        },
+        {
+          "en": "stop feeling like a chore",
+          "tr": "angarya gibi gelmekten çıkmak"
+        }
+      ]
+    },
+    {
+      "id": "sh-c1-yapay-zeka-yaraticilik",
+      "seviye": "C1",
+      "kategori": "Fikir & Yorum",
+      "baslik": "Taste vs. Speed in the Age of AI",
+      "trBaslik": "Yapay Zekâ Çağında Hız mı, Zevk mi?",
+      "sureSn": 52,
+      "odak": "Nüanslı C1 tonlama, zıtlık vurgusu ve ölçülü tempo",
+      "cumleler": [
+        {
+          "en": "As generating content becomes practically effortless, speed itself is losing its competitive edge.",
+          "isaretli": "As *generating* content becomes *practically* effortless, / *speed* itself / is *losing* its competitive *edge*.",
+          "tr": "İçerik üretmek neredeyse zahmetsiz hâle geldikçe, hızın kendisi rekabet avantajını yitiriyor.",
+          "baglama": "competitive edge → 'e' üzerinde net vurgu"
+        },
+        {
+          "en": "Anyone can now produce ten polished drafts in a matter of seconds.",
+          "isaretli": "*Anyone* can now *produce* / *ten* polished *drafts* / in a *matter* of *seconds*.",
+          "tr": "Artık herkes saniyeler içinde on tane cilalı taslak üretebiliyor.",
+          "baglama": "in a matter of → i-nə-mæ-də-rəv"
+        },
+        {
+          "en": "What remains genuinely scarce is editorial judgment: knowing what to cut and why it matters.",
+          "isaretli": "What *remains* genuinely *scarce* / is editorial *judgment*: / *knowing* what to *cut* / and *why* it *matters*.",
+          "tr": "Gerçekten kıt kalmaya devam eden şey editoryal yargıdır: neyin çıkarılacağını ve neden önemli olduğunu bilmek.",
+          "baglama": "what to cut → 't'ler birleşir"
+        },
+        {
+          "en": "In that sense, automation does not erase human taste; it puts a much brighter spotlight on it.",
+          "isaretli": "In *that* sense, / *automation* does not *erase* human *taste*; / it puts a *much* brighter *spotlight* on it.",
+          "tr": "Bu anlamda otomasyon insan zevkini silmiyor; üzerine çok daha parlak bir spot ışığı tutuyor.",
+          "baglama": "spotlight on it → spot-lay-do-nit"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "in a matter of seconds",
+          "tr": "saniyeler içinde"
+        },
+        {
+          "en": "what remains genuinely scarce is...",
+          "tr": "gerçekten kıt kalan şey..."
+        }
+      ]
+    },
+    {
+      "id": "sh-c1-diplomatik-itiraz",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Pushing Back Without Burning Bridges",
+      "trBaslik": "Köprüleri Yakmadan İtiraz Etmek",
+      "sureSn": 50,
+      "odak": "Yumuşatma (hedging) ve profesyonel sakin tonlama",
+      "cumleler": [
+        {
+          "en": "I completely see the appeal of launching earlier to capture seasonal demand.",
+          "isaretli": "I *completely* see the *appeal* / of *launching* earlier / to *capture* seasonal *demand*.",
+          "tr": "Sezonluk talebi yakalamak için daha erken çıkmanın cazibesini tamamen anlıyorum.",
+          "baglama": "see the appeal → ünlü+ünlü yumuşak geçiş"
+        },
+        {
+          "en": "My only hesitation is that skipping user testing could cost us far more in support later.",
+          "isaretli": "My *only* hesitation / is that *skipping* user *testing* / could *cost* us far *more* in support *later*.",
+          "tr": "Tek tereddüdüm, kullanıcı testini atlamanın bize sonradan destek tarafında çok daha pahalıya patlayabileceği.",
+          "baglama": "cost us → kos-təs"
+        },
+        {
+          "en": "What if we compromise by releasing a pilot to five percent of users first?",
+          "isaretli": "*What* if we *compromise* / by *releasing* a *pilot* / to *five* percent of *users* first?",
+          "tr": "Önce kullanıcıların yüzde beşine bir pilot sürüm açarak orta yolu bulsak nasıl olur?",
+          "baglama": "What if → wha-dif"
+        },
+        {
+          "en": "That way, we gather real feedback within forty-eight hours without risking our core reputation.",
+          "isaretli": "*That* way, / we *gather* real *feedback* within *forty*-eight hours / without *risking* our *core* reputation.",
+          "tr": "Böylece temel itibarımızı riske atmadan kırk sekiz saat içinde gerçek geri bildirim toplamış oluruz.",
+          "baglama": "without risking → 't' yumuşak tutulur"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "my only hesitation is that...",
+          "tr": "tek tereddüdüm şu ki..."
+        },
+        {
+          "en": "what if we compromise by...",
+          "tr": "... yaparak orta yolu bulsak nasıl olur?"
+        }
+      ]
+    },
+    {
+      "id": "sh-c1-hikaye-yolculuk",
+      "seviye": "C1",
+      "kategori": "Hikâye Anlatımı",
+      "baslik": "Missing the Last Ferry",
+      "trBaslik": "Son Vapuru Kaçırmak",
+      "sureSn": 48,
+      "odak": "Hikâye gerilimi, durak kullanımı ve anlatı akışı",
+      "cumleler": [
+        {
+          "en": "I watched the ferry pull away from the pier with my backpack half-zipped and a lukewarm tea in hand.",
+          "isaretli": "I *watched* the *ferry* pull *away* from the *pier* / with my *backpack* half-*zipped* / and a *lukewarm* tea in *hand*.",
+          "tr": "Sırt çantamın fermuarı yarı açık, elimde ılık bir çayla vapurun iskeleden uzaklaşmasını izledim.",
+          "baglama": "pull away → pu-lə-way"
+        },
+        {
+          "en": "At first, I was annoyed at myself for misreading the winter timetable.",
+          "isaretli": "At *first*, / I was *annoyed* at my*self* / for *misreading* the *winter* timetable.",
+          "tr": "Başta kış tarifesini yanlış okuduğum için kendime kızdım.",
+          "baglama": "annoyed at → ə-noy-dæt"
+        },
+        {
+          "en": "Yet ten minutes later, the harbor went completely still and the city lights mirrored across the water.",
+          "isaretli": "*Yet* ten minutes *later*, / the *harbor* went *completely* *still* / and the *city* lights *mirrored* across the *water*.",
+          "tr": "Yine de on dakika sonra liman tamamen duruldu ve şehir ışıkları suyun üzerinde yansıdı.",
+          "baglama": "across the → ə-kros-thə"
+        },
+        {
+          "en": "Oddly enough, that unplanned hour ended up being the calmest part of my entire trip.",
+          "isaretli": "*Oddly* enough, / that *unplanned* hour / ended *up* being the *calmest* part / of my *entire* *trip*.",
+          "tr": "Tuhaftır ki, o plansız saat tüm seyahatimin en huzurlu kısmı oldu.",
+          "baglama": "oddly enough → o-dlee-ə-nuf"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "oddly enough",
+          "tr": "tuhaftır ki / ilginç bir şekilde"
+        },
+        {
+          "en": "pull away from the pier",
+          "tr": "iskeleden ayrılmak / uzaklaşmak"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-restoran-sorun",
+      "seviye": "A2",
+      "kategori": "Günlük Yaşam",
+      "baslik": "Politely Fixing a Restaurant Order",
+      "trBaslik": "Restoranda Yanlış Siparişi Kibarca Düzeltme",
+      "sureSn": 36,
+      "odak": "Kibar itiraz tonlaması ve \"sorry / actually\" yumuşatması",
+      "cumleler": [
+        {
+          "en": "Excuse me, sorry to bother you, I think there was a small mix-up with my order.",
+          "isaretli": "Ex*cuse* me, / *sorry* to *bother* you, / I *think* there was a *small* mix-up with my *order*.",
+          "tr": "Affedersiniz, rahatsız ettiğim için üzgünüm, siparişimde küçük bir karışıklık oldu sanırım.",
+          "baglama": "mix-up with → mik-sup-with"
+        },
+        {
+          "en": "I actually asked for the grilled chicken without any sauce on top.",
+          "isaretli": "I *actually* *asked* for the *grilled* chicken / without *any* sauce on *top*.",
+          "tr": "Aslında ızgara tavuğu üzerinde hiç sos olmadan istemiştim.",
+          "baglama": "asked for → æskt-fər (tek hece)"
+        },
+        {
+          "en": "No rush at all, would it be possible to swap it for a plain one?",
+          "isaretli": "*No* rush at *all*, / would it be *possible* to *swap* it / for a *plain* one?",
+          "tr": "Hiç acele yok, sade olanla değiştirmek mümkün mü acaba?",
+          "baglama": "at all → ə-tall; swap it → swa-pit"
+        },
+        {
+          "en": "Thank you so much, I really appreciate your help.",
+          "isaretli": "*Thank* you *so* much, / I *really* ap*preciate* your *help*.",
+          "tr": "Çok teşekkür ederim, yardımınız için gerçekten minnettarım.",
+          "baglama": "Thank you → /θæŋk/ dil dişlerin arasında"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "there was a small mix-up",
+          "tr": "küçük bir karışıklık oldu"
+        },
+        {
+          "en": "would it be possible to swap it",
+          "tr": "değiştirmek mümkün mü acaba"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-havaalani-pasaport",
+      "seviye": "A2",
+      "kategori": "Seyahat & Ulaşım",
+      "baslik": "At Airport Check-In & Boarding",
+      "trBaslik": "Havaalanı Check-In ve Bagaj Teslimi",
+      "sureSn": 35,
+      "odak": "Kısa net seyahat cümleleri ve sayı/kapı vurgusu",
+      "cumleler": [
+        {
+          "en": "Good morning, here is my passport and my booking confirmation.",
+          "isaretli": "Good *morning*, / *here* is my *passport* / and my *booking* confirmation.",
+          "tr": "Günaydın, işte pasaportum ve rezervasyon onayım.",
+          "baglama": "here is → hee-riz"
+        },
+        {
+          "en": "I have one checked bag and this small backpack to carry on.",
+          "isaretli": "I have *one* checked *bag* / and this *small* backpack / to *carry* *on*.",
+          "tr": "Bir adet kayıtlı valizim ve kabine alacağım bu küçük sırt çantam var.",
+          "baglama": "checked → /tʃekt/ (/t/ ile biter)"
+        },
+        {
+          "en": "If there is a window seat still open, I would love to sit by the window.",
+          "isaretli": "If there is a *window* seat still *open*, / I would *love* to *sit* by the *window*.",
+          "tr": "Hâlâ boş pencere kenarı koltuk varsa pencere kenarında oturmayı çok isterim.",
+          "baglama": "still open → sti-lo-pən"
+        },
+        {
+          "en": "Could you tell me which gate the flight boards from and what time?",
+          "isaretli": "Could you *tell* me / which *gate* the *flight* boards from / and *what* *time*?",
+          "tr": "Uçağın hangi kapıdan ve saat kaçta binişe geçeceğini söyleyebilir misiniz?",
+          "baglama": "Could you → ku-joo"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "checked bag / carry-on",
+          "tr": "kayıtlı bagaj / kabin bagajı"
+        },
+        {
+          "en": "if there is a window seat still open",
+          "tr": "hâlâ boş pencere kenarı koltuk varsa"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-otel-checkin",
+      "seviye": "A2",
+      "kategori": "Seyahat & Ulaşım",
+      "baslik": "Checking Into a Hotel & Asking for Help",
+      "trBaslik": "Otel Check-In ve Oda İsteği",
+      "sureSn": 36,
+      "odak": "Otel kalıpları ve kibar soru ritmi",
+      "cumleler": [
+        {
+          "en": "Hi, I have a reservation for three nights under my last name.",
+          "isaretli": "*Hi*, / I have a *reservation* for *three* nights / under my *last* *name*.",
+          "tr": "Merhaba, soyadım adına üç gecelik bir rezervasyonum var.",
+          "baglama": "three nights → /θriː/ dil diş arasında"
+        },
+        {
+          "en": "Is breakfast included in the rate, and what hours is it served?",
+          "isaretli": "Is *breakfast* in*cluded* in the *rate*, / and what *hours* is it *served*?",
+          "tr": "Kahvaltı fiyata dâhil mi ve hangi saatlerde servis ediliyor?",
+          "baglama": "is it → i-zit"
+        },
+        {
+          "en": "Also, if you have a quiet room away from the street, that would be wonderful.",
+          "isaretli": "*Also*, / if you have a *quiet* room / a*way* from the *street*, / that would be *wonderful*.",
+          "tr": "Ayrıca caddeden uzak sessiz bir odanız varsa harika olur.",
+          "baglama": "away from → ə-way-frəm"
+        },
+        {
+          "en": "Could we also leave our bags at reception after checkout on Sunday?",
+          "isaretli": "Could we *also* leave our *bags* at re*ception* / after *checkout* on *Sunday*?",
+          "tr": "Pazar günü çıkıştan sonra valizlerimizi resepsiyona bırakabilir miyiz?",
+          "baglama": "leave our → lee-vawr"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "is breakfast included in the rate",
+          "tr": "kahvaltı fiyata dâhil mi"
+        },
+        {
+          "en": "a quiet room away from the street",
+          "tr": "caddeden uzak sessiz bir oda"
+        }
+      ]
+    },
+    {
+      "id": "sh-a2-tanisma-sohbet",
+      "seviye": "A2",
+      "kategori": "Sosyal Sohbet",
+      "baslik": "Warm Small Talk With Someone New",
+      "trBaslik": "Yeni Biriyle Sıcak Tanışma ve Küçük Sohbet",
+      "sureSn": 36,
+      "odak": "Samimi tonlama, karşıya soru paslama",
+      "cumleler": [
+        {
+          "en": "Hey, I do not think we have met yet — I am Deniz, nice to meet you.",
+          "isaretli": "*Hey*, / I don't *think* we've *met* yet — / I'm *Deniz*, *nice* to *meet* you.",
+          "tr": "Selam, henüz tanışmadık sanırım — ben Deniz, tanıştığıma memnun oldum.",
+          "baglama": "meet you → mee-choo"
+        },
+        {
+          "en": "How do you know the host, or is this your first time at this event?",
+          "isaretli": "*How* do you *know* the *host*, / or is this your *first* time at this e*vent*?",
+          "tr": "Ev sahibini nereden tanıyorsun, yoksa bu etkinliğe ilk gelişin mi?",
+          "baglama": "do you → d’ya"
+        },
+        {
+          "en": "That sounds really interesting — how long have you been doing that?",
+          "isaretli": "That sounds *really* *interesting* — / how *long* have you been *doing* that?",
+          "tr": "Kulağa gerçekten ilginç geliyor — ne zamandır bu işi yapıyorsun?",
+          "baglama": "interesting → IN-trəs-ting (3 hece)"
+        },
+        {
+          "en": "It was lovely talking to you, let me grab another drink and catch up later.",
+          "isaretli": "It was *lovely* *talking* to you, / let me *grab* another *drink* / and *catch* up *later*.",
+          "tr": "Seninle sohbet etmek çok güzeldi, bir içecek daha alıp sonra tekrar konuşalım.",
+          "baglama": "catch up → kæ-chup"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "I don't think we've met yet",
+          "tr": "henüz tanışmadık sanırım"
+        },
+        {
+          "en": "catch up later",
+          "tr": "sonra tekrar konuşmak / arayı kapatmak"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-doktor-eczane",
+      "seviye": "B1",
+      "kategori": "Günlük Yaşam",
+      "baslik": "Explaining Symptoms at a Clinic",
+      "trBaslik": "Klinikte veya Eczanede Şikâyet Anlatma",
+      "sureSn": 42,
+      "odak": "Süre bildirme (for / since) ve net şikâyet aktarımı",
+      "cumleler": [
+        {
+          "en": "I have had a sore throat and a mild fever for about three days now.",
+          "isaretli": "I've *had* a *sore* throat / and a *mild* fever / for about *three* days now.",
+          "tr": "Yaklaşık üç gündür boğaz ağrım ve hafif ateşim var.",
+          "baglama": "for about → fə-rə-baut"
+        },
+        {
+          "en": "It gets noticeably worse at night, so I have been struggling to sleep properly.",
+          "isaretli": "It gets *noticeably* *worse* at *night*, / so I've been *struggling* to *sleep* properly.",
+          "tr": "Geceleri belirgin şekilde kötüleşiyor, bu yüzden düzgün uyumakta zorlanıyorum.",
+          "baglama": "worse at → wɜːr-sæt"
+        },
+        {
+          "en": "I am not allergic to any medication, and I have only taken basic painkillers so far.",
+          "isaretli": "I'm *not* al*lergic* to any medi*cation*, / and I've *only* taken *basic* painkillers so *far*.",
+          "tr": "Herhangi bir ilaca alerjim yok, şu ana kadar sadece basit ağrı kesici aldım.",
+          "baglama": "so far → şu ana kadar (vurgu far üzerinde)"
+        },
+        {
+          "en": "Should I take this after meals, and how many days will it take to clear up?",
+          "isaretli": "Should I *take* this after *meals*, / and how many *days* will it *take* to *clear* up?",
+          "tr": "Bunu yemeklerden sonra mı almalıyım ve geçmesi kaç gün sürer?",
+          "baglama": "clear up → klee-rup"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "for about three days now",
+          "tr": "yaklaşık üç gündür"
+        },
+        {
+          "en": "struggling to sleep properly",
+          "tr": "düzgün uyumakta zorlanmak"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-magaza-iade",
+      "seviye": "B1",
+      "kategori": "Günlük Yaşam",
+      "baslik": "Returning an Item Without Friction",
+      "trBaslik": "Mağazada Ürün İadesi veya Değişimi",
+      "sureSn": 40,
+      "odak": "Sakin, net ve hak arayan günlük İngilizce",
+      "cumleler": [
+        {
+          "en": "Hi there, I bought this jacket here last Tuesday and I still have the receipt.",
+          "isaretli": "*Hi* there, / I *bought* this *jacket* here last *Tuesday* / and I *still* have the re*ceipt*.",
+          "tr": "Merhaba, bu ceketi geçen Salı buradan aldım ve fişim hâlâ duruyor.",
+          "baglama": "receipt → /rɪˈsiːt/ (\"p\" sessiz okunur!)"
+        },
+        {
+          "en": "When I tried it on at home, the sleeves felt a bit tighter than I expected.",
+          "isaretli": "When I *tried* it *on* at *home*, / the *sleeves* felt a bit *tighter* than I ex*pected*.",
+          "tr": "Evde denediğimde kolları beklediğimden biraz daha dar geldi.",
+          "baglama": "tried it on → tray-di-don"
+        },
+        {
+          "en": "Do you happen to have the next size up in stock, or could I get a refund?",
+          "isaretli": "Do you *happen* to have the *next* size *up* in *stock*, / or could I *get* a *refund*?",
+          "tr": "Bir büyük bedeni elinizde var mı, yoksa para iadesi alabilir miyim?",
+          "baglama": "size up → say-zup"
+        },
+        {
+          "en": "Putting it back on the original card works perfectly for me, thank you.",
+          "isaretli": "*Putting* it *back* on the o*riginal* card / *works* *perfectly* for me, *thank* you.",
+          "tr": "Asıl kartıma iade edilmesi bana tamamen uyar, teşekkürler.",
+          "baglama": "back on → bæ-kon"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "do you happen to have...",
+          "tr": "elinizde ... bulunur mu acaba"
+        },
+        {
+          "en": "the next size up",
+          "tr": "bir büyük beden"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-toplanti-acilis",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Opening and Guiding a Team Meeting",
+      "trBaslik": "Ekip Toplantısını Açma ve Gündemi Yönetme",
+      "sureSn": 42,
+      "odak": "Yönetici/lider temposu, geçiş kalıpları",
+      "cumleler": [
+        {
+          "en": "Thanks everyone for jumping on quickly — let us dive straight into today’s agenda.",
+          "isaretli": "*Thanks* everyone for *jumping* on *quickly* — / let's *dive* straight into to*day's* a*genda*.",
+          "tr": "Hızlıca katıldığınız için herkese teşekkürler — doğrudan bugünün gündemine geçelim.",
+          "baglama": "jump on → online toplantıya katılmak"
+        },
+        {
+          "en": "Our main goal in the next thirty minutes is to align on the release date and owners.",
+          "isaretli": "Our *main* goal in the next *thirty* minutes / is to a*lign* on the re*lease* date and *owners*.",
+          "tr": "Önümüzdeki otuz dakikada ana hedefimiz çıkış tarihi ve sorumlular konusunda hizalanmak.",
+          "baglama": "align on → ə-lay-non"
+        },
+        {
+          "en": "Before we move on, does anyone have a blocker or question they want to flag?",
+          "isaretli": "Before we *move* on, / does *anyone* have a *blocker* or *question* / they want to *flag*?",
+          "tr": "Devam etmeden önce bir engel ya da soru belirtmek isteyen var mı?",
+          "baglama": "want to → wanna (doğal akışta)"
+        },
+        {
+          "en": "Great, I will send a brief recap with action items right after this call.",
+          "isaretli": "*Great*, / I'll *send* a *brief* recap / with *action* items / right *after* this *call*.",
+          "tr": "Harika, bu görüşmeden hemen sonra aksiyon maddeleriyle kısa bir özet göndereceğim.",
+          "baglama": "right after → ray-dæf-tər"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "align on the release date",
+          "tr": "çıkış tarihinde mutabık kalmak"
+        },
+        {
+          "en": "send a brief recap with action items",
+          "tr": "aksiyon maddeleriyle kısa özet göndermek"
+        }
+      ]
+    },
+    {
+      "id": "sh-b1-arkadas-kahve",
+      "seviye": "B1",
+      "kategori": "Sosyal Sohbet",
+      "baslik": "Catching Up With an Old Friend",
+      "trBaslik": "Eski Bir Arkadaşla Kahvede Hasret Giderme",
+      "sureSn": 42,
+      "odak": "Doğal duygu vurgusu ve günlük kısaltmalar",
+      "cumleler": [
+        {
+          "en": "It has been way too long since we last sat down like this without rushing.",
+          "isaretli": "It's been *way* too *long* / since we *last* sat *down* like this / without *rushing*.",
+          "tr": "Acele etmeden en son böyle oturalı gerçekten çok uzun zaman oldu.",
+          "baglama": "sat down → sæ-down"
+        },
+        {
+          "en": "Honestly, the last few months felt like a blur with work and moving apartments.",
+          "isaretli": "*Honestly*, / the last *few* months felt like a *blur* / with *work* and *moving* a*partments*.",
+          "tr": "Dürüst olmak gerekirse son birkaç ay iş ve taşınma yüzünden göz açıp kapayıncaya kadar geçti.",
+          "baglama": "felt like a → felt-lay-kə"
+        },
+        {
+          "en": "Anyway, enough about me — how are things going with your new project?",
+          "isaretli": "*Anyway*, e*nough* about *me* — / *how* are things *going* / with your *new* *project*?",
+          "tr": "Neyse, benden bu kadar yeter — senin yeni projende işler nasıl gidiyor?",
+          "baglama": "enough about → i-nu-fə-baut"
+        },
+        {
+          "en": "Let us make a pact not to wait another six months before doing this again.",
+          "isaretli": "Let's *make* a *pact* / *not* to wait another *six* months / before *doing* this a*gain*.",
+          "tr": "Bunu tekrar yapmak için bir altı ay daha beklememeye söz verelim.",
+          "baglama": "make a pact → may-kə-pækt"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "felt like a blur",
+          "tr": "göz açıp kapayıncaya kadar / bulanık geçti"
+        },
+        {
+          "en": "enough about me",
+          "tr": "benden bu kadar yeter"
+        }
+      ]
+    },
+    {
+      "id": "sh-b2-gecikme-bildirimi",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Flagging a Project Delay Proactively",
+      "trBaslik": "Proje Gecikmesini Panik Yapmadan Bildirme",
+      "sureSn": 46,
+      "odak": "Çözüm odaklı profesyonel ton, net sebep-sonuç",
+      "cumleler": [
+        {
+          "en": "I wanted to give you an early heads-up on the timeline for the client dashboard.",
+          "isaretli": "I *wanted* to give you an *early* heads-*up* / on the *timeline* / for the *client* dashboard.",
+          "tr": "Müşteri panelinin takvimi hakkında sana erkenden haber vermek istedim.",
+          "baglama": "heads-up → he-dzup"
+        },
+        {
+          "en": "While testing the payment data, we uncovered an edge case that takes an extra two days to fix properly.",
+          "isaretli": "While *testing* the *payment* data, / we un*covered* an *edge* case / that takes an *extra* two days to *fix* properly.",
+          "tr": "Ödeme verilerini test ederken düzgün çözülmesi iki gün ek süre gerektiren bir uç durum bulduk.",
+          "baglama": "an edge case → ə-nej-kays"
+        },
+        {
+          "en": "Rather than rushing a fragile patch, I recommend pushing delivery from Wednesday to Friday afternoon.",
+          "isaretli": "*Rather* than rushing a *fragile* patch, / I recom*mend* pushing de*livery* / from *Wednesday* to *Friday* afternoon.",
+          "tr": "Kırılgan bir yama yetiştirmektense teslimatı Çarşamba’dan Cuma öğleden sonraya çekmeyi öneriyorum.",
+          "baglama": "Wednesday → WENZ-day (\"d\" yok)"
+        },
+        {
+          "en": "If you are comfortable with that plan, I will update the client today with full transparency.",
+          "isaretli": "If you're *comfortable* with *that* plan, / I'll *update* the *client* to*day* / with *full* trans*parency*.",
+          "tr": "Bu plan sana uygunsa bugün müşteriyi tam şeffaflıkla bilgilendireceğim.",
+          "baglama": "comfortable → KUMF-tə-bəl (3 hece)"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "give you an early heads-up",
+          "tr": "erkenden haber vermek / uyarmak"
+        },
+        {
+          "en": "rather than rushing a fragile patch",
+          "tr": "kırılgan bir çözümü aceleye getirmektense"
+        }
+      ]
+    },
+    {
+      "id": "sh-b2-sunum-soru-cevap",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Handling a Tough Q&A Question in a Presentation",
+      "trBaslik": "Sunum Sonunda Zor Bir Soruyu Yönetme",
+      "sureSn": 48,
+      "odak": "Sakin soğukkanlı tempo, soruyu çerçeveleme",
+      "cumleler": [
+        {
+          "en": "That is a sharp question, and it actually gets right to the heart of our trade-off.",
+          "isaretli": "That's a *sharp* question, / and it *actually* gets right to the *heart* / of our *trade*-off.",
+          "tr": "Bu çok isabetli bir soru ve aslında ödünleşmemizin tam kalbine dokunuyor.",
+          "baglama": "gets right to → ge-tsray-tə"
+        },
+        {
+          "en": "Short answer: we do expect a brief dip in onboarding speed during the first two weeks.",
+          "isaretli": "*Short* answer: / we *do* expect a *brief* dip / in *onboarding* speed / during the *first* two *weeks*.",
+          "tr": "Kısa cevap: ilk iki hafta başlangıç hızında kısa bir düşüş bekliyoruz.",
+          "baglama": "we do expect → vurgu için \"do\" güçlü okunur"
+        },
+        {
+          "en": "However, our pilot data shows retention climbs by twelve percent once users finish that step.",
+          "isaretli": "How*ever*, / our *pilot* data shows re*tention* climbs by *twelve* percent / once *users* finish that *step*.",
+          "tr": "Ancak pilot verilerimiz, kullanıcılar o adımı tamamladığında tutunmanın yüzde on iki arttığını gösteriyor.",
+          "baglama": "climbs by → klaymz-bay"
+        },
+        {
+          "en": "I do not have the regional breakdown in front of me, so let me follow up with the exact table after this session.",
+          "isaretli": "I don't *have* the *regional* breakdown in *front* of me, / so let me *follow* up with the ex*act* table / *after* this *session*.",
+          "tr": "Bölgesel kırılım şu an önümde yok, bu oturumdan sonra kesin tabloyu seninle paylaşayım.",
+          "baglama": "follow up → fo-lo-wup"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "gets right to the heart of...",
+          "tr": "...'in tam kalbine / özüne dokunuyor"
+        },
+        {
+          "en": "let me follow up with the exact table",
+          "tr": "kesin tabloyla dönüş yapayım"
+        }
+      ]
+    },
+    {
+      "id": "sh-c1-maas-terfi",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Framing a Compensation & Growth Conversation",
+      "trBaslik": "Maaş ve Terfi Görüşmesini Değer Odaklı Çerçeveleme",
+      "sureSn": 52,
+      "odak": "Ölçülü, duygusallıktan uzak, kanıta dayalı C1 müzakere",
+      "cumleler": [
+        {
+          "en": "Over the past year, my scope has grown well beyond what we originally outlined for this role.",
+          "isaretli": "Over the *past* year, / my *scope* has grown *well* beyond / what we o*riginally* *outlined* for this *role*.",
+          "tr": "Geçen yıl boyunca sorumluluk alanım, bu rol için başlangıçta çizdiğimiz çerçevenin epey ötesine geçti.",
+          "baglama": "well beyond → belirgin vurgu"
+        },
+        {
+          "en": "In addition to leading the core migration, I mentored two new engineers and cut response times in half.",
+          "isaretli": "In ad*dition* to *leading* the core mi*gration*, / I *mentored* two new engi*neers* / and *cut* response times in *half*.",
+          "tr": "Ana geçişe liderlik etmenin yanı sıra iki yeni mühendise mentorluk yaptım ve yanıt sürelerini yarıya indirdim.",
+          "baglama": "in half → /hæf/ (\"l\" sessiz)"
+        },
+        {
+          "en": "Based on that impact and current market benchmarks, I would like to discuss bringing my compensation into the senior band.",
+          "isaretli": "*Based* on that *impact* and current *market* benchmarks, / I'd *like* to discuss *bringing* my compen*sation* / into the *senior* *band*.",
+          "tr": "Bu etki ve güncel piyasa ölçütlerine dayanarak ücretimin kıdemli bandına çekilmesini konuşmak istiyorum.",
+          "baglama": "based on → bays-don"
+        },
+        {
+          "en": "What milestones or expectations would you want to see aligned before the next review cycle?",
+          "isaretli": "*What* milestones or expec*tations* / would you *want* to see a*ligned* / before the *next* review *cycle*?",
+          "tr": "Bir sonraki değerlendirme döneminden önce hangi kilometre taşlarının veya beklentilerin netleşmesini istersin?",
+          "baglama": "aligned → /əˈlaɪnd/ (tek hece -d)"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "grown well beyond what we originally outlined",
+          "tr": "başlangıçta çizdiğimiz çerçevenin epey ötesine geçti"
+        },
+        {
+          "en": "based on that impact and market benchmarks",
+          "tr": "bu etki ve piyasa ölçütlerine dayanarak"
+        }
+      ]
+    },
+    {
+      "id": "sh-c1-geri-bildirim",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Giving Constructive 1-on-1 Feedback",
+      "trBaslik": "Bire Bir Görüşmede Yapıcı Geri Bildirim Verme",
+      "sureSn": 50,
+      "odak": "Dürüst ama destekleyici tonlama (SBI çerçevesi)",
+      "cumleler": [
+        {
+          "en": "First, I want to acknowledge how thorough your technical research was in yesterday’s review.",
+          "isaretli": "*First*, / I want to ac*knowledge* how *thorough* your technical re*search* was / in *yesterday's* re*view*.",
+          "tr": "Öncelikle dünkü incelemede teknik araştırmanın ne kadar kapsamlı olduğunu takdir etmek istiyorum.",
+          "baglama": "thorough → /ˈθɜːroʊ/ (\"gh\" sessiz)"
+        },
+        {
+          "en": "One thing I noticed, though, is that when stakeholders jumped in with questions, the conversation got slightly defensive.",
+          "isaretli": "*One* thing I *noticed*, though, / is that when *stakeholders* jumped *in* with questions, / the conver*sation* got slightly de*fensive*.",
+          "tr": "Yine de fark ettiğim bir şey, paydaşlar sorularla araya girdiğinde sohbetin biraz savunmacı bir tona kaymasıydı.",
+          "baglama": "jumped in → jump-tin"
+        },
+        {
+          "en": "When that happens, people tend to focus on the tension rather than the strength of your solution.",
+          "isaretli": "When *that* happens, / people *tend* to focus on the *tension* / *rather* than the *strength* of your so*lution*.",
+          "tr": "Öyle olduğunda insanlar çözümünün gücünden çok ortamdaki gerginliğe odaklanma eğiliminde oluyor.",
+          "baglama": "focus on → fo-kə-son"
+        },
+        {
+          "en": "Next time, pausing for two seconds and validating their concern first could make your pitch land much more smoothly.",
+          "isaretli": "*Next* time, / *pausing* for two *seconds* and *validating* their con*cern* first / could make your *pitch* land much more *smoothly*.",
+          "tr": "Bir dahaki sefere iki saniye durup önce onların kaygısını onaylamak sunumunun çok daha yumuşak geçmesini sağlayabilir.",
+          "baglama": "land smoothly → hedefe pürüzsüz ulaşmak"
+        }
+      ],
+      "anahtarKaliplar": [
+        {
+          "en": "one thing I noticed, though, is that...",
+          "tr": "yine de fark ettiğim bir şey şu ki..."
+        },
+        {
+          "en": "make your pitch land smoothly",
+          "tr": "sunumunun pürüzsüz karşılık bulmasını sağlamak"
+        }
+      ]
+    }
+  ],
+  "refleks": {
+    "kurtaricilar": [
+      {
+        "kategori": "Zaman Kazanma",
+        "en": "That's a really good question — let me think for a second.",
+        "tr": "Gerçekten güzel bir soru — bir saniye düşüneyim.",
+        "neZaman": "Beklenmedik soru gelince donmamak için"
+      },
+      {
+        "kategori": "Zaman Kazanma",
+        "en": "Off the top of my head, I'd say...",
+        "tr": "İlk aklıma gelen kadarıyla ... derim.",
+        "neZaman": "Hemen kesin yanıt gerekmediğinde"
+      },
+      {
+        "kategori": "Zaman Kazanma",
+        "en": "Hmm, I haven't thought about that in a while, actually.",
+        "tr": "Hmm, bunu bir süredir hiç düşünmemiştim açıkçası.",
+        "neZaman": "Düşünürken sessiz kalmamak için"
+      },
+      {
+        "kategori": "Zaman Kazanma",
+        "en": "Let me put it this way...",
+        "tr": "Şöyle ifade edeyim...",
+        "neZaman": "Kafandaki fikri sadeleştirmek için"
+      },
+      {
+        "kategori": "Kendini Düzeltme",
+        "en": "What I mean is...",
+        "tr": "Demek istediğim şu...",
+        "neZaman": "Cümle karışınca sıfırdan toparlamak için"
+      },
+      {
+        "kategori": "Kendini Düzeltme",
+        "en": "Actually, let me rephrase that.",
+        "tr": "Aslında bunu başka türlü söyleyeyim.",
+        "neZaman": "Yanlış kelime seçtiğini fark ettiğinde"
+      },
+      {
+        "kategori": "Kendini Düzeltme",
+        "en": "How should I put this...?",
+        "tr": "Bunu nasıl söylesem...?",
+        "neZaman": "Doğru kelimeyi ararken akışı korumak için"
+      },
+      {
+        "kategori": "Kendini Düzeltme",
+        "en": "Sorry, I lost my train of thought for a second.",
+        "tr": "Pardon, bir an söyleyeceğimin ucunu kaçırdım.",
+        "neZaman": "Cümle ortasında tamamen takıldığında"
+      },
+      {
+        "kategori": "Konuyu Açma",
+        "en": "To give you a quick example...",
+        "tr": "Sana kısa bir örnek vermek gerekirse...",
+        "neZaman": "Cevabı uzatmak ve somutlaştırmak için"
+      },
+      {
+        "kategori": "Konuyu Açma",
+        "en": "It really depends on the situation, because...",
+        "tr": "Duruma gerçekten çok bağlı, çünkü...",
+        "neZaman": "Tek bir doğru olmayan fikir sorularında"
+      },
+      {
+        "kategori": "Fikir Bağlama",
+        "en": "On the one hand..., but on the other hand...",
+        "tr": "Bir yandan..., ama öte yandan...",
+        "neZaman": "İki yönlü dengeli yanıt kurarken"
+      },
+      {
+        "kategori": "Fikir Bağlama",
+        "en": "At the end of the day, what matters most is...",
+        "tr": "Günün sonunda en önemli olan şey...",
+        "neZaman": "Konuşmayı güçlü bir kapanışla bitirirken"
+      },
+      {
+        "kategori": "Toplantı & İş",
+        "en": "Just to make sure we are on the same page...",
+        "tr": "Aynı noktada olduğumuzdan emin olmak için...",
+        "neZaman": "Toplantıda yanlış anlaşılmayı önlemek ve nefes almak için"
+      },
+      {
+        "kategori": "Toplantı & İş",
+        "en": "That brings up a really good point — let me build on that.",
+        "tr": "Bu çok iyi bir noktayı gündeme getirdi — bunun üstüne ekleyeyim.",
+        "neZaman": "Başkasının sözünden sonra toplantıda söz alırken"
+      },
+      {
+        "kategori": "Toplantı & İş",
+        "en": "Let me double-check the exact numbers and get back to you.",
+        "tr": "Kesin rakamları tekrar kontrol edip sana dönüş yapayım.",
+        "neZaman": "Toplantıda bilmediğin bir sayı sorulduğunda paniklememek için"
+      },
+      {
+        "kategori": "Toplantı & İş",
+        "en": "To zoom out for a second, our main priority is...",
+        "tr": "Bir saniye büyük resme bakarsak, ana önceliğimiz...",
+        "neZaman": "Tartışma detayda boğulduğunda toparlamak için"
+      },
+      {
+        "kategori": "Sosyal Sohbet",
+        "en": "Now that you mention it...",
+        "tr": "Sen şimdi söyleyince aklıma geldi...",
+        "neZaman": "Sohbeti doğal bir şekilde yeni bir anıya bağlarken"
+      },
+      {
+        "kategori": "Sosyal Sohbet",
+        "en": "Wait, how do you say this in English...?",
+        "tr": "Dur bakalım, bu İngilizcede nasıl deniyordu...?",
+        "neZaman": "Tek bir kelime aklına gelmediğinde Türkçeye kaçmadan akışı korurken"
+      },
+      {
+        "kategori": "Sosyal Sohbet",
+        "en": "To be completely honest with you...",
+        "tr": "Sana tamamen dürüst olmak gerekirse...",
+        "neZaman": "Samimi ve doğal bir görüş paylaşırken"
+      },
+      {
+        "kategori": "Fikir Bağlama",
+        "en": "The short version is...",
+        "tr": "Kısa özeti şu ki...",
+        "neZaman": "Uzun bir hikâyeyi hızlıca toparlamak gerektiğinde"
+      }
+    ],
+    "hizliSorular": [
+      {
+        "id": "hq-a2-1",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "What is the first thing you usually do after waking up?",
+        "tr": "Uyandıktan sonra genellikle yaptığın ilk şey nedir?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "The very first thing I do is...",
+          "Before anything else...",
+          "It helps me..."
+        ],
+        "ornekBaslangic": "The very first thing I do is drink a glass of water before I even touch my phone.",
+        "takipSorusu": "Does that change on weekends?"
+      },
+      {
+        "id": "hq-a2-2",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "Do you prefer coffee or tea, and how do you take it?",
+        "tr": "Kahve mi çay mı tercih edersin ve nasıl içersin?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "I'm definitely a ... person",
+          "I usually take it black / with milk",
+          "Especially in the morning..."
+        ],
+        "ornekBaslangic": "I'm definitely a coffee person in the morning, and I usually take it black without sugar.",
+        "takipSorusu": "How many cups do you drink in a day?"
+      },
+      {
+        "id": "hq-a2-3",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "What kind of food do you cook when you are tired?",
+        "tr": "Yorgun olduğunda ne tür yemek yaparsın?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "When I'm exhausted, I just...",
+          "My go-to quick meal is...",
+          "It only takes about ten minutes."
+        ],
+        "ornekBaslangic": "When I'm tired, my go-to quick meal is pasta with a simple tomato sauce.",
+        "takipSorusu": "Do you ever order takeout instead?"
+      },
+      {
+        "id": "hq-a2-4",
+        "seviye": "A2",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "Tell me about a movie or series you really enjoyed recently.",
+        "tr": "Yakın zamanda çok sevdiğin bir film veya diziden bahset.",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "Recently I watched...",
+          "It's basically about...",
+          "What I loved most was..."
+        ],
+        "ornekBaslangic": "Recently I watched a short comedy series, and what I loved most was how smart the dialogue was.",
+        "takipSorusu": "Would you recommend it to a friend?"
+      },
+      {
+        "id": "hq-a2-5",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "Where do you like to go when you want to relax?",
+        "tr": "Rahatlamak istediğinde nereye gitmeyi seversin?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "Whenever I need to unwind...",
+          "I love walking by...",
+          "It clears my mind."
+        ],
+        "ornekBaslangic": "Whenever I need to unwind, I go for a quiet walk in a park near my house.",
+        "takipSorusu": "Do you go alone or with someone?"
+      },
+      {
+        "id": "hq-b1-1",
+        "seviye": "B1",
+        "kategori": "İş & Kariyer",
+        "soru": "What helps you stay focused when you have a long to-do list?",
+        "tr": "Uzun bir yapılacaklar listen olduğunda odaklanmana ne yardımcı olur?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "I try to break big tasks into...",
+          "I usually turn off...",
+          "Once I finish the hardest part..."
+        ],
+        "ornekBaslangic": "I usually pick the top three tasks and put my phone in another room for an hour.",
+        "takipSorusu": "What is your biggest distraction?"
+      },
+      {
+        "id": "hq-b1-2",
+        "seviye": "B1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Do you think working from home is better than going to an office?",
+        "tr": "Evden çalışmanın ofise gitmekten daha iyi olduğunu düşünüyor musun?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "It really depends on...",
+          "On the one hand...",
+          "Personally, I lean toward..."
+        ],
+        "ornekBaslangic": "Honestly, I think a hybrid setup works best because you get focus time at home and connection at the office.",
+        "takipSorusu": "What do you miss most when working remotely?"
+      },
+      {
+        "id": "hq-b1-3",
+        "seviye": "B1",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "What is a small habit that improved your daily life?",
+        "tr": "Günlük hayatını iyileştiren küçük bir alışkanlık nedir?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "A couple of months ago, I started...",
+          "At first it felt...",
+          "Now I can't imagine..."
+        ],
+        "ornekBaslangic": "A few months ago, I started preparing my clothes and bag the night before, and mornings became way calmer.",
+        "takipSorusu": "Was it hard to keep up at first?"
+      },
+      {
+        "id": "hq-b1-4",
+        "seviye": "B1",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "If you suddenly had a free afternoon today, how would you spend it?",
+        "tr": "Bugün aniden boş bir öğleden sonran olsaydı nasıl geçirirdin?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "If I had a free afternoon, I'd...",
+          "First, I'd probably...",
+          "No alarms, no rush."
+        ],
+        "ornekBaslangic": "If I had a free afternoon, I'd grab a book, find a sunny cafe, and switch my phone to airplane mode.",
+        "takipSorusu": "Would you invite anyone along?"
+      },
+      {
+        "id": "hq-b1-5",
+        "seviye": "B1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Is it better to travel with a strict plan or stay spontaneous?",
+        "tr": "Sıkı bir planla mı seyahat etmek daha iyi yoksa doğaçlama mı kalmak?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "I like a mix of both...",
+          "If you overplan...",
+          "Leaving room for surprises..."
+        ],
+        "ornekBaslangic": "I like booking transport and one main spot per day, then leaving the rest open for surprises.",
+        "takipSorusu": "Tell me about a travel plan that changed."
+      },
+      {
+        "id": "hq-b2-1",
+        "seviye": "B2",
+        "kategori": "İş & Kariyer",
+        "soru": "How do you politely disagree with a teammate's idea during a meeting?",
+        "tr": "Bir toplantıda ekip arkadaşının fikrine kibarca nasıl katılmadığını söylersin?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "I always start by acknowledging...",
+          "Instead of saying 'no'...",
+          "I try to frame it as a question..."
+        ],
+        "ornekBaslangic": "I usually start by acknowledging what works in their idea, then raise my concern as a question about risk or timing.",
+        "takipSorusu": "What if they still insist on their approach?"
+      },
+      {
+        "id": "hq-b2-2",
+        "seviye": "B2",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Has social media made people more connected or more lonely?",
+        "tr": "Sosyal medya insanları daha mı bağlı yaptı yoksa daha mı yalnız?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "That's a tricky question...",
+          "On the surface, it looks like...",
+          "In the long run, though..."
+        ],
+        "ornekBaslangic": "On the surface we're more connected than ever, yet passive scrolling often replaces real, messy conversations.",
+        "takipSorusu": "How do you manage your own screen time?"
+      },
+      {
+        "id": "hq-b2-3",
+        "seviye": "B2",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "Describe a mistake that taught you something genuinely useful.",
+        "tr": "Sana gerçekten faydalı bir şey öğreten bir hatayı anlat.",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "Looking back...",
+          "At the time, it was frustrating...",
+          "Since then, I always..."
+        ],
+        "ornekBaslangic": "Looking back, saying yes to too many projects at once taught me that a clear 'not right now' protects quality.",
+        "takipSorusu": "Would you give that advice to your younger self?"
+      },
+      {
+        "id": "hq-b2-4",
+        "seviye": "B2",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Should companies switch to a four-day workweek?",
+        "tr": "Şirketler dört günlük çalışma haftasına geçmeli mi?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "I'm generally in favor of...",
+          "The main catch is...",
+          "Provided that productivity stays high..."
+        ],
+        "ornekBaslangic": "I'm generally in favor of it for knowledge work, because fewer hours often force teams to cut pointless meetings.",
+        "takipSorusu": "Which industries might struggle with that?"
+      },
+      {
+        "id": "hq-b2-5",
+        "seviye": "B2",
+        "kategori": "İş & Kariyer",
+        "soru": "What makes a manager genuinely great to work with?",
+        "tr": "Bir yöneticiyle çalışmayı gerçekten harika kılan şey nedir?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "Above all, clarity and trust...",
+          "Nobody enjoys micromanagement...",
+          "They give honest feedback without..."
+        ],
+        "ornekBaslangic": "Above all, clarity and trust — someone who sets clear expectations, removes blockers, and doesn't micromanage.",
+        "takipSorusu": "Have you ever worked with someone like that?"
+      },
+      {
+        "id": "hq-c1-1",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "To what extent does convenience reduce our patience in everyday life?",
+        "tr": "Kolaylık/hız kültürü günlük hayattaki sabrımızı ne ölçüde azaltıyor?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "When everything arrives on demand...",
+          "We subtly lose tolerance for...",
+          "The irony is that..."
+        ],
+        "ornekBaslangic": "When groceries, rides, and answers arrive in minutes, we subtly start treating normal human friction as a malfunction.",
+        "takipSorusu": "Can we intentionally rebuild patience?"
+      },
+      {
+        "id": "hq-c1-2",
+        "seviye": "C1",
+        "kategori": "İş & Kariyer",
+        "soru": "How do you decide when 'good enough' is better than perfection?",
+        "tr": "'Yeterince iyi'nin mükemmellikten daha doğru olduğuna nasıl karar verirsin?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "I ask myself whether the decision is reversible...",
+          "Beyond a certain point, extra polish...",
+          "Shipping and learning beats..."
+        ],
+        "ornekBaslangic": "I usually ask whether the decision is reversible; if it is, shipping early and learning beats polishing in isolation.",
+        "takipSorusu": "When is perfection actually worth the wait?"
+      },
+      {
+        "id": "hq-c1-3",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Does learning a second language change how you think or express your personality?",
+        "tr": "İkinci bir dil öğrenmek düşünme biçimini veya kişiliğini ifade edişini değiştirir mi?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "It's fascinating how...",
+          "In English, I notice I'm slightly more...",
+          "Certain idioms simply frame emotions differently..."
+        ],
+        "ornekBaslangic": "I actually feel slightly more direct in English, whereas Turkish gives me warmer ways to soften a request.",
+        "takipSorusu": "Is there a Turkish word you wish existed in English?"
+      },
+      {
+        "id": "hq-c1-4",
+        "seviye": "C1",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "What is an opinion you changed your mind about over the last five years?",
+        "tr": "Son beş yılda fikrini değiştirdiğin bir konu nedir?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "I used to assume that...",
+          "What shifted my perspective was...",
+          "Now I see it less as... and more as..."
+        ],
+        "ornekBaslangic": "I used to assume working longer hours always meant better results, until burnout showed me recovery is part of performance.",
+        "takipSorusu": "Why is it so hard for adults to change their minds?"
+      },
+      {
+        "id": "hq-c1-5",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "If cities could redesign one public space for adults to meet friends, what would work best?",
+        "tr": "Şehirler yetişkinlerin arkadaş edinmesi için tek bir kamusal alanı yeniden tasarlasa en iyi ne çalışırdı?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "What's often missing is a 'third place'...",
+          "Spaces that don't require spending money...",
+          "Shared activities lower the awkwardness..."
+        ],
+        "ornekBaslangic": "We need more 'third places' where you don't have to buy anything — like evening community libraries or outdoor hobby courts.",
+        "takipSorusu": "Why do adults find it harder to make friends?"
+      },
+      {
+        "id": "hq-a2-6",
+        "seviye": "A2",
+        "kategori": "Seyahat & Dışarıda",
+        "soru": "What three things do you always pack first for a trip?",
+        "tr": "Bir seyahat için valize her zaman ilk koyduğun üç şey nedir?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "The first thing I pack is...",
+          "I never forget my...",
+          "Just in case..."
+        ],
+        "ornekBaslangic": "I always pack my charger, comfortable walking shoes, and a light jacket just in case it gets cold.",
+        "takipSorusu": "Have you ever forgotten something really important at home?"
+      },
+      {
+        "id": "hq-a2-7",
+        "seviye": "A2",
+        "kategori": "Seyahat & Dışarıda",
+        "soru": "Do you prefer window seats or aisle seats on a plane, and why?",
+        "tr": "Uçakta pencere kenarını mı koridoru mu tercih edersin, neden?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "On short flights I prefer...",
+          "I like being able to...",
+          "It feels less cramped."
+        ],
+        "ornekBaslangic": "On short flights I love the window seat for the view, but on long flights I pick the aisle so I can stretch my legs.",
+        "takipSorusu": "What do you usually do during a long flight?"
+      },
+      {
+        "id": "hq-a2-8",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "Are you more of a morning person or a night owl?",
+        "tr": "Daha çok sabah insanı mısın yoksa gece kuşu mu?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "I am definitely a...",
+          "My brain works best around...",
+          "Late at night I usually..."
+        ],
+        "ornekBaslangic": "I am definitely more of a morning person — my energy drops fast after nine in the evening.",
+        "takipSorusu": "Do you wish you could change your sleep schedule?"
+      },
+      {
+        "id": "hq-a2-9",
+        "seviye": "A2",
+        "kategori": "Seyahat & Dışarıda",
+        "soru": "What is your favorite kind of restaurant to go to with friends?",
+        "tr": "Arkadaşlarınla gitmeyi en sevdiğin restoran türü nedir?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "I love places where...",
+          "We usually share...",
+          "The atmosphere matters more than..."
+        ],
+        "ornekBaslangic": "I love cozy neighborhood places where we can share a bunch of small plates and talk without loud music.",
+        "takipSorusu": "Do you usually split the bill evenly?"
+      },
+      {
+        "id": "hq-a2-10",
+        "seviye": "A2",
+        "kategori": "Günlük & Küçük Sohbet",
+        "soru": "How do you usually get around your city — walking, public transport, or driving?",
+        "tr": "Şehrinde genelde nasıl ulaşım sağlarsın — yürüyerek, toplu taşımayla mı arabayla mı?",
+        "sureSn": 15,
+        "ipucuKaliplar": [
+          "Most of the time I take...",
+          "Traffic can be awful during...",
+          "Whenever the weather is nice..."
+        ],
+        "ornekBaslangic": "Most of the time I take the metro because traffic gets crazy during rush hour, and I walk whenever the weather is nice.",
+        "takipSorusu": "What is the worst part of commuting in your city?"
+      },
+      {
+        "id": "hq-b1-6",
+        "seviye": "B1",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "Give a 20-second stand-up update on what you worked on yesterday and your plan for today.",
+        "tr": "Dün ne üzerinde çalıştığın ve bugünkü planın hakkında 20 saniyelik bir stand-up özeti ver.",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "Yesterday I wrapped up...",
+          "Today my main focus is...",
+          "No major blockers on my side."
+        ],
+        "ornekBaslangic": "Yesterday I wrapped up the main layout changes and reviewed two pull requests. Today my focus is testing edge cases; no blockers so far.",
+        "takipSorusu": "Is there anything you need help with from the team?"
+      },
+      {
+        "id": "hq-b1-7",
+        "seviye": "B1",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "What makes a workplace meeting feel useful instead of a waste of time?",
+        "tr": "Bir iş toplantısını zaman kaybı yerine gerçekten faydalı kılan nedir?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "First of all, a clear agenda...",
+          "When there are no clear next steps...",
+          "Half of all meetings could be..."
+        ],
+        "ornekBaslangic": "A clear agenda sent beforehand and concrete action items at the end — otherwise it probably could have been a short message.",
+        "takipSorusu": "How many meetings do you think is too many in a day?"
+      },
+      {
+        "id": "hq-b1-8",
+        "seviye": "B1",
+        "kategori": "Mülakat & Kariyer",
+        "soru": "In a job interview, how would you introduce yourself in 30 seconds?",
+        "tr": "Bir iş görüşmesinde kendini 30 saniyede nasıl tanıtırsın?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "Currently I work on...",
+          "Over the last few years I have focused on...",
+          "What excites me about this role is..."
+        ],
+        "ornekBaslangic": "I have spent the last few years building user-friendly digital products, focusing on clean execution and cross-team collaboration.",
+        "takipSorusu": "What kind of team environment do you do your best work in?"
+      },
+      {
+        "id": "hq-b1-9",
+        "seviye": "B1",
+        "kategori": "Seyahat & Dışarıda",
+        "soru": "What would you do if your hotel room was much noisier than expected?",
+        "tr": "Otel odan beklediğinden çok daha gürültülü çıksaydı ne yapardın?",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "I would politely go down to reception...",
+          "I would ask if there is any chance...",
+          "Rather than complaining angrily..."
+        ],
+        "ornekBaslangic": "I would politely ask the front desk if they have a quieter room facing the courtyard, since I am a light sleeper.",
+        "takipSorusu": "Have you ever had a hotel or travel problem you had to solve in English?"
+      },
+      {
+        "id": "hq-b1-10",
+        "seviye": "B1",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "Tell me about a skill you taught yourself outside of school.",
+        "tr": "Okul dışında kendi kendine öğrendiğin bir beceriyi anlat.",
+        "sureSn": 20,
+        "ipucuKaliplar": [
+          "I picked it up by...",
+          "At the beginning it felt awkward...",
+          "The biggest turning point was..."
+        ],
+        "ornekBaslangic": "I taught myself basic cooking by watching short videos and repeating five simple recipes until I did not need instructions.",
+        "takipSorusu": "What skill would you like to learn next?"
+      },
+      {
+        "id": "hq-b2-6",
+        "seviye": "B2",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "How do you say no to an urgent extra request when your plate is already full?",
+        "tr": "Elin zaten doluyken gelen acil bir ek talebe nasıl profesyonelce \"hayır\" dersin?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "I would love to help, however...",
+          "Right now I am committed to...",
+          "Which one should we deprioritize?"
+        ],
+        "ornekBaslangic": "I show what is currently on my plate and ask which priority we should move if we want to take this on today.",
+        "takipSorusu": "Why do people struggle so much with saying no at work?"
+      },
+      {
+        "id": "hq-b2-7",
+        "seviye": "B2",
+        "kategori": "Mülakat & Kariyer",
+        "soru": "Tell me about a time you received critical feedback and how you reacted.",
+        "tr": "Eleştirel bir geri bildirim aldığın bir anı ve nasıl tepki verdiğini anlat.",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "My initial reaction was...",
+          "Once I stepped back...",
+          "Since then, I make sure to..."
+        ],
+        "ornekBaslangic": "A teammate once told me my updates were too technical for clients. Once I stepped back, I realized they were right and started leading with business impact.",
+        "takipSorusu": "How do you prefer to receive feedback yourself?"
+      },
+      {
+        "id": "hq-b2-8",
+        "seviye": "B2",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "How do you keep remote teammates engaged during a video presentation?",
+        "tr": "Video sunum sırasında uzaktan katılan ekip arkadaşlarının ilgisini nasıl canlı tutarsın?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "Instead of reading slides word for word...",
+          "I pause every few minutes to...",
+          "Starting with a concrete story..."
+        ],
+        "ornekBaslangic": "I keep slides super visual, pause every five minutes for a quick question, and name people gently when inviting input.",
+        "takipSorusu": "What is the biggest presentation mistake you see often?"
+      },
+      {
+        "id": "hq-b2-9",
+        "seviye": "B2",
+        "kategori": "Mülakat & Kariyer",
+        "soru": "What is a professional strength of yours, and when can it become a weakness?",
+        "tr": "Mesleki bir güçlü yönün nedir ve ne zaman zayıflığa dönüşebilir?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "My biggest strength is probably...",
+          "The flip side is that...",
+          "To balance it out, I..."
+        ],
+        "ornekBaslangic": "I pay close attention to details, which prevents bugs; the flip side is I have to set time boxes so I do not over-polish low-priority tasks.",
+        "takipSorusu": "Can you give a recent example of setting that boundary?"
+      },
+      {
+        "id": "hq-b2-10",
+        "seviye": "B2",
+        "kategori": "Seyahat & Dışarıda",
+        "soru": "What is the biggest culture shock or surprise you experienced in another city or country?",
+        "tr": "Başka bir şehirde veya ülkede yaşadığın en büyük kültürel şaşkınlık neydi?",
+        "sureSn": 25,
+        "ipucuKaliplar": [
+          "What caught me off guard was...",
+          "Back home, we are used to...",
+          "After a few days, I actually appreciated..."
+        ],
+        "ornekBaslangic": "What caught me off guard was how early shops close in parts of Europe — back home everything stays lively late into the night.",
+        "takipSorusu": "Would you enjoy living abroad for a year?"
+      },
+      {
+        "id": "hq-c1-6",
+        "seviye": "C1",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "How do you rebuild trust with a client after your team makes a visible mistake?",
+        "tr": "Ekibin görünür bir hata yaptıktan sonra müşteriyle güveni nasıl yeniden inşa edersin?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "Own it immediately without excuses...",
+          "Separate the root cause from...",
+          "Trust is often rebuilt faster when..."
+        ],
+        "ornekBaslangic": "Own the mistake immediately without hiding behind jargon, explain what failed and how we fixed it, and put a concrete safeguard in place so it cannot recur.",
+        "takipSorusu": "When is over-apologizing counterproductive?"
+      },
+      {
+        "id": "hq-c1-7",
+        "seviye": "C1",
+        "kategori": "Mülakat & Kariyer",
+        "soru": "If you had to negotiate a higher offer or scope change, what principle would guide you?",
+        "tr": "Daha yüksek bir teklif veya rol kapsamı pazarlığı yapman gerekse hangi ilke sana rehberlik ederdi?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "Anchor the conversation in value, not personal need...",
+          "Know your walk-away point...",
+          "Treat negotiation as collaborative problem-solving..."
+        ],
+        "ornekBaslangic": "Anchor every point in measurable value rather than personal need, listen for what constraints the other side faces, and explore creative trade-offs beyond base pay.",
+        "takipSorusu": "What makes people nervous about negotiating?"
+      },
+      {
+        "id": "hq-c1-8",
+        "seviye": "C1",
+        "kategori": "Toplantı & İş Hayatı",
+        "soru": "How should leaders balance transparency with protecting their team from unnecessary panic?",
+        "tr": "Liderler şeffaflık ile ekibi gereksiz panikten koruma arasındaki dengeyi nasıl kurmalı?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "Withholding bad news erodes credibility...",
+          "Context turns raw uncertainty into...",
+          "Be candid about what you do not know yet..."
+        ],
+        "ornekBaslangic": "Adults handle hard truth better than rumors; the key is sharing context honestly while clarifying what is settled, what is still open, and when the next update comes.",
+        "takipSorusu": "Have you seen communication handled poorly during change?"
+      },
+      {
+        "id": "hq-c1-9",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "soru": "Is generalist adaptability becoming more valuable than deep specialization today?",
+        "tr": "Günümüzde çok yönlü uyum yeteneği derin uzmanlıktan daha mı değerli hâle geliyor?",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "The strongest profile is often T-shaped...",
+          "Pure generalists risk...",
+          "When tools shift rapidly..."
+        ],
+        "ornekBaslangic": "I think the sweet spot is being T-shaped: deep enough in one craft to spot subtle flaws, yet broad enough to bridge product, design, and communication.",
+        "takipSorusu": "How do you keep your own skills relevant?"
+      },
+      {
+        "id": "hq-c1-10",
+        "seviye": "C1",
+        "kategori": "Hikâye & Deneyim",
+        "soru": "Tell me about a small conversation with a stranger that stayed with you.",
+        "tr": "Bir yabancıyla yaptığın ve aklında yer eden kısa bir sohbeti anlat.",
+        "sureSn": 30,
+        "ipucuKaliplar": [
+          "Out of nowhere, they remarked...",
+          "It struck a chord because...",
+          "We underestimate how much a two-minute chat..."
+        ],
+        "ornekBaslangic": "Once on a delayed train, an older traveler told me never to rush past the waiting parts of life — it struck a chord because I was glued to my inbox at that exact moment.",
+        "takipSorusu": "Do you usually enjoy chatting with strangers?"
+      }
+    ],
+    "sozluCeviri": [
+      {
+        "id": "sc-a2-1",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Dün gece yorgun olduğum için erken uyudum.",
+        "hedef": "I went to bed early last night because I was tired.",
+        "alternatifler": [
+          "I slept early last night because I was tired.",
+          "Because I was tired, I went to bed early last night."
+        ],
+        "tuzak": "'Because ... so' ikisini birden kullanma; 'went to bed early' en doğal kalıptır.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-a2-2",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Bana biraz daha yavaş konuşabilir misin?",
+        "hedef": "Could you speak a little more slowly, please?",
+        "alternatifler": [
+          "Can you speak a bit slower, please?",
+          "Could you talk a little more slowly?"
+        ],
+        "tuzak": "'Speak me slowly' değil, doğrudan 'speak a little more slowly' denir.",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-3",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Bu konu tamamen havaya bağlı.",
+        "hedef": "It completely depends on the weather.",
+        "alternatifler": [
+          "This totally depends on the weather.",
+          "It depends on the weather."
+        ],
+        "tuzak": "'Depends to' Türkçe aktarım hatasıdır; her zaman 'depends on' kullanılır.",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-4",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Fotoğrafımızı çekebilir misiniz?",
+        "hedef": "Could you take a photo of us?",
+        "alternatifler": [
+          "Can you take a picture of us?",
+          "Could you take our photo?"
+        ],
+        "tuzak": "'Make a photo' değil, 'take a photo / picture' kullanılır.",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-5",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Eve varır varmaz sana mesaj atarım.",
+        "hedef": "I will text you as soon as I get home.",
+        "alternatifler": [
+          "I'll text you as soon as I get home.",
+          "I will message you as soon as I arrive home."
+        ],
+        "tuzak": "'Get to home' değil 'get home' (to yok!); 'as soon as' sonrası will konmaz.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-1",
+        "seviye": "B1",
+        "kategori": "Günlük Yaşam",
+        "tr": "Üç yıldır burada yaşıyorum ama o müzeye hiç gitmedim.",
+        "hedef": "I have lived here for three years, but I have never been to that museum.",
+        "alternatifler": [
+          "I've been living here for three years, but I've never visited that museum.",
+          "I have lived here for three years but I never went to that museum."
+        ],
+        "tuzak": "Hâlâ süren zaman dilimi için 'I am living here since 3 years' değil, 'for three years' ile Present Perfect kullanılır.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b1-2",
+        "seviye": "B1",
+        "kategori": "İş & Kariyer",
+        "tr": "Toplantıyı yarına erteleyebilir miyiz?",
+        "hedef": "Could we put off the meeting until tomorrow?",
+        "alternatifler": [
+          "Can we postpone the meeting until tomorrow?",
+          "Could we push the meeting to tomorrow?",
+          "Can we reschedule the meeting for tomorrow?"
+        ],
+        "tuzak": "'Delay' genelde beklenmedik gecikme içindir; planlı erteleme için 'postpone / put off / reschedule' daha doğaldır.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-3",
+        "seviye": "B1",
+        "kategori": "Günlük Yaşam",
+        "tr": "Sana katılıyorum ama bence biraz daha zamana ihtiyacımız var.",
+        "hedef": "I agree with you, but I think we need a bit more time.",
+        "alternatifler": [
+          "I agree with you, but I think we need a little more time.",
+          "I agree, but we probably need some more time."
+        ],
+        "tuzak": "'I am agree' en sık Türkçe aktarım hatasıdır; sadece 'I agree'.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-4",
+        "seviye": "B1",
+        "kategori": "Günlük Yaşam",
+        "tr": "Bunu bana tekrar açıklayabilir misin?",
+        "hedef": "Could you explain this to me again?",
+        "alternatifler": [
+          "Can you explain that to me again?",
+          "Could you explain this to me one more time?"
+        ],
+        "tuzak": "'Explain me' denmez; mutlaka 'explain [something] to me'.",
+        "sureSn": 9
+      },
+      {
+        "id": "sc-b1-5",
+        "seviye": "B1",
+        "kategori": "Günlük Yaşam",
+        "tr": "Eskiden her sabah koşardım ama artık pek vaktim olmuyor.",
+        "hedef": "I used to run every morning, but I rarely have time anymore.",
+        "alternatifler": [
+          "I used to go running every morning, but I don't really have time now.",
+          "I used to run every morning, but I don't have much time anymore."
+        ],
+        "tuzak": "Geçmiş alışkanlık için 'used to + V1' ('I was running' yerine) çok daha nettir.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-1",
+        "seviye": "B2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Keşke dün gece daha erken uyusaydım.",
+        "hedef": "I wish I had gone to bed earlier last night.",
+        "alternatifler": [
+          "I wish I'd gone to bed earlier last night.",
+          "I wish I had slept earlier last night."
+        ],
+        "tuzak": "Geçmişe dair pişmanlıkta 'I wish I went' değil, 'I wish + had + V3' kullanılır.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b2-2",
+        "seviye": "B2",
+        "kategori": "İş & Kariyer",
+        "tr": "Elimizdeki bilgilere göre haftaya hazır olacağız.",
+        "hedef": "Based on the information we have, we will be ready next week.",
+        "alternatifler": [
+          "According to the information we have, we'll be ready next week.",
+          "Based on our current information, we should be ready next week."
+        ],
+        "tuzak": "'Informations' (çoğul -s) yasaktır; 'information' daima tekildir.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-3",
+        "seviye": "B2",
+        "kategori": "Fikir & Tartışma",
+        "tr": "Yağmur yağmasına rağmen yürüyüşe çıkmaya karar verdik.",
+        "hedef": "Even though it was raining, we decided to go for a walk.",
+        "alternatifler": [
+          "Although it was raining, we decided to go for a walk.",
+          "Despite the rain, we decided to go for a walk."
+        ],
+        "tuzak": "'Although ..., but ...' iki bağlacı aynı cümlede kullanma!",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-4",
+        "seviye": "B2",
+        "kategori": "İş & Kariyer",
+        "tr": "Dürüst olmak gerekirse bu son tarih bana biraz fazla iyimser geliyor.",
+        "hedef": "To be honest, this deadline feels a bit too optimistic to me.",
+        "alternatifler": [
+          "Honestly, I think this deadline is a little too optimistic.",
+          "To be honest, this deadline seems a bit tight."
+        ],
+        "tuzak": "'Direct' olmak yerine 'a bit too optimistic / a bit tight' yumuşatması diplomatik tondur.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-5",
+        "seviye": "B2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Ne kadar çok pratik yaparsan o kadar akıcı konuşursun.",
+        "hedef": "The more you practice, the more fluently you speak.",
+        "alternatifler": [
+          "The more you practice, the more fluent you become.",
+          "The more you practice, the easier it gets."
+        ],
+        "tuzak": "Türkçedeki 'ne kadar ... o kadar ...' kalıbı 'The more ..., the more ...' ile kurulur.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-c1-1",
+        "seviye": "C1",
+        "kategori": "İş & Kariyer",
+        "tr": "Bunu daha önce bilseydim tamamen farklı bir yaklaşım seçerdim.",
+        "hedef": "Had I known this earlier, I would have chosen a completely different approach.",
+        "alternatifler": [
+          "If I had known this earlier, I would have taken a completely different approach.",
+          "If I'd known that earlier, I would have chosen a different approach."
+        ],
+        "tuzak": "3. tip koşul cümlesi: 'If I would have known' değil, 'If I had known / Had I known'.",
+        "sureSn": 14
+      },
+      {
+        "id": "sc-c1-2",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "tr": "Mesele sadece hız değil, aynı zamanda uzun vadeli kalite.",
+        "hedef": "It is not just about speed, it is also about long-term quality.",
+        "alternatifler": [
+          "It's not only about speed, but also about long-term quality.",
+          "The point isn't just speed, it's long-term quality as well."
+        ],
+        "tuzak": "'Not only ... but also' veya 'not just ... also' vurgulu C1 geçişi sağlar.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-c1-3",
+        "seviye": "C1",
+        "kategori": "İş & Kariyer",
+        "tr": "Şu an kesin bir söz vermektense akşam sana net dönüş yapayım.",
+        "hedef": "Rather than making a promise right now, let me get back to you this evening.",
+        "alternatifler": [
+          "Instead of promising right now, I'll get back to you this evening.",
+          "Rather than committing right now, let me follow up with you tonight."
+        ],
+        "tuzak": "'Get back to you' (sana dönüş yapmak) 'return to you' yerine kullanılan doğal iş kalıbıdır.",
+        "sureSn": 14
+      },
+      {
+        "id": "sc-c1-4",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "tr": "İlk bakışta mantıklı gelse de uygulamada epey karmaşık olabilir.",
+        "hedef": "While it makes sense at first glance, it could be quite complex in practice.",
+        "alternatifler": [
+          "Although it seems logical at first glance, it might be pretty complicated in practice.",
+          "It sounds reasonable at first glance, yet it can be tricky in practice."
+        ],
+        "tuzak": "'At first glance' + 'in practice' ikilisi fikir sorularında çok doğal C1 akışı yaratır.",
+        "sureSn": 14
+      },
+      {
+        "id": "sc-c1-5",
+        "seviye": "C1",
+        "kategori": "Günlük Yaşam",
+        "tr": "Söyleyeceğimin ucunu kaçırdım, az önce neyden bahsediyorduk?",
+        "hedef": "I lost my train of thought, what were we just talking about?",
+        "alternatifler": [
+          "Sorry, I lost my train of thought — what were we talking about?",
+          "I completely forgot what I was going to say, what were we talking about?"
+        ],
+        "tuzak": "'Lost my train of thought' doğal konuşmada duraksamayı kurtaran altın deyimdir.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-a2-6",
+        "seviye": "A2",
+        "kategori": "Seyahat & Mekânlar",
+        "tr": "Hesabı bölüşebilir miyiz lütfen?",
+        "hedef": "Could we split the bill, please?",
+        "alternatifler": [
+          "Can we split the bill, please?",
+          "Could we pay separately, please?"
+        ],
+        "tuzak": "'Divide the account' değil, restoranda her zaman 'split the bill / check' kullanılır.",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-7",
+        "seviye": "A2",
+        "kategori": "Seyahat & Mekânlar",
+        "tr": "En yakın metro istasyonuna nasıl gidebilirim?",
+        "hedef": "How can I get to the nearest subway station?",
+        "alternatifler": [
+          "How do I get to the nearest metro station?",
+          "Could you tell me the way to the nearest subway station?"
+        ],
+        "tuzak": "'How can I go to' yerine yol tarifinde 'How do I get to...?' çok daha doğaldır.",
+        "sureSn": 9
+      },
+      {
+        "id": "sc-a2-8",
+        "seviye": "A2",
+        "kategori": "Seyahat & Mekânlar",
+        "tr": "Kahvaltı oda fiyatına dâhil mi?",
+        "hedef": "Is breakfast included in the room price?",
+        "alternatifler": [
+          "Is breakfast included in the rate?",
+          "Does the price include breakfast?"
+        ],
+        "tuzak": "'Include' burada edilgendir: 'Is breakfast included?' ('Is breakfast including?' yanlış).",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-9",
+        "seviye": "A2",
+        "kategori": "Sosyal Sohbet",
+        "tr": "Boş zamanlarında neler yapmaktan hoşlanırsın?",
+        "hedef": "What do you like doing in your free time?",
+        "alternatifler": [
+          "What do you like to do in your free time?",
+          "What do you usually do in your spare time?"
+        ],
+        "tuzak": "'In your free time' ('at your free time' değil!).",
+        "sureSn": 8
+      },
+      {
+        "id": "sc-a2-10",
+        "seviye": "A2",
+        "kategori": "Günlük Yaşam",
+        "tr": "Oda biraz soğuk, klimayı kapatabilir misin?",
+        "hedef": "The room is a bit cold, could you turn off the air conditioner?",
+        "alternatifler": [
+          "It is a bit cold in here, can you turn off the AC?",
+          "The room is a little cold, could you switch off the AC?"
+        ],
+        "tuzak": "'Close the AC' Türkçe aktarım hatasıdır; cihazlar için 'turn off / switch off' kullanılır.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-6",
+        "seviye": "B1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Sesim net geliyor mu, ekranımı görebiliyor musunuz?",
+        "hedef": "Can you hear me clearly, and can you see my screen?",
+        "alternatifler": [
+          "Can you hear me okay and see my screen?",
+          "Is my audio clear, and can everyone see my screen?"
+        ],
+        "tuzak": "'Does my voice come clear?' değil, her zaman 'Can you hear me clearly?'.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-7",
+        "seviye": "B1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Sözünü kestiğim için özür dilerim ama kısa bir sorum var.",
+        "hedef": "Sorry to interrupt, but I have a quick question.",
+        "alternatifler": [
+          "Sorry for interrupting, but I have a quick question.",
+          "Excuse me for interrupting, I have a quick question."
+        ],
+        "tuzak": "'Sorry to cut your word' değil, 'Sorry to interrupt / jump in'.",
+        "sureSn": 9
+      },
+      {
+        "id": "sc-b1-8",
+        "seviye": "B1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Toplantıdan sonra kısa bir özet maili atacağım.",
+        "hedef": "I will send a short summary email after the meeting.",
+        "alternatifler": [
+          "I'll send a quick recap email after the meeting.",
+          "I will follow up with a brief summary after the call."
+        ],
+        "tuzak": "İş İngilizcesinde 'recap email' veya 'summary email' en doğal kalıptır ('throw a mail' yok!).",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-9",
+        "seviye": "B1",
+        "kategori": "Seyahat & Mekânlar",
+        "tr": "Bunun bir büyük bedeni elinizde var mı acaba?",
+        "hedef": "Do you happen to have this in a larger size?",
+        "alternatifler": [
+          "Do you have this in the next size up?",
+          "Do you have a bigger size of this in stock?"
+        ],
+        "tuzak": "'Do you happen to have...?' mağazada son derece kibar ve doğal duyulur.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b1-10",
+        "seviye": "B1",
+        "kategori": "Sosyal Sohbet",
+        "tr": "Bu hafta sonu müsait misin, bir kahve içelim mi?",
+        "hedef": "Are you free this weekend — would you like to grab a coffee?",
+        "alternatifler": [
+          "Are you available this weekend? Do you want to grab a coffee?",
+          "Are you free this weekend to get coffee?"
+        ],
+        "tuzak": "'Drink a coffee' yerine günlük İngilizcede 'grab a coffee / get coffee' çok daha doğaldır.",
+        "sureSn": 10
+      },
+      {
+        "id": "sc-b2-6",
+        "seviye": "B2",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Bakış açını anlıyorum ama takvim konusunda küçük bir çekincem var.",
+        "hedef": "I see your point, but I have a small concern about the timeline.",
+        "alternatifler": [
+          "I understand your perspective, however I have a concern about the schedule.",
+          "I get where you are coming from, though I am a bit concerned about the timeline."
+        ],
+        "tuzak": "Doğrudan 'I disagree' demek yerine 'I see your point, but...' ile yumuşatmak profesyonel tondur.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-7",
+        "seviye": "B2",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Şu an elim çok dolu, bunu gelecek haftaya bırakabilir miyiz?",
+        "hedef": "My plate is quite full right now, could we push this to next week?",
+        "alternatifler": [
+          "I'm at full capacity right now, can we move this to next week?",
+          "I have a lot on my plate right now, could we leave this until next week?"
+        ],
+        "tuzak": "'My hand is full' fiziksel anlamdadır; iş yoğunluğu için 'my plate is full / I'm at capacity' denir.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-8",
+        "seviye": "B2",
+        "kategori": "Mülakat & Kariyer",
+        "tr": "Baskı altında sakin kalıp öncelikleri hızlıca belirleyebilirim.",
+        "hedef": "I can stay calm under pressure and quickly set priorities.",
+        "alternatifler": [
+          "I stay calm under pressure and prioritize tasks quickly.",
+          "Under pressure, I remain calm and reprioritize quickly."
+        ],
+        "tuzak": "'Under pressure' ('under the pressure' değil — artikelsiz sabit kalıp).",
+        "sureSn": 11
+      },
+      {
+        "id": "sc-b2-9",
+        "seviye": "B2",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Aynı noktada olduğumuzdan emin olmak için kararları özetleyeyim.",
+        "hedef": "Just to make sure we are on the same page, let me summarize our decisions.",
+        "alternatifler": [
+          "To make sure we are aligned, let me recap the decisions.",
+          "Just to ensure we are on the same page, let me sum up what we decided."
+        ],
+        "tuzak": "'On the same page' toplantı kapatırken en güçlü doğal iş deyimidir.",
+        "sureSn": 12
+      },
+      {
+        "id": "sc-b2-10",
+        "seviye": "B2",
+        "kategori": "Sosyal Sohbet",
+        "tr": "Seninle tekrar görüşmek harikaydı, mutlaka haberleşelim.",
+        "hedef": "It was great catching up with you, let us definitely stay in touch.",
+        "alternatifler": [
+          "It was so nice seeing you again, let us keep in touch.",
+          "Great catching up with you, we should definitely stay in touch."
+        ],
+        "tuzak": "'Stay in touch / keep in touch' ('make news with each other' yok!).",
+        "sureSn": 11
+      },
+      {
+        "id": "sc-c1-6",
+        "seviye": "C1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Kaliteden ödün vermeden kapsamı biraz daraltıp zamanında çıkabiliriz.",
+        "hedef": "We can narrow the scope slightly and ship on time without cutting corners.",
+        "alternatifler": [
+          "Without compromising on quality, we can trim the scope and launch on time.",
+          "We can reduce the scope a bit and deliver on time without sacrificing quality."
+        ],
+        "tuzak": "'Without cutting corners / without compromising on quality' üst düzey ürün/proje konuşmasıdır.",
+        "sureSn": 14
+      },
+      {
+        "id": "sc-c1-7",
+        "seviye": "C1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Bu konuyu şimdilik kenara koyup ana hedefe odaklanalım mı?",
+        "hedef": "Shall we park this topic for now and focus on our main objective?",
+        "alternatifler": [
+          "Can we put a pin in this for now and focus on the main goal?",
+          "Let us table this for now and stay focused on the main objective."
+        ],
+        "tuzak": "'Park this / put a pin in this' toplantıyı rayında tutan çok doğal C1 kalıplarıdır.",
+        "sureSn": 13
+      },
+      {
+        "id": "sc-c1-8",
+        "seviye": "C1",
+        "kategori": "Mülakat & Kariyer",
+        "tr": "Bu rolün beni en çok heyecanlandıran yanı kullanıcıya doğrudan etki edebilmek.",
+        "hedef": "What excites me most about this role is being able to have a direct impact on users.",
+        "alternatifler": [
+          "The thing that excites me most about this role is making a direct impact on users.",
+          "What draws me most to this role is the chance to directly impact users."
+        ],
+        "tuzak": "'What excites me most is...' (cleft sentence) mülakatta güçlü ve akıcı odak yaratır.",
+        "sureSn": 14
+      },
+      {
+        "id": "sc-c1-9",
+        "seviye": "C1",
+        "kategori": "Fikir & Tartışma",
+        "tr": "Uzun vadede bakıldığında bu karar bize ciddi zaman kazandıracaktır.",
+        "hedef": "In the long run, this decision will save us a significant amount of time.",
+        "alternatifler": [
+          "Looking at the long term, this decision is going to save us a lot of time.",
+          "In the long run, this choice will save us considerable time."
+        ],
+        "tuzak": "'Save us time' (bize zaman kazandırmak — 'win us time' yerine 'save us time').",
+        "sureSn": 13
+      },
+      {
+        "id": "sc-c1-10",
+        "seviye": "C1",
+        "kategori": "Toplantı & İş Hayatı",
+        "tr": "Şeffaf olmak adına bu gecikmenin temel nedenini açıkça paylaşmak istiyorum.",
+        "hedef": "In the interest of transparency, I want to share the root cause of this delay openly.",
+        "alternatifler": [
+          "To be completely transparent, I want to openly share the root cause of this delay.",
+          "For the sake of transparency, let me clearly share the root cause behind this delay."
+        ],
+        "tuzak": "'Root cause' (temel neden) ve 'in the interest of transparency' kriz iletişiminde çok güçlüdür.",
+        "sureSn": 14
+      }
+    ]
+  },
+  "telaffuz": {
+    "minimalCiftler": [
+      {
+        "id": "tel-th-s",
+        "baslik": "/θ/ (th) vs /s/ — Peltek th",
+        "ipa": "/θ/ ↔ /s/",
+        "seviye": "A2–B1",
+        "turkceTuzak": "Türkçede /θ/ sesi olmadığı için beynimiz otomatik olarak 's' veya 't' sesine kaçar: 'think' yerine 'sink' veya 'tink' çıkar.",
+        "altinKural": "Dilinin ucunu üst ve alt ön dişlerinin arasına hafifçe dokundurup sadece hava üfle (ses telleri titreşmez).",
+        "ciftler": [
+          {
+            "a": "think",
+            "aIpa": "/θɪŋk/",
+            "aTr": "düşünmek",
+            "b": "sink",
+            "bIpa": "/sɪŋk/",
+            "bTr": "lavabo / batmak"
+          },
+          {
+            "a": "thank",
+            "aIpa": "/θæŋk/",
+            "aTr": "teşekkür etmek",
+            "b": "sank",
+            "bIpa": "/sæŋk/",
+            "bTr": "battı"
+          },
+          {
+            "a": "thick",
+            "aIpa": "/θɪk/",
+            "aTr": "kalın",
+            "b": "sick",
+            "bIpa": "/sɪk/",
+            "bTr": "hasta"
+          },
+          {
+            "a": "mouth",
+            "aIpa": "/maʊθ/",
+            "aTr": "ağız",
+            "b": "mouse",
+            "bIpa": "/maʊs/",
+            "bTr": "fare"
+          },
+          {
+            "a": "path",
+            "aIpa": "/pæθ/",
+            "aTr": "patika",
+            "b": "pass",
+            "bIpa": "/pæs/",
+            "bTr": "geçmek"
+          }
+        ],
+        "okumaCumleleri": [
+          "I think three thousand people walked along this path.",
+          "Thank you for thinking through both sides of the issue.",
+          "She took a thick notebook to her Thursday afternoon meeting."
+        ]
+      },
+      {
+        "id": "tel-th-d",
+        "baslik": "/ð/ (th) vs /d/ — Titreşimli th",
+        "ipa": "/ð/ ↔ /d/",
+        "seviye": "A2–B1",
+        "turkceTuzak": "'The, this, that, they, brother' gibi en sık kelimelerde dil dişlerin arkasına vurursa sert Türkçe 'd' sesi çıkar ('dey, dis, dat').",
+        "altinKural": "Dil yine dişlerin hafifçe arasında ama bu kez boğazından ses/titreşim ver ('the, this, they, smooth').",
+        "ciftler": [
+          {
+            "a": "they",
+            "aIpa": "/ðeɪ/",
+            "aTr": "onlar",
+            "b": "day",
+            "bIpa": "/deɪ/",
+            "bTr": "gün"
+          },
+          {
+            "a": "those",
+            "aIpa": "/ðoʊz/",
+            "aTr": "şunlar",
+            "b": "doze",
+            "bIpa": "/doʊz/",
+            "bTr": "kestirmek"
+          },
+          {
+            "a": "then",
+            "aIpa": "/ðen/",
+            "aTr": "sonra",
+            "b": "den",
+            "bIpa": "/den/",
+            "bTr": "in / yuva"
+          },
+          {
+            "a": "breathe",
+            "aIpa": "/briːð/",
+            "aTr": "nefes almak",
+            "b": "breed",
+            "bIpa": "/briːd/",
+            "bTr": "cins / üretmek"
+          },
+          {
+            "a": "there",
+            "aIpa": "/ðer/",
+            "aTr": "orada",
+            "b": "dare",
+            "bIpa": "/der/",
+            "bTr": "cesaret etmek"
+          }
+        ],
+        "okumaCumleleri": [
+          "They gathered together there rather than waiting another day.",
+          "This weather is much smoother than the storm we had then.",
+          "My brother loves breathing the fresh air by the sea."
+        ]
+      },
+      {
+        "id": "tel-w-v",
+        "baslik": "/w/ vs /v/ — Dudak Yuvarlama",
+        "ipa": "/w/ ↔ /v/",
+        "seviye": "A2–B1",
+        "turkceTuzak": "Türkçede 'w' sesi yoktur; 'water, work, wine' derken üst diş alt dudağa değerse Türkçe 'v' gibi duyulur.",
+        "altinKural": "/w/ için dudaklarını öpücük gibi yuvarla ('u' der gibi) ve dişlerini dudağına HİÇ değdirme. /v/ için üst diş alt dudağa değer.",
+        "ciftler": [
+          {
+            "a": "wine",
+            "aIpa": "/waɪn/",
+            "aTr": "şarap",
+            "b": "vine",
+            "bIpa": "/vaɪn/",
+            "bTr": "asma"
+          },
+          {
+            "a": "west",
+            "aIpa": "/west/",
+            "aTr": "batı",
+            "b": "vest",
+            "bIpa": "/vest/",
+            "bTr": "yelek"
+          },
+          {
+            "a": "wet",
+            "aIpa": "/wet/",
+            "aTr": "ıslak",
+            "b": "vet",
+            "bIpa": "/vet/",
+            "bTr": "veteriner"
+          },
+          {
+            "a": "worse",
+            "aIpa": "/wɜːrs/",
+            "aTr": "daha kötü",
+            "b": "verse",
+            "bIpa": "/vɜːrs/",
+            "bTr": "dize / kıta"
+          },
+          {
+            "a": "whale",
+            "aIpa": "/weɪl/",
+            "aTr": "balina",
+            "b": "veil",
+            "bIpa": "/veɪl/",
+            "bTr": "peçe / örtü"
+          }
+        ],
+        "okumaCumleleri": [
+          "We went west to visit a very quiet village by the water.",
+          "The weather was warm, so we walked to the vet with our wet dog.",
+          "William works very well whenever he avoids distractions."
+        ]
+      },
+      {
+        "id": "tel-i-uzun",
+        "baslik": "/ɪ/ (kısa) vs /iː/ (uzun) — Ship / Sheep",
+        "ipa": "/ɪ/ ↔ /iː/",
+        "seviye": "A2–B2",
+        "turkceTuzak": "Türkçedeki tek 'i' sesi ikisinin ortasında kalır; 'live' (yaşamak) ve 'leave' (ayrılmak) ya da 'sit' ve 'seat' sıkça karışır.",
+        "altinKural": "/iː/ için ağzını gülümser gibi yanlara ger ve uzat ('sheep'). /ɪ/ için çeneni gevşek bırak, kısa ve tok çıkar ('ship').",
+        "ciftler": [
+          {
+            "a": "ship",
+            "aIpa": "/ʃɪp/",
+            "aTr": "gemi",
+            "b": "sheep",
+            "bIpa": "/ʃiːp/",
+            "bTr": "koyun"
+          },
+          {
+            "a": "live",
+            "aIpa": "/lɪv/",
+            "aTr": "yaşamak",
+            "b": "leave",
+            "bIpa": "/liːv/",
+            "bTr": "ayrılmak"
+          },
+          {
+            "a": "sit",
+            "aIpa": "/sɪt/",
+            "aTr": "oturmak",
+            "b": "seat",
+            "bIpa": "/siːt/",
+            "bTr": "koltuk"
+          },
+          {
+            "a": "fill",
+            "aIpa": "/fɪl/",
+            "aTr": "doldurmak",
+            "b": "feel",
+            "bIpa": "/fiːl/",
+            "bTr": "hissetmek"
+          },
+          {
+            "a": "bit",
+            "aIpa": "/bɪt/",
+            "aTr": "biraz / parça",
+            "b": "beat",
+            "bIpa": "/biːt/",
+            "bTr": "ritim / yenmek"
+          }
+        ],
+        "okumaCumleleri": [
+          "Please sit in this seat while we wait for the green ship.",
+          "I live near the beach, so I leave home early to feel the breeze.",
+          "Did you fill the bottle or do you still feel thirsty?"
+        ]
+      },
+      {
+        "id": "tel-ae-e",
+        "baslik": "/æ/ vs /e/ — Bad / Bed",
+        "ipa": "/æ/ ↔ /e/",
+        "seviye": "B1",
+        "turkceTuzak": "İki sesi de Türkçe düz 'e' ile okuyunca 'bad' (kötü) ile 'bed' (yatak) veya 'man' ile 'men' ayırt edilemez.",
+        "altinKural": "/æ/ için ağzını 'a' diyecek gibi geniş aç ama 'e' sesi çıkar ('cat, bad, man'). /e/ daha kapalı ve kısadır ('bed, men').",
+        "ciftler": [
+          {
+            "a": "bad",
+            "aIpa": "/bæd/",
+            "aTr": "kötü",
+            "b": "bed",
+            "bIpa": "/bed/",
+            "bTr": "yatak"
+          },
+          {
+            "a": "man",
+            "aIpa": "/mæn/",
+            "aTr": "adam (tekil)",
+            "b": "men",
+            "bIpa": "/men/",
+            "bTr": "adamlar (çoğul)"
+          },
+          {
+            "a": "pan",
+            "aIpa": "/pæn/",
+            "aTr": "tava",
+            "b": "pen",
+            "bIpa": "/pen/",
+            "bTr": "kalem"
+          },
+          {
+            "a": "had",
+            "aIpa": "/hæd/",
+            "aTr": "sahipti",
+            "b": "head",
+            "bIpa": "/hed/",
+            "bTr": "baş / kafa"
+          },
+          {
+            "a": "sand",
+            "aIpa": "/sænd/",
+            "aTr": "kum",
+            "b": "send",
+            "bIpa": "/send/",
+            "bTr": "göndermek"
+          }
+        ],
+        "okumaCumleleri": [
+          "That man had a bad headache, so he went straight to bed.",
+          "Please send me a message before you pack your bag.",
+          "Ten men sat on the sand with a red backpack."
+        ]
+      },
+      {
+        "id": "tel-ed-sonlari",
+        "baslik": "-ed Geçmiş Zaman Sonları (/t/, /d/, /ɪd/)",
+        "ipa": "/t/ · /d/ · /ɪd/",
+        "seviye": "A2–B1",
+        "turkceTuzak": "En yaygın hatalardan biri her -ed sonunu ayrı hece gibi okumaktır ('work-ed', 'play-ed', 'watch-ed').",
+        "altinKural": "SADECE kök 't' veya 'd' ile bitiyorsa ekstra hece (/ɪd/) eklenir (wanted, decided). Diğerlerinde asla ekstra hece yok: worked (/t/), played (/d/).",
+        "ciftler": [
+          {
+            "a": "worked",
+            "aIpa": "/wɜːrkt/",
+            "aTr": "çalıştı (/t/, 1 hece)",
+            "b": "wanted",
+            "bIpa": "/ˈwɑːntɪd/",
+            "bTr": "istedi (/ɪd/, 2 hece)"
+          },
+          {
+            "a": "watched",
+            "aIpa": "/wɑːtʃt/",
+            "aTr": "izledi (/t/, 1 hece)",
+            "b": "waited",
+            "bIpa": "/ˈweɪtɪd/",
+            "bTr": "bekledi (/ɪd/, 2 hece)"
+          },
+          {
+            "a": "played",
+            "aIpa": "/pleɪd/",
+            "aTr": "oynadı (/d/, 1 hece)",
+            "b": "needed",
+            "bIpa": "/ˈniːdɪd/",
+            "bTr": "ihtiyaç duydu (/ɪd/, 2 hece)"
+          },
+          {
+            "a": "asked",
+            "aIpa": "/æskt/",
+            "aTr": "sordu (/t/, 1 hece)",
+            "b": "added",
+            "bIpa": "/ˈædɪd/",
+            "bTr": "ekledi (/ɪd/, 2 hece)"
+          }
+        ],
+        "okumaCumleleri": [
+          "We worked late, watched a film, and decided to order dinner.",
+          "She asked a smart question and waited patiently for the answer.",
+          "They walked home, opened the door, and needed some rest."
+        ]
+      },
+      {
+        "id": "tel-ng-nk",
+        "baslik": "/ŋ/ vs /ŋk/ — -ing Sonunda Sert 'g' Yok",
+        "ipa": "/ŋ/ ↔ /ŋk/",
+        "seviye": "B1",
+        "turkceTuzak": "Türkçe alışkanlıkla 'going, working, sing' kelimelerinin sonunda sert 'g' ya da 'k' patlatılır ('going-g', 'sing-k').",
+        "altinKural": "'ng' sonunda dilin arkası yumuşak damağa yaslanır ve hava burundan çıkar; sert /g/ veya /k/ patlaması olmaz.",
+        "ciftler": [
+          {
+            "a": "sing",
+            "aIpa": "/sɪŋ/",
+            "aTr": "şarkı söylemek",
+            "b": "sink",
+            "bIpa": "/sɪŋk/",
+            "bTr": "lavabo / batmak"
+          },
+          {
+            "a": "thing",
+            "aIpa": "/θɪŋ/",
+            "aTr": "şey",
+            "b": "think",
+            "bIpa": "/θɪŋk/",
+            "bTr": "düşünmek"
+          },
+          {
+            "a": "wing",
+            "aIpa": "/wɪŋ/",
+            "aTr": "kanat",
+            "b": "wink",
+            "bIpa": "/wɪŋk/",
+            "bTr": "göz kırpmak"
+          },
+          {
+            "a": "rang",
+            "aIpa": "/ræŋ/",
+            "aTr": "çaldı (zil)",
+            "b": "rank",
+            "bIpa": "/ræŋk/",
+            "bTr": "sıra / rütbe"
+          }
+        ],
+        "okumaCumleleri": [
+          "I was thinking about bringing something warm for the long evening.",
+          "The phone rang while she was singing in the morning.",
+          "Working and learning every single day brings strong results."
+        ]
+      },
+      {
+        "id": "tel-sessiz-harfler",
+        "baslik": "Yazıldığı Gibi Okunmayan Tuzak Kelimeler",
+        "ipa": "Silent Letters & Schwa",
+        "seviye": "B1–B2",
+        "turkceTuzak": "Türkçe fonetik bir dil olduğu için İngilizce kelimelerdeki her harfi okuma eğilimindeyiz ('Wed-nes-day', 'com-for-tab-le', 'is-land').",
+        "altinKural": "Bu kelimeleri harf harf değil ses bloğu olarak ezberle: Wednesday → WENZ-day, comfortable → KUMF-tə-bəl, vegetable → VEJ-tə-bəl.",
+        "ciftler": [
+          {
+            "a": "Wednesday",
+            "aIpa": "/ˈwenzdeɪ/",
+            "aTr": "Çarşamba ('d' yok!)",
+            "b": "comfortable",
+            "bIpa": "/ˈkʌmftərbəl/",
+            "bTr": "rahat (3 hece)"
+          },
+          {
+            "a": "vegetable",
+            "aIpa": "/ˈvedʒtəbəl/",
+            "aTr": "sebze (3 hece)",
+            "b": "chocolate",
+            "bIpa": "/ˈtʃɑːklət/",
+            "bTr": "çikolata (2 hece)"
+          },
+          {
+            "a": "island",
+            "aIpa": "/ˈaɪlənd/",
+            "aTr": "ada ('s' sessiz)",
+            "b": "receipt",
+            "bIpa": "/rɪˈsiːt/",
+            "bTr": "fiş ('p' sessiz)"
+          },
+          {
+            "a": "debt",
+            "aIpa": "/det/",
+            "aTr": "borç ('b' sessiz)",
+            "b": "subtle",
+            "bIpa": "/ˈsʌtəl/",
+            "bTr": "ince / belli belirsiz ('b' sessiz)"
+          }
+        ],
+        "okumaCumleleri": [
+          "On Wednesday I cooked fresh vegetables and had dark chocolate.",
+          "She kept the receipt from the quiet island hotel.",
+          "This chair is surprisingly comfortable despite its subtle design."
+        ]
+      },
+      {
+        "id": "tel-kelime-vurgusu",
+        "baslik": "İsim vs Fiil Vurgu Değişimi",
+        "ipa": "PRE-sent ↔ pre-SENT",
+        "seviye": "B2–C1",
+        "turkceTuzak": "İki heceli birçok kelime isimken ilk hecede, fiilken ikinci hecede vurgulanır; yanlış vurgu anlamı ve akıcılığı bozar.",
+        "altinKural": "Kısa kural: İSİM = 1. hece güçlü (RE-cord, PRO-ject, PRE-sent), FİİL = 2. hece güçlü (re-CORD, pro-JECT, pre-SENT).",
+        "ciftler": [
+          {
+            "a": "a present",
+            "aIpa": "/ˈprezənt/",
+            "aTr": "hediye (isim)",
+            "b": "to present",
+            "bIpa": "/prɪˈzent/",
+            "bTr": "sunmak (fiil)"
+          },
+          {
+            "a": "a record",
+            "aIpa": "/ˈrekərd/",
+            "aTr": "kayıt / rekor (isim)",
+            "b": "to record",
+            "bIpa": "/rɪˈkɔːrd/",
+            "bTr": "kaydetmek (fiil)"
+          },
+          {
+            "a": "a project",
+            "aIpa": "/ˈprɑːdʒekt/",
+            "aTr": "proje (isim)",
+            "b": "to project",
+            "bIpa": "/prəˈdʒekt/",
+            "bTr": "yansıtmak / öngörmek (fiil)"
+          },
+          {
+            "a": "a contract",
+            "aIpa": "/ˈkɑːntrækt/",
+            "aTr": "sözleşme (isim)",
+            "b": "to contract",
+            "bIpa": "/kənˈtrækt/",
+            "bTr": "daralmak (fiil)"
+          }
+        ],
+        "okumaCumleleri": [
+          "We need to record a clean audio record before Friday.",
+          "She will present the new project plan at the meeting.",
+          "They signed the contract after reviewing the progress report."
+        ]
+      },
+      {
+        "id": "tel-connected",
+        "baslik": "Connected Speech — Doğal Bağlama & Kısalma",
+        "ipa": "Linking & Reductions",
+        "seviye": "B1–C1",
+        "turkceTuzak": "Her kelimeyi tek tek keserek söylemek konuşmayı robotik yapar ve ana dili İngilizce olanları dinlerken anlamayı zorlaştırır.",
+        "altinKural": "Bir kelime ünsüzle bitip sonraki ünlüyle başlıyorsa birleştir ('pick_it_up'). Yardımcı fiiller günlük hızda yumuşar ('going to → gonna', 'did you → didja').",
+        "ciftler": [
+          {
+            "a": "going to",
+            "aIpa": "→ gonna",
+            "aTr": "yapacağım",
+            "b": "want to",
+            "bIpa": "→ wanna",
+            "bTr": "istiyorum"
+          },
+          {
+            "a": "did you",
+            "aIpa": "→ didja",
+            "aTr": "yaptın mı",
+            "b": "kind of",
+            "bIpa": "→ kinda",
+            "bTr": "bir nevi / biraz"
+          },
+          {
+            "a": "could have",
+            "aIpa": "→ could've",
+            "aTr": "yapabilirdi",
+            "b": "pick it up",
+            "bIpa": "→ pi-ki-dup",
+            "bTr": "almak / toplamak"
+          },
+          {
+            "a": "not at all",
+            "aIpa": "→ no-da-tall",
+            "aTr": "hiç önemli değil",
+            "b": "let me",
+            "bIpa": "→ lemme",
+            "bTr": "izin ver / bakayım"
+          }
+        ],
+        "okumaCumleleri": [
+          "What are you going to do after you pick it up?",
+          "Did you want to grab a quick coffee before we head out?",
+          "Let me check my notes, it kind of depends on the schedule."
+        ]
+      },
+      {
+        "id": "tel-is-tuzak",
+        "baslik": "İş & Toplantı Tuzak Kelimeleri",
+        "ipa": "Schedule · Colleague · Queue",
+        "seviye": "B1–C1",
+        "turkceTuzak": "Toplantılarda en sık geçen kelimelerden bazıları yazılışından tamamen farklı okunur ('kolig' yerine 'kolej', 'arşiv' yerine 'arkayv', 'kuyruk = queue').",
+        "altinKural": "Bu kelimeleri sesli tekrar edip kas hafızasına al: colleague → KO-leeg, archive → AR-kayv, queue → KYOO, gauge → GEYC, niche → NEEŞ.",
+        "ciftler": [
+          {
+            "a": "colleague",
+            "aIpa": "/ˈkɑːliːɡ/",
+            "aTr": "iş arkadaşı",
+            "b": "college",
+            "bIpa": "/ˈkɑːlɪdʒ/",
+            "bTr": "üniversite / kolej"
+          },
+          {
+            "a": "schedule",
+            "aIpa": "/ˈskedʒuːl/ (US)",
+            "aTr": "program / takvim",
+            "b": "archive",
+            "bIpa": "/ˈɑːrkaɪv/",
+            "bTr": "arşiv (AR-kayv)"
+          },
+          {
+            "a": "queue",
+            "aIpa": "/kjuː/",
+            "aTr": "sıra / kuyruk",
+            "b": "cue",
+            "bIpa": "/kjuː/",
+            "bTr": "ipucu / işaret (aynı ses!)"
+          },
+          {
+            "a": "gauge",
+            "aIpa": "/ɡeɪdʒ/",
+            "aTr": "ölçmek / tartmak",
+            "b": "hierarchy",
+            "bIpa": "/ˈhaɪərɑːrki/",
+            "bTr": "hiyerarşi"
+          }
+        ],
+        "okumaCumleleri": [
+          "My colleague checked the archive before updating our weekly schedule.",
+          "We have a short queue of client requests to gauge before the meeting.",
+          "Our team keeps a flat hierarchy so everyone can share ideas openly."
+        ]
+      },
+      {
+        "id": "tel-tonlama",
+        "baslik": "Soru & Kibarlık Tonlaması (Rising vs Falling)",
+        "ipa": "↗ Yes/No ↔ ↘ Wh- Questions",
+        "seviye": "A2–C1",
+        "turkceTuzak": "İngilizcede dümdüz (monoton) tonlama bazen isteksiz veya kaba algılanır; özellikle kibar ricalarda ve onay sorularında cümle sonundaki yükseliş çok önemlidir.",
+        "altinKural": "Evet/Hayır soruları ve kibar ricalar sonda HAFİF YÜKSELİR (↗ 'Are you ready?'). Wh- bilgi soruları (What, Where, Why) sonda DÜŞER (↘ 'Where do you live?').",
+        "ciftler": [
+          {
+            "a": "Are you ready?",
+            "aIpa": "↗ yükselir",
+            "aTr": "Evet/Hayır sorusu",
+            "b": "When are you ready?",
+            "bIpa": "↘ düşer",
+            "bTr": "Wh- bilgi sorusu"
+          },
+          {
+            "a": "Could you help me?",
+            "aIpa": "↗ yumuşak yükselir",
+            "aTr": "Kibar rica",
+            "b": "What do you need?",
+            "bIpa": "↘ düşer",
+            "bTr": "Bilgi sorusu"
+          },
+          {
+            "a": "Really?",
+            "aIpa": "↗ şaşkınlık",
+            "aTr": "Gerçekten mi?",
+            "b": "Really.",
+            "bIpa": "↘ kesinlik",
+            "bTr": "Gerçekten öyle."
+          },
+          {
+            "a": "Coffee or tea?",
+            "aIpa": "↗ ... ↘",
+            "aTr": "İlk seçenek yükselir, son düşer",
+            "b": "Would you like coffee?",
+            "bIpa": "↗ yükselir",
+            "bTr": "Teklif sorusu"
+          }
+        ],
+        "okumaCumleleri": [
+          "Could you send me the notes when you have a moment?",
+          "Where did you stay during your trip, and did you enjoy it?",
+          "Would you prefer to meet on Tuesday morning or Thursday afternoon?"
+        ]
+      }
+    ]
+  },
+  "akicilik": {
+    "konular432": [
+      {
+        "id": "f432-dizi-ozet",
+        "seviye": "A2–B1",
+        "baslik": "Summarize the last TV episode you watched (Görev 6)",
+        "trBaslik": "İzlediğin son dizi bölümünü özetle (Haftalık Görev 6)",
+        "planMaddeleri": [
+          "Bölümün başında karakterlerin karşılaştığı ana sorun neydi?",
+          "Olayların dönüm noktası ve en komik/ilginç sahne neydi?",
+          "Bölüm nasıl bitti ve bir sonraki bölüm için ne tahmin ediyorsun?"
+        ],
+        "hedefKaliplar": [
+          "at the beginning",
+          "the turning point",
+          "however",
+          "in the end",
+          "I expect that"
+        ]
+      },
+      {
+        "id": "f432-hafta-ozet",
+        "seviye": "A2",
+        "baslik": "Walk through your week: highs, lows, and one surprise",
+        "trBaslik": "Bu haftanı anlat: en iyi an, zorlayan an ve bir sürpriz",
+        "planMaddeleri": [
+          "Bu hafta seni en çok mutlu eden veya gururlandıran olay",
+          "Planladığın gibi gitmeyen veya seni yoran bir şey",
+          "Önümüzdeki hafta farklı yapmak istediğin bir alışkanlık"
+        ],
+        "hedefKaliplar": [
+          "the highlight of",
+          "to be honest",
+          "on the other hand",
+          "next week",
+          "because"
+        ]
+      },
+      {
+        "id": "f432-sevdigim-yer",
+        "seviye": "B1",
+        "baslik": "Describe a place in your city that outsiders should visit",
+        "trBaslik": "Şehrinde dışarıdan gelenlerin mutlaka görmesi gereken bir yer",
+        "planMaddeleri": [
+          "Bu yer nerede ve atmosferi nasıl hissettiriyor?",
+          "Orada günün hangi saatinde ne yapılmalı?",
+          "Senin için neden özel bir anlamı var?"
+        ],
+        "hedefKaliplar": [
+          "what makes it special",
+          "for example",
+          "especially",
+          "if you ever",
+          "at the end of the day"
+        ]
+      },
+      {
+        "id": "f432-is-gunu",
+        "seviye": "B1–B2",
+        "baslik": "Explain what you do (or study) to someone outside your field",
+        "trBaslik": "Ne iş yaptığını (veya okuduğunu) alan dışından birine sade dille anlat",
+        "planMaddeleri": [
+          "Günlük işinin/çalışmanın 1 cümlelik sade özeti",
+          "İnsanların senin alanınla ilgili yanlış bildiği bir şey",
+          "Bu işte en çok keyif aldığın ve en çok zorlandığın kısım"
+        ],
+        "hedefKaliplar": [
+          "in simple terms",
+          "most people think",
+          "in reality",
+          "the best part",
+          "overall"
+        ]
+      },
+      {
+        "id": "f432-teknoloji-denge",
+        "seviye": "B2",
+        "baslik": "How has technology changed the way you learn or work?",
+        "trBaslik": "Teknoloji öğrenme veya çalışma biçimini nasıl değiştirdi?",
+        "planMaddeleri": [
+          "Eskiden zor olup bugün çok kolaylaşan iki şey",
+          "Teknolojinin dikkat veya derinlik konusunda yarattığı bedel",
+          "Kendi koyduğun (veya koymak istediğin) bir sınır"
+        ],
+        "hedefKaliplar": [
+          "compared to",
+          "on the one hand",
+          "however",
+          "for instance",
+          "as a result"
+        ]
+      },
+      {
+        "id": "f432-karar-hikaye",
+        "seviye": "B2–C1",
+        "baslik": "Tell the story of a tough decision that turned out well",
+        "trBaslik": "Sonucu iyi biten zor bir kararın hikâyesini anlat",
+        "planMaddeleri": [
+          "Karar öncesindeki ikilem ve seni tereddütte bırakan korkular",
+          "Sonunda hangi faktör kararını netleştirdi?",
+          "Geriye dönüp baktığında bu deneyim sana ne öğretti?"
+        ],
+        "hedefKaliplar": [
+          "at the time",
+          "looking back",
+          "even though",
+          "what mattered most",
+          "in the long run"
+        ]
+      },
+      {
+        "id": "f432-kendini-tanit",
+        "seviye": "A2–B2",
+        "baslik": "Give a crisp 2-minute self-introduction (Elevator Pitch)",
+        "trBaslik": "2 Dakikalık Kendini Tanıtma (Mülakat / Networking)",
+        "planMaddeleri": [
+          "Şu an ne iş yapıyorsun / ne okuyorsun ve temel odak alanın ne?",
+          "Son 1–2 yılda gurur duyduğun somut bir çalışma veya beceri",
+          "Önümüzdeki dönemde neyi öğrenmek veya başarmak istiyorsun?"
+        ],
+        "hedefKaliplar": [
+          "currently",
+          "over the last",
+          "what I enjoy most",
+          "for example",
+          "looking ahead"
+        ]
+      },
+      {
+        "id": "f432-toplanti-ozet",
+        "seviye": "B1–B2",
+        "baslik": "Walk a teammate through a recent project or meeting update",
+        "trBaslik": "Ekip Arkadaşına Bir Proje / Toplantı Özeti Anlat",
+        "planMaddeleri": [
+          "Projenin veya toplantının ana hedefi neydi?",
+          "Karşılaşılan en büyük engel ve seçilen çözüm ne oldu?",
+          "Sıradaki net aksiyonlar ve teslim tarihi nedir?"
+        ],
+        "hedefKaliplar": [
+          "our main goal",
+          "we ran into",
+          "as a result",
+          "next steps",
+          "by Friday"
+        ]
+      },
+      {
+        "id": "f432-seyahat-anisi",
+        "seviye": "A2–B1",
+        "baslik": "Tell the story of a trip where something unexpected happened",
+        "trBaslik": "Beklenmedik Bir Şeyin Yaşandığı Seyahat Anısı",
+        "planMaddeleri": [
+          "Nereye gidiyordun ve başlangıçtaki plan neydi?",
+          "Planı bozan beklenmedik olay nasıl gelişti?",
+          "Durumu nasıl çözdün ve bugünden bakınca nasıl hatırlıyorsun?"
+        ],
+        "hedefKaliplar": [
+          "at first",
+          "suddenly",
+          "we ended up",
+          "fortunately",
+          "looking back"
+        ]
+      },
+      {
+        "id": "f432-mulakat-star",
+        "seviye": "B2",
+        "baslik": "Describe a problem you solved under pressure (STAR)",
+        "trBaslik": "Baskı Altında Çözdüğün Bir Sorunu Anlat (Mülakat STAR)",
+        "planMaddeleri": [
+          "Durum ve aciliyet (Situation & Task)",
+          "Senin attığın somut 2 adım (Action)",
+          "Ölçülebilir sonuç ve çıkardığın ders (Result)"
+        ],
+        "hedefKaliplar": [
+          "at the time",
+          "instead of",
+          "so I decided to",
+          "as a result",
+          "not only"
+        ]
+      },
+      {
+        "id": "f432-evden-ofisten",
+        "seviye": "B1–B2",
+        "baslik": "Compare remote work, office work, and hybrid models",
+        "trBaslik": "Uzaktan, Ofis ve Hibrit Çalışmayı Karşılaştır",
+        "planMaddeleri": [
+          "Evden çalışmanın en büyük iki artısı",
+          "Ofis ortamının yerini doldurmanın zor olduğu bir yönü",
+          "Sana göre ideal çalışma düzeni ve gerekçesi"
+        ],
+        "hedefKaliplar": [
+          "on the one hand",
+          "on the other hand",
+          "for instance",
+          "personally",
+          "overall"
+        ]
+      },
+      {
+        "id": "f432-kitap-podcast",
+        "seviye": "B1–C1",
+        "baslik": "Recommend a book, podcast, or channel that changed your perspective",
+        "trBaslik": "Bakış Açını Değiştiren Bir Kitap, Podcast veya Kanal Öner",
+        "planMaddeleri": [
+          "İçeriğin ana teması ve kimlere hitap ettiği",
+          "Sende iz bırakan tek bir fikir veya bölüm",
+          "Dinleyen/okuyan birinin buradan pratikte ne kazanacağı"
+        ],
+        "hedefKaliplar": [
+          "what stood out to me",
+          "basically",
+          "for example",
+          "even if",
+          "I would recommend"
+        ]
+      }
+    ],
+    "senaryoAnaliz": [
+      {
+        "id": "sa-haftalik-senaryo",
+        "seviye": "A2–B1",
+        "baslik": "Haftalık Senaryo Dökümü (Görev 7 → Görev 8)",
+        "aciklama": "Claude/Gemini ile yaptığın sesli senaryo konuşmasının metnini buraya yapıştır veya doğrudan mikrofonla prova yap.",
+        "hedefKaliplar": [
+          "could I",
+          "actually",
+          "because",
+          "however",
+          "what I mean is"
+        ]
+      },
+      {
+        "id": "sa-is-mulakat",
+        "seviye": "B2",
+        "baslik": "Mülakat / İş Sunumu Provası",
+        "aciklama": "STAR yöntemiyle (Durum-Görev-Aksiyon-Sonuç) 2 dakikalık bir mülakat veya toplantı cevabını analiz et.",
+        "hedefKaliplar": [
+          "for example",
+          "as a result",
+          "instead of",
+          "not only",
+          "in the end"
+        ]
+      },
+      {
+        "id": "sa-fikir-savunma",
+        "seviye": "B2–C1",
+        "baslik": "Fikir Savunma & Karşı Argüman",
+        "aciklama": "Bir konuda kendi görüşünü savun, karşıt görüşü özetle ve sonuç bağla.",
+        "hedefKaliplar": [
+          "on the one hand",
+          "on the other hand",
+          "admittedly",
+          "for instance",
+          "overall"
+        ]
+      },
+      {
+        "id": "sa-gunluk-seyahat",
+        "seviye": "A2–B1",
+        "baslik": "Günlük Hayat & Seyahat Senaryosu (Restoran / Otel / Havaalanı)",
+        "aciklama": "Günlük bir hizmet, sipariş, iade veya seyahat diyaloğu provanı analiz et.",
+        "hedefKaliplar": [
+          "could I",
+          "excuse me",
+          "would it be possible",
+          "actually",
+          "thank you"
+        ]
+      },
+      {
+        "id": "sa-toplanti-musteri",
+        "seviye": "B1–C1",
+        "baslik": "Toplantı Yönetimi & Müşteri Görüşmesi",
+        "aciklama": "Stand-up, proje güncellemesi, gecikme bildirimi veya diplomatik itiraz provanı incele.",
+        "hedefKaliplar": [
+          "on the same page",
+          "however",
+          "rather than",
+          "as a result",
+          "follow up"
+        ]
+      },
+      {
+        "id": "sa-networking-pitch",
+        "seviye": "B1–B2",
+        "baslik": "Kendini Tanıtma & Küçük Sohbet (Networking)",
+        "aciklama": "2 dakikalık tanıtım konuşmanı veya yeni biriyle tanışma sohbetini analiz et.",
+        "hedefKaliplar": [
+          "currently",
+          "what I enjoy",
+          "for example",
+          "by the way",
+          "stay in touch"
+        ]
+      }
+    ],
+    "rubrikOlcutleri": [
+      {
+        "id": "gorev",
+        "ad": "Görev başarısı",
+        "aciklama": "Soruyu/senaryoyu eksiksiz ve konudan sapmadan yanıtladım."
+      },
+      {
+        "id": "akicilik",
+        "ad": "Akıcılık ve tempo",
+        "aciklama": "Uzun donmalar olmadan, kurtarıcı kalıplarla akışı sürdürdüm."
+      },
+      {
+        "id": "kelime",
+        "ad": "Kelime & kalıp çeşitliliği",
+        "aciklama": "Aynı 3-4 kelimeyi tekrar etmek yerine doğal kalıplar kullandım."
+      },
+      {
+        "id": "gramer",
+        "ad": "Dilbilgisi doğruluğu",
+        "aciklama": "Zaman uyumu, edat ve artikel hataları anlamı bozmadı."
+      },
+      {
+        "id": "telaffuz",
+        "ad": "Telaffuz & vurgu",
+        "aciklama": "Anlaşılır, ritmik ve doğal duraklarla konuştum."
+      }
+    ]
+  }
+}

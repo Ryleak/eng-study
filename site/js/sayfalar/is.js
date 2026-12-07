@@ -8,23 +8,50 @@
 import { kacir } from '../lib/md.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
+import { konusmaEslestir } from '../lib/konusmaAnaliz.js';
 
 const ttsDestekli = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
 
-let aktifOturumNo = 0;
+const SpeechRecCtor = () =>
+  typeof window !== 'undefined' && (window.SpeechRecognition || window.webkitSpeechRecognition || null);
 
-function sesiDurdur() {
+const kayitDestekli = () =>
+  typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
+
+let aktifOturumNo = 0;
+let aktifMic = null;
+let aktifKaydedici = null;
+let aktifAkis = null;
+let aktifKayitUrl = null;
+
+function sesiDurdur(urlKoru = false) {
   aktifOturumNo++;
   if (ttsDestekli()) {
     try {
       window.speechSynthesis.cancel();
     } catch { /* yoksay */ }
   }
+  if (aktifMic) {
+    try { aktifMic.stop(); } catch { /* yoksay */ }
+    aktifMic = null;
+  }
+  if (aktifKaydedici && aktifKaydedici.state !== 'inactive') {
+    try { aktifKaydedici.stop(); } catch { /* yoksay */ }
+  }
+  aktifKaydedici = null;
+  if (aktifAkis) {
+    try { aktifAkis.getTracks().forEach((t) => t.stop()); } catch { /* yoksay */ }
+    aktifAkis = null;
+  }
+  if (!urlKoru && aktifKayitUrl) {
+    try { URL.revokeObjectURL(aktifKayitUrl); } catch { /* yoksay */ }
+    aktifKayitUrl = null;
+  }
 }
 
 if (typeof window !== 'undefined') {
-  window.addEventListener('hashchange', sesiDurdur);
+  window.addEventListener('hashchange', () => sesiDurdur(false));
 }
 
 function ingilizceSesSec() {
@@ -940,6 +967,11 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
   let hiz = 0.94;
   let aktifSatirIdx = -1;
   let oynuyor = false;
+  let aktifMicSatir = -1;
+  const satirSonuclari = {};
+  let kayitAcik = false;
+  const sttVar = !!SpeechRecCtor();
+  const recVar = kayitDestekli();
 
   const secimler = {};
   let kontrolEdildi = false;
@@ -1013,7 +1045,9 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
   function diyalogDurdur() {
     oynuyor = false;
     aktifSatirIdx = -1;
-    sesiDurdur();
+    aktifMicSatir = -1;
+    kayitAcik = false;
+    sesiDurdur(true);
     diyalogVurguGuncelle();
   }
 
@@ -1066,9 +1100,10 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
     diyalogKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h2>Gerçek İş Yeri Diyaloğu</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Önce tonlamayı dinle, sonra <strong>Rol Yapma Modu</strong> ile kendi satırlarını sesli prova et.</p>
+          <h2>Gerçek İş Yeri Diyaloğu &amp; Sesli Prova</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Tonlamayı dinle, <strong>Rol Yapma Modu</strong>’nda kendi satırlarını mikrofonla sesli söyle veya tüm sahneyi <strong>Shadowing Lab</strong>’da çalış.</p>
         </div>
+        <a class="btn ince" href="#konusma/shadowing/i-${kacir(senaryo.id)}">🎧 Shadowing Lab’da Çalış →</a>
       </div>
 
       <div class="satir-btn" style="margin-bottom:14px;flex-wrap:wrap;gap:8px">
@@ -1080,29 +1115,55 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
         <button type="button" class="btn ince${rolYapmaModu ? ' aktif-secim' : ''}" id="is-rol-btn">
           ${rolYapmaModu ? '🎭 Rol Yapma Modu: AÇIK' : '🎭 Rol Yapma Modu (Benim satırlarımı gizle)'}
         </button>
+        ${recVar ? `<button type="button" class="btn ince${kayitAcik ? ' tehlike' : ''}" id="is-rec-btn">${kayitAcik ? '⏹ Kaydı Bitir' : '⏺ Sesimi Kaydet & Dinle'}</button>` : ''}
         <button type="button" class="btn ince" id="is-tr-btn">${trGoster ? 'Türkçeyi gizle' : 'Türkçeyi göster'}</button>
       </div>
+      ${aktifKayitUrl ? `<div class="kn-tek-audio" style="margin-bottom:12px"><span class="kucuk-yazi"><strong>Kendi ses kaydın (yalnız bu cihazda):</strong></span><audio controls src="${aktifKayitUrl}" class="kn-audio"></audio></div>` : ''}
 
       <div class="gunluk-diyalog-liste">
         ${senaryo.diyalog
           .map((s, i) => {
             const benMiyim = s.kisi === 'Sen';
             const gizli = rolYapmaModu && benMiyim && !acilanSatirlar.has(i);
-            return `<div class="gunluk-satir${benMiyim ? ' ben' : ''}${i === aktifSatirIdx ? ' aktif-ses' : ''}">
+            const dinliyor = aktifMicSatir === i;
+            const sonuc = satirSonuclari[i];
+            return `<div class="gunluk-satir${benMiyim ? ' ben' : ''}${i === aktifSatirIdx || dinliyor ? ' aktif-ses' : ''}">
               <div class="gunluk-kisi-satir">
                 <span class="hap${benMiyim ? ' mavi' : ''}">${kacir(s.kisi)}</span>
                 ${ttsVar ? `<button type="button" class="ses-mini-btn" data-ds="${i}" title="Bu satırı dinle" aria-label="Dinle">🔊</button>` : ''}
+                ${sttVar ? `<button type="button" class="btn ince${dinliyor ? ' tehlike' : ''}" data-d-mic="${i}" style="min-height:30px;padding:0 10px;font-size:12.5px">${dinliyor ? '⏹ Dinliyor…' : '🎙️ Söyle'}</button>` : ''}
               </div>
               <div class="gunluk-satir-icerik">
                 ${
                   gizli
                     ? `<button type="button" class="gunluk-gizli-btn" data-ac="${i}">
                         <span class="gunluk-bulanik">${kacir(s.en)}</span>
-                        <span class="kucuk-yazi">🎙️ Önce sesli söyle — görmek için tıkla</span>
+                        <span class="kucuk-yazi">🎙️ Önce sesli söyle (Söyle düğmesiyle ölçebilirsin) — görmek için tıkla</span>
                       </button>`
                     : `<div class="gunluk-satir-en">${kacir(s.en)}</div>`
                 }
                 ${trGoster || gizli ? `<div class="gunluk-satir-tr">${kacir(s.tr)}</div>` : ''}
+                ${
+                  dinliyor
+                    ? `<div class="kn-canli-onizleme" id="i-canli-${i}"><span class="kn-nabiz"></span><span>Dinliyor… Satırı bitirince 2 sn bekle veya <strong>⏹ Bitir</strong>’e bas.</span></div>`
+                    : sonuc
+                      ? `<div class="kn-satir-sonuc">
+                          <div class="kn-esl-ust" style="width:100%;margin-bottom:4px">
+                            <span class="hap ${sonuc.esl.yuzde >= 90 ? 'ok' : sonuc.esl.yuzde >= 75 ? 'mavi' : 'warn'}">%${sonuc.esl.yuzde} · ${kacir(sonuc.esl.seviyeEtiket)}</span>
+                            <span class="kucuk-yazi">${kacir(sonuc.esl.ozetNeden)}</span>
+                          </div>
+                          <div class="dg-diff" style="font-size:14px">${sonuc.esl.parcalar
+                            .map((p) =>
+                              p.tur === 'dogru'
+                                ? `<span class="kn-esl-ok">${kacir(p.metin)}</span>`
+                                : p.tur === 'yanlis'
+                                  ? `<span class="kn-esl-yanlis">${kacir(p.metin)}<small>→ ${kacir(p.algilanan || '')}</small></span>`
+                                  : `<span class="dg-eksik">${kacir(p.metin)}</span>`
+                            )
+                            .join(' ')}</div>
+                        </div>`
+                      : ''
+                }
               </div>
             </div>`;
           })
@@ -1138,6 +1199,105 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
         acilanSatirlar.add(Number(b.dataset.ac));
         diyalogCiz();
       });
+    });
+    diyalogKart.querySelectorAll('[data-d-mic]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.dMic);
+        if (aktifMicSatir === idx) {
+          if (aktifMic) { try { aktifMic.stop(); } catch { /* yoksay */ } }
+          return;
+        }
+        diyalogDurdur();
+        const Ctor = SpeechRecCtor();
+        if (!Ctor) return bildir('Tarayıcın canlı ses tanımayı desteklemiyor.');
+        const rec = new Ctor();
+        rec.lang = 'en-US';
+        rec.continuous = true;
+        rec.interimResults = true;
+        let kesin = '';
+        let ara = '';
+        let susTimer = null;
+        let bitti = false;
+        const bitir = () => {
+          if (bitti) return;
+          bitti = true;
+          if (susTimer) clearTimeout(susTimer);
+          const tam = [kesin, ara].filter(Boolean).join(' ').trim();
+          if (tam) {
+            satirSonuclari[idx] = { soylenen: tam, esl: konusmaEslestir(senaryo.diyalog[idx].en, tam) };
+            acilanSatirlar.add(idx);
+          }
+          aktifMicSatir = -1;
+          aktifMic = null;
+          diyalogCiz();
+        };
+        rec.onresult = (ev) => {
+          let yeni = '';
+          let gecici = '';
+          for (let k = ev.resultIndex; k < ev.results.length; k++) {
+            const t = ev.results[k][0].transcript;
+            if (ev.results[k].isFinal) yeni += t + ' ';
+            else gecici += t + ' ';
+          }
+          if (yeni.trim()) kesin = (kesin ? kesin + ' ' : '') + yeni.trim();
+          ara = gecici.trim();
+          const canli = [kesin, ara].filter(Boolean).join(' ').trim();
+          const el = document.getElementById(`i-canli-${idx}`);
+          if (el && canli) el.innerHTML = `<span class="kn-nabiz"></span><span><strong>Algılanan:</strong> “${kacir(canli)}”</span>`;
+          if (canli) {
+            if (susTimer) clearTimeout(susTimer);
+            susTimer = setTimeout(() => { try { rec.stop(); } catch { /* yoksay */ } }, 2000);
+          }
+        };
+        rec.onerror = bitir;
+        rec.onend = bitir;
+        try {
+          rec.start();
+          aktifMic = rec;
+          aktifMicSatir = idx;
+          bildir('🎙️ Dinliyor — satırı bitirince 2 sn bekle veya ⏹’a bas.');
+          diyalogCiz();
+        } catch {
+          bildir('Mikrofon izni alınamadı.');
+        }
+      });
+    });
+    diyalogKart.querySelector('#is-rec-btn')?.addEventListener('click', async () => {
+      if (kayitAcik) {
+        if (aktifKaydedici && aktifKaydedici.state !== 'inactive') {
+          try { aktifKaydedici.stop(); } catch { /* yoksay */ }
+        }
+        kayitAcik = false;
+        diyalogCiz();
+        return;
+      }
+      diyalogDurdur();
+      if (aktifKayitUrl) {
+        try { URL.revokeObjectURL(aktifKayitUrl); } catch { /* yoksay */ }
+        aktifKayitUrl = null;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        aktifAkis = stream;
+        const rec = new MediaRecorder(stream);
+        const parcalar = [];
+        rec.ondataavailable = (ev) => { if (ev.data?.size > 0) parcalar.push(ev.data); };
+        rec.onstop = () => {
+          aktifKayitUrl = URL.createObjectURL(new Blob(parcalar, { type: rec.mimeType || 'audio/webm' }));
+          if (aktifAkis) { aktifAkis.getTracks().forEach((t) => t.stop()); aktifAkis = null; }
+          aktifKaydedici = null;
+          kayitAcik = false;
+          bildir('Kayıt hazır! Kendi sesini geri dinleyebilirsin.');
+          diyalogCiz();
+        };
+        rec.start();
+        aktifKaydedici = rec;
+        kayitAcik = true;
+        bildir('⏺ Ses kaydı başladı — diyaloğu sesli prova et.');
+        diyalogCiz();
+      } catch {
+        bildir('Mikrofon izni alınamadı.');
+      }
     });
   }
 

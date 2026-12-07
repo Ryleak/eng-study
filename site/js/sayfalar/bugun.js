@@ -41,7 +41,10 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 4 && rehber?.gramerIds?.length) {
       for (const gr of rehber.gramerIds) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
     }
-    if (g.id === 5) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+    if (g.id === 5) {
+      baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+      baglar.push({ ad: '🎧 Sesli Shadowing', url: '#konusma/shadowing', dis: false });
+    }
     if (g.id === 6) baglar.push({ ad: '✍️ Kısa Yazı', url: '#yazma', dis: false });
     return baglar;
   }
@@ -53,8 +56,18 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
     if (g.id === 3) baglar.push({ ad: '🎬 Dizi / Video Seç', url: '#kaynaklar', dis: false });
     if (g.id === 4) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
-    if (g.id === 5) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
-    if (g.id === 7) baglar.push({ ad: '🎲 Mini Sunum / Konu', url: '#konu', dis: false });
+    if (g.id === 5) {
+      baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+      baglar.push({ ad: '⚡ Hızlı Refleks', url: '#konusma/refleks', dis: false });
+    }
+    if (g.id === 6) {
+      baglar.push({ ad: '🎧 Shadowing Lab', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🗣️ Telaffuz', url: '#konusma/telaffuz', dis: false });
+    }
+    if (g.id === 7) {
+      baglar.push({ ad: '⏱️ 4/3/2 Sunum Lab', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🎲 Mini Sunum / Konu', url: '#konu', dis: false });
+    }
     return baglar;
   }
 
@@ -67,12 +80,23 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 3) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     if (g.id === 4) baglar.push({ ad: '🤖 Promptlar', url: '#promptlar', dis: false });
     if (g.id === 5) baglar.push({ ad: '🎬 Dizi / Belgesel', url: '#kaynaklar', dis: false });
-    if (g.id === 6) baglar.push({ ad: '💬 Konuşma Senaryosu', url: '#gunluk', dis: false });
+    if (g.id === 6) {
+      baglar.push({ ad: '💬 Konuşma Senaryosu', url: '#gunluk', dis: false });
+      baglar.push({ ad: '⚡ Refleks & Sözlü Çeviri', url: '#konusma/refleks', dis: false });
+      baglar.push({ ad: '🔬 Konuşma Analizi', url: '#konusma/akicilik', dis: false });
+    }
+    if (g.id === 7) {
+      baglar.push({ ad: '🎧 Shadowing Lab', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🗣️ Telaffuz Atölyesi', url: '#konusma/telaffuz', dis: false });
+    }
     if (g.id === 8) {
       baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
       baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
     }
-    if (g.id === 9) baglar.push({ ad: '🎲 4/3/2 & Rastgele Konu', url: '#konu', dis: false });
+    if (g.id === 9) {
+      baglar.push({ ad: '⏱️ 4/3/2 Akıcılık Lab', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
+    }
     return baglar;
   }
 
@@ -80,15 +104,29 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 1) {
       for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
     }
-    if (g.id === 2) baglar.push({ ad: '💼 İş Senaryoları', url: '#is', dis: false });
+    if (g.id === 2) {
+      baglar.push({ ad: '💼 İş Senaryoları', url: '#is', dis: false });
+      baglar.push({ ad: '🎧 İş Shadowing Sahneleri', url: '#konusma/shadowing', dis: false });
+    }
     if (g.id === 3) {
       baglar.push({ ad: '✉️ İş Mailleri & Ton', url: '#is', dis: false });
       baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     }
     if (g.id === 4) baglar.push({ ad: '🤖 Revizyon Promptları', url: '#promptlar', dis: false });
     if (g.id === 5) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
-    if (g.id === 6) baglar.push({ ad: '🎙️ 4/3/2 Sunum Zamanlayıcı', url: '#konu', dis: false });
-    if (g.id === 7 || g.id === 8) baglar.push({ ad: '🤖 Konuşma Promptu', url: '#promptlar', dis: false });
+    if (g.id === 6) {
+      baglar.push({ ad: '⏱️ 4/3/2 Sunum Lab', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
+    }
+    if (g.id === 7 || g.id === 8) {
+      baglar.push({ ad: '⚡ İş Refleks & Sözlü Çeviri', url: '#konusma/refleks', dis: false });
+      baglar.push({ ad: '🔬 Döküm Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🤖 Konuşma Promptu', url: '#promptlar', dis: false });
+    }
+    if (g.id === 9) {
+      baglar.push({ ad: '🎧 Shadowing Lab (US/UK)', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🗣️ İş Tuzak Telaffuz', url: '#konusma/telaffuz', dis: false });
+    }
     if (g.id === 10) {
       baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
       baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
@@ -100,10 +138,23 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 1) {
       for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
     }
-    if (g.id === 2) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
-    if (g.id === 4 || g.id === 8) baglar.push({ ad: '🤖 Sesli Rol Yapma Promptu', url: '#promptlar', dis: false });
+    if (g.id === 2) {
+      baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+      baglar.push({ ad: '⚡ Refleks & Kurtarıcılar', url: '#konusma/refleks', dis: false });
+    }
+    if (g.id === 3) {
+      baglar.push({ ad: '🎧 Shadowing Lab (4 Adım)', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🗣️ Telaffuz & Minimal Çiftler', url: '#konusma/telaffuz', dis: false });
+    }
+    if (g.id === 4 || g.id === 8) {
+      baglar.push({ ad: '🔬 Döküm Analizi & Görev 7→8', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🤖 Sesli Rol Yapma Promptu', url: '#promptlar', dis: false });
+    }
     if (g.id === 5) baglar.push({ ad: '🎬 Dizi Seçimi', url: '#kaynaklar', dis: false });
-    if (g.id === 6) baglar.push({ ad: '🎲 Rastgele Konu & 4/3/2', url: '#konu', dis: false });
+    if (g.id === 6) {
+      baglar.push({ ad: '⏱️ 4/3/2 Akıcılık Lab', url: '#konusma/akicilik', dis: false });
+      baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
+    }
     if (g.id === 7) baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
     return baglar;
   }
@@ -124,7 +175,8 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     baglar.push({ ad: '✍️ Yazma Stüdyosunda Yaz', url: '#yazma', dis: false });
   }
   if (g.id === 6) {
-    baglar.push({ ad: '🎙️ 4/3/2 Zamanlayıcı (Rastgele Konu)', url: '#konu', dis: false });
+    baglar.push({ ad: '⏱️ 4/3/2 Akıcılık Lab', url: '#konusma/akicilik', dis: false });
+    baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
   }
   if (g.id === 12) {
     baglar.push({ ad: '⚡ 5 dk Serbest Yazma Stüdyosu', url: '#yazma', dis: false });
@@ -139,13 +191,21 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
   }
   if ((g.id === 7 || g.id === 8) && haftaBilgi.model) {
     baglar.push({ ad: `Model ders · ${haftaBilgi.model.kod} ${haftaBilgi.model.baslik}`, url: haftaBilgi.model.url, dis: true });
-    baglar.push({ ad: 'Konuşma prompt’u', url: '#promptlar', dis: false });
+    baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
+    baglar.push({ ad: '⚡ Refleks & Kurtarıcılar', url: '#konusma/refleks', dis: false });
+    baglar.push({ ad: '🤖 Konuşma prompt’u', url: '#promptlar', dis: false });
   } else if (g.id === 7 || g.id === 8) {
     baglar.push({ ad: '💬 Günlük / İş Senaryoları', url: '#gunluk', dis: false });
+    baglar.push({ ad: '⚡ Refleks & Sözlü Çeviri', url: '#konusma/refleks', dis: false });
+    baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
     baglar.push({ ad: '🤖 Konuşma prompt’u', url: '#promptlar', dis: false });
   }
-  if (g.id === 10 && haftaBilgi.shadowing) {
-    baglar.push({ ad: `Shadowing · ${haftaBilgi.shadowing.kod} ${haftaBilgi.shadowing.baslik}`, url: haftaBilgi.shadowing.url, dis: true });
+  if (g.id === 10) {
+    baglar.push({ ad: '🎧 Shadowing Lab (54 Sahne)', url: '#konusma/shadowing', dis: false });
+    baglar.push({ ad: '🗣️ Telaffuz Atölyesi', url: '#konusma/telaffuz', dis: false });
+    if (haftaBilgi.shadowing) {
+      baglar.push({ ad: `VOA · ${haftaBilgi.shadowing.kod} ${haftaBilgi.shadowing.baslik}`, url: haftaBilgi.shadowing.url, dis: true });
+    }
   }
   if (g.id === 4) {
     baglar.push({ ad: 'Gemini', url: 'https://gemini.google.com', dis: true });
@@ -341,13 +401,17 @@ function genelIstatistik(baglam, tarih) {
   const konuSayi = new Set(konuGecmis.map((g) => g.konuId)).size;
   const toplamRastgeleKonu = baglam.konularVeri?.konular?.length || 48;
 
-  // Günlük Konuşma, İş İngilizcesi & Phrasal Verbs
+  // Günlük Konuşma, İş İngilizcesi, Konuşma Stüdyosu & Phrasal Verbs
   const toplamGunluk = baglam.gunlukVeri?.senaryolar?.length || 20;
   const bitenGunluk = Object.values(durum.gunluk || {}).filter((x) => x && x.tamam).length;
   const toplamIsSen = baglam.isVeri?.senaryolar?.length || 10;
   const bitenIsSen = Object.values(durum.is?.senaryolar || {}).filter((x) => x && x.tamam).length;
   const ogrenilenIsTerim = Object.keys(durum.is?.ogrenilen || {}).length;
   const toplamIsTerim = baglam.isVeri?.sozluk?.length || 36;
+  const toplamKonusmaSahne = (baglam.konusmaVeri?.shadowing?.length || 24) + toplamGunluk + toplamIsSen;
+  const bitenKonusmaShadow = Object.values(durum.konusma?.shadowing || {}).filter((x) => x && x.tamam).length;
+  const konusmaRefleksSay = (durum.konusma?.refleks?.soruSayi || 0) + (durum.konusma?.refleks?.ceviriToplam || 0);
+  const konusmaSonWpm = durum.konusma?.akicilik?.[0]?.sonWpm || 0;
   const toplamPhrasal = (baglam.phrasalVeri?.phrasalVerbs?.length || 60) + (baglam.phrasalVeri?.kaliplar?.length || 24);
   const ogrenilenPhrasal = Object.keys(durum.phrasal?.ogrenilen || {}).length;
   const phrasalRekor = durum.phrasal?.enIyiSkor || 0;
@@ -392,6 +456,10 @@ function genelIstatistik(baglam, tarih) {
     bitenIsSen,
     ogrenilenIsTerim,
     toplamIsTerim,
+    toplamKonusmaSahne,
+    bitenKonusmaShadow,
+    konusmaRefleksSay,
+    konusmaSonWpm,
     toplamPhrasal,
     ogrenilenPhrasal,
     phrasalRekor,
@@ -408,6 +476,7 @@ function modulHubOlustur(ist) {
   const konuYuzde = ist.toplamRastgeleKonu ? Math.round((ist.konuSayi / ist.toplamRastgeleKonu) * 100) : 0;
   const gunlukYuzde = ist.toplamGunluk ? Math.round((ist.bitenGunluk / ist.toplamGunluk) * 100) : 0;
   const isYuzde = ist.toplamIsSen ? Math.round((ist.bitenIsSen / ist.toplamIsSen) * 100) : 0;
+  const konusmaYuzde = ist.toplamKonusmaSahne ? Math.min(100, Math.round(((ist.bitenKonusmaShadow + ist.konusmaRefleksSay) / Math.max(20, ist.toplamKonusmaSahne)) * 100)) : 0;
   const phrasalYuzde = ist.toplamPhrasal ? Math.round((ist.ogrenilenPhrasal / ist.toplamPhrasal) * 100) : 0;
   const taramaYuzde = Math.round((ist.blokSay / 20) * 100);
 
@@ -421,6 +490,14 @@ function modulHubOlustur(ist) {
       </div>
     </div>
     <div class="modul-hub-izgara">
+      <a class="modul-hub-kart" href="#konusma">
+        <div class="mh-ust">
+          <strong>🎙️ Konuşma Stüdyosu</strong>
+          <span class="hap ${ist.bitenKonusmaShadow + ist.konusmaRefleksSay > 0 ? 'ok' : 'mavi'}">${ist.konusmaSonWpm ? `${ist.konusmaSonWpm} k/dk` : `${ist.bitenKonusmaShadow}/${ist.toplamKonusmaSahne} sahne`}</span>
+        </div>
+        <div class="mh-alt">4 uzman modül: ${ist.toplamKonusmaSahne} sahneli Shadowing Lab, 80 Refleks &amp; Sözlü Çeviri kartı, 12 Türkçe Telaffuz grubu ve 4/3/2 WPM analizi.</div>
+        <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${konusmaYuzde}%"></div></div>
+      </a>
       <a class="modul-hub-kart" href="#gunluk">
         <div class="mh-ust">
           <strong>💬 Günlük Konuşma</strong>

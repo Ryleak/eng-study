@@ -12,6 +12,7 @@ import { kartlarCiz } from './sayfalar/kartlar.js';
 import { okumaCiz } from './sayfalar/okuma.js';
 import { gramerCiz } from './sayfalar/gramer.js';
 import { yazmaCiz } from './sayfalar/yazma.js';
+import { konusmaCiz } from './sayfalar/konusma.js';
 import { konuCiz } from './sayfalar/konu.js';
 import { gunlukCiz } from './sayfalar/gunluk.js';
 import { phrasalCiz } from './sayfalar/phrasal.js';
@@ -92,7 +93,7 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [basePlan, baseHaftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
+  const [basePlan, baseHaftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
@@ -101,6 +102,7 @@ async function baslat() {
     fetch('./veri/okuma.json').then((r) => r.json()),
     fetch('./veri/gramer.json').then((r) => r.json()),
     fetch('./veri/yazma.json').then((r) => r.json()),
+    fetch('./veri/konusma.json').then((r) => r.json()),
     fetch('./veri/konular.json').then((r) => r.json()),
     fetch('./veri/gunluk.json').then((r) => r.json()),
     fetch('./veri/phrasal.json').then((r) => r.json()),
@@ -238,6 +240,7 @@ async function baslat() {
     okumaVeri,
     gramerVeri,
     yazmaVeri,
+    konusmaVeri,
     konularVeri,
     gunlukVeri,
     phrasalVeri,
@@ -338,6 +341,7 @@ async function baslat() {
     kartlar: 'Kelime kartları',
     okuma: 'Okuma parçaları',
     yazma: 'Yazma stüdyosu',
+    konusma: 'Konuşma stüdyosu',
     konu: 'Rastgele konu',
     gunluk: 'Günlük konuşma',
     is: 'İş İngilizcesi',
@@ -350,7 +354,7 @@ async function baslat() {
     ayarlar: 'Ayarlar ve yedek',
   };
 
-  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konusma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
   function ustBilgiGuncelle(sayfa) {
     const aktif = aktifCoz();
@@ -380,7 +384,7 @@ async function baslat() {
 
   function rotaCiz() {
     const ham = (location.hash || '#bugun').replace(/^#/, '');
-    const [sayfaRaw, param] = ham.split('/');
+    const [sayfaRaw, param, altParam] = ham.split('/');
     const ilkKurulum = haritaSecimiGerekliMi(durum);
     const kurulumYonlendir = ilkKurulum && (!sayfaRaw || sayfaRaw === 'bugun' || sayfaRaw === 'hafta' || sayfaRaw === 'yol');
     const sayfa = kurulumYonlendir ? 'secim' : (SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun');
@@ -396,6 +400,7 @@ async function baslat() {
     else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam);
     else if (sayfa === 'okuma') okumaCiz(icerikEl, baglam, param);
     else if (sayfa === 'yazma') yazmaCiz(icerikEl, baglam, param);
+    else if (sayfa === 'konusma') konusmaCiz(icerikEl, baglam, param, altParam);
     else if (sayfa === 'konu') konuCiz(icerikEl, baglam);
     else if (sayfa === 'gunluk') gunlukCiz(icerikEl, baglam, param);
     else if (sayfa === 'is') isCiz(icerikEl, baglam, param);
