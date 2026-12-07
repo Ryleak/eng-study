@@ -1090,19 +1090,19 @@ export function ayarlarCiz(kok, baglam) {
       <a href="#secim" class="btn birincil">⇄ Yol Haritasını Değiştir</a>
     </div>
     ${harita.gramerSifirdanDestek ? `
-      <div class="ayar-anahtar-satir" style="margin-top:12px">
-        <label class="ayar-anahtar-label">
-          <input type="checkbox" id="ayar-gramer-sifirdan"${gramerSifirdanAktif ? ' checked' : ''}>
-          <span>
-            <strong>Grameri sıfırdan başlat (A1 → ${kacir(harita.hedefSeviye)})</strong>
-            <span class="kucuk-yazi" style="display:block">Açık olduğunda beceri görevlerin seviyenden başlarken gramer dersleri A1’den başlayıp tüm temel boşlukları kapatır.</span>
-          </span>
-        </label>
+      <div style="margin-top:14px">
+        <button type="button" role="switch" aria-checked="${gramerSifirdanAktif}" id="ayar-gramer-sifirdan" class="gramer-mod-secenek${gramerSifirdanAktif ? ' aktif' : ''}">
+          <span class="harita-secim-isaret" aria-hidden="true">${gramerSifirdanAktif ? '✓' : ''}</span>
+          <div class="gramer-mod-metin">
+            <div class="gramer-mod-baslik">Grameri sıfırdan başlat (A1 → ${kacir(harita.hedefSeviye)}) — ${gramerSifirdanAktif ? 'Açık' : 'Kapalı'}</div>
+            <div class="kucuk-yazi">Açık olduğunda beceri görevlerin seviyenden başlarken gramer dersleri A1’den başlayıp tüm temel boşlukları kapatır.</div>
+          </div>
+        </button>
       </div>
     ` : ''}
   `;
-  haritaKart.querySelector('#ayar-gramer-sifirdan')?.addEventListener('change', (e) => {
-    const yeni = e.target.checked;
+  haritaKart.querySelector('#ayar-gramer-sifirdan')?.addEventListener('click', () => {
+    const yeni = !gramerSifirdanAktif;
     durumDegistir((d) => {
       d.ayar.gramerSifirdan = yeni;
       if (!d.ayar.yolHaritasiId) d.ayar.yolHaritasiId = harita.id;
