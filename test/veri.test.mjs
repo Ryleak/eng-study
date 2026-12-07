@@ -436,6 +436,15 @@ test('haritalar.json: 9 yol haritası, modül bütünlüğü, gramer ID doğrula
   const b1c1 = hv.haritalar.find((h) => h.id === 'b1-c1');
   const kapsanan = new Set(b1c1.haftalar.flatMap((hf) => (hf.gramerIdsSifirdan || []).map((g) => g.id)));
   assert.equal(kapsanan.size, 48, `B1->C1 sıfırdan gramer 48/48 olmalı, bulunan: ${kapsanan.size}`);
+
+  // İ1 Dört Kol dengesi: tüm özel görev şablonlarında D kolu payı %30 tavanını aşmamalı
+  for (const [sablonId, sab] of Object.entries(hv.sablonlar)) {
+    if (!Array.isArray(sab.gorevler) || !sab.gorevler.length) continue;
+    const toplamDk = sab.gorevler.reduce((a, g) => a + (g.dk || 0), 0);
+    const dDk = sab.gorevler.filter((g) => g.kol === 'D').reduce((a, g) => a + (g.dk || 0), 0);
+    const dPay = Math.round((dDk / toplamDk) * 100);
+    assert.ok(dPay <= 30, `${sablonId} şablonunda D kolu payı %${dPay} (> %30 tavanı)`);
+  }
 });
 
 // ---- Konuşma Stüdyosu (4 Modül) ----

@@ -9,6 +9,10 @@ import {
   clozeHedef,
   geminiCsvCoz,
   ornekKartlar,
+  HATA_KATALOGU,
+  hataDefteriCoz,
+  hataKartiOlustur,
+  odakHataHesapla,
 } from '../lib/srs.js';
 import { kacir } from '../lib/md.js';
 
@@ -19,11 +23,13 @@ function vurguluClozeHtml(metin) {
   );
 }
 
-export function kartlarCiz(kok, baglam) {
-  const { durum, taramaVeri, havuzVeri, durumDegistir, bildir } = baglam;
+export function kartlarCiz(kok, baglam, param = null) {
+  const { durum, taramaVeri, havuzVeri, durumDegistir, bildir, panoyaKopyala } = baglam;
   const bugunTarih = baglam.bugunTarih();
 
-  let altSekme = 'calis'; // 'calis' | 'havuz' | 'ekle' | 'deste'
+  let altSekme = ['calis', 'havuz', 'hatalar', 'ekle', 'deste'].includes(param) ? param : 'calis';
+  let hataKaynak = 'yazi';
+  let hataOtoKart = true;
   let seciliSeviye = 'A1';
   let havuzAra = '';
   let havuzFiltre = 'hepsi'; // 'hepsi' | 'yok' | 'destede' | 'calisildi'
@@ -94,9 +100,11 @@ export function kartlarCiz(kok, baglam) {
       <div class="kpi-kart"><div class="kpi-etiket">7 gün ortalama</div><div class="kpi-deger">${ist.ortalama}/gün</div><div class="kpi-alt">Again oranı: %${ist.againOrani}</div></div>
     `;
 
+    const hataSayi = (durum.hataDefteri || []).length;
     const sekmeler = [
       ['calis', `Çalış (${kuyrukBilgi.kuyruk.length})`],
       ['havuz', 'Seviye Havuzu (A1–C2)'],
+      ['hatalar', `📓 Hata Defteri (${hataSayi})`],
       ['ekle', 'Kart Ekle'],
       ['deste', `Destem (${kv.liste.length})`],
     ];
@@ -113,6 +121,7 @@ export function kartlarCiz(kok, baglam) {
     govde.innerHTML = '';
     if (altSekme === 'calis') calisSekmesi(kv, kuyrukBilgi);
     else if (altSekme === 'havuz') havuzSekmesi(kv);
+    else if (altSekme === 'hatalar') hataDefteriSekmesi(kv);
     else if (altSekme === 'ekle') ekleSekmesi(kv);
     else desteSekmesi(kv);
   }
@@ -412,6 +421,13 @@ export function kartlarCiz(kok, baglam) {
       return;
     }
 
+    if (kuyrukBilgi.birikmeAktif) {
+      const birikmeUyari = document.createElement('div');
+      birikmeUyari.className = 'uyari sari';
+      birikmeUyari.innerHTML = `<strong>🛡️ Birikme Koruması Aktif (ADR-0013):</strong> Vadesi gelen tekrarların (${kuyrukBilgi.vadesiGelenSayi}) son 7 gün ortalamanın 1,5 katını (${kuyrukBilgi.birikmeEsik}) aştığı için bugün yeni kart otomatik <strong>0</strong> yapıldı. Önce biriken tekrarları rahatça eritiyoruz.`;
+      govde.appendChild(birikmeUyari);
+    }
+
     const kart = kuyrukBilgi.kuyruk[0];
     if (aktifKartId !== kart.id) {
       aktifKartId = kart.id;
@@ -529,6 +545,167 @@ export function kartlarCiz(kok, baglam) {
     }
 
     govde.appendChild(el);
+  }
+
+  function hataDefteriSekmesi(kv) {
+    const kayitlar = durum.hataDefteri || [];
+    const ozet = odakHataHesapla(kayitlar);
+
+    const ust = document.createElement('section');
+    ust.className = 'kart';
+    ust.innerHTML = `
+      <div class="kart-baslik">
+        <div>
+          <h2>📓 Kişisel Hata Defteri &amp; Odak Hata (İ10)</h2>
+          <p class="alt-yazi">Yazma Stüdyosu (Prompt 1b) veya Konuşma Stüdyosu (Prompt 2b) sonunda Gemini’nin ürettiği <code>kod | yanlış | doğru</code> satırlarını buraya yapıştır. Sistem en sık yaptığın <strong>Odak Hatayı</strong> belirler ve hatalarını doğru biçimi soran SRS kartlarına dönüştürür.</p>
+        </div>
+        ${
+          ozet.odak
+            ? `<div class="hap warn" title="${kacir(ozet.odak.ad)}">🎯 Odak Hata: ${kacir(ozet.odak.kod)} (×${ozet.odak.sayi})</div>`
+            : '<span class="hap">Henüz hata kaydı yok</span>'
+        }
+      </div>
+
+      ${
+        ozet.dagilim.length
+          ? `<div class="uyari mavi" style="margin-bottom:14px">
+              <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
+                <div><strong>🎯 Güncel Odak Hatan: ${kacir(ozet.odak.kod)}</strong> — ${kacir(ozet.odak.ad)} (${ozet.odak.sayi} kayıt)</div>
+                <button type="button" class="btn ince" id="hd-odak-kopyala">📋 Odak Hatayı Kopyala</button>
+              </div>
+              <div class="satir-btn" style="gap:6px">
+                ${ozet.dagilim.map((d) => `<span class="hap ${d.kod === ozet.odak.kod ? 'err' : ''}" title="${kacir(d.ad)}">${kacir(d.kod)}: ${d.sayi}</span>`).join('')}
+              </div>
+            </div>`
+          : ''
+      }
+
+      <div class="kayit-izgara" style="margin-bottom:10px">
+        <div class="alan">
+          <label for="hd-kaynak">Hatanın kaynağı</label>
+          <select id="hd-kaynak">
+            <option value="yazi"${hataKaynak === 'yazi' ? ' selected' : ''}>✍️ Yazma Stüdyosu (Prompt 1b)</option>
+            <option value="konusma"${hataKaynak === 'konusma' ? ' selected' : ''}>🎙️ Konuşma Stüdyosu (Prompt 2b)</option>
+          </select>
+        </div>
+        <div class="alan">
+          <label>SRS Hata Kartı üretimi (ADR-0010)</label>
+          <div class="ayar-anahtar-satir" style="padding:10px 12px">
+            <label class="ayar-anahtar-label">
+              <input type="checkbox" id="hd-oto-kart"${hataOtoKart ? ' checked' : ''}>
+              <span class="kucuk-yazi"><strong>Otomatik SRS Hata Kartı ekle</strong> (doğru cümleyi boşluklu sorar)</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="alan">
+        <label for="hd-girdi">HATA DEFTERİ satırları (<code>kod | yanlış cümlem | doğru cümle</code>)</label>
+        <textarea id="hd-girdi" rows="4" placeholder="EDAT | It depends to the weather. | It depends on the weather.&#10;ART | I bought new laptop yesterday. | I bought a new laptop yesterday.&#10;ZAMAN | I am agree with your point. | I agree with your point."></textarea>
+      </div>
+      <div class="satir-btn" style="margin-top:12px">
+        <button type="button" class="btn birincil" id="hd-ekle-btn">📥 Hata Defterine Kaydet${hataOtoKart ? ' & Kart Üret' : ''}</button>
+      </div>
+    `;
+
+    ust.querySelector('#hd-kaynak').addEventListener('change', (e) => {
+      hataKaynak = e.target.value;
+    });
+    ust.querySelector('#hd-oto-kart').addEventListener('change', (e) => {
+      hataOtoKart = e.target.checked;
+      ciz();
+    });
+    ust.querySelector('#hd-odak-kopyala')?.addEventListener('click', () => {
+      if (!ozet.odak) return;
+      panoyaKopyala(`${ozet.odak.kod} — ${ozet.odak.ad}`, 'Odak hata panoya kopyalandı');
+    });
+    ust.querySelector('#hd-ekle-btn').addEventListener('click', () => {
+      const ham = ust.querySelector('#hd-girdi').value;
+      const { kayitlar: yeniKayitlar, hatalar } = hataDefteriCoz(ham, hataKaynak, bugunTarih);
+      if (!yeniKayitlar.length) {
+        bildir(hatalar[0] || 'Geçerli "kod | yanlış | doğru" satırı bulunamadı.');
+        return;
+      }
+      let kartSay = 0;
+      durumDegistir((d) => {
+        if (!Array.isArray(d.hataDefteri)) d.hataDefteri = [];
+        if (!d.kartlar) d.kartlar = { gunlukYeni: 5, liste: [], gecmis: {} };
+        const mevcutDogrular = new Set(d.hataDefteri.map((x) => x.dogru.toLowerCase()));
+        for (const ky of yeniKayitlar) {
+          if (!mevcutDogrular.has(ky.dogru.toLowerCase())) {
+            d.hataDefteri.unshift(ky);
+            mevcutDogrular.add(ky.dogru.toLowerCase());
+          }
+          if (hataOtoKart) {
+            d.kartlar.liste.push(hataKartiOlustur(ky));
+            kartSay++;
+          }
+        }
+      }, false);
+      bildir(`${yeniKayitlar.length} hata kaydedildi${kartSay ? ` ve ${kartSay} SRS Hata Kartı üretildi` : ''}!`);
+      ciz();
+    });
+    govde.appendChild(ust);
+
+    // Kayıtlı hatalar listesi
+    const listeKart = document.createElement('section');
+    listeKart.className = 'kart';
+    listeKart.innerHTML = `
+      <div class="kart-baslik">
+        <h3>Kayıtlı Hataların (${kayitlar.length})</h3>
+        <span class="kucuk-yazi">13 resmi aktarım &amp; dilbilgisi kodu</span>
+      </div>
+      ${
+        !kayitlar.length
+          ? `<div class="bos-durum">Henüz hata satırı eklenmedi. Yazma veya Konuşma düzeltmenden gelen <code>kod | yanlış | doğru</code> satırlarını yukarıdan ekleyebilirsin.</div>`
+          : `<div class="sutun-yigin" style="gap:10px">
+              ${kayitlar
+                .slice(0, 40)
+                .map(
+                  (k, idx) => `<div class="kn-arsiv-satir" style="align-items:flex-start">
+                    <div style="flex:1;min-width:220px">
+                      <div class="satir-btn" style="gap:6px;margin-bottom:6px">
+                        <span class="hap err">${kacir(k.kod)}</span>
+                        <span class="kucuk-yazi">${kacir(HATA_KATALOGU[k.kod] || '')}</span>
+                        <span class="hap">${k.kaynak === 'konusma' ? '🎙️ Konuşma' : '✍️ Yazma'}</span>
+                        ${k.tarih ? `<span class="kucuk-yazi">${kacir(k.tarih)}</span>` : ''}
+                      </div>
+                      <div class="kucuk-yazi" style="color:var(--err);text-decoration:line-through">${kacir(k.yanlis)}</div>
+                      <div style="font-weight:700;color:var(--ok);margin-top:2px">✓ ${kacir(k.dogru)}</div>
+                    </div>
+                    <div class="satir-btn" style="gap:6px">
+                      <button type="button" class="btn ince" data-hd-kart="${idx}">+ Hata Kartı</button>
+                      <button type="button" class="btn ince tehlike" data-hd-sil="${k.id}">Sil</button>
+                    </div>
+                  </div>`
+                )
+                .join('')}
+            </div>`
+      }
+    `;
+
+    listeKart.querySelectorAll('[data-hd-kart]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const ky = kayitlar[Number(b.dataset.hdKart)];
+        if (!ky) return;
+        durumDegistir((d) => {
+          d.kartlar.liste.push(hataKartiOlustur(ky));
+        }, false);
+        bildir('Hata kartı SRS destene eklendi!');
+        ciz();
+      });
+    });
+    listeKart.querySelectorAll('[data-hd-sil]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const silId = b.dataset.hdSil;
+        durumDegistir((d) => {
+          d.hataDefteri = (d.hataDefteri || []).filter((x) => x.id !== silId);
+        }, false);
+        bildir('Hata kaydı silindi');
+        ciz();
+      });
+    });
+    govde.appendChild(listeKart);
   }
 
   function ekleSekmesi(kv) {

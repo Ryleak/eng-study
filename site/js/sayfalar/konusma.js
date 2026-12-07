@@ -565,6 +565,9 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
         if (aktifSekme === btn.dataset.knSekme) return;
         tumArkaPlaniDurdur(false);
         aktifSekme = btn.dataset.knSekme;
+        if (typeof history !== 'undefined' && history.replaceState) {
+          history.replaceState(null, '', `#konusma/${aktifSekme}`);
+        }
         ustCiz();
         sekmeCiz();
       });
@@ -2705,6 +2708,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
 
             <div class="satir-btn" style="margin-top:12px">
               <button type="button" class="btn ince" id="an-p2b-btn">3. 🤖 Prompt 2b Kopyala (Kontrol &amp; HATA DEFTERİ)</button>
+              <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterine İşle →</a>
               <button type="button" class="btn birincil" id="an-kaydet">💾 Konuşma Arşivine Kaydet</button>
             </div>
           </div>

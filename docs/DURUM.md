@@ -7,6 +7,12 @@
 
 ## Son yapılanlar
 
+- 2026-12-07 (Faz 2, Metot Tam Uyum Paketi — İ10 Hata Defteri, ADR-0013 Birikme Koruması, Rapor & Gist Güvencesi):
+  - **GitHub Gist Bulut Eşitlemesi kalıcı kural olarak korundu ve güçlendirildi (`CLAUDE.md §7`, `ADR-0014`, `app.js`, `depo.js`):** `bulut.js` hiç değiştirilmeden korundu; `app.js`'e sekme kapanırken/arka plana giderken (`visibilitychange` / `pagehide`) bekleyen Gist kaydını anında gönderme ve buluttan çekişte önbellek sıfırlama eklendi. Yeni eklenen `konusma` ve `hataDefteri` dahil tüm 16 durum alanının Gist gidiş-dönüş testi (`mantik.test.mjs`) eklendi.
+  - **İ10 Kişisel Hata Defteri & Odak Hata (`srs.js`, `kartlar.js`, `daha.js`, `yazma.js`, `konusma.js`):** Gemini Prompt 1b/2b `kod | yanlış | doğru` çıktılarını ayrıştıran, 13 resmi kod üzerinden **Odak Hatayı** hesaplayan ve doğru cümlede akıllı boşluklu (`{{c1::...}}`) **SRS Hata Kartı** üreten `#kartlar/hatalar` sekmesi ile `#ilerleme` hata profili kartı eklendi.
+  - **ADR-0013 SRS Birikme Koruması (`srs.js`, `kartlar.js`):** Vadesi gelen kartlar son 7 gün ortalamasının 1,5 katını aştığında o günün yeni kart sayısını otomatik `0` yapan koruma ve bilgilendirme bandı eklendi.
+  - **Pazar Kapanış Raporu & Dört Kol Dengesi (`rapor.js`, `hafta.js`, `haritalar.json`):** Pazar kapanış raporuna ve otomatik aktarıma Shadowing Lab, 4/3/2 WPM, Konuşma Analizi ve Hata Defteri bağlandı; `ilkokul-6` şablonunda D kolu `%32 → %26` (`≤ %30` tavanı) ve Ç kolu `%16 → %21` olarak dengelendi. `site/sw.js` (`eng-study-v42`) güncellendi; `node scripts/dogrula.mjs` 63/63 testle geçti.
+
 - 2026-12-07 (Faz 2, 4 Modüllü Konuşma Stüdyosu — `#konusma`, Günlük/İş Sesli Entegrasyonu & Yol Haritaları):
   - Yazma Stüdyosu ayarında, tamamen istemci taraflı çalışan ve gizlilik kuralına (değişmez 8: ses kayıtları yalnız oturum içi geçici RAM Blob olarak çalınır, repoya/buluta yazılmaz) tam uyumlu **Konuşma Stüdyosu (`#konusma`)** eklendi ve tüm platformla birleştirildi (`site/veri/konusma.json`, `site/js/lib/konusmaAnaliz.js`, `site/js/sayfalar/konusma.js`):
     1. **🎧 Shadowing Lab (54 Sahne):** A2–C1 **24 özgün stüdyo parçası** + **20 Günlük Hayat** + **10 İş & Toplantı** sahnesi canlı köprüyle tek çatı altında; kaynak/arama/seviye/kategori filtresi + sayfalama, 4 adımlı etkileşimli akış (Kör Dinle → Vurgu & Durak haritası + 3× cümle döngüsü → Sesle Birlikte Oku → Metinsiz Gölgele & A/B kendi sesini modelle kıyaslama + canlı LCS doğruluk ölçümü), US/UK aksan seçimi ve tek tık SRS kalıp ekleme.

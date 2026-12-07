@@ -4,6 +4,7 @@
 import { haftaGunleri, haftaGorevleri, haftaGunu, bitmeDurumu, tabanYapildi } from './takvim.js';
 import { haftaDurumuAl } from './depo.js';
 import { haftaDiziBilgisi } from './dizi.js';
+import { odakHataHesapla } from './srs.js';
 
 /**
  * Kapanış raporunu düz Markdown olarak üretir.
@@ -145,6 +146,18 @@ export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvi
   if (dogaclamalar.length) {
     modulNotlar.push(`- Rastgele Konu & Doğaçlama: ${dogaclamalar.length} tur (${dogaclamalar.map((g) => g.baslik).slice(0, 3).join('; ')})`);
   }
+  const shBiten = Object.entries(durum.konusma?.shadowing || {}).filter(([, v]) => v?.tamam && aralikta(v.tarih));
+  if (shBiten.length) {
+    modulNotlar.push(`- Shadowing Lab: ${shBiten.length} sahne (${shBiten.map(([id, v]) => `${id}${v.enIyiSkor ? ` [%${v.enIyiSkor}]` : ''}`).join(', ')})`);
+  }
+  const akicilikTurlari = (durum.konusma?.akicilik || []).filter((x) => aralikta(x.tarih));
+  if (akicilikTurlari.length) {
+    modulNotlar.push(`- 4/3/2 Akıcılık Lab: ${akicilikTurlari.length} oturum (${akicilikTurlari.map((x) => `${x.konu}: ${x.sonWpm || 0} k/dk`).slice(0, 3).join('; ')})`);
+  }
+  const konusmaAnalizler = (durum.konusma?.analizler || []).filter((x) => aralikta(x.tarih));
+  if (konusmaAnalizler.length) {
+    modulNotlar.push(`- Konuşma Analizi & Görev 7→8: ${konusmaAnalizler.length} kayıt (${konusmaAnalizler.map((x) => `${x.baslik}${x.tekrarYapildi ? ' [Tekrar ✓]' : ''}`).slice(0, 3).join('; ')})`);
+  }
   const gunlukBiten = Object.entries(durum.gunluk || {}).filter(([, v]) => v?.tamam && aralikta(v.tarih));
   if (gunlukBiten.length) {
     modulNotlar.push(`- Günlük Konuşma senaryoları: ${gunlukBiten.map(([id]) => id).join(', ')}`);
@@ -152,6 +165,14 @@ export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvi
   const isBiten = Object.entries(durum.is?.senaryolar || {}).filter(([, v]) => v?.tamam && aralikta(v.tarih));
   if (isBiten.length) {
     modulNotlar.push(`- İş İngilizcesi senaryoları: ${isBiten.map(([id]) => id).join(', ')}`);
+  }
+  const haftaHatalar = (durum.hataDefteri || []).filter((x) => aralikta(x.tarih));
+  const genelOdak = odakHataHesapla(durum.hataDefteri || []);
+  if (haftaHatalar.length || genelOdak.odak) {
+    const parca = [];
+    if (haftaHatalar.length) parca.push(`bu hafta ${haftaHatalar.length} hata satırı`);
+    if (genelOdak.odak) parca.push(`güncel odak hata: ${genelOdak.odak.kod} (×${genelOdak.odak.sayi})`);
+    modulNotlar.push(`- Kişisel Hata Defteri (İ10): ${parca.join(' · ')}`);
   }
   const haftaDizi = planHaftasi >= 1 ? haftaDiziBilgisi(durum, haftaBilgi) : null;
   if (haftaDizi && (haftaDizi.ozelMi || haftaDizi.izlendi5 || haftaDizi.izlendi11)) {

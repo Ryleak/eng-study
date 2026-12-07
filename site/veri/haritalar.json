@@ -764,7 +764,7 @@
           "id": 4,
           "ad": "Oyunlu Kalıp Pratiği",
           "kol": "D",
-          "dk": 15,
+          "dk": 10,
           "gun": 4,
           "kisa": "Ağır kural ezberi yok! Haftanın kalıbıyla 3 eğlenceli cümle kur.",
           "adimlar": [
@@ -776,9 +776,9 @@
           "id": 5,
           "ad": "Mini Konuşma & Rol Yapma",
           "kol": "Ç",
-          "dk": 15,
+          "dk": 20,
           "gun": 5,
-          "kisa": "Veli veya sesli asistanla 5 dakikalık eğlenceli canlandırma.",
+          "kisa": "Veli veya sesli asistanla eğlenceli canlandırma ve sesli tekrar.",
           "adimlar": [
             "Haftanın mini diyaloğunu iki kişi (veya sesli modla) canlandır.",
             "Rolleri değişip bir kez daha oyna!"

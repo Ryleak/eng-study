@@ -84,7 +84,6 @@ export function bugunKuyrugu(kartlarVeri, bugunTarih) {
   const liste = kartlarVeri.liste || [];
   const gunlukYeni = kartlarVeri.gunlukYeni ?? 5;
   const bugunYeni = kartlarVeri.gecmis?.[bugunTarih]?.yeni || 0;
-  const kalanYeniHak = Math.max(0, gunlukYeni - bugunYeni);
 
   const vadesiGelen = liste
     .filter((k) => k.durum === 'tekrar' && k.sonrakiTarih && k.sonrakiTarih <= bugunTarih)
@@ -96,13 +95,24 @@ export function bugunKuyrugu(kartlarVeri, bugunTarih) {
     });
 
   const ogrenme = liste.filter((k) => k.durum === 'ogrenme');
+  const vadesiGelenSayi = vadesiGelen.length + ogrenme.length;
+
+  // ADR-0013 Birikme Kuralı: vadesi gelen > son 7 gün ortalamasının 1,5 katıysa bugün yeni kart = 0
+  const son7 = son7GunIstatistik(kartlarVeri.gecmis, bugunTarih);
+  const birikmeEsik = son7.ortalama >= 4 ? Math.ceil(son7.ortalama * 1.5) : 0;
+  const birikmeAktif = birikmeEsik > 0 && vadesiGelenSayi > birikmeEsik;
+
+  const kalanYeniHak = birikmeAktif ? 0 : Math.max(0, gunlukYeni - bugunYeni);
   const yeni = liste.filter((k) => k.durum === 'yeni').slice(0, kalanYeniHak);
 
   return {
     kuyruk: [...ogrenme, ...vadesiGelen, ...yeni],
-    vadesiGelenSayi: vadesiGelen.length + ogrenme.length,
+    vadesiGelenSayi,
     yeniSayi: yeni.length,
     toplamYeniBekleyen: liste.filter((k) => k.durum === 'yeni').length,
+    birikmeAktif,
+    birikmeEsik,
+    son7Ortalama: son7.ortalama,
   };
 }
 
@@ -234,4 +244,152 @@ export function ornekKartlar() {
       ],
     }),
   ];
+}
+
+// ==================== İ10 KİŞİSEL HATA DEFTERİ & ODAK HATA (04-uretim.md §5) ====================
+
+export const HATA_KATALOGU = {
+  ART: 'Artikel (a / an / the, artikelsizlik)',
+  S3: '3. tekil -s ve özne-fiil uyumu',
+  DO: 'do / does / did ile soru ve olumsuz',
+  SIRA: 'Söz dizimi ve zarfın yeri',
+  ILGI: 'İlgi cümlesi (who / which / that)',
+  PP: 'Present Perfect ↔ Past Simple',
+  ZAMAN: 'Diğer zaman seçimi ve düzensiz fiiller',
+  EDAT: 'Edat (in / on / at / to / for / on)',
+  OZNE: 'Düşen özne, eksik it / there',
+  COGUL: 'Tekil-çoğul ve sayılabilirlik',
+  BAG: 'Bağlaç ve cümle bağlama',
+  KELIME: 'Kelime seçimi ve eşdizim (collocation)',
+  DIGER: 'Katalog dışı diğer hatalar',
+};
+
+/**
+ * Gemini Prompt 1b / 2b çıktısındaki "kod | yanlış | doğru" satırlarını ayrıştırır.
+ */
+export function hataDefteriCoz(metin, kaynak = 'yazi', tarih = '') {
+  const satirlar = String(metin || '').replace(/\r\n?/g, '\n').split('\n');
+  const kayitlar = [];
+  const hatalar = [];
+
+  satirlar.forEach((ham, idx) => {
+    const s = ham.trim().replace(/^[-*•]\s*/, '');
+    if (!s || /^```/.test(s) || /^HATA\s+DEFTER[İI]/i.test(s)) return;
+    if (!s.includes('|')) return;
+
+    const parcalar = s.split('|').map((x) => x.trim());
+    if (parcalar.length < 3) {
+      hatalar.push(`Satır ${idx + 1}: "kod | yanlış | doğru" biçiminde 3 sütun olmalı.`);
+      return;
+    }
+    const hamKod = parcalar[0].toUpperCase().replace(/[^A-Z0-9]/g, '');
+    // Başlık satırını ("kod | yanlış | doğru") atla
+    if (hamKod === 'KOD' || /^YANLI/i.test(parcalar[1])) return;
+
+    const kod = HATA_KATALOGU[hamKod] ? hamKod : 'DIGER';
+    const yanlis = parcalar[1];
+    const dogru = parcalar.slice(2).join(' | ').trim();
+    if (!yanlis || !dogru) {
+      hatalar.push(`Satır ${idx + 1}: yanlış veya doğru cümle boş.`);
+      return;
+    }
+
+    kayitlar.push({
+      id: `hd-${Date.now().toString(36)}-${idx}-${Math.random().toString(36).slice(2, 5)}`,
+      kod,
+      yanlis,
+      dogru,
+      kaynak: kaynak === 'konusma' ? 'konusma' : 'yazi',
+      tarih: tarih || '',
+    });
+  });
+
+  return { kayitlar, hatalar };
+}
+
+/**
+ * Yanlış ve doğru cümle arasındaki farkı bularak doğru cümle üzerinde akıllı {{c1::...}} boşluğu üretir.
+ * ADR-0010 & 04-uretim.md §5.3: Kart DOĞRU biçimi sorar, yanlış biçim not olarak arkada durur.
+ */
+export function hataKartiOlustur(kayit) {
+  const yanlisKel = String(kayit.yanlis || '').trim().split(/\s+/).filter(Boolean);
+  const dogruKel = String(kayit.dogru || '').trim().split(/\s+/).filter(Boolean);
+  const temiz = (w) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+
+  let onOrtak = 0;
+  while (
+    onOrtak < yanlisKel.length &&
+    onOrtak < dogruKel.length &&
+    temiz(yanlisKel[onOrtak]) === temiz(dogruKel[onOrtak])
+  ) {
+    onOrtak++;
+  }
+
+  let arkaOrtak = 0;
+  while (
+    arkaOrtak < yanlisKel.length - onOrtak &&
+    arkaOrtak < dogruKel.length - onOrtak &&
+    temiz(yanlisKel[yanlisKel.length - 1 - arkaOrtak]) === temiz(dogruKel[dogruKel.length - 1 - arkaOrtak])
+  ) {
+    arkaOrtak++;
+  }
+
+  const farkBas = onOrtak;
+  const farkBit = dogruKel.length - arkaOrtak;
+  let clozeCumle = '';
+  let hedefIfade = kayit.dogru;
+
+  if (farkBit > farkBas && farkBit - farkBas <= Math.max(4, Math.ceil(dogruKel.length * 0.65))) {
+    const on = dogruKel.slice(0, farkBas).join(' ');
+    const ortaHam = dogruKel.slice(farkBas, farkBit).join(' ');
+    // Sonda noktalama varsa cloze dışına çıkar
+    const m = /^(.+?)([.,!?;:]*)$/.exec(ortaHam);
+    const ortaIc = m ? m[1] : ortaHam;
+    const ortaNok = m ? m[2] : '';
+    const arka = dogruKel.slice(farkBit).join(' ');
+    hedefIfade = ortaIc;
+    clozeCumle = [on, `{{c1::${ortaIc}}}${ortaNok}`, arka].filter(Boolean).join(' ');
+  } else {
+    const m = /^(.+?)([.,!?;:]*)$/.exec(kayit.dogru.trim());
+    const ic = m ? m[1] : kayit.dogru.trim();
+    const nok = m ? m[2] : '';
+    hedefIfade = ic;
+    clozeCumle = `{{c1::${ic}}}${nok}`;
+  }
+
+  const kodAd = HATA_KATALOGU[kayit.kod] || HATA_KATALOGU.DIGER;
+  return kartOlustur({
+    ifade: hedefIfade,
+    tur: 'hata',
+    seviye: kayit.kod,
+    tr: `[${kayit.kod}] Doğrusunu tamamla (Hatalı halin: "${kayit.yanlis}")`,
+    not: `Senin yazdığın/söylediğin: "${kayit.yanlis}" · Kural (${kayit.kod}): ${kodAd}`,
+    cumleler: [
+      {
+        en: clozeCumle,
+        tr: `Hatalı cümleni düzelt (${kayit.kod}): "${kayit.yanlis}"`,
+      },
+    ],
+  });
+}
+
+/**
+ * Hata defteri kayıtlarından kod bazlı dağılımı ve haftanın 1 numaralı Odak Hatasını hesaplar.
+ */
+export function odakHataHesapla(liste = []) {
+  const sayac = {};
+  for (const k of liste || []) {
+    if (!k || !k.kod) continue;
+    const kod = HATA_KATALOGU[k.kod] ? k.kod : 'DIGER';
+    sayac[kod] = (sayac[kod] || 0) + 1;
+  }
+  const dagilim = Object.entries(sayac)
+    .map(([kod, sayi]) => ({ kod, ad: HATA_KATALOGU[kod], sayi }))
+    .sort((a, b) => b.sayi - a.sayi);
+  const odak = dagilim.find((d) => d.kod !== 'DIGER') || dagilim[0] || null;
+  return {
+    toplam: (liste || []).length,
+    dagilim,
+    odak,
+  };
 }
