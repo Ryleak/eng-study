@@ -11,9 +11,13 @@ export function bosDurum() {
     ayar: {
       tema: 'sistem', // 'sistem' | 'acik' | 'koyu'
       hafta0Pazartesi: null, // null -> plan.json'daki tarih kullanılır
+      yolHaritasiId: null, // null -> ilk açılışta yol haritası seçim ekranı açılır
+      gramerSifirdan: true, // true -> beceri seviyesinden bağımsız gramer A1'den başlar
     },
-    // haftaAnahtari ("h0", "h1", ...) -> { yapilan: { [gorevId]: "YYYY-MM-DD" }, gun: { [tarih]: { anki, temas, kotuGun } }, kayit: { [alanId]: deger }, kapanis: { [alanId]: deger }, cando: { CD1..CD4: 1..4 } }
+    // haftaAnahtari ("h0", "h1", ...) -> klasik pilot (a2-b1) ilerlemesi
     haftalar: {},
+    // Seçili yol haritasına göre izole ilerleme: { [yolId]: { haftalar: {}, olcumler: {} } }
+    haritaIlerleme: {},
     // NGSL kelime taraması: { bilmediklerim: { [no]: true }, tamamlananBloklar: { [blokAd]: true }, cevaplar: { [no]: "word" } }
     tarama: {
       bilmediklerim: {},
@@ -69,15 +73,72 @@ export function haftaAnahtari(takvimHaftasi) {
   return `h${takvimHaftasi}`;
 }
 
-export function haftaDurumuAl(durum, takvimHaftasi) {
+function etkinYol(durum, yolId) {
+  if (typeof yolId === 'string' && yolId) return yolId;
+  const secili = durum?.ayar?.yolHaritasiId;
+  return typeof secili === 'string' && secili ? secili : 'a2-b1';
+}
+
+export function haftaDurumuAl(durum, takvimHaftasi, yolId = null) {
   const k = haftaAnahtari(takvimHaftasi);
-  const mevcut = durum.haftalar[k] || {};
+  const yId = etkinYol(durum, yolId);
+  const havuz = yId === 'a2-b1'
+    ? (durum.haftalar || {})
+    : (durum.haritaIlerleme?.[yId]?.haftalar || {});
+  const mevcut = havuz[k] || {};
   return {
     yapilan: { ...(mevcut.yapilan || {}) },
     gun: { ...(mevcut.gun || {}) },
     kayit: { ...(mevcut.kayit || {}) },
     kapanis: { ...(mevcut.kapanis || {}) },
     cando: { ...(mevcut.cando || {}) },
+  };
+}
+
+/** Seçili haritanın ilgili hafta kaydını yazar/garantiler ve döndürür. */
+export function haftaKaydiGaranti(durum, takvimHaftasi, yolId = null) {
+  const k = haftaAnahtari(takvimHaftasi);
+  const yId = etkinYol(durum, yolId);
+  if (yId === 'a2-b1') {
+    if (!durum.haftalar) durum.haftalar = {};
+    if (!durum.haftalar[k]) durum.haftalar[k] = haftaDurumuAl(durum, takvimHaftasi, yId);
+    return durum.haftalar[k];
+  }
+  if (!durum.haritaIlerleme) durum.haritaIlerleme = {};
+  if (!durum.haritaIlerleme[yId]) durum.haritaIlerleme[yId] = { haftalar: {}, olcumler: {} };
+  if (!durum.haritaIlerleme[yId].haftalar) durum.haritaIlerleme[yId].haftalar = {};
+  if (!durum.haritaIlerleme[yId].haftalar[k]) {
+    durum.haritaIlerleme[yId].haftalar[k] = haftaDurumuAl(durum, takvimHaftasi, yId);
+  }
+  return durum.haritaIlerleme[yId].haftalar[k];
+}
+
+export function olcumlerAl(durum, yolId = null) {
+  const yId = etkinYol(durum, yolId);
+  if (yId === 'a2-b1') return durum.olcumler || {};
+  return durum.haritaIlerleme?.[yId]?.olcumler || {};
+}
+
+export function olcumKaydet(durum, anahtar, deger, yolId = null) {
+  const yId = etkinYol(durum, yolId);
+  if (yId === 'a2-b1') {
+    if (!durum.olcumler) durum.olcumler = {};
+    durum.olcumler[anahtar] = deger;
+    return;
+  }
+  if (!durum.haritaIlerleme) durum.haritaIlerleme = {};
+  if (!durum.haritaIlerleme[yId]) durum.haritaIlerleme[yId] = { haftalar: {}, olcumler: {} };
+  if (!durum.haritaIlerleme[yId].olcumler) durum.haritaIlerleme[yId].olcumler = {};
+  durum.haritaIlerleme[yId].olcumler[anahtar] = deger;
+}
+
+function haftaObjesiGocEt(v) {
+  return {
+    yapilan: v.yapilan && typeof v.yapilan === 'object' ? { ...v.yapilan } : {},
+    gun: v.gun && typeof v.gun === 'object' ? { ...v.gun } : {},
+    kayit: v.kayit && typeof v.kayit === 'object' ? { ...v.kayit } : {},
+    kapanis: v.kapanis && typeof v.kapanis === 'object' ? { ...v.kapanis } : {},
+    cando: v.cando && typeof v.cando === 'object' ? { ...v.cando } : {},
   };
 }
 
@@ -91,16 +152,32 @@ export function gocEt(ham) {
     if (typeof ham.ayar.hafta0Pazartesi === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ham.ayar.hafta0Pazartesi)) {
       temel.ayar.hafta0Pazartesi = ham.ayar.hafta0Pazartesi;
     }
+    if (typeof ham.ayar.yolHaritasiId === 'string' && /^[a-z0-9-]+$/.test(ham.ayar.yolHaritasiId)) {
+      temel.ayar.yolHaritasiId = ham.ayar.yolHaritasiId;
+    }
+    if (typeof ham.ayar.gramerSifirdan === 'boolean') {
+      temel.ayar.gramerSifirdan = ham.ayar.gramerSifirdan;
+    }
   }
   if (ham.haftalar && typeof ham.haftalar === 'object') {
     for (const [k, v] of Object.entries(ham.haftalar)) {
       if (!v || typeof v !== 'object') continue;
-      temel.haftalar[k] = {
-        yapilan: v.yapilan && typeof v.yapilan === 'object' ? { ...v.yapilan } : {},
-        gun: v.gun && typeof v.gun === 'object' ? { ...v.gun } : {},
-        kayit: v.kayit && typeof v.kayit === 'object' ? { ...v.kayit } : {},
-        kapanis: v.kapanis && typeof v.kapanis === 'object' ? { ...v.kapanis } : {},
-        cando: v.cando && typeof v.cando === 'object' ? { ...v.cando } : {},
+      temel.haftalar[k] = haftaObjesiGocEt(v);
+    }
+  }
+  if (ham.haritaIlerleme && typeof ham.haritaIlerleme === 'object') {
+    for (const [yId, yVeri] of Object.entries(ham.haritaIlerleme)) {
+      if (!yVeri || typeof yVeri !== 'object' || !/^[a-z0-9-]+$/.test(yId)) continue;
+      const temizHaftalar = {};
+      if (yVeri.haftalar && typeof yVeri.haftalar === 'object') {
+        for (const [hk, hv] of Object.entries(yVeri.haftalar)) {
+          if (!hv || typeof hv !== 'object') continue;
+          temizHaftalar[hk] = haftaObjesiGocEt(hv);
+        }
+      }
+      temel.haritaIlerleme[yId] = {
+        haftalar: temizHaftalar,
+        olcumler: yVeri.olcumler && typeof yVeri.olcumler === 'object' ? { ...yVeri.olcumler } : {},
       };
     }
   }

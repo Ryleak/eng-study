@@ -14,7 +14,7 @@ import {
 import { haftaDurumuAl } from '../lib/depo.js';
 import { bugunKuyrugu, son7GunIstatistik } from '../lib/srs.js';
 import { kacir } from '../lib/md.js';
-import { HAFTA_REHBERI, KOL_ACIKLAMA } from '../lib/haftaRehber.js';
+import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 
 const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
@@ -25,27 +25,103 @@ export function tarihGoster(tarih) {
 }
 
 /** Görev için tıklanabilir dış bağlantı / kısayol üretir (sıfır arama kuralı). */
-export function gorevBaglantilari(g, haftaBilgi, durum) {
+export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
   const baglar = [];
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
   if (g.arac === 'kartlar') baglar.push({ ad: 'Kelime kartlarını aç', url: '#kartlar', dis: false });
   if (!haftaBilgi) return baglar;
 
-  const rehber = HAFTA_REHBERI[haftaBilgi.no];
+  const rehber = haftaRehberi[haftaBilgi.no];
+  const sablon = harita?.sablon || 'yetiskin-12';
+
+  if (sablon === 'ilkokul-6') {
+    if (g.id === 1) baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
+    if (g.id === 3) baglar.push({ ad: '📖 A1 Hikâye Okuma', url: '#okuma', dis: false });
+    if (g.id === 4 && rehber?.gramerIds?.length) {
+      for (const gr of rehber.gramerIds) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+    }
+    if (g.id === 5) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+    if (g.id === 6) baglar.push({ ad: '✍️ Kısa Yazı', url: '#yazma', dis: false });
+    return baglar;
+  }
+
+  if (sablon === 'ortaokul-7') {
+    if (g.id === 1 && rehber?.gramerIds?.length) {
+      for (const gr of rehber.gramerIds) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+    }
+    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 3) baglar.push({ ad: '🎬 Dizi / Video Seç', url: '#kaynaklar', dis: false });
+    if (g.id === 4) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
+    if (g.id === 5) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+    if (g.id === 7) baglar.push({ ad: '🎲 Mini Sunum / Konu', url: '#konu', dis: false });
+    return baglar;
+  }
+
+  if (sablon === 'lise-9') {
+    if (g.id === 1) {
+      for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+      baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
+    }
+    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 3) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
+    if (g.id === 4) baglar.push({ ad: '🤖 Promptlar', url: '#promptlar', dis: false });
+    if (g.id === 5) baglar.push({ ad: '🎬 Dizi / Belgesel', url: '#kaynaklar', dis: false });
+    if (g.id === 6) baglar.push({ ad: '💬 Konuşma Senaryosu', url: '#gunluk', dis: false });
+    if (g.id === 8) {
+      baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
+      baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
+    }
+    if (g.id === 9) baglar.push({ ad: '🎲 4/3/2 & Rastgele Konu', url: '#konu', dis: false });
+    return baglar;
+  }
+
+  if (sablon === 'is-10') {
+    if (g.id === 1) {
+      for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+    }
+    if (g.id === 2) baglar.push({ ad: '💼 İş Senaryoları', url: '#is', dis: false });
+    if (g.id === 3) {
+      baglar.push({ ad: '✉️ İş Mailleri & Ton', url: '#is', dis: false });
+      baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
+    }
+    if (g.id === 4) baglar.push({ ad: '🤖 Revizyon Promptları', url: '#promptlar', dis: false });
+    if (g.id === 5) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 6) baglar.push({ ad: '🎙️ 4/3/2 Sunum Zamanlayıcı', url: '#konu', dis: false });
+    if (g.id === 7 || g.id === 8) baglar.push({ ad: '🤖 Konuşma Promptu', url: '#promptlar', dis: false });
+    if (g.id === 10) {
+      baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
+      baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
+    }
+    return baglar;
+  }
+
+  if (sablon === 'konusma-8') {
+    if (g.id === 1) {
+      for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+    }
+    if (g.id === 2) baglar.push({ ad: '💬 Günlük Konuşma', url: '#gunluk', dis: false });
+    if (g.id === 4 || g.id === 8) baglar.push({ ad: '🤖 Sesli Rol Yapma Promptu', url: '#promptlar', dis: false });
+    if (g.id === 5) baglar.push({ ad: '🎬 Dizi Seçimi', url: '#kaynaklar', dis: false });
+    if (g.id === 6) baglar.push({ ad: '🎲 Rastgele Konu & 4/3/2', url: '#konu', dis: false });
+    if (g.id === 7) baglar.push({ ad: '⚡ Phrasal Verbs', url: '#phrasal', dis: false });
+    return baglar;
+  }
+
+  // Yetişkin-12 varsayılan bağlantıları
   if (g.id === 1) {
     if (rehber?.gramerIds?.length) {
       for (const gr of rehber.gramerIds) {
-        baglar.push({ ad: `Gramer · ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+        baglar.push({ ad: `Gramer · ${gr.seviye ? `${gr.seviye} ` : ''}${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
       }
     }
-    baglar.push({ ad: `🔗 Cümle Birleştirme (H${String(haftaBilgi.no).padStart(2, '0')})`, url: `#yazma/birlestirme-${haftaBilgi.no}`, dis: false });
+    baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
   }
   if (g.id === 2) {
-    baglar.push({ ad: 'Okuma parçaları', url: '#okuma', dis: false });
+    baglar.push({ ad: `📖 Okuma parçaları (${rehber?.okumaSeviye || 'B1'})`, url: '#okuma', dis: false });
   }
   if (g.id === 3) {
-    baglar.push({ ad: '✍️ Yazma Stüdyosunda Yaz', url: `#yazma`, dis: false });
+    baglar.push({ ad: '✍️ Yazma Stüdyosunda Yaz', url: '#yazma', dis: false });
   }
   if (g.id === 6) {
     baglar.push({ ad: '🎙️ 4/3/2 Zamanlayıcı (Rastgele Konu)', url: '#konu', dis: false });
@@ -64,6 +140,9 @@ export function gorevBaglantilari(g, haftaBilgi, durum) {
   if ((g.id === 7 || g.id === 8) && haftaBilgi.model) {
     baglar.push({ ad: `Model ders · ${haftaBilgi.model.kod} ${haftaBilgi.model.baslik}`, url: haftaBilgi.model.url, dis: true });
     baglar.push({ ad: 'Konuşma prompt’u', url: '#promptlar', dis: false });
+  } else if (g.id === 7 || g.id === 8) {
+    baglar.push({ ad: '💬 Günlük / İş Senaryoları', url: '#gunluk', dis: false });
+    baglar.push({ ad: '🤖 Konuşma prompt’u', url: '#promptlar', dis: false });
   }
   if (g.id === 10 && haftaBilgi.shadowing) {
     baglar.push({ ad: `Shadowing · ${haftaBilgi.shadowing.kod} ${haftaBilgi.shadowing.baslik}`, url: haftaBilgi.shadowing.url, dis: true });
@@ -99,12 +178,12 @@ function gorevHaftaBaglami(g, haftaBilgi, durum) {
 
 /** Tek bir görev kartını oluşturur (Bugün ve Hafta sayfalarında ortak kullanılır). */
 export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih, haftaBilgi, kaynakEtiketi, acik = false }) {
-  const { plan, haftalarVeri, durum, haftaYaz } = baglam;
+  const { plan, haftalarVeri, durum, haftaYaz, haftaRehberi, harita } = baglam;
   const hd = haftaDurumuAl(durum, takvimHaftasi);
   const bitti = !!hd.yapilan[g.id];
   const olcumOzel = plan.olcumGorevleri[String(planHaftasi)]?.[String(g.id)];
   const kayitAlanlari = (planHaftasi === 0 ? plan.hafta0.kayitlar : plan.kayitlar)[String(g.id)] || [];
-  const baglar = gorevBaglantilari(g, haftaBilgi, durum);
+  const baglar = gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi, harita);
   const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum);
 
   const kart = document.createElement('article');
@@ -508,7 +587,7 @@ function candoOzetKarti(haftalarVeri, sonCando) {
 }
 
 export function bugunCiz(kok, baglam, onizlemeTarih) {
-  const { plan, haftalarVeri, durum, haftaYaz } = baglam;
+  const { plan, haftalarVeri, durum, haftaYaz, harita, haftaRehberi, gramerSifirdanAktif } = baglam;
   const tarih = onizlemeTarih && /^\d{4}-\d{2}-\d{2}$/.test(onizlemeTarih) ? onizlemeTarih : baglam.bugunTarih();
   const k = konum(plan, tarih, durum.ayar);
   const ist = genelIstatistik(baglam, tarih);
@@ -529,9 +608,9 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       ? 'Tamamlandı'
       : `Hafta ${String(k.planHaftasi).padStart(2, '0')}`;
   const aktifHaftaAlt = k.durum === 'once'
-    ? `Başlamaya ${k.kalanGun} gün · Pilot %${ist.yuzde}`
+    ? `Başlamaya ${k.kalanGun} gün · ${harita.kisaAd || harita.ad}`
     : k.durum === 'bitti'
-      ? `12 hafta bitti · %${ist.yuzde}`
+      ? `${plan.pilot.sonHafta} hafta bitti · %${ist.yuzde}`
       : `${plan.gunAdlari[k.gun]} · ${tarihGoster(tarih)}`;
 
   kpi.innerHTML = `
@@ -571,17 +650,22 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     hero.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <span class="hap mavi">Başlangıç hazırlığı · ${k.kalanGun} gün kaldı</span>
-          <h1 class="sayfa-baslik" style="margin-top:8px">Pilot ${tarihGoster(durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi)} Pazartesi başlıyor</h1>
-          <p class="alt-yazi">Hafta 0 (EF SET seviye testi, NGSL kelime taraması, ilk yazı/konuşma örneği ve araç kurulumu) şimdiden hazır. İstersen bugün başlayabilir ya da başlangıç tarihini Ayarlar’dan bugüne çekebilirsin.</p>
+          <div class="gorev-meta" style="margin-top:0;margin-bottom:6px">
+            <span class="hap mavi">${kacir(harita.ad)} · ${kacir(harita.seviyeAraligi)}</span>
+            <span class="hap">${kacir(harita.sureEtiket)}</span>
+            ${gramerSifirdanAktif ? '<span class="hap ok">Gramer: Sıfırdan</span>' : ''}
+            <span class="hap warn">${k.kalanGun} gün kaldı</span>
+          </div>
+          <h1 class="sayfa-baslik" style="margin-top:6px">Program ${tarihGoster(durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi)} tarihinde başlıyor</h1>
+          <p class="alt-yazi">Hafta 0 (${kacir(plan.hafta0.baslik)}) şimdiden hazır. İstersen bugün başlayabilir, başlangıç tarihini bugüne çekebilir ya da yol haritanı değiştirebilirsin.</p>
         </div>
       </div>
       <div class="cubuk-sar" style="margin-bottom:14px"><div class="cubuk-ic" style="width:${haftaYuzde}%"></div></div>
       <div class="satir-btn">
         <a href="#hafta/0" class="btn birincil">Hafta 00’ı aç (${haftaBitme.biten}/${haftaBitme.toplam})</a>
-        <a href="#yol" class="btn">12 haftalık yol haritası</a>
-        <a href="#tarama" class="btn">NGSL taraması</a>
-        <a href="#ayarlar" class="btn">Tarihi değiştir</a>
+        <a href="#yol" class="btn">${plan.pilot.sonHafta} haftalık yol haritası</a>
+        <a href="#secim" class="btn ince">⇄ Harita değiştir</a>
+        <a href="#ayarlar" class="btn ince">Tarihi değiştir</a>
       </div>
     `;
     sol.appendChild(hero);
@@ -596,7 +680,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       <div class="kart-baslik" style="margin-bottom:8px">
         <div>
           <h2>Hafta 00 kontrol listesi</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Başlamadan önce tamamlanacak 6 adım:</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Başlamadan önce tamamlanacak ${plan.hafta0.gorevler.length} adım:</p>
         </div>
         <span class="hap${haftaBitme.biten === haftaBitme.toplam ? ' ok' : ' mavi'}">${haftaBitme.biten}/${haftaBitme.toplam}</span>
       </div>
@@ -623,11 +707,12 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     const kart = document.createElement('section');
     kart.className = 'kart hero';
     kart.innerHTML = `
-      <span class="hap ok">12 hafta tamamlandı</span>
-      <h1 class="sayfa-baslik" style="margin-top:8px">12 haftalık pilot tamamlandı!</h1>
-      <p class="alt-yazi">Toplam <strong>${ist.biten}/${ist.toplam}</strong> görev (%${ist.yuzde}) tamamlandı. İlerleme ve ölçüm sonuçlarını İlerleme sayfasından inceleyebilir, tüm haftaları Yol haritasından açabilirsin.</p>
+      <span class="hap ok">${plan.pilot.sonHafta} hafta tamamlandı</span>
+      <h1 class="sayfa-baslik" style="margin-top:8px">${kacir(harita.ad)} (${kacir(harita.seviyeAraligi)}) tamamlandı!</h1>
+      <p class="alt-yazi">Toplam <strong>${ist.biten}/${ist.toplam}</strong> görev (%${ist.yuzde}) tamamlandı. İlerleme ve ölçüm sonuçlarını İlerleme sayfasından inceleyebilir, bir sonraki seviye yol haritasına hemen geçebilirsin.</p>
       <div class="satir-btn" style="margin-top:14px">
-        <a href="#ilerleme" class="btn birincil">İlerleme ve ölçümler</a>
+        <a href="#secim" class="btn birincil">Yeni yol haritası seç →</a>
+        <a href="#ilerleme" class="btn">İlerleme ve ölçümler</a>
         <a href="#yol" class="btn">Yol haritası</a>
       </div>
     `;
@@ -636,12 +721,12 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     return;
   }
 
-  // Aktif pilot Dashboard (2 sütunlu)
+  // Aktif Dashboard (2 sütunlu)
   const tk = k.takvimHaftasi;
   const p = k.planHaftasi;
   const hd = haftaDurumuAl(durum, tk);
   const haftaBilgi = p === 0 ? null : haftalarVeri.haftalar.find((h) => h.no === p);
-  const rehber = HAFTA_REHBERI[p];
+  const rehber = haftaRehberi[p];
   const gunKaydi = hd.gun[tarih] || {};
   const ankiAktif = p >= 1;
   const bitme = bitmeDurumu(plan, p, hd.yapilan);
@@ -661,7 +746,9 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     <div class="kart-baslik">
       <div>
         <div class="gorev-meta" style="margin-top:0;margin-bottom:6px">
-          <span class="hap mavi">${plan.gunAdlari[k.gun]} · ${tarihGoster(tarih)}</span>
+          <span class="hap mavi">${kacir(harita.kisaAd || harita.ad)}</span>
+          <span class="hap">${plan.gunAdlari[k.gun]} · ${tarihGoster(tarih)}</span>
+          ${gramerSifirdanAktif && p >= 1 ? '<span class="hap ok">Sıfırdan Gramer</span>' : ''}
           ${haftaBilgi ? `<span class="hap">${kacir(haftaBilgi.candoMetin)}</span>` : ''}
           ${haftaBilgi?.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
         </div>
@@ -670,11 +757,12 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       </div>
       <div class="satir-btn">
         <a href="#hafta/${p}" class="btn birincil ince">Haftayı aç</a>
+        <a href="#secim" class="btn ince">⇄ Harita</a>
         ${ist.srsBekleyen > 0 ? `<a href="#kartlar" class="btn ince">Kart çalış (${ist.srsBekleyen})</a>` : ''}
       </div>
     </div>
     <div class="cubuk-sar"><div class="cubuk-ic" style="width:${Math.round((bitme.biten / bitme.toplam) * 100)}%"></div></div>
-    <div class="kucuk-yazi" style="margin-top:8px">Bu hafta: <strong>${bitme.biten}/${bitme.toplam}</strong> görev · Toplam pilot: <strong>%${ist.yuzde}</strong> (${ist.biten}/${ist.toplam})</div>
+    <div class="kucuk-yazi" style="margin-top:8px">Bu hafta: <strong>${bitme.biten}/${bitme.toplam}</strong> görev · Toplam program: <strong>%${ist.yuzde}</strong> (${ist.biten}/${ist.toplam})</div>
   `;
   sol.appendChild(ust);
 

@@ -2,10 +2,18 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-12-06
+**Son güncelleme:** 2026-12-07
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-12-07 (Faz 2, Çoklu Yol Haritası Sistemi — 9 Program + İlk Kurulum Seçimi):
+  - Tek tip A2+→B1 pilot yerine **9 kapsamlı yol haritasından** oluşan çoklu yol haritası mimarisi kuruldu (`site/veri/haritalar.json`, `site/js/lib/haritalar.js`, `site/js/sayfalar/kurulum.js`):
+    - **Yetişkin Seviye (4):** *Orta Seviye Boost* (`b1-c1`, 3 Ay / 12 Hafta · 48/48 sıfırdan C1’e tam gramer + konuşma/yazma/kelime odağı, önerilen), *Sıfırdan İleriye* (`a1-b2`, kanıta dayalı 6 Ay / 24 Hafta), *İleri Seviye Ustalık* (`b2-c2`, 4 Ay / 16 Hafta), *Klasik Dengeli Pilot* (`a2-b1`, 3 Ay / 12 Hafta, mevcut pilotla %100 geriye dönük uyumlu).
+    - **Uzmanlık & Sprint (2):** *İş & Kariyer İngilizcesi* (`is-b1-c1`, 3 Ay / 12 Hafta, 10 iş görevi/hafta), *Konuşma & Akıcılık Sprinti* (`konusma-8h`, 2 Ay / 8 Hafta, 8 sesli görev/hafta).
+    - **Çocuk & Genç (3):** *İlkokul* (`ilkokul-6ay`, 7–10 yaş, Pre-A1→A1, 6 Ay / 24 Hafta, 6 oyunlu görev/hafta), *Ortaokul* (`ortaokul-6ay`, 11–14 yaş, A1→A2+, 6 Ay / 24 Hafta, 7 görev/hafta), *Lise* (`lise-6ay`, 15–18 yaş, A2+→B2, 6 Ay / 24 Hafta, 9 görev/hafta).
+  - **İlk açılış kurulum ekranı & ayar kaydı:** İlk ziyarette yol haritası seçim ekranı (`#secim`) açılır; seçili harita (`ayar.yolHaritasiId`), **"Grameri sıfırdan başlat"** modu (`ayar.gramerSifirdan`) ve başlangıç tarihi `localStorage` + bulut (Gist) + JSON yedeğe kaydedilir. Her yol haritasının hafta ve ölçüm ilerlemesi `haritaIlerleme` altında izole saklanır; harita değiştirilse bile eski ilerleme korunur.
+  - `Dashboard`, `Haftalar`, `Yol haritası`, `İlerleme`, `Ayarlar`, `Kaynaklar` ve `Pazar kapanış raporu` seçili haritaya ve gramer başlangıç moduna göre dinamik çalışır. `site/sw.js` (`eng-study-v37`) güncellendi; `node scripts/dogrula.mjs` 57/57 testle geçti.
 
 - 2026-12-06 (Faz 2, pilot takip web sitesi — ADR-0014):
   - Google Drive belgelerinin yerine statik, bağımlılıksız, mobil öncelikli PWA takip web sitesi (`site/`) kuruldu; GitHub Pages üzerinden ücretsiz yayımlanacak (`.github/workflows/pages.yml`).
