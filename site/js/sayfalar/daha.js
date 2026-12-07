@@ -3,6 +3,7 @@
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
+import { odakHataHesapla } from '../lib/srs.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
@@ -984,6 +985,29 @@ export function ilerlemeCiz(kok, baglam) {
     <div class="kpi-kart"><div class="kpi-etiket">Kelime &amp; Kalıplar</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">SRS kartı · ${pvSay} öğrenilen kalıp/terim</div></div>
   `;
   kok.appendChild(canliKpi);
+
+  // Kişisel Hata Profili & Odak Hata Özeti (İ10)
+  const hataOzet = odakHataHesapla(durum.hataDefteri || []);
+  const hataProfilKart = document.createElement('section');
+  hataProfilKart.className = 'kart';
+  hataProfilKart.innerHTML = `
+    <div class="kart-baslik" style="margin-bottom:8px">
+      <div>
+        <h2>📓 Kişisel Hata Profili &amp; Odak Hata (İ10)</h2>
+        <p class="kucuk-yazi" style="margin:3px 0 0">Yazma ve Konuşma düzeltmelerinden biriken hataların dağılımı ve bu haftaki öncelikli odak hatan.</p>
+      </div>
+      <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterini Aç →</a>
+    </div>
+    ${
+      !hataOzet.toplam
+        ? '<p class="kucuk-yazi" style="margin:0">Henüz hata kaydı eklenmedi. Yazma (Prompt 1b) ve Konuşma (Prompt 2b) çıktılarındaki <code>kod | yanlış | doğru</code> satırlarını Hata Defteri’ne yapıştırarak odak hatanı takip edebilirsin.</p>'
+        : `<div class="satir-btn" style="gap:8px;margin-top:6px">
+            <span class="hap warn">🎯 Odak Hata: ${kacir(hataOzet.odak.kod)} — ${kacir(hataOzet.odak.ad)} (×${hataOzet.odak.sayi})</span>
+            ${hataOzet.dagilim.map((d) => `<span class="hap">${kacir(d.kod)}: ${d.sayi}</span>`).join('')}
+          </div>`
+    }
+  `;
+  kok.appendChild(hataProfilKart);
 
   const metrikler = [
     ['efset', 'EF SET puanı (Okuma + Dinleme)', h0.kayit.efToplam ? `${h0.kayit.efToplam} (${h0.kayit.efSeviye || '?'})` : ''],

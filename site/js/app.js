@@ -180,6 +180,7 @@ async function baslat() {
       if (karar === 'bulut') {
         durum = bulut.veri;
         durum.sonGuncelleme = bulut.sonGuncelleme;
+        _cozulmusCache = null;
         durumKaydet(durum);
         temaUygula(durum.ayar.tema);
         rotaCiz();
@@ -202,13 +203,33 @@ async function baslat() {
     }
   }
 
+  let bulutBekleyen = false;
+
   function bulutPlanla() {
     const { token, gistId } = bulutAyarYukle();
     if (!token || !gistId) return;
+    bulutBekleyen = true;
     bulutRozet('☁ Kaydediliyor…', 'warn');
     clearTimeout(bulutZamanlayici);
-    bulutZamanlayici = setTimeout(() => guvenliGonder(token, gistId), 1800);
+    bulutZamanlayici = setTimeout(() => {
+      bulutBekleyen = false;
+      guvenliGonder(token, gistId);
+    }, 1800);
   }
+
+  // Sekme kapanırken veya arka plana atılırken bekleyen Gist kaydını anında gönder
+  function bulutHemenGonder() {
+    if (!bulutBekleyen) return;
+    const { token, gistId } = bulutAyarYukle();
+    if (!token || !gistId) return;
+    clearTimeout(bulutZamanlayici);
+    bulutBekleyen = false;
+    guvenliGonder(token, gistId);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') bulutHemenGonder();
+  });
+  window.addEventListener('pagehide', bulutHemenGonder);
 
   const kaydet = () => {
     durum.sonGuncelleme = new Date().toISOString();
@@ -397,7 +418,7 @@ async function baslat() {
     else if (sayfa === 'yol') yolCiz(icerikEl, baglam);
     else if (sayfa === 'daha') dahaCiz(icerikEl, baglam);
     else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam);
-    else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam);
+    else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam, param);
     else if (sayfa === 'okuma') okumaCiz(icerikEl, baglam, param);
     else if (sayfa === 'yazma') yazmaCiz(icerikEl, baglam, param);
     else if (sayfa === 'konusma') konusmaCiz(icerikEl, baglam, param, altParam);

@@ -32,7 +32,7 @@ import {
 import { aktifHaritaCoz, haritaSecimiGerekliMi, etkinHaritaId } from '../site/js/lib/haritalar.js';
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
-import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil } from '../site/js/lib/bulut.js';
+import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil, gistGonder, gistCek } from '../site/js/lib/bulut.js';
 import { haftaDiziBilgisi, aktifDiziBul } from '../site/js/lib/dizi.js';
 import { dictoglossKarsilastir } from '../site/js/sayfalar/okuma.js';
 import {
@@ -247,6 +247,9 @@ test('kapanisRaporuUret: hafta 1 raporu görev, form, kayıt ve can-do içerir',
     kapanis: { zorlandigim: 'do-support', engel: 'yok', ankiOrt: '35' },
     cando: { CD1: 2, CD2: 2, CD3: 3, CD4: 2 },
   };
+  d.konusma.shadowing['sh-a2-sabah-kahvesi'] = { tamam: true, enIyiSkor: 94, tarih: '2026-12-22' };
+  d.konusma.akicilik.push({ id: 'f1', tarih: '2026-12-25', konu: 'Dizi özeti', seviye: 'B1', turlar: [], sonWpm: 104 });
+  d.hataDefteri.push({ id: 'hd1', kod: 'EDAT', yanlis: 'depends to', dogru: 'depends on', kaynak: 'konusma', tarih: '2026-12-23' });
   const metin = kapanisRaporuUret({
     plan,
     haftalarVeri,
@@ -260,6 +263,9 @@ test('kapanisRaporuUret: hafta 1 raporu görev, form, kayıt ve can-do içerir',
   assert.match(metin, /I wake up at 7\./);
   assert.match(metin, /CD1=2 · CD2=2 · CD3=3 · CD4=2/);
   assert.match(metin, /145/);
+  assert.match(metin, /Shadowing Lab: 1 sahne/);
+  assert.match(metin, /104 k\/dk/);
+  assert.match(metin, /Kişisel Hata Defteri \(İ10\)/);
 });
 
 test('kapanisRaporuUret: hafta 0 raporu NGSL H listesini ekler', () => {
@@ -312,6 +318,36 @@ test('bulut: ayarlar ayrı anahtarda saklanır ve JSON yedeğine girmez', () => 
   assert.ok(!yedek.includes('ghp_test'));
   bulutAyarSil(s);
   assert.deepEqual(bulutAyarYukle(s), { token: '', gistId: '' });
+});
+
+test('bulut (GitHub Gist): tüm modüller (konusma, hataDefteri, haritaIlerleme, kartlar, yazma, is, gunluk vb.) eksiksiz Gist üzerinden eşitlenir', async () => {
+  let gistDosyaIcerik = '';
+  const sahteFetch = async (url, opt = {}) => {
+    if (opt.method === 'PATCH') {
+      const body = JSON.parse(opt.body);
+      gistDosyaIcerik = body.files['eng-study-sync.json'].content;
+      return { ok: true, status: 200, json: async () => ({ id: 'g1' }) };
+    }
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({
+        updated_at: '2026-12-21T15:00:00Z',
+        files: { 'eng-study-sync.json': { content: gistDosyaIcerik } },
+      }),
+    };
+  };
+
+  const d = bosDurum();
+  d.sonGuncelleme = '2026-12-21T15:00:00Z';
+  d.ayar.yolHaritasiId = 'b1-c1';
+  d.konusma.shadowing['sh-a2-sabah-kahvesi'] = { tamam: true, enIyiSkor: 95, tarih: '2026-12-21' };
+  d.konusma.akicilik.push({ id: 'f1', tarih: '2026-12-21', konu: 'Test', seviye: 'B1', turlar: [], sonWpm: 108, dolguSayi: 1 });
+  d.hataDefteri.push({ id: 'hd-1', kod: 'EDAT', yanlis: 'depends to', dogru: 'depends on', kaynak: 'konusma', tarih: '2026-12-21' });
+
+  await gistGonder('tok', 'g1', d, sahteFetch);
+  const cekilen = await gistCek('tok', 'g1', sahteFetch);
+  assert.deepEqual(cekilen.veri, d);
 });
 
 // ---- Dictogloss (Dinle-Yaz) & Dizi Seçimi ----

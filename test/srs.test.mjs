@@ -9,6 +9,9 @@ import {
   clozeCoz,
   clozeHedef,
   geminiCsvCoz,
+  hataDefteriCoz,
+  hataKartiOlustur,
+  odakHataHesapla,
   MAX_ARALIK,
   SIZINTI_ESIK,
 } from '../site/js/lib/srs.js';
@@ -84,4 +87,46 @@ test('son7GunIstatistik: ortalama ve again oranını hesaplar', () => {
   assert.equal(s.toplamTekrar, 35);
   assert.equal(s.ortalama, 5);
   assert.equal(s.againOrani, 20);
+});
+
+test('bugunKuyrugu: ADR-0013 birikme kuralı (vadesi gelen > 7 gün ort. * 1.5 ise yeni kart = 0)', () => {
+  const gecmis = {
+    '2026-12-13': { tekrar: 28, again: 2 },
+    '2026-12-12': { tekrar: 28, again: 2 },
+    '2026-12-11': { tekrar: 14, again: 1 },
+  }; // 7 gün toplam = 70 -> ort = 10 -> eşik = 15
+  const vadeli = Array.from({ length: 16 }, (_, i) => ({
+    ...kartOlustur({ ifade: `v${i}` }),
+    durum: 'tekrar',
+    aralik: 3,
+    sonrakiTarih: '2026-12-14',
+  }));
+  const yeniler = [kartOlustur({ ifade: 'yeni-1' }), kartOlustur({ ifade: 'yeni-2' })];
+  const q = bugunKuyrugu({ gunlukYeni: 5, liste: [...vadeli, ...yeniler], gecmis }, '2026-12-14');
+  assert.equal(q.birikmeAktif, true);
+  assert.equal(q.birikmeEsik, 15);
+  assert.equal(q.yeniSayi, 0);
+});
+
+test('hataDefteriCoz, hataKartiOlustur ve odakHataHesapla: İ10 hata defterini ve akıllı boşluklu hata kartını üretir', () => {
+  const metin = `HATA DEFTERİ
+kod | yanlış | doğru
+EDAT | It depends to the weather. | It depends on the weather.
+EDAT | She is good in English. | She is good at English.
+ART | I bought new laptop. | I bought a new laptop.`;
+
+  const { kayitlar, hatalar } = hataDefteriCoz(metin, 'konusma', '2026-12-21');
+  assert.equal(hatalar.length, 0);
+  assert.equal(kayitlar.length, 3);
+  assert.equal(kayitlar[0].kod, 'EDAT');
+  assert.equal(kayitlar[0].kaynak, 'konusma');
+
+  const kart = hataKartiOlustur(kayitlar[0]);
+  assert.equal(kart.tur, 'hata');
+  assert.equal(kart.cumleler[0].en, 'It depends {{c1::on}} the weather.');
+
+  const odak = odakHataHesapla(kayitlar);
+  assert.equal(odak.toplam, 3);
+  assert.equal(odak.odak.kod, 'EDAT');
+  assert.equal(odak.odak.sayi, 2);
 });

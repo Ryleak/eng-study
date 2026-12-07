@@ -14,7 +14,7 @@ import { kapanisRaporuUret } from '../lib/rapor.js';
 import { mdToHtml, kacir } from '../lib/md.js';
 import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
-import { son7GunIstatistik } from '../lib/srs.js';
+import { son7GunIstatistik, odakHataHesapla } from '../lib/srs.js';
 import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
@@ -441,7 +441,10 @@ export function haftaCiz(kok, baglam, param) {
       const eklenenler = [];
       const hYazma = (baglam.yazmaVeri?.haftalik || []).find((x) => x.hafta === p);
       const taslak = hYazma ? baglam.durum.yazma?.taslaklar?.[hYazma.id] : null;
+      const son432 = (baglam.durum.konusma?.akicilik || [])[0] || null;
+      const sonAnaliz = (baglam.durum.konusma?.analizler || [])[0] || null;
       const sonKonusma = (baglam.durum.konular?.gecmis || []).find((g) => g.mod === 'konus' && g.kelime > 0);
+      const odakBilgi = odakHataHesapla(baglam.durum.hataDefteri || []);
       const srs7 = son7GunIstatistik(baglam.durum.kartlar?.gecmis, simdi);
 
       haftaYaz(tk, (h) => {
@@ -453,9 +456,23 @@ export function haftaCiz(kok, baglam, param) {
           h.kayit.yaziYeni = taslak.ikinciTur.trim();
           eklenenler.push('Yazı 2. tur');
         }
-        if (sonKonusma && !h.kayit.dortUcIki) {
-          h.kayit.dortUcIki = String(sonKonusma.kelime);
-          eklenenler.push(`4/3/2 (${sonKonusma.kelime} k.)`);
+        if (!h.kayit.dortUcIki) {
+          const sonTurKelime = son432?.turlar?.[2]?.kelime || son432?.turlar?.[1]?.kelime || son432?.turlar?.[0]?.kelime || 0;
+          if (sonTurKelime > 0) {
+            h.kayit.dortUcIki = String(sonTurKelime);
+            eklenenler.push(`4/3/2 (${sonTurKelime} k.${son432.sonWpm ? ` · ${son432.sonWpm} k/dk` : ''})`);
+          } else if (sonKonusma) {
+            h.kayit.dortUcIki = String(sonKonusma.kelime);
+            eklenenler.push(`4/3/2 (${sonKonusma.kelime} k.)`);
+          }
+        }
+        if (sonAnaliz?.metin && !h.kayit.konusmaMetni?.trim()) {
+          h.kayit.konusmaMetni = sonAnaliz.metin;
+          eklenenler.push('Konuşma dökümü');
+        }
+        if (odakBilgi.odak && !h.kapanis.zorlandigim?.trim()) {
+          h.kapanis.zorlandigim = `${odakBilgi.odak.kod} — ${odakBilgi.odak.ad}`;
+          eklenenler.push(`Odak hata (${odakBilgi.odak.kod})`);
         }
         if (srs7.ortalama > 0 && !h.kapanis.ankiOrt) {
           h.kapanis.ankiOrt = String(Math.round(srs7.ortalama));

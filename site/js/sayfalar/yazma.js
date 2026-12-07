@@ -1037,6 +1037,7 @@ function editorCiz(kok, baglam, konu) {
             <button type="button" class="btn" id="ed-tur2-gec">2. Tura Geç (Yeniden Yaz) →</button>
           ` : `
             <button type="button" class="btn birincil" id="ed-gemini-2">🤖 Gemini 2. Tur Kontrol Prompt’unu Kopyala</button>
+            <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterine İşle →</a>
           `}
           <button type="button" class="btn ince" id="ed-wi">Write &amp; Improve için Kopyala</button>
         </div>

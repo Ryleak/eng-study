@@ -72,6 +72,8 @@ export function bosDurum() {
       akicilik: [],
       analizler: [],
     },
+    // Kişisel Hata Defteri (İ10 · 04-uretim.md §5: [{ id, kod, yanlis, dogru, kaynak, tarih }])
+    hataDefteri: [],
     // Dizi seçimi, özel diziler, haftalık bölüm özelleştirme ve serbest izleme günlüğü
     diziler: {
       aktifDiziId: 'the-good-place',
@@ -284,6 +286,11 @@ export function gocEt(ham) {
     if (Array.isArray(ham.konusma.analizler)) {
       temel.konusma.analizler = ham.konusma.analizler.map((x) => ({ ...x }));
     }
+  }
+  if (Array.isArray(ham.hataDefteri)) {
+    temel.hataDefteri = ham.hataDefteri
+      .filter((x) => x && typeof x === 'object' && x.kod && x.yanlis && x.dogru)
+      .map((x) => ({ ...x }));
   }
   if (ham.diziler && typeof ham.diziler === 'object') {
     if (typeof ham.diziler.aktifDiziId === 'string' && ham.diziler.aktifDiziId.trim()) {
