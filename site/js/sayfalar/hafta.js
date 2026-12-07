@@ -12,13 +12,13 @@ import {
 import { haftaDurumuAl } from '../lib/depo.js';
 import { kapanisRaporuUret } from '../lib/rapor.js';
 import { mdToHtml, kacir } from '../lib/md.js';
-import { MODUL_REHBERI, KOL_ACIKLAMA, HAFTA_REHBERI } from '../lib/haftaRehber.js';
+import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { son7GunIstatistik } from '../lib/srs.js';
 import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
-  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, paketGetir, panoyaKopyala } = baglam;
+  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, paketGetir, panoyaKopyala, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
   const simdi = baglam.bugunTarih();
   const k = konum(plan, simdi, durum.ayar);
   const varsayilanP = k.durum === 'aktif' ? k.planHaftasi : 0;
@@ -30,21 +30,22 @@ export function haftaCiz(kok, baglam, param) {
   const hd = haftaDurumuAl(durum, tk);
   const gunler = haftaGunleri(plan, tk, durum.ayar);
   const haftaBilgi = p === 0 ? null : haftalarVeri.haftalar.find((h) => h.no === p);
-  const rehber = HAFTA_REHBERI[p];
-  const modul = MODUL_REHBERI.find((m) => m.haftalar.includes(p));
+  const rehber = haftaRehberi[p];
+  const modul = modulRehberi.find((m) => m.haftalar.includes(p));
   const bitme = bitmeDurumu(plan, p, hd.yapilan);
   const yuzde = bitme.toplam ? Math.round((bitme.biten / bitme.toplam) * 100) : 0;
 
-  // 0. Doğrudan hafta seçici şeridi (H00 – H12)
+  // 0. Doğrudan hafta seçici şeridi (H00 – H{sonHafta})
   const secici = document.createElement('nav');
   secici.className = 'hafta-secici';
   secici.setAttribute('aria-label', 'Hafta seç');
   for (let i = 0; i <= plan.pilot.sonHafta; i++) {
-    const olcumMu = i === 0 || i === 4 || i === 6 || i === 8 || i === 12;
+    const iBilgi = i === 0 ? null : haftalarVeri.haftalar.find((h) => h.no === i);
+    const olcumMu = i === 0 || !!iBilgi?.olcum;
     const iTk = planHaftasininTakvimi(plan, i);
     const iBitme = bitmeDurumu(plan, i, haftaDurumuAl(durum, iTk).yapilan);
     const tamam = iBitme.biten >= iBitme.esik;
-    const iRehber = HAFTA_REHBERI[i];
+    const iRehber = haftaRehberi[i];
     const a = document.createElement('a');
     a.href = `#hafta/${i}`;
     a.className = `hafta-hap${i === p ? ' aktif' : ''}${olcumMu ? ' olcum' : ''}${tamam && i !== p ? ' tamam' : ''}`;
@@ -61,8 +62,10 @@ export function haftaCiz(kok, baglam, param) {
     <div class="kart-baslik">
       <div>
         <div class="gorev-meta" style="margin-top:0;margin-bottom:8px">
-          ${modul ? `<span class="hap mavi">${kacir(modul.ad)}</span>` : ''}
+          <span class="hap mavi">${kacir(harita.kisaAd || harita.ad)}</span>
+          ${modul ? `<span class="hap">${kacir(modul.ad)}</span>` : ''}
           <span class="hap">${tarihGoster(gunler[0])} – ${tarihGoster(gunler[6])}</span>
+          ${gramerSifirdanAktif && p >= 1 ? '<span class="hap ok">Sıfırdan Gramer</span>' : ''}
           ${haftaBilgi?.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
           ${p === 0 ? '<span class="hap warn">📏 Başlangıç ölçümü</span>' : ''}
         </div>
@@ -91,31 +94,18 @@ export function haftaCiz(kok, baglam, param) {
       <div class="kart-baslik" style="margin-bottom:10px">
         <div>
           <h2>Bu Hafta Neler Yapacaksın?</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Hafta 0, 12 haftalık pilotun temelini atar. Her gün tek bir kısa görev vardır.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Hafta 0, ${kacir(harita.ad)} (${kacir(harita.sureEtiket)}) programının temelini atar.</p>
         </div>
         <a href="#yol" class="btn ince">Tüm yol haritası</a>
       </div>
       <div class="hafta-ozet-izgara">
-        <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">1. Seviye Tespiti (Salı)</div>
-          <div class="ho-deger">EF SET 50 dk test</div>
-          <div class="ho-alt">Okuma ve dinleme puanını başlangıç referansı olarak kaydedersin.</div>
-        </div>
-        <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">2. Kelime Taraması (Çar–Per)</div>
-          <div class="ho-deger">NGSL 1.200 kelime</div>
-          <div class="ho-alt">3 saniyede İngilizcesini söyleyemediklerini işaretlersin; bildiğin kelimeye kart yapılmaz.</div>
-        </div>
-        <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">3. İlk Üretim (Cuma)</div>
-          <div class="ho-deger">Yazı + 2 dk konuşma</div>
-          <div class="ho-alt">Yardımsız ilk örneğin; 6. ve 12. haftadaki kayıtlarınla yan yana kıyaslanacak.</div>
-        </div>
-        <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">4. Araç Kurulumu (Pzt &amp; Cmt)</div>
-          <div class="ho-deger">Site + Kelime kartları</div>
-          <div class="ho-alt">Siteyi telefona ekler, yerleşik SRS kelime kartlarını ve günlük limitini hazır edersin.</div>
-        </div>
+        ${plan.hafta0.gorevler.map((g, idx) => `
+          <div class="hafta-ozet-kutu">
+            <div class="ho-etiket">${idx + 1}. ${kacir(plan.gunAdlari[g.gun])} (~${g.dk} dk)</div>
+            <div class="ho-deger">${kacir(g.ad)}</div>
+            <div class="ho-alt">${kacir(g.kisa)}</div>
+          </div>
+        `).join('')}
       </div>
       ${rehber ? `
         <div class="uyari mavi" style="margin-top:12px">
@@ -126,13 +116,14 @@ export function haftaCiz(kok, baglam, param) {
     `;
   } else {
     const gramerLinkler = (rehber?.gramerIds || [])
-      .map((g) => `<a class="btn ince" href="#gramer/${kacir(g.id)}">📘 ${kacir(g.ad)}</a>`)
+      .map((g) => `<a class="btn ince" href="#gramer/${kacir(g.id)}">📘 ${kacir(g.seviye ? `${g.seviye} · ${g.ad}` : g.ad)}</a>`)
       .join('');
+    const birlestirmeHafta = Math.min(12, p);
     rehberKart.innerHTML = `
       <div class="kart-baslik" style="margin-bottom:10px">
         <div>
           <h2>Bu Haftanın İçeriği ve Hedefleri</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Aşağıdaki 6 parça bu haftaki 12 görevin tamamını besler.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Aşağıdaki 6 parça bu haftaki ${plan.gorevler.length} görevin tamamını besler.</p>
         </div>
         <a href="#yol" class="btn ince">Yol haritası</a>
       </div>
@@ -145,50 +136,53 @@ export function haftaCiz(kok, baglam, param) {
         <div class="hafta-ozet-kutu">
           <div class="ho-etiket">Bağlama adımı (Cümle birleştirme)</div>
           <div class="ho-deger">${kacir(haftaBilgi.baglama === '—' ? 'Önceki haftaların tüm bağlaçları' : haftaBilgi.baglama)}</div>
-          <div class="ho-alt">Görev 1’de alıştırmasını yapar, Görev 3 yazısında ve konuşmada kullanırsın.</div>
-          <div class="satir-btn" style="margin-top:8px">
-            <a class="btn ince" href="#yazma/birlestirme-${p}">🔗 Cümle Birleştirme</a>
-          </div>
+          <div class="ho-alt">Yazma ve konuşmada cümleleri akıcı biçimde birbirine bağlamanı sağlar.</div>
+          ${!harita.cocukModu ? `<div class="satir-btn" style="margin-top:8px"><a class="btn ince" href="#yazma/birlestirme-${birlestirmeHafta}">🔗 Cümle Birleştirme</a></div>` : ''}
         </div>
         <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">Türkçe aktarım odağı (Dikkat!)</div>
+          <div class="ho-etiket">Odak &amp; Dikkat Noktası</div>
           <div class="ho-deger">${kacir(haftaBilgi.aktarim)}</div>
           ${rehber ? `<div class="ho-alt">${kacir(rehber.ipucu)}</div>` : ''}
         </div>
         <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">Yazı görevi (Görev 3 &amp; 4)</div>
+          <div class="ho-etiket">${harita.cocukModu ? 'Yazı / Mini Proje' : 'Yazı görevi'}</div>
           <div class="ho-deger">${kacir(haftaBilgi.yazi)}</div>
-          <div class="ho-alt">Salı günü yazar, Gemini Prompt 1 ile ipucu alıp kendin yeniden yazarsın.</div>
+          <div class="ho-alt">${harita.cocukModu ? 'Haftanın yeni kelimelerini ve kalıbını kendi cümlelerinde kullan.' : 'Haftanın gramer yapısını ve bağlaçlarını kullanarak yazıp yapay zekâ ile revize edersin.'}</div>
           <div class="satir-btn" style="margin-top:8px">
             <a class="btn ince" href="#yazma">✍️ Yazma Stüdyosu</a>
+            ${harita.id === 'is-b1-c1' ? '<a class="btn ince" href="#is">💼 İş Mailleri</a>' : ''}
           </div>
         </div>
         <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">Konuşma senaryosu (Görev 7 &amp; 8)</div>
+          <div class="ho-etiket">Konuşma senaryosu</div>
           <div class="ho-deger">${kacir(haftaBilgi.senaryo)}</div>
           ${haftaBilgi.model ? `
             <div class="ho-alt">
               <strong>Model ders:</strong> <a href="${kacir(haftaBilgi.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.model.kod)} · ${kacir(haftaBilgi.model.baslik)} ↗</a>
               ${haftaBilgi.modelNeden && haftaBilgi.modelNeden !== '—' ? ` — ${kacir(haftaBilgi.modelNeden)}` : ''}
             </div>
-          ` : '<div class="ho-alt">Ölçüm haftası olduğu için model ders verilmez; kendi doğal üretimin ölçülür.</div>'}
+          ` : `<div class="ho-alt">${haftaBilgi.olcum ? 'Ölçüm haftası: kendi doğal üretimini test edersin.' : 'Günlük/İş konuşma senaryoları ve sesli modla yüksek sesle pratik yap.'}</div>`}
           <div class="satir-btn" style="margin-top:8px">
+            <a class="btn ince" href="${harita.id === 'is-b1-c1' ? '#is' : '#gunluk'}">💬 Senaryolar</a>
             <a class="btn ince" href="#konu">🎲 Doğaçlama &amp; 4/3/2</a>
           </div>
         </div>
         <div class="hafta-ozet-kutu">
-          <div class="ho-etiket">Okuma, Dizi &amp; Kelime Kartları</div>
+          <div class="ho-etiket">${harita.cocukModu ? 'Hikâye, Video & Kartlar' : 'Okuma, Dizi & Kelime Kartları'}</div>
           <div class="ho-deger">${kacir(haftaBilgi.okuma)}</div>
           <div class="ho-alt">
-            ${(() => {
-              const db = haftaDiziBilgisi(durum, haftaBilgi);
-              return `Dizi: <strong>${kacir(db.diziAd)} ${kacir(db.gorev5)} &amp; ${kacir(db.gorev11)}</strong>`;
-            })()} ·
+            ${rehber?.medyaNot
+              ? `Öneri: <strong>${kacir(rehber.medyaNot)}</strong>`
+              : (() => {
+                  const db = haftaDiziBilgisi(durum, haftaBilgi);
+                  return `Dizi: <strong>${kacir(db.diziAd)} ${kacir(db.gorev5)} &amp; ${kacir(db.gorev11)}</strong>`;
+                })()} ·
             Kart: <strong>${haftaBilgi.yeniKart} yeni/gün</strong>
           </div>
           <div class="satir-btn" style="margin-top:8px">
-            <a class="btn ince" href="#okuma">📖 Okuma</a>
-            <a class="btn ince" href="#kaynaklar">🎬 Diziyi değiştir</a>
+            <a class="btn ince" href="#okuma">📖 Okuma (${kacir(rehber?.okumaSeviye || 'B1')})</a>
+            <a class="btn ince" href="#kartlar">🃏 Kartlar</a>
+            ${!harita.cocukModu ? '<a class="btn ince" href="#phrasal">⚡ Phrasal</a>' : ''}
           </div>
         </div>
       </div>
@@ -389,7 +383,7 @@ export function haftaCiz(kok, baglam, param) {
         <strong>Hafta sonu karar kuralları:</strong>
         ${p === 0
           ? `Hafta 0 için en az ${bitme.esik}/${bitme.toplam} görev bittiğinde 1. haftaya geçilir.`
-          : '9–12 görev bitti → sonraki haftaya devam · 6–8 görev → 60 dk telafiyle devam · 6’dan az → plan 1 hafta kayar, içerik sıkıştırılmaz.'}
+          : `En az ${bitme.esik}/${bitme.toplam} görev bittiğinde sonraki haftaya ilerlenir; eksik kalan görevler sıkıştırılmadan telafi edilir.`}
       </div>
       <div id="kapanis-alanlar" style="margin-top:12px"></div>
       <div class="satir-btn" style="margin-top:18px;flex-wrap:wrap;gap:8px">
@@ -432,6 +426,8 @@ export function haftaCiz(kok, baglam, param) {
       durum: baglam.durum,
       takvimHaftasi: tk,
       planHaftasi: p,
+      harita,
+      gramerSifirdanAktif,
     });
 
     kapanisKart.querySelector('#rapor-kopyala').addEventListener('click', () => {

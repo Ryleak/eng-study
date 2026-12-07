@@ -1,4 +1,4 @@
-// Yol haritası sayfası: 12 haftalık pilotun tüm evreleri, 4 B1 can-do hedefi ve ayrıntılı hafta kartları.
+// Yol haritası sayfası: seçili yol haritasının tüm evreleri, Can-do hedefleri ve ayrıntılı hafta kartları.
 
 import {
   konum,
@@ -9,16 +9,11 @@ import {
 } from '../lib/takvim.js';
 import { haftaDurumuAl } from '../lib/depo.js';
 import { kacir } from '../lib/md.js';
-import {
-  MODUL_REHBERI,
-  KOL_ACIKLAMA,
-  HAFTA_REHBERI,
-  SONRAKI_DONEM,
-} from '../lib/haftaRehber.js';
+import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { tarihGoster } from './bugun.js';
 
 export function yolCiz(kok, baglam) {
-  const { plan, haftalarVeri, durum } = baglam;
+  const { plan, haftalarVeri, durum, harita, modulRehberi, haftaRehberi, sonrakiDonem, gramerSifirdanAktif } = baglam;
   const k = konum(plan, baglam.bugunTarih(), durum.ayar);
   const aktifK = k.durum === 'aktif' ? k.takvimHaftasi : k.durum === 'bitti' ? 999 : -1;
 
@@ -40,18 +35,24 @@ export function yolCiz(kok, baglam) {
   }
 
   const genelYuzde = toplamGorev ? Math.round((toplamBiten / toplamGorev) * 100) : 0;
+  const gorevSayisi = plan.gorevler.length;
 
-  // 1. Üst özet + ilerleme
+  // 1. Üst özet + aktif harita bilgisi + harita değiştirme düğmesi
   const ust = document.createElement('section');
   ust.className = 'kart hero';
   ust.innerHTML = `
     <div class="kart-baslik">
       <div>
-        <span class="hap mavi">12 haftalık pilot · A2+ → B1</span>
-        <h1 class="sayfa-baslik" style="margin-top:8px">İngilizce Yol Haritası</h1>
-        <p class="alt-yazi">Bu yol haritası anlamanı üretime dönüştürmek için 5 aşamaya bölünmüştür. Her hafta <strong>1 dil bilgisi yapısı</strong>, <strong>1 bağlama adımı</strong>, <strong>1 yazı</strong>, <strong>1 sesli konuşma senaryosu</strong> ve <strong>2 dizi bölümü</strong> birlikte yürür. Herhangi bir haftaya tıklayıp tüm görevlerini, gramer derslerini ve paketini açabilirsin.</p>
+        <div class="gorev-meta" style="margin-top:0;margin-bottom:8px">
+          <span class="hap mavi">${kacir(harita.sureEtiket)} · ${kacir(harita.seviyeAraligi)}</span>
+          <span class="hap">⏱ ${kacir(harita.gunlukTempo)}</span>
+          ${gramerSifirdanAktif ? `<span class="hap ok">📘 Gramer: Sıfırdan A1 → ${kacir(harita.hedefSeviye)}</span>` : ''}
+        </div>
+        <h1 class="sayfa-baslik" style="margin-top:4px">${kacir(harita.ad)} — Yol Haritası</h1>
+        <p class="alt-yazi">${kacir(harita.ozet)} Herhangi bir haftaya tıklayıp o haftanın görevlerini, gramer derslerini ve kayıtlarını açabilirsin.</p>
       </div>
       <div class="yol-hero-ozet">
+        <a href="#secim" class="btn ince">⇄ Yol Haritasını Değiştir</a>
         <span class="hap mavi">%${genelYuzde} · ${toplamBiten}/${toplamGorev} görev</span>
         <span class="hap ok">${bitenHafta}/${plan.pilot.sonHafta + 1} hafta eşikte</span>
       </div>
@@ -60,13 +61,13 @@ export function yolCiz(kok, baglam) {
   `;
   kok.appendChild(ust);
 
-  // 2. 4 B1 Can-do Hedefi (CD1–CD4) ve 4 Kol rehberi
+  // 2. Can-do Hedefleri ve 4 Kol rehberi
   const hedefKart = document.createElement('section');
   hedefKart.className = 'kart';
   hedefKart.innerHTML = `
     <div class="kart-baslik" style="margin-bottom:10px">
       <div>
-        <h2>12 Haftanın 4 Somut Hedefi (CEFR B1 Can-do)</h2>
+        <h2>${plan.pilot.sonHafta} Haftanın 4 Somut Hedefi (${kacir(harita.hedefSeviye)} Can-do)</h2>
         <p class="kucuk-yazi" style="margin:4px 0 0">Aşağıdaki CD1–CD4 kodlarını hafta kartlarında göreceksin; her hafta bu 4 gerçek hayat becerisinden birini veya birkaçını inşa eder.</p>
       </div>
     </div>
@@ -75,7 +76,7 @@ export function yolCiz(kok, baglam) {
         <div class="cando-kutu">
           <div class="cando-ust">
             <span class="hap mavi">${kacir(cd.kod)}</span>
-            <span class="kucuk-yazi">12. hafta ölçümü</span>
+            <span class="kucuk-yazi">${plan.pilot.sonHafta}. hafta ölçümü</span>
           </div>
           <div class="cando-metin">${kacir(cd.metin)}</div>
           <div class="cando-olcum"><strong>Ölçüm görevi:</strong> ${kacir(cd.olcumGorevi)}</div>
@@ -83,7 +84,7 @@ export function yolCiz(kok, baglam) {
       `).join('')}
     </div>
     <details class="gramer-detay" style="margin-top:14px">
-      <summary>Her hafta neden 12 görev var? (Nation’ın 4 Kolu: G · Ç · D · A)</summary>
+      <summary>Her hafta neden ${gorevSayisi} görev var? (Nation’ın 4 Kolu: G · Ç · D · A)</summary>
       <div class="kol-rehber-izgara">
         ${KOL_ACIKLAMA.map((kol) => `
           <div class="kol-rehber-oge">
@@ -97,11 +98,12 @@ export function yolCiz(kok, baglam) {
   kok.appendChild(hedefKart);
 
   // 3. Modüller ve detaylı hafta kartları
-  for (const mod of MODUL_REHBERI) {
+  for (const mod of modulRehberi) {
     let modBiten = 0;
     let modToplam = 0;
     for (const p of mod.haftalar) {
       const s = veri.get(p);
+      if (!s) continue;
       modBiten += s.bitme.biten;
       modToplam += s.bitme.toplam;
     }
@@ -128,8 +130,11 @@ export function yolCiz(kok, baglam) {
 
     for (const p of mod.haftalar) {
       const s = veri.get(p);
-      const rehber = HAFTA_REHBERI[p];
-      const olcum = p === 0 ? { tur: 'Başlangıç ölçümü', ayrinti: 'EF SET 50, NGSL taraması, ilk yazı ve 2 dk konuşma.' } : s.bilgi?.olcum;
+      if (!s) continue;
+      const rehber = haftaRehberi[p];
+      const olcum = p === 0
+        ? { tur: 'Başlangıç ölçümü', ayrinti: plan.hafta0.baslik }
+        : s.bilgi?.olcum;
       const yuzde = s.bitme.toplam ? Math.round((s.bitme.biten / s.bitme.toplam) * 100) : 0;
       const tamamMi = s.bitme.biten === s.bitme.toplam;
       const simge = tamamMi ? '✅' : s.durumKod === 'simdi' ? '▶️' : s.durumKod === 'bitti' ? '✔' : '⬜';
@@ -143,20 +148,19 @@ export function yolCiz(kok, baglam) {
       const detayHtml = p === 0
         ? `
           <div class="yol-detay-liste">
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Seviye testi</span><span>EF SET 50 dk (Okuma + Dinleme)</span></div>
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Kelime</span><span>NGSL 1.200 kelime taraması (Blok 1–10 + örneklem)</span></div>
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">İlk üretim</span><span>Çekirdek anlatı: 120–150 kelime yazı + 2 dk konuşma</span></div>
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Kurulum</span><span>Siteyi ana ekrana ekleme ve kelime kartları hazırlığı</span></div>
+            ${plan.hafta0.gorevler.slice(0, 4).map((g) => `
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">${kacir(plan.gunKisa[g.gun])}</span><span>${kacir(g.ad)} (~${g.dk} dk)</span></div>
+            `).join('')}
           </div>
         `
         : `
           <div class="yol-detay-liste">
             <div class="yol-detay-satir"><span class="yol-dt-etiket">Dil bilgisi</span><span>${kacir(s.bilgi.yapi)}</span></div>
             ${s.bilgi.baglama && s.bilgi.baglama !== '—' ? `<div class="yol-detay-satir"><span class="yol-dt-etiket">Bağlaçlar</span><span>${kacir(s.bilgi.baglama)}</span></div>` : ''}
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Yazı (G3)</span><span>${kacir(s.bilgi.yazi)}</span></div>
+            <div class="yol-detay-satir"><span class="yol-dt-etiket">${harita.cocukModu ? 'Proje / Yazı' : 'Yazı'}</span><span>${kacir(s.bilgi.yazi)}</span></div>
             <div class="yol-detay-satir"><span class="yol-dt-etiket">Konuşma</span><span>${kacir(s.bilgi.senaryo)}</span></div>
             <div class="yol-detay-satir"><span class="yol-dt-etiket">Dikkat</span><span>${kacir(s.bilgi.aktarim)}</span></div>
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Dizi &amp; Kart</span><span>The Good Place ${kacir(s.bilgi.dizi.gorev5)}–${kacir(s.bilgi.dizi.gorev11)} · ${s.bilgi.yeniKart} yeni kart/gün</span></div>
+            <div class="yol-detay-satir"><span class="yol-dt-etiket">${harita.cocukModu ? 'İçerik & Kart' : 'Okuma & Kart'}</span><span>${kacir(s.bilgi.medyaNot || s.bilgi.okuma)} · ${s.bilgi.yeniKart} yeni kart/gün</span></div>
           </div>
         `;
 
@@ -193,30 +197,33 @@ export function yolCiz(kok, baglam) {
     kok.appendChild(bol);
   }
 
-  // 4. 12 Hafta sonrası vizyon (13–24. hafta taslağı)
-  const sonrasi = document.createElement('section');
-  sonrasi.className = 'kart';
-  sonrasi.innerHTML = `
-    <div class="kart-baslik" style="margin-bottom:10px">
-      <div>
-        <span class="hap">Sonraki dönem taslağı</span>
-        <h2 style="margin-top:6px">13–24. Hafta: B1’in Tamamlanması</h2>
-        <p class="alt-yazi">İlk 12 haftalık pilot tamamlanıp 12. hafta ölçüm verileri görüldükten sonra ikinci dönem (4–6. aylar) kesinleştirilir.</p>
-      </div>
-    </div>
-    <div class="yol-izgara">
-      ${SONRAKI_DONEM.map((d) => `
-        <div class="yol-sonrasi-kart">
-          <span class="hap mavi">${kacir(d.ay)}</span>
-          <strong style="font-size:15px;margin-top:8px;display:block">${kacir(d.baslik)}</strong>
-          <p class="kucuk-yazi" style="margin:6px 0 8px">${kacir(d.hedef)}</p>
-          <div class="yol-detay-liste">
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Yapılar</span><span>${kacir(d.yapilar)}</span></div>
-            <div class="yol-detay-satir"><span class="yol-dt-etiket">Bağlaçlar</span><span>${kacir(d.baglama)}</span></div>
-          </div>
+  // 4. Program sonrası sonraki adımlar
+  if (sonrakiDonem?.length) {
+    const sonrasi = document.createElement('section');
+    sonrasi.className = 'kart';
+    sonrasi.innerHTML = `
+      <div class="kart-baslik" style="margin-bottom:10px">
+        <div>
+          <span class="hap">Sonraki dönem</span>
+          <h2 style="margin-top:6px">Bu Program Bittikten Sonra Nereye?</h2>
+          <p class="alt-yazi">${plan.pilot.sonHafta}. hafta final ölçümünü tamamladıktan sonra bir üst yol haritasına tek tıkla geçebilirsin.</p>
         </div>
-      `).join('')}
-    </div>
-  `;
-  kok.appendChild(sonrasi);
+        <a href="#secim" class="btn ince">Tüm haritaları gör</a>
+      </div>
+      <div class="yol-izgara">
+        ${sonrakiDonem.map((d) => `
+          <div class="yol-sonrasi-kart">
+            <span class="hap mavi">${kacir(d.ay)}</span>
+            <strong style="font-size:15px;margin-top:8px;display:block">${kacir(d.baslik)}</strong>
+            <p class="kucuk-yazi" style="margin:6px 0 8px">${kacir(d.hedef)}</p>
+            <div class="yol-detay-liste">
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Yapılar</span><span>${kacir(d.yapilar)}</span></div>
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Bağlaçlar</span><span>${kacir(d.baglama)}</span></div>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+    kok.appendChild(sonrasi);
+  }
 }

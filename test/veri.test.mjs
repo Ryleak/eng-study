@@ -397,3 +397,43 @@ test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler ge�
     assert.ok(w.ifade && w.kategori && w.seviye && w.tr && w.ornek && w.ornekTr);
   }
 });
+
+// ---- Çoklu Yol Haritası Kataloğu (9 Program) ----
+test('haritalar.json: 9 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 48/48 tam gramer kapsamı', () => {
+  const hv = JSON.parse(oku('site/veri/haritalar.json'));
+  const gramerIdler = new Set(gramer.konular.map((k) => k.id));
+  assert.equal(hv.haritalar.length, 9);
+
+  const beklenenIdler = ['b1-c1', 'a1-b2', 'b2-c2', 'a2-b1', 'is-b1-c1', 'konusma-8h', 'ilkokul-6ay', 'ortaokul-6ay', 'lise-6ay'];
+  for (const id of beklenenIdler) {
+    assert.ok(hv.haritalar.some((h) => h.id === id), `eksik harita: ${id}`);
+  }
+
+  for (const h of hv.haritalar) {
+    assert.ok(h.id && h.ad && h.seviyeAraligi && h.sureEtiket && h.gunlukTempo && h.ozet, `${h.id} temel alan`);
+    assert.ok(hv.sablonlar[h.sablon], `${h.id} geçersiz şablon: ${h.sablon}`);
+    if (h.bazKullan) continue;
+
+    assert.equal(h.haftalar.length, h.haftaSayisi, `${h.id} hafta sayısı`);
+    assert.equal(h.cando.length, 4, `${h.id} 4 can-do hedefi olmalı`);
+    const modHafta = h.moduller.flatMap((m) => m.haftalar);
+    assert.deepEqual(modHafta, Array.from({ length: h.haftaSayisi + 1 }, (_, i) => i), `${h.id} modül hafta bütünlüğü`);
+
+    for (let i = 0; i < h.haftalar.length; i++) {
+      const hf = h.haftalar[i];
+      assert.equal(hf.no, i + 1, `${h.id} hafta sırası`);
+      assert.ok(hf.kisaBaslik && hf.yapi && hf.yazi && hf.senaryo && hf.okuma, `${h.id} H${hf.no} zorunlu alanlar`);
+      for (const g of hf.gramerIds || []) {
+        assert.ok(gramerIdler.has(g.id), `${h.id} H${hf.no} geçersiz gramerId: ${g.id}`);
+      }
+      for (const g of hf.gramerIdsSifirdan || []) {
+        assert.ok(gramerIdler.has(g.id), `${h.id} H${hf.no} geçersiz gramerIdsSifirdan: ${g.id}`);
+      }
+    }
+  }
+
+  // B1->C1 sıfırdan gramer modu 48/48 konuyu eksiksiz kapsamalı
+  const b1c1 = hv.haritalar.find((h) => h.id === 'b1-c1');
+  const kapsanan = new Set(b1c1.haftalar.flatMap((hf) => (hf.gramerIdsSifirdan || []).map((g) => g.id)));
+  assert.equal(kapsanan.size, 48, `B1->C1 sıfırdan gramer 48/48 olmalı, bulunan: ${kapsanan.size}`);
+});

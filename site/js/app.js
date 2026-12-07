@@ -1,11 +1,13 @@
 // Ana uygulama kabuğu: veri yükleme, yönlendirme, durum yönetimi, tema ve kopyalama.
 
 import { bugun, konum } from './lib/takvim.js';
-import { durumYukle, durumKaydet, haftaAnahtari, haftaDurumuAl } from './lib/depo.js';
+import { durumYukle, durumKaydet, haftaKaydiGaranti } from './lib/depo.js';
+import { aktifHaritaCoz, etkinHaritaId, haritaSecimiGerekliMi } from './lib/haritalar.js';
 import { bulutAyarYukle, gistCek, gistGonder, hangisiYeni } from './lib/bulut.js';
 import { bugunCiz } from './sayfalar/bugun.js';
 import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
+import { kurulumCiz } from './sayfalar/kurulum.js';
 import { kartlarCiz } from './sayfalar/kartlar.js';
 import { okumaCiz } from './sayfalar/okuma.js';
 import { gramerCiz } from './sayfalar/gramer.js';
@@ -90,7 +92,7 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [plan, haftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri] = await Promise.all([
+  const [basePlan, baseHaftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
@@ -103,10 +105,27 @@ async function baslat() {
     fetch('./veri/gunluk.json').then((r) => r.json()),
     fetch('./veri/phrasal.json').then((r) => r.json()),
     fetch('./veri/is.json').then((r) => r.json()),
+    fetch('./veri/haritalar.json').then((r) => r.json()),
   ]);
 
   let durum = durumYukle();
   temaUygula(durum.ayar.tema);
+
+  let _cozulmusAnahtar = '';
+  let _cozulmusCache = null;
+  function aktifCoz() {
+    const yolId = etkinHaritaId(durum);
+    const anahtar = `${yolId}|${!!durum.ayar.gramerSifirdan}`;
+    if (_cozulmusCache && _cozulmusAnahtar === anahtar) return _cozulmusCache;
+    _cozulmusAnahtar = anahtar;
+    _cozulmusCache = aktifHaritaCoz({
+      basePlan,
+      baseHaftalarVeri,
+      haritalarVeri,
+      ayar: { ...durum.ayar, yolHaritasiId: yolId },
+    });
+    return _cozulmusCache;
+  }
 
   let bulutZamanlayici = null;
   let bulutMesgul = false;
@@ -205,15 +224,14 @@ async function baslat() {
 
   const haftaYaz = (takvimHaftasi, fn, yenidenCiz = true) => {
     durumDegistir((d) => {
-      const k = haftaAnahtari(takvimHaftasi);
-      if (!d.haftalar[k]) d.haftalar[k] = haftaDurumuAl(d, takvimHaftasi);
-      fn(d.haftalar[k]);
+      const hedef = haftaKaydiGaranti(d, takvimHaftasi, etkinHaritaId(d));
+      fn(hedef);
     }, yenidenCiz);
   };
 
   const baglam = {
-    plan,
-    haftalarVeri,
+    basePlan,
+    haritalarVeri,
     taramaVeri,
     promptlarVeri,
     havuzVeri,
@@ -224,11 +242,33 @@ async function baslat() {
     gunlukVeri,
     phrasalVeri,
     isVeri,
+    get plan() {
+      return aktifCoz().plan;
+    },
+    get haftalarVeri() {
+      return aktifCoz().haftalarVeri;
+    },
+    get harita() {
+      return aktifCoz().meta;
+    },
+    get modulRehberi() {
+      return aktifCoz().modulRehberi;
+    },
+    get haftaRehberi() {
+      return aktifCoz().haftaRehberi;
+    },
+    get sonrakiDonem() {
+      return aktifCoz().sonrakiDonem;
+    },
+    get gramerSifirdanAktif() {
+      return aktifCoz().gramerSifirdanAktif;
+    },
     get durum() {
       return durum;
     },
     durumYenile(yeni) {
       durum = yeni;
+      _cozulmusCache = null;
       temaUygula(durum.ayar.tema);
       kaydet();
       rotaCiz();
@@ -239,6 +279,7 @@ async function baslat() {
     bildir,
     panoyaKopyala,
     bulutEsitle,
+    yenidenCiz: () => rotaCiz(),
     bugunTarih: () => bugun(),
   };
 
@@ -291,6 +332,7 @@ async function baslat() {
     bugun: 'Dashboard',
     hafta: 'Haftalar',
     yol: 'Yol haritası',
+    secim: 'Yol haritası seçimi',
     daha: 'Daha',
     tarama: 'Kelime taraması',
     kartlar: 'Kelime kartları',
@@ -311,23 +353,27 @@ async function baslat() {
   const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
   function ustBilgiGuncelle(sayfa) {
-    const k = konum(plan, baglam.bugunTarih(), durum.ayar);
-    const hapMetin = k.durum === 'once'
-      ? `${k.kalanGun} gün kaldı`
-      : k.durum === 'bitti'
-        ? 'Pilot bitti'
-        : `Hafta ${String(k.planHaftasi).padStart(2, '0')}`;
+    const aktif = aktifCoz();
+    const k = konum(aktif.plan, baglam.bugunTarih(), durum.ayar);
+    const hapMetin = haritaSecimiGerekliMi(durum)
+      ? 'Harita seç'
+      : k.durum === 'once'
+        ? `${k.kalanGun} gün kaldı`
+        : k.durum === 'bitti'
+          ? 'Program bitti'
+          : `Hafta ${String(k.planHaftasi).padStart(2, '0')}`;
     ustHaftaEl.textContent = hapMetin;
-    yanDurumEl.textContent = k.durum === 'aktif'
-      ? `Hafta ${String(k.planHaftasi).padStart(2, '0')} · ${plan.gunAdlari[k.gun]}`
-      : hapMetin;
+    ustHaftaEl.href = haritaSecimiGerekliMi(durum) ? '#secim' : '#hafta';
+    yanDurumEl.textContent = haritaSecimiGerekliMi(durum)
+      ? 'Yol haritası seçilmedi'
+      : `${aktif.meta.kisaAd || aktif.meta.ad} · ${k.durum === 'aktif' ? `H${String(k.planHaftasi).padStart(2, '0')}` : hapMetin}`;
     ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'Ulter';
 
     document.querySelectorAll('[data-sekme]').forEach((el) => {
       const s = el.dataset.sekme;
-      const aktif = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
-      el.classList.toggle('aktif', aktif);
-      if (aktif) el.setAttribute('aria-current', 'page');
+      const aktifSekme = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
+      el.classList.toggle('aktif', aktifSekme);
+      if (aktifSekme) el.setAttribute('aria-current', 'page');
       else el.removeAttribute('aria-current');
     });
   }
@@ -335,11 +381,14 @@ async function baslat() {
   function rotaCiz() {
     const ham = (location.hash || '#bugun').replace(/^#/, '');
     const [sayfaRaw, param] = ham.split('/');
-    const sayfa = SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun';
+    const ilkKurulum = haritaSecimiGerekliMi(durum);
+    const kurulumYonlendir = ilkKurulum && (!sayfaRaw || sayfaRaw === 'bugun' || sayfaRaw === 'hafta' || sayfaRaw === 'yol');
+    const sayfa = kurulumYonlendir ? 'secim' : (SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun');
     ustBilgiGuncelle(sayfa);
 
     icerikEl.innerHTML = '';
-    if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
+    if (sayfa === 'secim') kurulumCiz(icerikEl, baglam, { ilkAcilis: ilkKurulum });
+    else if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
     else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);
     else if (sayfa === 'yol') yolCiz(icerikEl, baglam);
     else if (sayfa === 'daha') dahaCiz(icerikEl, baglam);

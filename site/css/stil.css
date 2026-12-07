@@ -1951,3 +1951,158 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
   outline: none;
   border-color: var(--accent);
 }
+
+/* ==================== ÇOKLU YOL HARİTASI SEÇİMİ & KURULUM ==================== */
+.harita-secim-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.harita-kart {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font);
+  cursor: pointer;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .14s ease, background .16s ease;
+  box-shadow: var(--shadow-sm);
+}
+.harita-kart:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+.harita-kart:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+  border-color: var(--accent);
+}
+.harita-kart.onerilen {
+  border-color: color-mix(in srgb, var(--ok) 45%, var(--border));
+}
+.harita-kart.secili {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 26%, transparent), var(--shadow);
+}
+
+.harita-kart-ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.harita-secim-isaret {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent-ink);
+  background: transparent;
+}
+.harita-kart.secili .harita-secim-isaret {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.harita-kart-baslik {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.harita-kart-tempo {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-top: 4px;
+}
+
+.harita-kart-ozet {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: 10px 0 10px;
+}
+
+.harita-kart-liste {
+  margin: auto 0 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.harita-kart-liste li + li {
+  margin-top: 3px;
+}
+
+.harita-onay-kart {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+}
+
+.gramer-mod-kutu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gramer-mod-secenek {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  cursor: pointer;
+  transition: border-color .15s ease, background .15s ease;
+}
+.gramer-mod-secenek:hover {
+  border-color: var(--border-strong);
+}
+.gramer-mod-secenek.aktif {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface));
+}
+.gramer-mod-secenek input[type="radio"] {
+  margin-top: 3px;
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.ayar-anahtar-satir {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+.ayar-anahtar-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+.ayar-anahtar-label input[type="checkbox"] {
+  margin-top: 3px;
+  accent-color: var(--accent);
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}

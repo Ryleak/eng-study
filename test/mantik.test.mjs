@@ -22,9 +22,14 @@ import {
   gocEt,
   durumYukle,
   durumKaydet,
+  haftaDurumuAl,
+  haftaKaydiGaranti,
+  olcumlerAl,
+  olcumKaydet,
   yedekDisaAktar,
   yedekIceAktar,
 } from '../site/js/lib/depo.js';
+import { aktifHaritaCoz, haritaSecimiGerekliMi, etkinHaritaId } from '../site/js/lib/haritalar.js';
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
 import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil } from '../site/js/lib/bulut.js';
@@ -316,4 +321,80 @@ test('dizi: aktif dizi seçimi ve haftalık özel bölüm ataması doğru çalı
   assert.equal(oz.diziAd, 'Ted Lasso');
   assert.equal(oz.gorev5, 'S02E01');
   assert.equal(oz.izlendi5, true);
+});
+
+// ---- Çoklu Yol Haritası Çözücü & İzole Depolama ----
+test('haritalar: aktifHaritaCoz b1-c1 (sıfırdan gramer vs seviye), ilkokul-6ay ve a2-b1 doğru çözümler', () => {
+  const haritalarVeri = JSON.parse(readFileSync(join(KOK, 'site/veri/haritalar.json'), 'utf8'));
+
+  // 1. B1 -> C1 Sıfırdan Gramer AÇIK
+  const b1Sifir = aktifHaritaCoz({
+    basePlan: plan,
+    baseHaftalarVeri: haftalarVeri,
+    haritalarVeri,
+    ayar: { yolHaritasiId: 'b1-c1', gramerSifirdan: true },
+  });
+  assert.equal(b1Sifir.plan.pilot.sonHafta, 12);
+  assert.equal(b1Sifir.gramerSifirdanAktif, true);
+  assert.equal(b1Sifir.haftaRehberi[1].gramerIds.length, 5);
+  assert.equal(b1Sifir.haftaRehberi[1].gramerIds[0].id, 'to-be-zamirler');
+
+  // 2. B1 -> C1 Sıfırdan Gramer KAPALI (seviyemden başlat)
+  const b1Seviye = aktifHaritaCoz({
+    basePlan: plan,
+    baseHaftalarVeri: haftalarVeri,
+    haritalarVeri,
+    ayar: { yolHaritasiId: 'b1-c1', gramerSifirdan: false },
+  });
+  assert.equal(b1Seviye.gramerSifirdanAktif, false);
+  assert.equal(b1Seviye.haftaRehberi[1].gramerIds[0].id, 'present-perfect-continuous');
+
+  // 3. İlkokul 6 Ay (24 hafta, 6 oyunlu görev)
+  const ilkokul = aktifHaritaCoz({
+    basePlan: plan,
+    baseHaftalarVeri: haftalarVeri,
+    haritalarVeri,
+    ayar: { yolHaritasiId: 'ilkokul-6ay', gramerSifirdan: true },
+  });
+  assert.equal(ilkokul.plan.pilot.sonHafta, 24);
+  assert.equal(ilkokul.plan.gorevler.length, 6);
+  assert.equal(ilkokul.haftalarVeri.haftalar.length, 24);
+
+  // 4. Klasik pilot (a2-b1) mevcut planı bozmadan kullanır
+  const klasik = aktifHaritaCoz({
+    basePlan: plan,
+    baseHaftalarVeri: haftalarVeri,
+    haritalarVeri,
+    ayar: { yolHaritasiId: 'a2-b1' },
+  });
+  assert.equal(klasik.plan, plan);
+  assert.equal(klasik.haftalarVeri, haftalarVeri);
+});
+
+test('haritalar: her yol haritasının ilerlemesi ve ölçümleri izole saklanır, yedekte korunur', () => {
+  const d = bosDurum();
+  assert.equal(haritaSecimiGerekliMi(d), true);
+  assert.equal(etkinHaritaId(d), 'b1-c1');
+
+  d.ayar.yolHaritasiId = 'b1-c1';
+  d.ayar.gramerSifirdan = true;
+  assert.equal(haritaSecimiGerekliMi(d), false);
+
+  haftaKaydiGaranti(d, 1, 'b1-c1').yapilan[1] = '2026-12-21';
+  olcumKaydet(d, 'efset_h0', '52 (B2)', 'b1-c1');
+
+  // Başka haritaya geçince önceki haritanın ilerlemesi silinmez ve karışmaz
+  d.ayar.yolHaritasiId = 'ilkokul-6ay';
+  assert.deepEqual(haftaDurumuAl(d, 1).yapilan, {});
+  assert.deepEqual(olcumlerAl(d), {});
+  haftaKaydiGaranti(d, 1, 'ilkokul-6ay').yapilan[1] = '2026-12-22';
+
+  // Geri b1-c1'e dönünce kayıtlar yerli yerinde
+  d.ayar.yolHaritasiId = 'b1-c1';
+  assert.equal(haftaDurumuAl(d, 1).yapilan[1], '2026-12-21');
+  assert.equal(olcumlerAl(d).efset_h0, '52 (B2)');
+
+  // JSON yedekleme/geri yükleme birebir korur
+  const geri = yedekIceAktar(yedekDisaAktar(d, '2026-12-27T18:00:00Z'));
+  assert.deepEqual(geri, d);
 });

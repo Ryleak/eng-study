@@ -9,7 +9,7 @@ import { haftaDiziBilgisi } from './dizi.js';
  * Kapanış raporunu düz Markdown olarak üretir.
  * girdi: { plan, haftalarVeri, taramaVeri, durum, takvimHaftasi, planHaftasi }
  */
-export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvimHaftasi, planHaftasi }) {
+export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvimHaftasi, planHaftasi, harita = null, gramerSifirdanAktif = false }) {
   const hd = haftaDurumuAl(durum, takvimHaftasi);
   const gunler = haftaGunleri(plan, takvimHaftasi, durum.ayar);
   const gorevler = haftaGorevleri(plan, planHaftasi);
@@ -20,6 +20,9 @@ export function kapanisRaporuUret({ plan, haftalarVeri, taramaVeri, durum, takvi
 
   const satirlar = [];
   satirlar.push(`# Kapanış Raporu — Hafta ${String(planHaftasi).padStart(2, '0')} (${gunler[0]} – ${gunler[6]})`);
+  if (harita) {
+    satirlar.push(`- Yol haritası: ${harita.ad} (${harita.seviyeAraligi} · ${harita.sureEtiket})${gramerSifirdanAktif ? ' · Gramer: Sıfırdan' : ''}`);
+  }
   satirlar.push(`- Takma ad: ${plan.pilot.takmaAd}`);
   satirlar.push(`- Konu: ${haftaBilgi.yapi}`);
   satirlar.push(`- Biten görev: ${bitme.biten}/${bitme.toplam} (iskelet kararı: ${bitme.karar})`);

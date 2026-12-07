@@ -2,7 +2,7 @@
 // Kelime taraması (NGSL), Yapay zekâ promptları, Dizi & video kaynakları,
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
-import { haftaDurumuAl, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
+import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
@@ -631,7 +631,7 @@ export function kaynaklarCiz(kok, baglam) {
     tabloKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h2>📅 12 Haftalık Dizi &amp; Ders Programı (Düzenlenebilir)</h2>
+          <h2>📅 ${haftalarVeri.haftalar.length} Haftalık Dizi &amp; Ders Programı (Düzenlenebilir)</h2>
           <p class="kucuk-yazi" style="margin:3px 0 0">İstediğin haftaya farklı bir dizi ve istediğin bölüm numarasını (örn. <code>S02E05</code>) doğrudan yaz; değişiklik anında kaydedilir.</p>
         </div>
         <div class="satir-btn" style="gap:6px">
@@ -942,7 +942,11 @@ export function rehberCiz(kok, baglam) {
 
 // ---- 5. İlerleme ve Ölçümler ----
 export function ilerlemeCiz(kok, baglam) {
-  const { plan, haftalarVeri, durum, durumDegistir } = baglam;
+  const { plan, haftalarVeri, durum, durumDegistir, harita } = baglam;
+  const olcumHaftalari = Array.isArray(harita?.olcumHaftalari) && harita.olcumHaftalari.length === 3
+    ? harita.olcumHaftalari
+    : [0, Math.round(plan.pilot.sonHafta / 2), plan.pilot.sonHafta];
+  const olcumVeri = olcumlerAl(durum);
 
   const h0 = haftaDurumuAl(durum, 0);
   const bilinen1000 = (() => {
@@ -987,16 +991,21 @@ export function ilerlemeCiz(kok, baglam) {
   const olcumKart = document.createElement('section');
   olcumKart.className = 'kart';
   olcumKart.innerHTML = `
-    <h1 class="sayfa-baslik">📈 İlerleme ve Seviye Ölçümleri</h1>
-    <p class="alt-yazi">Başlangıç (Hafta 0), ara kontrol (Hafta 6) ve final (Hafta 12) sonuçlarını burada yan yana görürsün. Testleri yaptıkça kutulara yazman yeterli; tarayıcında otomatik saklanır.</p>
+    <div class="kart-baslik">
+      <div>
+        <span class="hap mavi">${kacir(harita.ad)} · ${kacir(harita.seviyeAraligi)}</span>
+        <h1 class="sayfa-baslik" style="margin-top:6px">📈 İlerleme ve Seviye Ölçümleri</h1>
+        <p class="alt-yazi">Başlangıç (Hafta ${olcumHaftalari[0]}), ara kontrol (Hafta ${olcumHaftalari[1]}) ve final (Hafta ${olcumHaftalari[2]}) sonuçlarını burada yan yana görürsün. Testleri yaptıkça kutulara yazman yeterli; tarayıcında otomatik saklanır.</p>
+      </div>
+    </div>
     <div class="tablo-sar" style="margin-top:12px">
       <table>
-        <thead><tr><th>Ölçüm</th><th>Hafta 0 (Başlangıç)</th><th>Hafta 6 (Ara)</th><th>Hafta 12 (Final)</th></tr></thead>
+        <thead><tr><th>Ölçüm</th><th>Hafta ${olcumHaftalari[0]} (Başlangıç)</th><th>Hafta ${olcumHaftalari[1]} (Ara)</th><th>Hafta ${olcumHaftalari[2]} (Final)</th></tr></thead>
         <tbody id="olcum-govde"></tbody>
       </table>
     </div>
     <div class="uyari mavi" style="margin-top:12px">
-      <strong>12. hafta hedefi:</strong> Aşağıdaki 4 gerçek hayat becerisinin hepsinde <strong>B1</strong> seviyesine ulaşmak.
+      <strong>${plan.pilot.sonHafta}. hafta hedefi:</strong> Aşağıdaki 4 gerçek hayat becerisinin hepsinde <strong>${kacir(harita.hedefSeviye)}</strong> seviyesine ulaşmak.
     </div>
   `;
 
@@ -1004,14 +1013,14 @@ export function ilerlemeCiz(kok, baglam) {
   for (const [id, ad, h0Oto] of metrikler) {
     const tr = document.createElement('tr');
     tr.innerHTML = `<td><strong>${kacir(ad)}</strong></td>`;
-    for (const hf of [0, 6, 12]) {
+    for (const hf of olcumHaftalari) {
       const anahtar = `${id}_h${hf}`;
-      const deger = durum.olcumler?.[anahtar] ?? (hf === 0 ? h0Oto : '');
+      const deger = olcumVeri?.[anahtar] ?? (hf === 0 ? h0Oto : '');
       const td = document.createElement('td');
       td.innerHTML = `<input type="text" value="${kacir(deger)}" placeholder="—" style="width:100%;min-width:84px;padding:7px 10px;border:1.5px solid var(--border);border-radius:9px;background:var(--bg)">`;
       td.querySelector('input').addEventListener('input', (e) => {
         durumDegistir((d) => {
-          d.olcumler[anahtar] = e.target.value;
+          olcumKaydet(d, anahtar, e.target.value);
         }, false);
       });
       tr.appendChild(td);
@@ -1023,10 +1032,10 @@ export function ilerlemeCiz(kok, baglam) {
   const cdKart = document.createElement('section');
   cdKart.className = 'kart';
   cdKart.innerHTML = `
-    <h2>12 Haftanın Sonunda Neler Yapabileceksin? (B1 Hedefleri)</h2>
+    <h2>${plan.pilot.sonHafta} Haftanın Sonunda Neler Yapabileceksin? (${kacir(harita.hedefSeviye)} Hedefleri)</h2>
     <div class="tablo-sar" style="margin-top:10px">
       <table>
-        <thead><tr><th>Hedef</th><th>Gerçek Hayat Becerisi</th><th>12. Hafta Sınavı</th></tr></thead>
+        <thead><tr><th>Hedef</th><th>Gerçek Hayat Becerisi</th><th>${plan.pilot.sonHafta}. Hafta Sınavı</th></tr></thead>
         <tbody>
           ${haftalarVeri.cando.map((c) => `<tr><td><span class="hap mavi">${kacir(c.kod)}</span></td><td>${kacir(c.metin)}</td><td class="kucuk-yazi">${kacir(c.olcumGorevi)}</td></tr>`).join('')}
         </tbody>
@@ -1058,10 +1067,49 @@ export function ilerlemeCiz(kok, baglam) {
 
 // ---- 6. Ayarlar ve Yedek (Temel ayarlar üstte, teknik bulut eşitleme katlanır alanda) ----
 export function ayarlarCiz(kok, baglam) {
-  const { plan, durum, durumDegistir, durumYenile, bildir, panoyaKopyala, bulutEsitle } = baglam;
+  const { plan, durum, durumDegistir, durumYenile, bildir, panoyaKopyala, bulutEsitle, harita, gramerSifirdanAktif } = baglam;
   const basTarih = durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi;
   const bulut = bulutAyarYukle();
   const bagli = !!(bulut.token && bulut.gistId);
+
+  // 0. Aktif Yol Haritası & Gramer Modu Kartı
+  const haritaKart = document.createElement('section');
+  haritaKart.className = 'kart hero';
+  haritaKart.innerHTML = `
+    <div class="kart-baslik">
+      <div>
+        <div class="gorev-meta" style="margin-top:0;margin-bottom:6px">
+          <span class="hap mavi">${kacir(harita.seviyeAraligi)}</span>
+          <span class="hap">${kacir(harita.sureEtiket)}</span>
+          <span class="hap">⏱ ${kacir(harita.gunlukTempo)}</span>
+          ${gramerSifirdanAktif ? `<span class="hap ok">📘 Gramer: Sıfırdan A1 → ${kacir(harita.hedefSeviye)}</span>` : ''}
+        </div>
+        <h2 style="margin-top:4px">🗺️ Aktif Yol Haritası: ${kacir(harita.ad)}</h2>
+        <p class="alt-yazi" style="margin-top:4px">${kacir(harita.ozet)}</p>
+      </div>
+      <a href="#secim" class="btn birincil">⇄ Yol Haritasını Değiştir</a>
+    </div>
+    ${harita.gramerSifirdanDestek ? `
+      <div class="ayar-anahtar-satir" style="margin-top:12px">
+        <label class="ayar-anahtar-label">
+          <input type="checkbox" id="ayar-gramer-sifirdan"${gramerSifirdanAktif ? ' checked' : ''}>
+          <span>
+            <strong>Grameri sıfırdan başlat (A1 → ${kacir(harita.hedefSeviye)})</strong>
+            <span class="kucuk-yazi" style="display:block">Açık olduğunda beceri görevlerin seviyenden başlarken gramer dersleri A1’den başlayıp tüm temel boşlukları kapatır.</span>
+          </span>
+        </label>
+      </div>
+    ` : ''}
+  `;
+  haritaKart.querySelector('#ayar-gramer-sifirdan')?.addEventListener('change', (e) => {
+    const yeni = e.target.checked;
+    durumDegistir((d) => {
+      d.ayar.gramerSifirdan = yeni;
+      if (!d.ayar.yolHaritasiId) d.ayar.yolHaritasiId = harita.id;
+    }, true);
+    bildir(yeni ? 'Gramer: Sıfırdan (A1→Hedef) aktif edildi' : 'Gramer: Seviyemden başlat moduna geçildi');
+  });
+  kok.appendChild(haritaKart);
 
   const kart = document.createElement('section');
   kart.className = 'kart';
