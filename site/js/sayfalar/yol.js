@@ -52,7 +52,6 @@ export function yolCiz(kok, baglam) {
         <p class="alt-yazi">${kacir(harita.ozet)} Herhangi bir haftaya tıklayıp o haftanın görevlerini, gramer derslerini ve kayıtlarını açabilirsin.</p>
       </div>
       <div class="yol-hero-ozet">
-        <a href="#secim" class="btn ince">⇄ Yol Haritasını Değiştir</a>
         <span class="hap mavi">%${genelYuzde} · ${toplamBiten}/${toplamGorev} görev</span>
         <span class="hap ok">${bitenHafta}/${plan.pilot.sonHafta + 1} hafta eşikte</span>
       </div>
