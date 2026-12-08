@@ -10,6 +10,7 @@ import {
   bitmeDurumu,
   haftaGunu,
   planHaftasininTakvimi,
+  siraNo,
 } from '../lib/takvim.js';
 import { haftaDurumuAl } from '../lib/depo.js';
 import { bugunKuyrugu, son7GunIstatistik } from '../lib/srs.js';
@@ -604,36 +605,29 @@ function modulHubOlustur(ist) {
   return sec;
 }
 
-/** 7 günlük mini hafta akışı (Dashboard üzerinde haftanın günlerini tek bakışta gösterir). */
-function haftaAkisOlustur({ plan, p, gunler, hd, tarih }) {
-  const sec = document.createElement('section');
-  sec.className = 'kart';
-  sec.innerHTML = `
-    <div class="kart-baslik" style="margin-bottom:10px">
-      <div>
-        <h2>Bu Haftanın 7 Günlük Akışı</h2>
-        <p class="kucuk-yazi" style="margin:3px 0 0">${tarihGoster(gunler[0])} – ${tarihGoster(gunler[6])} · Gününe tıklayıp Hafta ${String(p).padStart(2, '0')} görevlerini açabilirsin.</p>
-      </div>
-      <a href="#hafta/${p}" class="btn ince">Tüm görevler →</a>
-    </div>
-    <div class="gun-serit">
-      ${gunler.map((t) => {
-        const gNo = haftaGunu(t);
-        const ids = gunGorevleri(plan, p, gNo);
-        const bitenSayi = ids.filter((id) => hd.yapilan[id]).length;
-        const tamam = ids.length > 0 && bitenSayi === ids.length;
-        const nokta = gNo === 0 ? 'Paz' : ids.length === 0 ? '—' : tamam ? '✓' : `${bitenSayi}/${ids.length}`;
-        return `
-          <a href="#hafta/${p}" class="gun-kutu${t === tarih ? ' bugun' : ''}${tamam ? ' tamam' : ''}" style="text-decoration:none;color:inherit">
-            <span class="gk-ad">${plan.gunKisa[gNo]}</span>
-            <span class="gk-no">${Number(t.slice(8))}</span>
-            <span class="gk-nokta">${nokta}</span>
-          </a>
-        `;
-      }).join('')}
-    </div>
-  `;
-  return sec;
+/** Bugün sayfasının üstündeki gün şeridi: bugün seçili gelir, başka güne tıklanınca o günün görevleri açılır. */
+function gunSeridiOlustur({ plan, p, gunler, hd, secili, bugun, h0 = false, onSec }) {
+  const serit = document.createElement('div');
+  serit.className = 'gun-serit bugun-serit';
+  const tum = haftaGorevleri(plan, p);
+  for (const t of gunler) {
+    const gNo = haftaGunu(t);
+    const ids = gunGorevleri(plan, p, gNo);
+    const biten = ids.filter((id) => hd.yapilan[id]).length;
+    const dk = tum.filter((g) => g.gun === gNo).reduce((top, g) => top + (Number(g.dk) || 0), 0);
+    const tamam = ids.length > 0 && biten === ids.length;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `gun-kutu${t === secili ? ' secili' : ''}${t === bugun ? ' bugun' : ''}${tamam ? ' tamam' : ''}`;
+    btn.setAttribute('aria-pressed', String(t === secili));
+    const nokta = gNo === 0 ? 'Kapanış' : !ids.length ? '—' : tamam ? '✓ Bitti' : `${biten}/${ids.length} · ~${dk}dk`;
+    // Program başlamadan Hafta 0 tarihleri ileridedir; orada tarih yerine "Bugün" yazılır.
+    const no = h0 ? (t === bugun ? 'Bugün' : '&nbsp;') : String(Number(t.slice(8)));
+    btn.innerHTML = `<span class="gk-ad">${plan.gunKisa[gNo]}</span><span class="gk-no">${no}</span><span class="gk-nokta">${nokta}</span>`;
+    btn.addEventListener('click', () => onSec(t));
+    serit.appendChild(btn);
+  }
+  return serit;
 }
 
 /** Sağ sütun: 4 Kol Dengesi kartı (Hafta 1–12). */
@@ -703,6 +697,9 @@ function siradakiIsaretle(gKart, sira, toplam) {
   etiket.textContent = `Sıradaki görev${toplam > 1 ? ` · ${sira}/${toplam}` : ''}`;
   gKart.querySelector('.gorev-bilgi')?.prepend(etiket);
 }
+
+// Seçili gün yeniden çizimde korunur (görev işaretlenince sayfa baştan çizilir); gün değişince sıfırlanır.
+const gunSecimi = { tarih: null, secili: null };
 
 export function bugunCiz(kok, baglam, onizlemeTarih) {
   const { plan, haftalarVeri, durum, haftaYaz, harita, haftaRehberi, gramerSifirdanAktif } = baglam;
@@ -786,32 +783,70 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         <a href="#ayarlar" class="btn ince">Tarihi değiştir</a>
       </div>
     `;
-    // Program başlamadan da "Bugün": Hafta 0 hazırlık görevleri doğrudan işaretlenir ve başlatılır
-    const kalanH0 = plan.hafta0.gorevler.filter((g) => !gosterHd.yapilan[g.id]);
-    const biteH0 = plan.hafta0.gorevler.filter((g) => gosterHd.yapilan[g.id]);
-    const h0Dk = kalanH0.reduce((t, g) => t + (Number(g.dk) || 0), 0);
+    // Program başlamadan da "Bugün": Hafta 0 gün şeridi bugünün haftagünüyle seçili açılır,
+    // altında yalnız seçili günün görevleri (bugünse önceki günlerden kalanlar da) durur.
+    const h0Bugun = gunler.find((t) => haftaGunu(t) === haftaGunu(tarih)) || gunler[0];
+    if (gunSecimi.tarih !== tarih) Object.assign(gunSecimi, { tarih, secili: null });
+    let h0Secili = gunler.includes(gunSecimi.secili) ? gunSecimi.secili : h0Bugun;
     const bugunBaslik = document.createElement('div');
     bugunBaslik.className = 'bugun-baslik';
-    bugunBaslik.innerHTML = `
-      <h1 class="sayfa-baslik">Bugün</h1>
-      <span class="kucuk-yazi">${plan.gunAdlari[haftaGunu(tarih)]} · ${tarihGoster(tarih)} · <strong>${kalanH0.length ? `Hafta 0 hazırlığı: ${kalanH0.length} görev · ~${h0Dk} dk` : 'Hafta 0 hazırlığı bitti'}</strong></span>
-    `;
+    const seritKap = document.createElement('div');
+    const listeKap = document.createElement('div');
+    listeKap.className = 'sutun-yigin';
+    const h0Ciz = () => {
+      gunSecimi.secili = h0Secili;
+      const gNo = haftaGunu(h0Secili);
+      const bugunMu = h0Secili === h0Bugun;
+      const gunun = plan.hafta0.gorevler.filter((g) => g.gun === gNo);
+      const kalan = bugunMu
+        ? plan.hafta0.gorevler.filter((g) => !gosterHd.yapilan[g.id] && g.gun !== 0 && siraNo(g.gun) < siraNo(gNo))
+        : [];
+      const yapilacak = [...kalan, ...gunun.filter((g) => !gosterHd.yapilan[g.id])];
+      const biten = gunun.filter((g) => gosterHd.yapilan[g.id]);
+      const dk = yapilacak.reduce((t, g) => t + (Number(g.dk) || 0), 0);
+      const ozet = yapilacak.length ? `${yapilacak.length} görev · ~${dk} dk` : gunun.length ? 'Bu günün görevleri bitti' : gNo === 0 ? 'Pazar kapanışı' : 'Görev yok';
+      bugunBaslik.innerHTML = bugunMu
+        ? `<h1 class="sayfa-baslik">Bugün</h1><span class="kucuk-yazi">${plan.gunAdlari[haftaGunu(tarih)]} · ${tarihGoster(tarih)} · Hafta 0 · <strong>${ozet}</strong></span>`
+        : `<h1 class="sayfa-baslik">${plan.gunAdlari[gNo]}</h1><span class="kucuk-yazi">Hafta 0 · <strong>${ozet}</strong></span><button type="button" class="btn ince" id="bugune-don">Bugüne dön</button>`;
+      bugunBaslik.querySelector('#bugune-don')?.addEventListener('click', () => { h0Secili = h0Bugun; h0Ciz(); });
+
+      seritKap.replaceChildren(gunSeridiOlustur({
+        plan, p: 0, gunler, hd: gosterHd, secili: h0Secili, bugun: h0Bugun, h0: true,
+        onSec: (t) => { h0Secili = t; h0Ciz(); },
+      }));
+
+      listeKap.innerHTML = '';
+      if (gNo === 0) {
+        const paz = document.createElement('div');
+        paz.className = 'uyari';
+        paz.innerHTML = 'Pazar kapanış günü. <a href="#hafta/0">Haftalar → Pazar Kapanışı</a> sekmesinde formu doldur.';
+        listeKap.appendChild(paz);
+      } else if (!yapilacak.length && !biten.length) {
+        const bos = document.createElement('div');
+        bos.className = 'uyari';
+        bos.textContent = 'Bu gün için görev yok.';
+        listeKap.appendChild(bos);
+      }
+      for (const g of [...yapilacak, ...biten]) {
+        const gKart = gorevKartiOlustur({
+          g,
+          baglam,
+          takvimHaftasi: 0,
+          planHaftasi: 0,
+          tarih,
+          haftaBilgi: null,
+          kaynakEtiketi: kalan.includes(g) ? `${plan.gunKisa[g.gun]}’den kaldı` : '',
+          acik: false,
+        });
+        gKart.dataset.gorevId = String(g.id);
+        if (g === yapilacak[0]) siradakiIsaretle(gKart, 1, yapilacak.length);
+        listeKap.appendChild(gKart);
+      }
+    };
+    h0Ciz();
     sol.appendChild(bugunBaslik);
-    for (const g of [...kalanH0, ...biteH0]) {
-      const gKart = gorevKartiOlustur({
-        g,
-        baglam,
-        takvimHaftasi: 0,
-        planHaftasi: 0,
-        tarih,
-        haftaBilgi: null,
-        kaynakEtiketi: '',
-        acik: false,
-      });
-      gKart.dataset.gorevId = String(g.id);
-      if (g === kalanH0[0]) siradakiIsaretle(gKart, 1, kalanH0.length);
-      sol.appendChild(gKart);
-    }
+    sol.appendChild(seritKap);
+    sol.appendChild(listeKap);
     // Program bilgisi bugünün altında
     hero.classList.remove('hero');
     hero.querySelector('h1').outerHTML = `<h2 style="margin-top:6px">Program ${tarihGoster(durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi)} tarihinde başlıyor</h2>`;
@@ -909,85 +944,129 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     <div class="kucuk-yazi" style="margin-top:8px">Bu hafta: <strong>${bitme.biten}/${bitme.toplam}</strong> görev · Toplam program: <strong>%${ist.yuzde}</strong> (${ist.biten}/${ist.toplam})</div>
   `;
 
-  if (gunKaydi.kotuGun) {
-    const uy = document.createElement('div');
-    uy.className = 'uyari yesil';
-    uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız sağdaki günlük taban yeterli; çekirdek görevler yarın birleştirme kuralıyla öne alınır.';
-    sol.appendChild(uy);
-  } else {
-    if (oneri.askida) {
-      const uy = document.createElement('div');
-      uy.className = 'uyari sari';
-      uy.innerHTML = '<strong>2 gün üst üste taban kaçırıldı (06 §4):</strong> Birleştirme askıda. Bugün yalnız bugünün satırını yap, kalan iş Cumartesiye gider.';
-      sol.appendChild(uy);
-    } else if (oneri.gerideGunler.length && !oneri.kapanis) {
-      const uy = document.createElement('div');
-      uy.className = 'uyari mavi';
-      const gunlerMetin = oneri.gerideGunler.map((t) => plan.gunKisa[haftaGunu(t)]).join(', ');
-      uy.innerHTML = `<strong>Birleştirme kuralı:</strong> Geride kalan gün var (${gunlerMetin}). En eski gün bugünün önüne eklendi.${oneri.cumartesiye.length ? ` Kalan ${oneri.cumartesiye.length} görev Cumartesiye bırakıldı.` : ''}`;
-      sol.appendChild(uy);
-    }
+  if (gunSecimi.tarih !== tarih) Object.assign(gunSecimi, { tarih, secili: null });
+  let secili = gunler.includes(gunSecimi.secili) ? gunSecimi.secili : tarih;
+  const seritKap = document.createElement('div');
+  const listeKap = document.createElement('div');
+  listeKap.className = 'sutun-yigin';
+  const bugunOzetMetni = bugunBaslik.innerHTML;
 
-    if (oneri.kapanis) {
-      const paz = document.createElement('section');
-      paz.className = 'kart';
-      paz.innerHTML = `
-        <h2>Pazar kapanışı (~20 dk)</h2>
-        <p class="alt-yazi">Hafta sonu özeti: <strong>${bitme.biten}/${bitme.toplam}</strong> görev bitti (iskelet: <strong>${bitme.karar}</strong>).</p>
-        ${oneri.telafi.length ? `<p class="alt-yazi">Önerilen telafi (≤ 60 dk): görev ${oneri.telafi.join(', ')}. ${oneri.affedilen.length ? `Affedilen: ${oneri.affedilen.join(', ')}.` : ''}</p>` : '<p class="alt-yazi">Telafi edilecek görev yok.</p>'}
-        <div class="satir-btn" style="margin-top:12px">
-          <a href="#hafta/${p}" class="btn birincil">Kapanış formunu doldur ve raporu kopyala</a>
-        </div>
-      `;
-      sol.appendChild(paz);
-    } else if (oneri.liste.length === 0) {
-      const tamam = document.createElement('div');
-      tamam.className = 'uyari yesil';
-      tamam.innerHTML = '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
-      sol.appendChild(tamam);
+  const digerGunCiz = () => {
+    const gNo = haftaGunu(secili);
+    const ids = gunGorevleri(plan, p, gNo);
+    const gorevler = ids.map((id) => gorevBul(plan, p, id)).filter(Boolean);
+    const dk = gorevler.filter((g) => !hd.yapilan[g.id]).reduce((t, g) => t + (Number(g.dk) || 0), 0);
+    const kalanSay = gorevler.filter((g) => !hd.yapilan[g.id]).length;
+    bugunBaslik.innerHTML = `<h1 class="sayfa-baslik">${plan.gunAdlari[gNo]}</h1><span class="kucuk-yazi">${tarihGoster(secili)} · <strong>${gNo === 0 ? 'Pazar kapanışı' : kalanSay ? `${kalanSay} görev · ~${dk} dk` : 'Bu günün görevleri bitti'}</strong></span><button type="button" class="btn ince" id="bugune-don">Bugüne dön</button>`;
+    bugunBaslik.querySelector('#bugune-don').addEventListener('click', () => { secili = tarih; listeCiz(); });
+    if (gNo === 0) {
+      const paz = document.createElement('div');
+      paz.className = 'uyari';
+      paz.innerHTML = `Pazar kapanış günü. <a href="#hafta/${p}">Haftalar → Pazar Kapanışı</a> sekmesinde formu doldur.`;
+      listeKap.appendChild(paz);
+      return;
+    }
+    const sirali = [...gorevler.filter((g) => !hd.yapilan[g.id]), ...gorevler.filter((g) => hd.yapilan[g.id])];
+    for (const g of sirali) {
+      listeKap.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: false }));
+    }
+  };
+
+  const bugunListeCiz = () => {
+    bugunBaslik.innerHTML = bugunOzetMetni;
+    if (gunKaydi.kotuGun) {
+      const uy = document.createElement('div');
+      uy.className = 'uyari yesil';
+      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız sağdaki günlük taban yeterli; çekirdek görevler yarın birleştirme kuralıyla öne alınır.';
+      listeKap.appendChild(uy);
     } else {
-      let ilk = true;
-      for (const oge of oneri.liste) {
-        const g = gorevBul(plan, p, oge.id);
-        if (!g) continue;
-        const etiket = oge.kaynak === 'geride'
-          ? `${plan.gunKisa[haftaGunu(oge.gun)]}’den kaldı`
-          : oge.kaynak === 'yetisme'
-            ? 'Yetişme'
-            : '';
-        const gKart = gorevKartiOlustur({
-          g,
-          baglam,
-          takvimHaftasi: tk,
-          planHaftasi: p,
-          tarih,
-          haftaBilgi,
-          kaynakEtiketi: etiket,
-          acik: false,
-        });
-        gKart.dataset.gorevId = String(g.id);
-        if (ilk) {
-          siradakiIsaretle(gKart, 1, oneri.liste.length);
-          ilk = false;
+      if (oneri.askida) {
+        const uy = document.createElement('div');
+        uy.className = 'uyari sari';
+        uy.innerHTML = '<strong>2 gün üst üste taban kaçırıldı (06 §4):</strong> Birleştirme askıda. Bugün yalnız bugünün satırını yap, kalan iş Cumartesiye gider.';
+        listeKap.appendChild(uy);
+      } else if (oneri.gerideGunler.length && !oneri.kapanis) {
+        const uy = document.createElement('div');
+        uy.className = 'uyari mavi';
+        const gunlerMetin = oneri.gerideGunler.map((t) => plan.gunKisa[haftaGunu(t)]).join(', ');
+        uy.innerHTML = `<strong>Birleştirme kuralı:</strong> Geride kalan gün var (${gunlerMetin}). En eski gün bugünün önüne eklendi.${oneri.cumartesiye.length ? ` Kalan ${oneri.cumartesiye.length} görev Cumartesiye bırakıldı.` : ''}`;
+        listeKap.appendChild(uy);
+      }
+
+      if (oneri.kapanis) {
+        const paz = document.createElement('section');
+        paz.className = 'kart';
+        paz.innerHTML = `
+          <h2>Pazar kapanışı (~20 dk)</h2>
+          <p class="alt-yazi">Hafta sonu özeti: <strong>${bitme.biten}/${bitme.toplam}</strong> görev bitti (iskelet: <strong>${bitme.karar}</strong>).</p>
+          ${oneri.telafi.length ? `<p class="alt-yazi">Önerilen telafi (≤ 60 dk): görev ${oneri.telafi.join(', ')}. ${oneri.affedilen.length ? `Affedilen: ${oneri.affedilen.join(', ')}.` : ''}</p>` : '<p class="alt-yazi">Telafi edilecek görev yok.</p>'}
+          <div class="satir-btn" style="margin-top:12px">
+            <a href="#hafta/${p}" class="btn birincil">Kapanış formunu doldur</a>
+          </div>
+        `;
+        listeKap.appendChild(paz);
+      } else if (oneri.liste.length === 0) {
+        const tamam = document.createElement('div');
+        tamam.className = 'uyari yesil';
+        tamam.innerHTML = '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
+        listeKap.appendChild(tamam);
+      } else {
+        let ilk = true;
+        for (const oge of oneri.liste) {
+          const g = gorevBul(plan, p, oge.id);
+          if (!g) continue;
+          const etiket = oge.kaynak === 'geride'
+            ? `${plan.gunKisa[haftaGunu(oge.gun)]}’den kaldı`
+            : oge.kaynak === 'yetisme'
+              ? 'Yetişme'
+              : '';
+          const gKart = gorevKartiOlustur({
+            g,
+            baglam,
+            takvimHaftasi: tk,
+            planHaftasi: p,
+            tarih,
+            haftaBilgi,
+            kaynakEtiketi: etiket,
+            acik: false,
+          });
+          gKart.dataset.gorevId = String(g.id);
+          if (ilk) {
+            siradakiIsaretle(gKart, 1, oneri.liste.length);
+            ilk = false;
+          }
+          listeKap.appendChild(gKart);
         }
-        sol.appendChild(gKart);
       }
-    }
 
-    // Bugün bitirilenler listenin altında işaretli kalır (yanlış işaret buradan geri alınır)
-    if (!oneri.kapanis) {
-      for (const [id, gun] of Object.entries(hd.yapilan)) {
-        if (gun !== tarih) continue;
-        const g = gorevBul(plan, p, Number.isNaN(Number(id)) ? id : Number(id));
-        if (!g) continue;
-        sol.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: false }));
+      // Bugün bitirilenler listenin altında işaretli kalır (yanlış işaret buradan geri alınır)
+      if (!oneri.kapanis) {
+        for (const [id, gun] of Object.entries(hd.yapilan)) {
+          if (gun !== tarih) continue;
+          const g = gorevBul(plan, p, Number.isNaN(Number(id)) ? id : Number(id));
+          if (!g) continue;
+          listeKap.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: false }));
+        }
       }
     }
+  };
+
+  function listeCiz() {
+    gunSecimi.secili = secili;
+    seritKap.replaceChildren(gunSeridiOlustur({
+      plan, p, gunler, hd, secili, bugun: tarih,
+      onSec: (t) => { secili = t; listeCiz(); },
+    }));
+    listeKap.innerHTML = '';
+    if (secili === tarih) bugunListeCiz();
+    else digerGunCiz();
   }
+  listeCiz();
+  sol.appendChild(seritKap);
+  sol.appendChild(listeKap);
 
-  // Bugünün altında hafta şeridi ve 7 günlük akış
+  // Görevlerin altında ince hafta özeti (haftanın tamamı Haftalar sayfasında)
   sol.appendChild(ust);
-  sol.appendChild(haftaAkisOlustur({ plan, p, gunler, hd, tarih }));
 
   // Sağ sütun: Her gün taban + 4 kol dengesi + Can-do + hızlı erişim
   const tabanKart = document.createElement('section');
