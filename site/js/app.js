@@ -401,7 +401,32 @@ async function baslat() {
       if (aktifSekme) el.setAttribute('aria-current', 'page');
       else el.removeAttribute('aria-current');
     });
+    menuGruplariniGuncelle(sayfa);
   }
+
+  // Yan menü grupları: kullanıcının açtığı gruplar ayarda saklanır;
+  // açık olan sayfanın grubu her zaman açılır ve vurgulanır.
+  let grupProgramatik = false;
+  function menuGruplariniGuncelle(sayfa) {
+    const kayitli = durum.ayar.menuGruplari || {};
+    grupProgramatik = true;
+    document.querySelectorAll('.nav-grup').forEach((g) => {
+      const icerir = (g.dataset.sekmeler || '').split(' ').includes(sayfa);
+      g.classList.toggle('icerir', icerir);
+      const acik = icerir || kayitli[g.dataset.grup] === true;
+      if (g.open !== acik) g.open = acik;
+    });
+    // toggle olayı eşzamansız gelir; bayrağı bir sonraki turda kaldır
+    setTimeout(() => { grupProgramatik = false; }, 0);
+  }
+  document.querySelectorAll('.nav-grup').forEach((g) => {
+    g.addEventListener('toggle', () => {
+      if (grupProgramatik) return;
+      durumDegistir((d) => {
+        d.ayar.menuGruplari = { ...(d.ayar.menuGruplari || {}), [g.dataset.grup]: g.open };
+      }, false);
+    });
+  });
 
   function rotaCiz() {
     const ham = (location.hash || '#bugun').replace(/^#/, '');

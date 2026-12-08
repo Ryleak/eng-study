@@ -226,6 +226,28 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 .yan-link:hover { background: var(--surface-alt); text-decoration: none; color: var(--ink); }
 .yan-link.aktif { background: var(--accent-soft); color: var(--accent-2); font-weight: 600; }
+.yan-nav + .yan-nav, .yan-nav + .yan-kisayol { margin-top: 10px; }
+
+/* Yan menü: açılır kapanır serbest çalışma grupları */
+.nav-grup { border-radius: var(--radius-sm); }
+.grup-baslik { cursor: pointer; list-style: none; user-select: none; }
+.grup-baslik::-webkit-details-marker { display: none; }
+.grup-baslik > span:first-of-type { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grup-baslik:focus-visible { outline: none; box-shadow: var(--ring); }
+.grup-ok { width: 16px !important; height: 16px !important; color: var(--ink-3); transition: transform .15s; }
+.nav-grup[open] > .grup-baslik .grup-ok { transform: rotate(90deg); }
+.nav-grup.icerir > .grup-baslik { color: var(--accent-2); font-weight: 600; }
+.grup-ic {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 2px 0 6px 22px;
+  padding-left: 10px;
+  border-left: 1px solid var(--border);
+}
+.nav-oge.alt { min-height: 40px; padding: 8px 12px; font-size: 14.5px; gap: 10px; }
+.nav-oge.alt svg { width: 17px; height: 17px; }
+
 .yan-alt { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border); }
 
 /* Ana alan */
