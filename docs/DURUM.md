@@ -7,6 +7,8 @@
 
 ## Son yapılanlar
 
+- 2026-12-08 (Faz 2, Bugün sadeleşti): Bugün sayfasında yalnız gün şeridi, seçili günün görevleri ve (program başladıktan sonra) her gün taban kaldı. Sayaç kutuları, Can-do kartı, program kartı, hafta özeti ve 4 kol kartı çıkarıldı. "Yol haritasını değiştir" düğmesi Yol haritası ve Ayarlar sayfalarından kaldırıldı; tek yeri yan menüdeki bağlantı. `sw.js` `eng-study-v55`.
+
 - 2026-12-08 (Faz 2, Bugün = yalnız bugün): Bugün sayfasının en üstüne gün şeridi geldi; bugün seçili açılır ve altında yalnız o günün görevleri (bugünse önceki günlerden kalanlar "Pzt’den kaldı" etiketiyle) durur. Başka güne tıklanınca o günün görevleri açılır, "Bugüne dön" geri getirir; seçim görev işaretlenince korunur. Program başlamadan Hafta 0 şeridinde bugünün haftagünü seçilir (önceden 6 görevin hepsi alt alta geliyordu). Alttaki "7 günlük akış" kartı kaldırıldı. `sw.js` `eng-study-v54`.
 
 - 2026-12-08 (Faz 2, site içi çalışma kararı — ADR-0015):

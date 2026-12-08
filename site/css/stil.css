@@ -2974,3 +2974,4 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 /* Bugün: üstte gün şeridi, yalnız seçili günün görevleri */
 .bugun-baslik #bugune-don { margin-left: auto; align-self: center; }
 .bugun-serit .gun-kutu .gk-no { min-height: 1.2em; }
+.bugun-tek { max-width: 880px; }

@@ -933,7 +933,6 @@ export function ayarlarCiz(kok, baglam) {
         <h2 style="margin-top:4px">🗺️ Aktif Yol Haritası: ${kacir(harita.ad)}</h2>
         <p class="alt-yazi" style="margin-top:4px">${kacir(harita.ozet)}</p>
       </div>
-      <a href="#secim" class="btn birincil">⇄ Yol Haritasını Değiştir</a>
     </div>
     ${harita.gramerSifirdanDestek ? `
       <div style="margin-top:14px">
