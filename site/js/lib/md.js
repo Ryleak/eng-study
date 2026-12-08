@@ -155,3 +155,22 @@ export function mdToHtml(md) {
 
   return out.join('\n');
 }
+
+/**
+ * Haftalık paketten bir görevin bölümünü ayıklar: "### Görev 2 · …" başlığının altı,
+ * aynı ya da üst düzey bir sonraki başlığa kadar. Bölüm birden çoksa birleştirilir.
+ */
+export function gorevBolumu(md, gorevNo) {
+  const cikti = [];
+  let duzey = 0; // 0: bölüm dışında
+  for (const satir of String(md || '').replace(/\r\n?/g, '\n').split('\n')) {
+    const baslik = /^(#{1,6})\s+(.*)$/.exec(satir);
+    if (baslik && (!duzey || baslik[1].length <= duzey)) {
+      const gorev = /^Görev\s+(\d+)(?!\d)/.exec(baslik[2]);
+      duzey = gorev && Number(gorev[1]) === gorevNo ? baslik[1].length : 0;
+      continue;
+    }
+    if (duzey) cikti.push(satir);
+  }
+  return cikti.join('\n').trim();
+}

@@ -22,7 +22,7 @@ Kaynak kurallar (bu skill onları tekrar etmez, yürütür):
 
 1. Oku: `ogrenci/takvim.md` (hangi hafta, kayma var mı), `ogrenci/paket/hafta-NN.md` (biten haftanın paketi ve "Kayıtlarım" bölümü), `ogrenci/hata-defteri.md` (yalnız son 2 haftanın tablosu), `ogrenci/kaynaklar.md` (yalnız gelecek haftanın satırı).
 2. 02 §3'ten yalnız gelecek haftanın satırını oku. Bütün metot dosyalarını baştan okuma; adımda gereken bölüme git.
-3. Kapanış formu ve raporu sitededir (Haftalar → Pazar Kapanışı). Proje sahibi gerekli sayıları (bitme oranı, kart ortalaması, odak hata) kendisi söyler; öğrenciden rapor yapıştırması istenmez.
+3. Kapanış formu ve raporu sitededir (Bugün → Pazar). Proje sahibi gerekli sayıları (bitme oranı, kart ortalaması, odak hata) kendisi söyler; öğrenciden rapor yapıştırması istenmez.
 
 ## 1. Telafi ve kayma kararı (06)
 
@@ -81,6 +81,8 @@ Başlık bölümü:
 - Varsa: telafi listesi, engel planı, hafif hafta ya da yeniden giriş notu
 
 Gün bölümleri (Pzt … Paz), 01 §3 gün planına göre. Her gün: Anki → o günün görevleri sırasıyla → her görevin altında 01 §9 tablosundaki her şey, hazır ve tıklanabilir. Senaryo ve odak hata görev metninde yazılı; prompt ya da yapıştırma adımı yok (ADR-0015).
+
+**Sitede görünme kuralı:** Site paketten yalnız `### Görev N · …` başlıklarının altını gösterir (N = 1–12); bölüm Bugün sayfasında o görevin içinde açılır. Öğrencinin göreceği her şey (okuma metni, sorular, bağlantı, odak hata notu) ilgili görev başlığının altına yazılır; alt başlıklar `####` olur. Bu başlıkların dışındaki metin sitede görünmez.
 
 Ölçüm haftasıysa ölçüm görevleri görev 3 ve 7'nin yerine geçer, koşullar (05 §2) ve rubrik tablosu pakete girer. 4. ve 8. haftada 20 öğelik üretim testi Pazar bölümüne girer (05 §7).
 

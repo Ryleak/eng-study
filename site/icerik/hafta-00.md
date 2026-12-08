@@ -36,6 +36,6 @@ Harici bir uygulama (Anki vb.) kurmana gerek yok; aralıklı tekrar (**SRS**) mo
 5. Yeni kartları **Kart ekle** sekmesinden eklersin: NGSL taramasında bilemediklerin tek tıkla karta dönüşür.
 
 ## Pazar · Kapanış (30 dk)
-1. **Haftalar** sayfasını aç, **Pazar kapanış formu**nu doldur.
+1. **Bugün** sayfasında **Pazar**a dokun, kapanış formunu doldur.
 2. **Kapanış raporunu göster**'e bas; biten görevleri, eksikleri ve kelime taramanı bu sayfada gör.
 3. En az eşik kadar görev bittiyse Pazartesi 1. haftadan başlarsın; eksik kalanlar telafi kuralına göre sonraki günlere yayılır.
