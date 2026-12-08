@@ -2,7 +2,7 @@
 // Kelime taraması (NGSL), Dizi & video kaynakları,
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
-import { katla } from '../lib/ekran.js';
+import { katla, girisEkrani, geriSerit } from '../lib/ekran.js';
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { odakHataHesapla } from '../lib/srs.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
@@ -62,10 +62,24 @@ export function dahaCiz(kok) {
 }
 
 // ---- 1. Etkileşimli NGSL Kelime Taraması (yazarak cevaplama + hızlı Enter akışı) ----
-export function taramaCiz(kok, baglam) {
+export function taramaCiz(kok, baglam, param) {
   const { taramaVeri, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
   const bloklar = taramaVeri.bloklar;
-  let seciliIdx = 0;
+  const GRUPLAR = { ana: [0, 10], ornek: [10, 20] };
+  if (!GRUPLAR[param]) {
+    girisEkrani(kok, {
+      baslik: 'NGSL kelime taraması',
+      aciklama: 'Kelimeleri tek tek yazarak tara. Önce ana 1.000 kelime, sonra örneklem.',
+      kartlar: [
+        { href: '#tarama/ana', ikon: '🔤', ad: 'Ana 1.000 kelime', alt: 'Blok 1–10 (1–1.000), tam tarama', rozet: '10 blok' },
+        { href: '#tarama/ornek', ikon: '🎯', ad: 'Örneklem', alt: 'Blok 1–10 (1.001–2.000), örnekleme', rozet: '10 blok' },
+      ],
+    });
+    return;
+  }
+  const [g0, g1] = GRUPLAR[param];
+  geriSerit(kok, '#tarama', 'Modül girişi');
+  let seciliIdx = g0;
   let cevapAcik = false;
   let kontrolEdildi = false;
   let parcaNo = 0; // blok içinde 20'lik ekran
@@ -103,7 +117,8 @@ export function taramaCiz(kok, baglam) {
       <div class="alan">
         <label for="blok-sec">Blok seç (Genel bilemediklerim: ${toplamH} / 1200)</label>
         <select id="blok-sec">
-          ${bloklar.map((b, i) => {
+          ${bloklar.slice(g0, g1).map((b, j) => {
+            const i = g0 + j;
             const hSay = b.maddeler.filter((m) => bilm[m.no]).length;
             const tik = tamam[b.ad] ? '✓ ' : '';
             return `<option value="${i}"${i === seciliIdx ? ' selected' : ''}>${tik}${kacir(b.ad)} — Bilemedim: ${hSay}/${b.maddeler.length}</option>`;
@@ -245,7 +260,7 @@ export function taramaCiz(kok, baglam) {
   ciz();
 }
 
-export function kaynaklarCiz(kok, baglam) {
+export function kaynaklarCiz(kok, baglam, param) {
   const { haftalarVeri, durum, durumDegistir, bildir } = baglam;
   const bugunTarih = baglam.bugunTarih();
 
@@ -287,10 +302,22 @@ export function kaynaklarCiz(kok, baglam) {
   const ust = document.createElement('section');
   ust.className = 'kart';
 
-  kok.appendChild(diziSecimKart);
-  kok.appendChild(tabloKart);
-  kok.appendChild(gunlukIzlemeKart);
-  kok.appendChild(ust);
+  const BOLUMLER = { dizi: diziSecimKart, tablo: tabloKart, izleme: gunlukIzlemeKart, dis: ust };
+  if (!BOLUMLER[param]) {
+    girisEkrani(kok, {
+      baslik: 'Dizi ve video kaynakları',
+      aciklama: 'Dizini seç, haftalık ders programına bak, izlediklerini kaydet ya da dış kaynaklara git.',
+      kartlar: [
+        { href: '#kaynaklar/dizi', ikon: '🎬', ad: 'Dizi seçimi', alt: 'Dizini seç, kendi dizini ekle' },
+        { href: '#kaynaklar/tablo', ikon: '📅', ad: 'Haftalık ders programı', alt: 'Hangi hafta hangi bölüm' },
+        { href: '#kaynaklar/izleme', ikon: '📺', ad: 'İzleme günlüğü', alt: 'İzlediğin bölümleri kaydet' },
+        { href: '#kaynaklar/dis', ikon: '🌐', ad: 'Dış kaynaklar', alt: 'Ders videoları, yazı puanlama, seviye testi' },
+      ],
+    });
+    return;
+  }
+  geriSerit(kok, '#kaynaklar', 'Modül girişi');
+  kok.appendChild(BOLUMLER[param]);
 
   function diziSecimiCiz() {
     const diziler = tumDiziler(durum);
@@ -684,7 +711,6 @@ export function kaynaklarCiz(kok, baglam) {
   diziSecimiCiz();
   tabloCiz();
   gunlukIzlemeCiz();
-  katla(kok, [diziSecimKart, tabloKart, gunlukIzlemeKart, ust], 1);
 }
 
 // ---- 4. Nasıl Çalışılır? ve Terim Sözlüğü (Sadeleştirilmiş) ----
