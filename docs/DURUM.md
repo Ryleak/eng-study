@@ -2,7 +2,7 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-12-08
+**Son güncelleme:** 2026-12-09
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
