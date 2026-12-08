@@ -543,7 +543,7 @@ function okuyucuCiz(kok, baglam, parca) {
       <div class="kart-baslik">
         <div>
           <h2>Metnin anahtar kelimeleri</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Bilmediğin kelimeyi tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekleyebilir veya çıkarabilirsin.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Bilmediğin kelimeyi tek tıkla <strong>Kelime Kartları</strong> destene ekleyebilir veya çıkarabilirsin.</p>
         </div>
         <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>

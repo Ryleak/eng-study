@@ -680,7 +680,7 @@ export function isCiz(kok, baglam, seciliId) {
             <span class="hap">${kacir(t.kategori)}</span>
             <div class="satir-btn" style="gap:6px">
               ${ttsVar ? `<button type="button" class="ses-mini-btn" data-ses="1" title="Diplomatik ifadeyi dinle" aria-label="Dinle">🔊</button>` : ''}
-              ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>'}
+              ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ Kart</button>'}
             </div>
           </div>
           <div class="ton-karsilastirma">
@@ -864,7 +864,7 @@ export function isCiz(kok, baglam, seciliId) {
             <button type="button" class="btn ince${ogrendi ? ' aktif-secim' : ''}" data-ogren="1">
               ${ogrendi ? '✓ Öğrendim' : 'Öğrendim işaretle'}
             </button>
-            ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ SRS Kart</button>'}
+            ${destede ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>' : '<button type="button" class="btn ince" data-kart="1">+ Kart</button>'}
           </div>
         `;
 
@@ -1065,9 +1065,9 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>Gerçek İş Yeri Diyaloğu &amp; Sesli Prova</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Tonlamayı dinle, <strong>Rol Yapma Modu</strong>’nda kendi satırlarını mikrofonla sesli söyle veya tüm sahneyi <strong>Shadowing Lab</strong>’da çalış.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Tonlamayı dinle, <strong>Rol Yapma Modu</strong>’nda kendi satırlarını mikrofonla sesli söyle veya tüm sahneyi <strong>Gölgeleme (Shadowing)</strong>’da çalış.</p>
         </div>
-        <a class="btn ince" href="#konusma/shadowing/i-${kacir(senaryo.id)}">🎧 Shadowing Lab’da Çalış →</a>
+        <a class="btn ince" href="#konusma/shadowing/i-${kacir(senaryo.id)}">🎧 Gölgeleme (Shadowing)’da Çalış →</a>
       </div>
 
       <div class="satir-btn" style="margin-bottom:14px;flex-wrap:wrap;gap:8px">
@@ -1271,7 +1271,7 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>İş Yerinde Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Tek tıkla dinle veya <strong>Kelime Kartları (SRS)</strong> destene ekle/çıkar.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Tek tıkla dinle veya <strong>Kelime Kartları</strong> destene ekle/çıkar.</p>
         </div>
         <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>

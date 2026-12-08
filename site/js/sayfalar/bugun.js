@@ -64,7 +64,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
       baglar.push({ ad: '⚡ Hızlı Refleks', url: '#konusma/refleks', dis: false });
     }
     if (g.id === 6) {
-      baglar.push({ ad: '🎧 Shadowing Lab', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🎧 Gölgeleme (Shadowing)', url: '#konusma/shadowing', dis: false });
       baglar.push({ ad: '🗣️ Telaffuz', url: '#konusma/telaffuz', dis: false });
     }
     if (g.id === 7) {
@@ -89,7 +89,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
       baglar.push({ ad: '🔬 Konuşma Analizi', url: '#konusma/akicilik', dis: false });
     }
     if (g.id === 7) {
-      baglar.push({ ad: '🎧 Shadowing Lab', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🎧 Gölgeleme (Shadowing)', url: '#konusma/shadowing', dis: false });
       baglar.push({ ad: '🗣️ Telaffuz Atölyesi', url: '#konusma/telaffuz', dis: false });
     }
     if (g.id === 8) {
@@ -126,7 +126,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
       baglar.push({ ad: '🔬 Döküm Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
     }
     if (g.id === 9) {
-      baglar.push({ ad: '🎧 Shadowing Lab (US/UK)', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🎧 Gölgeleme (Shadowing) (US/UK)', url: '#konusma/shadowing', dis: false });
       baglar.push({ ad: '🗣️ İş Tuzak Telaffuz', url: '#konusma/telaffuz', dis: false });
     }
     if (g.id === 10) {
@@ -145,7 +145,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
       baglar.push({ ad: '⚡ Refleks & Kurtarıcılar', url: '#konusma/refleks', dis: false });
     }
     if (g.id === 3) {
-      baglar.push({ ad: '🎧 Shadowing Lab (4 Adım)', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: '🎧 Gölgeleme (Shadowing) (4 Adım)', url: '#konusma/shadowing', dis: false });
       baglar.push({ ad: '🗣️ Telaffuz & Minimal Çiftler', url: '#konusma/telaffuz', dis: false });
     }
     if (g.id === 4 || g.id === 8) {
@@ -200,7 +200,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
   }
   if (g.id === 10) {
-    baglar.push({ ad: '🎧 Shadowing Lab (54 Sahne)', url: '#konusma/shadowing', dis: false });
+    baglar.push({ ad: '🎧 Gölgeleme (Shadowing) (54 Sahne)', url: '#konusma/shadowing', dis: false });
     baglar.push({ ad: '🗣️ Telaffuz Atölyesi', url: '#konusma/telaffuz', dis: false });
     if (haftaBilgi.shadowing) {
       baglar.push({ ad: `VOA · ${haftaBilgi.shadowing.kod} ${haftaBilgi.shadowing.baslik}`, url: haftaBilgi.shadowing.url, dis: true });
@@ -538,7 +538,7 @@ function modulHubOlustur(ist) {
           <strong>🎙️ Konuşma Stüdyosu</strong>
           <span class="hap ${ist.bitenKonusmaShadow + ist.konusmaRefleksSay > 0 ? 'ok' : 'mavi'}">${ist.konusmaSonWpm ? `${ist.konusmaSonWpm} k/dk` : `${ist.bitenKonusmaShadow}/${ist.toplamKonusmaSahne} sahne`}</span>
         </div>
-        <div class="mh-alt">4 uzman modül: ${ist.toplamKonusmaSahne} sahneli Shadowing Lab, 80 Refleks &amp; Sözlü Çeviri kartı, 12 Türkçe Telaffuz grubu ve 4/3/2 WPM analizi.</div>
+        <div class="mh-alt">4 uzman modül: ${ist.toplamKonusmaSahne} sahneli Gölgeleme (Shadowing), 80 Refleks &amp; Sözlü Çeviri kartı, 12 Türkçe Telaffuz grubu ve 4/3/2 WPM analizi.</div>
         <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${konusmaYuzde}%"></div></div>
       </a>
       <a class="modul-hub-kart" href="#gunluk">
@@ -583,7 +583,7 @@ function modulHubOlustur(ist) {
       </a>
       <a class="modul-hub-kart" href="#kartlar">
         <div class="mh-ust">
-          <strong>🗂 Kelime kartları (SRS)</strong>
+          <strong>🗂 Kelime kartları</strong>
           <span class="hap ${ist.srsBekleyen > 0 ? 'mavi' : 'ok'}">${ist.srsBekleyen > 0 ? `${ist.srsBekleyen} bekliyor` : 'Temiz'}</span>
         </div>
         <div class="mh-alt">${ist.toplamKart > 0 ? `Toplam ${ist.toplamKart} kart · Son 7 gün: ${ist.srs7.toplamTekrar} tekrar` : 'Henüz kart eklenmedi; örnek kartlarla veya NGSL havuzundan başla.'}</div>
@@ -819,19 +819,25 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     if (gunKaydi.kotuGun) {
       const uy = document.createElement('div');
       uy.className = 'uyari yesil';
-      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız sağdaki günlük taban yeterli; çekirdek görevler yarın birleştirme kuralıyla öne alınır.';
+      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız sağdaki günlük taban yeterli; çekirdek görevler yarının listesine eklenir.';
       listeKap.appendChild(uy);
     } else {
-      if (oneri.askida) {
+      const ilkGelis = !Object.keys(hd.yapilan).length && !Object.keys(hd.gun || {}).length;
+      if (ilkGelis && oneri.gerideGunler.length && !oneri.kapanis) {
+        const uy = document.createElement('div');
+        uy.className = 'uyari mavi';
+        uy.innerHTML = '<strong>Hoş geldin.</strong> Geç kalmış sayılmazsın. Haftanın ilk işini bugünün listesine ekledik; sıradaki görevden başla.';
+        listeKap.appendChild(uy);
+      } else if (oneri.askida) {
         const uy = document.createElement('div');
         uy.className = 'uyari sari';
-        uy.innerHTML = '<strong>2 gün üst üste taban kaçırıldı (06 §4):</strong> Birleştirme askıda. Bugün yalnız bugünün satırını yap, kalan iş Cumartesiye gider.';
+        uy.innerHTML = '<strong>İki gündür ara verdin.</strong> Sorun değil: bugün yalnız bugünün görevlerini yap, kalanlar Cumartesiye gider.';
         listeKap.appendChild(uy);
       } else if (oneri.gerideGunler.length && !oneri.kapanis) {
         const uy = document.createElement('div');
         uy.className = 'uyari mavi';
         const gunlerMetin = oneri.gerideGunler.map((t) => plan.gunKisa[haftaGunu(t)]).join(', ');
-        uy.innerHTML = `<strong>Birleştirme kuralı:</strong> Geride kalan gün var (${gunlerMetin}). En eski gün bugünün önüne eklendi.${oneri.cumartesiye.length ? ` Kalan ${oneri.cumartesiye.length} görev Cumartesiye bırakıldı.` : ''}`;
+        uy.innerHTML = `<strong>Kalan iş var (${gunlerMetin}).</strong> En eskisini bugünün listesinin başına ekledik.${oneri.cumartesiye.length ? ` Kalan ${oneri.cumartesiye.length} görev Cumartesiye bırakıldı.` : ''}`;
         listeKap.appendChild(uy);
       }
 
@@ -922,7 +928,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       ${ankiAktif ? `
         <label class="taban-oge${gunKaydi.anki ? ' tamam' : ''}">
           <input type="checkbox" id="taban-anki"${gunKaydi.anki ? ' checked' : ''}>
-          <span><span class="taban-ad">Kelime kartları (SRS)</span><span class="taban-alt">~10 dk tekrar${ist.srsBekleyen ? ` (${ist.srsBekleyen} bekliyor)` : ''}</span></span>
+          <span><span class="taban-ad">Kelime kartları</span><span class="taban-alt">~10 dk tekrar${ist.srsBekleyen ? ` (${ist.srsBekleyen} bekliyor)` : ''}</span></span>
         </label>
       ` : ''}
       <label class="taban-oge${temasTamam ? ' tamam' : ''}">

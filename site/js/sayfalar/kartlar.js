@@ -63,8 +63,8 @@ export function kartlarCiz(kok, baglam, param = null) {
   ustBaslik.className = 'kart';
   ustBaslik.style.padding = '16px 20px';
   ustBaslik.innerHTML = `
-    <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları (SRS)</h1>
-    <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ SRS Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
+    <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları</h1>
+    <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
   `;
   const kpi = document.createElement('section');
   kpi.className = 'kpi-izgara';
@@ -92,11 +92,12 @@ export function kartlarCiz(kok, baglam, param = null) {
     const bugunTekrar = kv.gecmis?.[bugunTarih]?.tekrar || 0;
     const sizintiSayi = kv.liste.filter((k) => k.sizinti).length;
 
+    kpi.hidden = !kv.liste.length;
     kpi.innerHTML = `
       <div class="kpi-kart"><div class="kpi-etiket">Bugün çalışılacak</div><div class="kpi-deger" style="color:var(--accent-2)">${kuyrukBilgi.kuyruk.length}</div><div class="kpi-alt">Tekrar: ${kuyrukBilgi.vadesiGelenSayi} · Yeni: ${kuyrukBilgi.yeniSayi}</div></div>
       <div class="kpi-kart"><div class="kpi-etiket">Bugün yapılan</div><div class="kpi-deger" style="color:var(--ok)">${bugunTekrar}</div><div class="kpi-alt">Yeni limit: ${kv.gunlukYeni}/gün</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Toplam deste</div><div class="kpi-deger">${kv.liste.length}</div><div class="kpi-alt">Sızıntı (Leech): ${sizintiSayi}</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">7 gün ortalama</div><div class="kpi-deger">${ist.ortalama}/gün</div><div class="kpi-alt">Again oranı: %${ist.againOrani}</div></div>
+      <div class="kpi-kart"><div class="kpi-etiket">Toplam deste</div><div class="kpi-deger">${kv.liste.length}</div><div class="kpi-alt">Sık unutulan: ${sizintiSayi}</div></div>
+      <div class="kpi-kart"><div class="kpi-etiket">7 gün ortalama</div><div class="kpi-deger">${ist.ortalama}/gün</div><div class="kpi-alt">Unutma oranı: %${ist.againOrani}</div></div>
     `;
 
     const hataSayi = (durum.hataDefteri || []).length;
@@ -383,7 +384,7 @@ export function kartlarCiz(kok, baglam, param = null) {
       bos.className = 'kart hero';
       bos.innerHTML = `
         <h2 class="sayfa-baslik">Kelime kartların henüz boş</h2>
-        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını yerleşik SRS motoruyla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da kendi kartını ekleyebilirsin.</p>
+        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını aralıklı tekrarla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da kendi kartını ekleyebilirsin.</p>
         <div class="satir-btn" style="margin-top:14px">
           <button type="button" class="btn birincil" id="ornek-yukle">Örnek 5 kartı yükle ve dene</button>
           <button type="button" class="btn" id="ekle-git">Kart ekle</button>
@@ -451,7 +452,7 @@ export function kartlarCiz(kok, baglam, param = null) {
         <div class="gorev-meta" style="margin:0">
           <span class="hap mavi">${kacir(kart.tur)}</span>
           <span class="hap">${kart.durum === 'yeni' ? 'Yeni kart' : kart.durum === 'ogrenme' ? 'Tekrar dene' : `Aralık: ${kart.aralik} gün`}</span>
-          ${kart.sizinti ? '<span class="hap err">Sızıntı (Leech)</span>' : ''}
+          ${kart.sizinti ? '<span class="hap err">Sık unutulan</span>' : ''}
         </div>
         <span class="kucuk-yazi">Kalan: <strong>${kuyrukBilgi.kuyruk.length}</strong></span>
       </div>
@@ -847,7 +848,7 @@ export function kartlarCiz(kok, baglam, param = null) {
             ['hepsi', `Tümü (${kv.liste.length})`],
             ['calisildi', `Çalışıldı (${calisilanSayi})`],
             ['yeni', `Yeni (${yeniSayi})`],
-            ['sizinti', `Sızıntı (${sizintiSayi})`],
+            ['sizinti', `Sık unutulan (${sizintiSayi})`],
           ].map(([id, ad]) => `<button type="button" class="btn ince${desteFiltre === id ? ' birincil' : ''}" data-df="${id}">${ad}</button>`).join('')}
         </div>
       </div>
@@ -956,7 +957,7 @@ export function kartlarCiz(kok, baglam, param = null) {
               ${goster.map((k) => {
                 const calisildi = (k.tekrarSayisi || 0) > 0;
                 const durumRozet = k.sizinti
-                  ? '<span class="hap err">Sızıntı</span>'
+                  ? '<span class="hap err">Sık unutulan</span>'
                   : k.durum === 'ogrenme'
                     ? '<span class="hap warn">Tekrar dene</span>'
                     : calisildi

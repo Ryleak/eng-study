@@ -3,8 +3,8 @@
 > Bu hafta henüz normal ders yok. Başlangıç seviyeni ölçüyoruz ve araçları kuruyoruz. Her günün görevini "Bugün" sekmesinden işaretleyip sonuçlarını kutulara yazabilirsin.
 
 ## Pazartesi · Siteyi tanı ve kur (15 dk)
-1. Telefonda bu siteyi Safari'de aç, **Paylaş → Ana Ekrana Ekle** ile ana ekrana koy.
-2. **Daha → Rehber ve sözlük** bölümünü oku (5 dk).
+1. Telefonda siteyi ana ekrana ekle. iPhone: Safari'de **Paylaş → Ana Ekrana Ekle**. Android: Chrome'da **⋮ → Ana ekrana ekle**.
+2. **Nasıl çalışılır?** sayfasını oku (5 dk): bilgisayarda soldaki menüde, telefonda **Daha** altında.
 3. Bilgisayarda da siteyi açıp yer imlerine ekle.
 
 ## Salı · EF SET seviye testi (50 dk)
