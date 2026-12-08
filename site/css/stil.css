@@ -2978,3 +2978,12 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 .bugun-baslik .sayfa-baslik { margin: 0; }
 .hafta-serit h2 { font-size: 17px; line-height: 1.35; margin: 0; }
 .hafta-serit .cubuk-sar { margin-top: 12px; }
+
+/* Haftalar: katlanır "Bu hafta neler yapacaksın" kartı */
+.rehber-ozet { list-style: none; display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.rehber-ozet::-webkit-details-marker { display: none; }
+.rehber-ozet > .kart-baslik { flex: 1; min-width: 0; }
+.rehber-ozet:focus-visible { outline: none; box-shadow: var(--ring); border-radius: var(--radius-sm); }
+.rehber-ozet .grup-ok { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; flex-shrink: 0; }
+.rehber-katla[open] > .rehber-ozet .grup-ok { transform: rotate(90deg); }
+.rehber-govde { margin-top: 12px; }

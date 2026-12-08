@@ -87,8 +87,8 @@ export function haftaCiz(kok, baglam, param) {
   kok.appendChild(ust);
 
   // 2. Açıklayıcı Hafta Rehberi (Bu haftanın 6 temel taşı + kazanım + Türkçe tuzağı)
-  const rehberKart = document.createElement('section');
-  rehberKart.className = 'kart';
+  const rehberKart = document.createElement('details');
+  rehberKart.className = 'kart rehber-katla';
   if (p === 0) {
     rehberKart.innerHTML = `
       <div class="kart-baslik" style="margin-bottom:10px">
@@ -200,6 +200,21 @@ export function haftaCiz(kok, baglam, param) {
         </div>
       ` : ''}
     `;
+  }
+  // Katlanır: başlık özet satırı olur, içerik altında. İçinde bulunulan haftada
+  // kapalı gelir (önce bugünün görevleri), diğer haftalarda açık.
+  {
+    const baslik = rehberKart.querySelector('.kart-baslik');
+    const ozet = document.createElement('summary');
+    ozet.className = 'rehber-ozet';
+    baslik.style.marginBottom = '0';
+    ozet.appendChild(baslik);
+    ozet.insertAdjacentHTML('beforeend', '<svg class="grup-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>');
+    const govde = document.createElement('div');
+    govde.className = 'rehber-govde';
+    while (rehberKart.firstChild) govde.appendChild(rehberKart.firstChild);
+    rehberKart.append(ozet, govde);
+    rehberKart.open = !gunler.includes(simdi);
   }
   kok.appendChild(rehberKart);
 
