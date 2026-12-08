@@ -296,7 +296,7 @@ export function phrasalCiz(kok, baglam) {
         <div class="kart-baslik">
           <div>
             <h1 class="sayfa-baslik">Phrasal Verbs & Günlük Kalıplar</h1>
-            <p class="alt-yazi">Ana dili İngilizce olanların günlük konuşmada en sık kullandığı fiil kalıpları. <strong>+ SRS Kart</strong> ile eklediklerin <strong>Kelime Kartları</strong> destene gider; istediğini aynı düğmeden tekrar kaldırabilirsin.</p>
+            <p class="alt-yazi">Ana dili İngilizce olanların günlük konuşmada en sık kullandığı fiil kalıpları. <strong>+ Kart</strong> ile eklediklerin <strong>Kelime Kartları</strong> destene gider; istediğini aynı düğmeden tekrar kaldırabilirsin.</p>
           </div>
           <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
@@ -448,7 +448,7 @@ export function phrasalCiz(kok, baglam) {
             ${
               destede
                 ? `<button type="button" class="btn ince srs-destede-btn" data-kaldir="${p.id}" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>`
-                : `<button type="button" class="btn ince" data-kart="${p.id}" title="Kelime Kartları (#kartlar) destene ekle">+ SRS Kart</button>`
+                : `<button type="button" class="btn ince" data-kart="${p.id}" title="Kelime Kartları (#kartlar) destene ekle">+ Kart</button>`
             }
           </div>
         `;
@@ -628,7 +628,7 @@ export function phrasalCiz(kok, baglam) {
             ${
               destede
                 ? '<button type="button" class="btn ince srs-destede-btn" data-kaldir="1" title="Kelime Kartları (#kartlar) destenden çıkar">✓ Kartta · Kaldır</button>'
-                : '<button type="button" class="btn ince" data-kart="1" title="Kelime Kartları (#kartlar) destene ekle">+ SRS Kart</button>'
+                : '<button type="button" class="btn ince" data-kart="1" title="Kelime Kartları (#kartlar) destene ekle">+ Kart</button>'
             }
           </div>
         `;
@@ -790,7 +790,7 @@ export function phrasalCiz(kok, baglam) {
                 </div>
                 ${
                   secili !== q.dogru && !destede
-                    ? `<button type="button" class="btn ince" data-q-kart="${i}">+ SRS Karta Ekle</button>`
+                    ? `<button type="button" class="btn ince" data-q-kart="${i}">+ Karta Ekle</button>`
                     : ''
                 }
               </div>`

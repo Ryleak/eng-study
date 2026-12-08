@@ -372,6 +372,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .kayit-izgara .alan.tam { grid-column: 1 / -1; }
 
 /* Dashboard ve çok sütunlu yerleşimler */
+.kpi-izgara[hidden] { display: none; }
 .kpi-izgara {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

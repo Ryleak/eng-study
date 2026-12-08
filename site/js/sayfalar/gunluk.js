@@ -538,9 +538,9 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>Gerçekçi Diyalog &amp; Sesli Prova</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Dinle, <strong>Rol Yapma Modu</strong>’nda kendi satırlarını mikrofonla sesli söyleyip eşleşmeni gör veya tüm sahneyi <strong>Shadowing Lab</strong>’da 4 adımlı çalış.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Dinle, <strong>Rol Yapma Modu</strong>’nda kendi satırlarını mikrofonla sesli söyleyip eşleşmeni gör veya tüm sahneyi <strong>Gölgeleme (Shadowing)</strong>’da 4 adımlı çalış.</p>
         </div>
-        <a class="btn ince" href="#konusma/shadowing/g-${kacir(senaryo.id)}">🎧 Shadowing Lab’da Çalış →</a>
+        <a class="btn ince" href="#konusma/shadowing/g-${kacir(senaryo.id)}">🎧 Gölgeleme (Shadowing)’da Çalış →</a>
       </div>
 
       <div class="satir-btn" style="margin-bottom:14px;flex-wrap:wrap;gap:8px">
@@ -746,7 +746,7 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       <div class="kart-baslik">
         <div>
           <h2>Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Aklında kalmasını istediğin kalıbı tek tıkla <strong>Kelime Kartları (SRS)</strong> destene ekle veya çıkar.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Aklında kalmasını istediğin kalıbı tek tıkla <strong>Kelime Kartları</strong> destene ekle veya çıkar.</p>
         </div>
         <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
       </div>

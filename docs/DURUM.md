@@ -7,6 +7,8 @@
 
 ## Son yapılanlar
 
+- 2026-12-08 (Faz 2, yeni kullanıcı düzeltmeleri): İlk görev metni Android ve bilgisayar menüsüne göre düzeltildi; ilk gelen "geride kaldın" yerine karşılama görür; Shadowing/SRS/Leech gibi etiketler sadeleşti; Konuşma ve Kartlar boşken sayaç göstermez. Menülere dokunulmadı (kullanıcı kararı). Açık: "B1 → C1, 3 ay" program vaadi konuşulacak. `sw.js` `eng-study-v58`.
+
 - 2026-12-08 (Faz 2): Haftalık paketin `### Görev N` bölümleri Bugün sayfasında ilgili görevin içinde görünür. Pazar kapanış formu Bugün sayfasında Pazar gününde açılır (Haftalar'da da durur). `sw.js` `eng-study-v57`.
 - 2026-12-08 (Faz 2): Haftalar sayfasında yalnız Pazar kapanış formu kaldı (Görevler ve Haftalık Paket sekmeleri kaldırıldı; paket artık sitede görünmüyor). Bugün sayfasında sıradaki görevin ayrıntıları açık gelir. `sw.js` `eng-study-v56`.
 - 2026-12-08 (Faz 2, Bugün sadeleşti): Bugün sayfasında yalnız gün şeridi, seçili günün görevleri ve (program başladıktan sonra) her gün taban kaldı. Sayaç kutuları, Can-do kartı, program kartı, hafta özeti ve 4 kol kartı çıkarıldı. "Yol haritasını değiştir" düğmesi Yol haritası ve Ayarlar sayfalarından kaldırıldı; tek yeri yan menüdeki bağlantı. `sw.js` `eng-study-v55`.

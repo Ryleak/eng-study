@@ -179,10 +179,10 @@
     "gorevler": [
       {
         "id": "h0-baslangic", "ad": "Siteyi tanı ve kur", "kol": "-", "dk": 15, "gun": 1,
-        "kisa": "Siteyi telefonun ana ekranına ekle, Rehber'i oku.",
+        "kisa": "Siteyi telefonun ana ekranına ekle, Nasıl çalışılır? sayfasını oku.",
         "adimlar": [
-          "Telefonda bu siteyi Safari'de aç, Paylaş → Ana Ekrana Ekle.",
-          "Daha → Rehber ve sözlük bölümünü oku (5 dk).",
+          "Telefonda ana ekrana ekle. iPhone: Safari'de Paylaş → Ana Ekrana Ekle. Android: Chrome'da ⋮ → Ana ekrana ekle.",
+          "Nasıl çalışılır? sayfasını oku (5 dk): bilgisayarda soldaki menüde, telefonda Daha altında.",
           "Bilgisayarda da siteyi aç ve yer imlerine ekle."
         ]
       },

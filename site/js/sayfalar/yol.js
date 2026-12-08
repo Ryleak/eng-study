@@ -67,7 +67,7 @@ export function yolCiz(kok, baglam) {
     <div class="kart-baslik" style="margin-bottom:10px">
       <div>
         <h2>${plan.pilot.sonHafta} Haftanın 4 Somut Hedefi (${kacir(harita.hedefSeviye)} Can-do)</h2>
-        <p class="kucuk-yazi" style="margin:4px 0 0">Aşağıdaki CD1–CD4 kodlarını hafta kartlarında göreceksin; her hafta bu 4 gerçek hayat becerisinden birini veya birkaçını inşa eder.</p>
+        <p class="kucuk-yazi" style="margin:4px 0 0">Program sonunda yapabileceğin 4 iş. Hafta kartlarındaki CD1–CD4, bu hedeflerin kısa numaralarıdır.</p>
       </div>
     </div>
     <div class="cando-izgara">
@@ -83,7 +83,7 @@ export function yolCiz(kok, baglam) {
       `).join('')}
     </div>
     <details class="gramer-detay" style="margin-top:14px">
-      <summary>Her hafta neden ${gorevSayisi} görev var? (Nation’ın 4 Kolu: G · Ç · D · A)</summary>
+      <summary>Her hafta neden ${gorevSayisi} görev var? (dinleme-okuma, konuşma-yazma, dil bilgisi, akıcılık)</summary>
       <div class="kol-rehber-izgara">
         ${KOL_ACIKLAMA.map((kol) => `
           <div class="kol-rehber-oge">

@@ -1,6 +1,6 @@
 // Konuşma Stüdyosu modülü (#konusma ve #konusma/<sekme>):
 // 4 ayrı uzman alt stüdyo:
-//   1. Shadowing Lab (Hamada 2016: 4 adım, vurgu/durak haritası, cümle 3x A-B döngüsü, A/B kendi sesini dinleme, LCS skor)
+//   1. Gölgeleme (Shadowing) (Hamada 2016: 4 adım, vurgu/durak haritası, cümle 3x A-B döngüsü, A/B kendi sesini dinleme, LCS skor)
 //   2. Refleks & Sözlü Çeviri (Hızlı Soru-Cevap + Kör Dinleme, TR->EN sözlü çeviri sprinti, 12 Donup Kalma Kurtarıcısı)
 //   3. Telaffuz & Minimal Çiftler (10 Türkçe L1 tuzağı, kulak testi quizi, canlı mikrofon LCS cümle eşleştirme)
 //   4. 4/3/2 Akıcılık & Konuşma Analizi (Nation 1989 tur-tur WPM grafiği, yerel dolgu/TR aktarım tarayıcısı, düzeltme turu & Görev 8)
@@ -411,10 +411,10 @@ function canliDokumDurdur() {
 }
 
 const SEKMELER = [
-  { id: 'shadowing', ad: '🎧 Shadowing Lab', kisa: '54 sahne (Günlük+İş) & A/B ses' },
-  { id: 'refleks', ad: '⚡ Refleks & Sözlü Çeviri', kisa: '80 kart & 20 kurtarıcı kalıp' },
-  { id: 'telaffuz', ad: '🗣️ Telaffuz & Minimal Çiftler', kisa: '12 Türkçe L1 & iş tuzağı' },
-  { id: 'akicilik', ad: '⏱️ 4/3/2 & Konuşma Analizi', kisa: '12 konu · WPM & Görev 7→8' },
+  { id: 'shadowing', ad: '🎧 Gölgeleme (Shadowing)', kisa: 'Duyduğunu arkasından tekrar et' },
+  { id: 'refleks', ad: '⚡ Refleks & Sözlü Çeviri', kisa: 'Soruya hemen cevap ver, Türkçeden çevir' },
+  { id: 'telaffuz', ad: '🗣️ Telaffuz & Minimal Çiftler', kisa: 'Türklerin karıştırdığı sesler' },
+  { id: 'akicilik', ad: '⏱️ 4/3/2 & Konuşma Analizi', kisa: 'Aynı konuyu 4, 3, 2 dakikada anlat' },
 ];
 
 function tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri) {
@@ -483,9 +483,9 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
-  kok.appendChild(kpi);
   kok.appendChild(ustKart);
   kok.appendChild(govde);
+  kok.appendChild(kpi); // sayaçlar çalışmanın altında
 
   // Tekil takılınan kelimeyi sesli dinleme (tüm sekmelerde ortak)
   kok.addEventListener('click', (e) => {
@@ -506,9 +506,11 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
       (a) => !a.tekrarYapildi && tekrarZamaniGeldiMi(a.tarih, baglam.bugunTarih())
     ).length;
 
+    // Henüz hiç çalışılmadıysa sıfır dolu sayaç gösterme
+    kpi.hidden = !(shBiten || refleksToplam || telCalisilan || akicilikSay || (kd.analizler || []).length);
     kpi.innerHTML = `
       <div class="kpi-kart">
-        <div class="kpi-etiket">Shadowing Lab</div>
+        <div class="kpi-etiket">Gölgeleme (Shadowing)</div>
         <div class="kpi-deger" style="color:var(--ok)">${shBiten} / ${birlesikShadowing.length}</div>
         <div class="kpi-alt">Stüdyo + Günlük + İş sahnesi</div>
       </div>
@@ -536,7 +538,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
       <div class="kart-baslik">
         <div>
           <h1 class="sayfa-baslik">🎙️ Konuşma Stüdyosu</h1>
-          <p class="alt-yazi">Pasif bilgiyi aktif akıcılığa çeviren 4 uzman modül: <strong>Shadowing</strong>, <strong>hızlı refleks</strong>, <strong>Türkçeye özel telaffuz</strong> ve <strong>4/3/2 akıcılık analizi</strong>.</p>
+          <p class="alt-yazi">Konuşma pratiği için 4 bölüm. Nereden başlayacağını bilmiyorsan <strong>ilk bölümden</strong> başla.</p>
         </div>
         <div class="satir-btn">
           <div class="kn-aksan-grup" role="group" aria-label="Konuşma aksanı">
@@ -696,7 +698,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
       seciciKart.innerHTML = `
         <div class="kart-baslik">
           <div>
-            <h2>🎧 4 Adımlı Shadowing Laboratuvarı (${parcalar.length} Sahne)</h2>
+            <h2>🎧 4 Adımlı Gölgeleme (Shadowing) Çalışması (${parcalar.length} Sahne)</h2>
             <p class="kucuk-yazi" style="margin:3px 0 0"><strong>Kanıt temeli (Hamada 2016):</strong> Stüdyo parçalarının yanı sıra tüm <strong>Günlük Hayat</strong> ve <strong>İş &amp; Toplantı</strong> diyaloglarını da 4 adımlı shadowing + A/B ses kıyasıyla çalışabilirsin.</p>
           </div>
           <span class="hap kol-A">Akıcılık · A kolu</span>
