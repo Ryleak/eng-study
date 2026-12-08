@@ -2949,3 +2949,24 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
   .gorev-ust { gap: 10px; padding: 14px; }
   .gorev-basla { padding: 0 12px; }
 }
+
+/* Görev kutuları: ölçüm konusu, kelime sayacı, mikrofon (ADR-0015) */
+.olcum-konu {
+  padding: 12px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+.kutu-alt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+}
+.kutu-mik.kayitta {
+  border-color: var(--err, #dc2626);
+  color: var(--err, #dc2626);
+}

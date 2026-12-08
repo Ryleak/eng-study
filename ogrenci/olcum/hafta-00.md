@@ -10,9 +10,9 @@
 - Bitince §5'e şunları yaz: toplam puan, okuma puanı, dinleme puanı ve sitenin verdiği CEFR seviyesi. Hesap e-postanı yazma.
 
 **Cuma 27 Kas: çekirdek anlatı**
-- Claude'a "hafta 0 ölçüm konusu" de. Konuyu o gün alırsın; önceden bilmezsin.
-- **Yazı:** 120–150 kelime, 25 dk, masaüstünde. Sözlük, çeviri, yapay zekâ ve otomatik düzeltme kapalı. Tek deneme: ilk halini §2'ye yapıştır.
-- **Konuşma:** 1 dk hazırlık yap (not alabilirsin, tam cümle yazma), sonra telefonda 2 dk konuş, Sesli Notlar'a kaydet. Dökümü olduğu gibi §2'ye yapıştır, düzeltme yapma. Ses telefonda kalır.
+- Sitede görevi aç, **Konuyu göster**'e bas. Konu o an çekilir; önceden bilmezsin.
+- **Yazı:** 120–150 kelime, 25 dk, masaüstünde. Sözlük, çeviri, yapay zekâ ve otomatik düzeltme kapalı. Tek deneme: görevdeki Yazı kutusuna yaz.
+- **Konuşma:** 1 dk hazırlık yap (not alabilirsin, tam cümle yazma), sonra 2 dk konuş: görevdeki Konuşma dökümü kutusunda mikrofona bas, döküm kutuya yazılır; düzeltme yapma.
 - Ardından §7'deki can-do öz değerlendirmesini doldur.
 
 Koşullardan biri bozulursa (ör. süre aşıldı, sözlüğe bakıldı) §1'e yaz. Ölçüm tekrarlanır.
@@ -27,23 +27,23 @@ Koşullardan biri bozulursa (ör. süre aşıldı, sözlüğe bakıldı) §1'e y
 
 ## 2. Metinler (ilk haliyle)
 
-**Konu:** (Claude ölçüm günü yazar)
+**Konu:** (sitedeki Konuyu göster düğmesi ölçüm günü çeker)
 
 ### Yazı
 
 ### Konuşma dökümü
 
-## 3. Rubrik puanları (Claude doldurur)
+## 3. Rubrik puanları (rubrikle öz-puan, ADR-0015)
 
-| Ölçüt | Yazı: Claude | Yazı: Gemini | Yazı: Write & Improve | Yazı: uzlaşma | Konuşma: Claude | Konuşma: Gemini | Konuşma: uzlaşma |
-|---|---|---|---|---|---|---|---|
-| Görev başarısı | | | | | | | |
-| Düzen ve bağlılık | | | | | | | |
-| Dil aralığı | | | | | | | |
-| Doğruluk | | | | | | | |
-| Akıcılık | — | — | — | — | | | |
+| Ölçüt | Yazı | Konuşma |
+|---|---|---|
+| Görev başarısı | | |
+| Düzen ve bağlılık | | |
+| Dil aralığı | | |
+| Doğruluk | | |
+| Akıcılık | — | |
 
-Uzlaşma gerekçesi:
+Puan gerekçesi (kısa):
 
 ## 4. Nicel ölçüler (05 §5)
 

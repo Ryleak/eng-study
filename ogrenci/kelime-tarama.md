@@ -1148,7 +1148,7 @@
 
 ## B. NGSL 1.001–2.000 (örneklem)
 
-Her 100'lük bloktan rastgele 20 kelime (tohum 20261123, tekrarlanabilir). Bir blokta H sayısı **6'yı geçerse** (%30) o blok sonradan tam taranır; Claude tam bloğu hazırlar.
+Her 100'lük bloktan rastgele 20 kelime (tohum 20261123, tekrarlanabilir). Bir blokta H sayısı **6'yı geçerse** (%30) o blok sonradan tam taranır; tam blok sitenin Kelime taraması sayfasında açılır.
 
 
 ### Örneklem 1 (1001–1100)
@@ -1481,7 +1481,7 @@ Her 100'lük bloktan rastgele 20 kelime (tohum 20261123, tekrarlanabilir). Bir b
 
 </details>
 
-## Sonuç (Claude doldurur)
+## Sonuç (site hesaplar)
 
 | Bölüm | E oranı | Not |
 |---|---|---|

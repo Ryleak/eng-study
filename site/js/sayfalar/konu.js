@@ -3,7 +3,7 @@
 // - Kategori & seviye filtresi + "Rastgele Konu Çek" kartı
 // - 3 yol gösterici soru + hazır başlangıç kalıpları + gizli Türkçe ipucu
 // - 2 mod: Doğaçlama Konuşma (1-2-2 / 1 dk / 4-3-2 zamanlayıcı + opsiyonel canlı mikrofon dökümü)
-//          ve Hızlı Yazma (5 dk / 10 dk + tek tık Gemini geri bildirim promptu)
+//          ve Hızlı Yazma (5 dk / 10 dk, kaydet ve hata defterine işle)
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
@@ -60,7 +60,7 @@ if (typeof window !== 'undefined') {
 
 export function konuCiz(kok, baglam) {
   temizleArkaPlan();
-  const { konularVeri, promptlarVeri, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
+  const { konularVeri, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
   const konular = konularVeri?.konular || [];
   const kategoriler = [...new Set(konular.map((k) => k.kategori))].sort((a, b) => a.localeCompare(b, 'tr'));
 
@@ -252,7 +252,6 @@ export function konuCiz(kok, baglam) {
 
   function aksiyonCiz() {
     const speechVar = !!SpeechRec();
-    const hataKodlari = promptlarVeri?.hataKodlari || 'ART | S3 | DO | SIRA | ILGI | PP | ZAMAN | EDAT | OZNE | COGUL | BAG | KELIME | DIGER';
 
     aksiyonKart.innerHTML = `
       <div class="sekme-bar" style="margin-bottom:14px">
@@ -309,7 +308,6 @@ export function konuCiz(kok, baglam) {
           <button type="button" class="btn birincil" id="k-baslat">${calisiyor ? '⏸ Duraklat' : '▶ Başlat'}</button>
           <button type="button" class="btn ince" id="k-sifirla">↺ Sıfırla</button>
           ${speechVar ? `<button type="button" class="btn ince${micAcik ? ' tehlike' : ''}" id="k-mic">${micAcik ? '⏹ Dinlemeyi Durdur' : '🎙️ Canlı Döküm Al (EN)'}</button>` : ''}
-          <button type="button" class="btn ince" id="k-claude-prompt">🤖 AI Sesli Pratik Prompt’u Kopyala</button>
         </div>
 
         <div class="alan">
@@ -444,19 +442,6 @@ export function konuCiz(kok, baglam) {
         }
       });
 
-      kap.querySelector('#k-claude-prompt').addEventListener('click', () => {
-        const pr = `You are my English speaking partner (level ${aktifKonu.seviye}). Let's have a 5-minute voice discussion on this topic:
-Topic: "${aktifKonu.baslik}"
-Guiding angles: ${aktifKonu.altSorular.join(' / ')}
-Useful phrases I want to practice: ${aktifKonu.kaliplar.join(', ')}
-
-Rules:
-1. Keep your turns short (1–2 sentences) and ask me natural follow-up questions so I talk more than you.
-2. Do not interrupt to correct grammar; instead, naturally recast my mistakes inside your reply.
-3. When I say "Let's finish", give me 1 thing I did well and 2 more natural ways to say sentences I used.`;
-        panoyaKopyala(pr, 'Sesli pratik prompt’u kopyalandı! Claude veya Gemini sesli moda yapıştır.');
-      });
-
       kap.querySelector('#k-tamamla').addEventListener('click', () => {
         temizleArkaPlan();
         calisiyor = false;
@@ -501,7 +486,7 @@ Rules:
 
         <div class="satir-btn" style="margin-top:14px">
           <button type="button" class="btn birincil" id="ky-kaydet">💾 Yazıyı Kaydet</button>
-          <button type="button" class="btn" id="ky-gemini">🤖 Gemini Düzeltme Prompt’u Kopyala</button>
+          <a class="btn" href="#kartlar/hatalar">📓 Hata defterine kaydet</a>
           <button type="button" class="btn ince" id="ky-sonraki">🎲 Sonraki Konu</button>
         </div>
       `;
@@ -543,7 +528,7 @@ Rules:
             temizleArkaPlan();
             yazmaCalisiyor = false;
             zilCal();
-            bildir('⏰ Süre doldu! Yazını kaydedebilir veya Gemini’ye kontrol ettirebilirsin.');
+            bildir('⏰ Süre doldu! Yazını kaydet, sonra bir kez okuyup hatalarını bul.');
             ciz();
           }
         }, 1000);
@@ -570,23 +555,6 @@ Rules:
         }, false);
         bildir(`Yazın kaydedildi (${n} kelime)! 🎉`);
         ciz();
-      });
-
-      kap.querySelector('#ky-gemini').addEventListener('click', () => {
-        const val = yazmaMetin.trim();
-        if (kelimeSay(val) < 10) return bildir('Önce en az birkaç cümle yaz.');
-        const pr = `Sen İngilizce öğretmenisin. Öğrencin yetişkin, ana dili Türkçe, seviye ${aktifKonu.seviye}.
-Konu: ${aktifKonu.baslik}
-Hata kodları: ${hataKodlari}
-
-Kurallar:
-1. Metni baştan yazma, bu turda doğrudan doğru cevabı verme.
-2. En önemli EN FAZLA 3 hata türü seç; her biri için yanlış cümlemi ve Türkçe bir ipucu ver.
-3. Sonunda bir iyi yanımı söyle ve metni yeniden yazmamı iste.
-
-Metnim:
-${val}`;
-        panoyaKopyala(pr, 'Gemini kontrol prompt’u + yazın kopyalandı!');
       });
 
       kap.querySelector('#ky-sonraki').addEventListener('click', yeniKonuCek);

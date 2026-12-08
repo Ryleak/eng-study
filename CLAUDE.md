@@ -33,6 +33,9 @@ Henüz yok. Bu aşamada çıktılar Markdown dokümanıdır. Uygulama yığını
 **Gizlilik**
 8. Repoya kişi adı, e-posta ya da ses kaydı girmez. Öğrenci kayıtları (yazılar, hata listesi) yalnız `ogrenci/` altında tutulur, takma adla. → [tehdit modeli](docs/tehdit-modeli.md)
 
+**Site içi çalışma**
+9. Her görev sitenin içinde biter: girdisi sitede verilir, çıktısı sitedeki kutuya yazılır. Öğrenciye giden hiçbir metinde yapay zekâ ürün adı (Claude, Gemini, ChatGPT vb.) ve bağlantısı, "oradan kopyala, buraya yapıştır" akışı ya da başka yerden öğrenilmesi gereken belirsiz istek olmaz. Yapay zekâ yalnız isteğe bağlı, genel ifadeyle anılabilir ("istersen bir sesli asistanla da konuşabilirsin"). Film, okuma, sınav gibi dış kaynaklar serbesttir. Geçmiş ve gelecek bütün içeriğe uygulanır; `test/` içerik denetimi zorlar. → ADR-0015
+
 ## 4. Kurallar
 
 - Dil: Doküman, commit ve Claude ile konuşma Türkçedir. İngilizce çalışma oturumlarında hedef dil İngilizcedir, açıklamalar Türkçedir.
@@ -66,10 +69,10 @@ Proje skill'leri:
 
 ## 7. Öğrenciye giden materyal (ADR-0014, 2026-12-06)
 
-- **Tek adres: pilot takip web sitesi (GitHub Pages).** Google Drive yerine tüm günlük takip, görev işaretleme, kaynak bağlantıları, etkileşimli NGSL kelime taraması, prompt kopyalama ve Pazar kapanış raporu `site/` altındaki statik PWA web sitesinden yürür. Drive salt arşiv olarak kalır.
+- **Tek adres: pilot takip web sitesi (GitHub Pages).** Google Drive yerine tüm günlük takip, görev işaretleme, kaynak bağlantıları, etkileşimli NGSL kelime taraması, yazma ve konuşma geri bildirimi, hata defteri ve Pazar kapanışı `site/` altındaki statik PWA web sitesinden yürür. Drive salt arşiv olarak kalır.
 - **Tek doğru kaynak:** Sabit plan ve kaynaklar md dosyalarında kalır; `node scripts/plan-uret.mjs` bunları `site/veri/*.json`'a dönüştürür. Haftalık paketler `site/icerik/hafta-NN.md` olarak eklenir ve GitHub'a push'lanınca GitHub Actions (`pages.yml`) testleri geçirip siteyi otomatik yayımlar.
 - **GitHub & GitHub Actions yayın kuralı (zorunlu):** Site, veri veya özellik güncellenip GitHub’a gönderildiğinde (1) `site/sw.js` önbellek sürümünü (`eng-study-vNN`) artır, (2) `node scripts/dogrula.mjs` kontrolünü geçir, (3) yalnız çalışma dalını (`faz-0-arastirma`) değil canlı GitHub Pages’i besleyen **`main` dalını da mutlaka güncelleyip `origin/main`’e pushla**, (4) yeni bir derleme/doğrulama adımı eklendiyse `.github/workflows/pages.yml` GitHub Actions dosyasını da aynı anda güncelle.
-- **Gizlilik, kayıt ve GitHub Gist bulut eşitlemesi (kalıcı kural — ASLA kaldırılmaz):** İşaretler, yazılar, konuşma dökümleri, hata defteri ve tüm modül ilerlemeleri kullanıcının tarayıcısında (`localStorage`) tutulur ve kullanıcı bağladığında **Özel (Secret) GitHub Gist bulut eşitlemesi (`site/js/lib/bulut.js`)** ile cihazlar arasında otomatik senkronize edilir. **Bulut eşitlemesine (GitHub Gist) asla dokunulmaz, kaldırılmaz veya devre dışı bırakılmaz;** yeni eklenen her modül/durum alanı `site/js/lib/depo.js` (`bosDurum` ve `gocEt`) içine eksiksiz eklenerek Gist eşitlemesine ve JSON yedeğine otomatik dahil edilir. Token yalnız tarayıcı `localStorage`'ında ayrı anahtarda (`eng-study-bulut-v1`) durur; repoya gerçek ad, e-posta, token, ses dosyası veya ham öğrenci yazıları girmez. Pazar kapanışı Hafta sayfasındaki **Kapanış raporunu kopyala** düğmesiyle yapılır.
+- **Gizlilik, kayıt ve GitHub Gist bulut eşitlemesi (kalıcı kural — ASLA kaldırılmaz):** İşaretler, yazılar, konuşma dökümleri, hata defteri ve tüm modül ilerlemeleri kullanıcının tarayıcısında (`localStorage`) tutulur ve kullanıcı bağladığında **Özel (Secret) GitHub Gist bulut eşitlemesi (`site/js/lib/bulut.js`)** ile cihazlar arasında otomatik senkronize edilir. **Bulut eşitlemesine (GitHub Gist) asla dokunulmaz, kaldırılmaz veya devre dışı bırakılmaz;** yeni eklenen her modül/durum alanı `site/js/lib/depo.js` (`bosDurum` ve `gocEt`) içine eksiksiz eklenerek Gist eşitlemesine ve JSON yedeğine otomatik dahil edilir. Token yalnız tarayıcı `localStorage`'ında ayrı anahtarda (`eng-study-bulut-v1`) durur; repoya gerçek ad, e-posta, token, ses dosyası veya ham öğrenci yazıları girmez. Pazar kapanışı Hafta sayfasındaki kapanış formuyla sitede yapılır (ADR-0015).
 - **Ses:** Ses kayıtları telefonunda kalır (0/6/12 karşılaştırması); puanlama ve düzeltme dökümden yapılır. Ses repoya girmez (değişmez 8).
 - **Açıklayıcı ve adım adım.** Her terim Rehber/sözlükte açıklanır; her görev tıklanabilir adımlar ve doğrudan bağlantılarla sunulur.
 - **Tasarım sistemi ve dil çalışması okunabilirliği (zorunlu):**

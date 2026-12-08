@@ -270,7 +270,7 @@ test('sıra kuralları varsayılan planda bozulmuyor', () => {
 });
 
 test('kayıt alanları: kimlikler benzersiz, türler geçerli', () => {
-  const turler = new Set(['metin', 'kisa', 'sayi', 'cando']);
+  const turler = new Set(['metin', 'kisa', 'sayi', 'cando', 'konu']);
   const idler = [];
   const hepsi = [
     ...Object.values(plan.kayitlar).flat(),

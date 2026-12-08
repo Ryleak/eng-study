@@ -8,7 +8,6 @@ import {
   son7GunIstatistik,
   clozeCoz,
   clozeHedef,
-  geminiCsvCoz,
   hataDefteriCoz,
   hataKartiOlustur,
   odakHataHesapla,
@@ -63,19 +62,6 @@ test('clozeCoz ve clozeHedef: boşluk ve cevabı doğru çıkarır', () => {
   assert.equal(clozeCoz(c, false), 'I _____ at 7.');
   assert.equal(clozeCoz(c, true), 'I [wake up] at 7.');
   assert.equal(clozeHedef(c), 'wake up');
-});
-
-test('geminiCsvCoz: Prompt 3 noktalı virgüllü çıktısını ayrıştırır', () => {
-  const metin = `#separator:Semicolon
-#html:true
-#notetype:eng-study
-as soon as;kalıp;-er -mez;I'll call you {{c1::as soon as}} I arrive.;Varır varmaz seni ararım.;{{c1::As soon as}} it rained, we left.;Yağmur başlar başlamaz çıktık.;;;;`;
-  const { kartlar, hatalar } = geminiCsvCoz(metin);
-  assert.equal(hatalar.length, 0);
-  assert.equal(kartlar.length, 1);
-  assert.equal(kartlar[0].ifade, 'as soon as');
-  assert.equal(kartlar[0].tur, 'kalıp');
-  assert.equal(kartlar[0].cumleler.length, 2);
 });
 
 test('son7GunIstatistik: ortalama ve again oranını hesaplar', () => {

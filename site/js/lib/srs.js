@@ -148,41 +148,6 @@ export function clozeHedef(metin, yedekIfade = '') {
   return (m ? m[1] : yedekIfade).trim();
 }
 
-/**
- * Gemini Prompt 3 noktalı virgüllü çıktısını kart listesine çevirir.
- * Satır biçimi: Ifade;Tur;TR;C1;C1_TR;C2;C2_TR;C3;C3_TR;C4;C4_TR;Not
- */
-export function geminiCsvCoz(metin) {
-  const satirlar = String(metin || '').replace(/\r\n?/g, '\n').split('\n');
-  const kartlar = [];
-  const hatalar = [];
-
-  satirlar.forEach((ham, i) => {
-    const s = ham.trim();
-    if (!s || s.startsWith('#')) return;
-    const parca = s.split(';').map((x) => x.trim());
-    if (parca.length < 5) {
-      hatalar.push(`Satır ${i + 1}: en az 5 sütun gerekir (Ifade;Tur;TR;C1;C1_TR)`);
-      return;
-    }
-    const [ifade, tur, tr, c1, c1tr, c2, c2tr, c3, c3tr, c4, c4tr, not] = parca;
-    if (!ifade || !c1) {
-      hatalar.push(`Satır ${i + 1}: ifade veya ilk cümle boş`);
-      return;
-    }
-    const cumleler = [
-      { en: c1, tr: c1tr || '' },
-      c2 ? { en: c2, tr: c2tr || '' } : null,
-      c3 ? { en: c3, tr: c3tr || '' } : null,
-      c4 ? { en: c4, tr: c4tr || '' } : null,
-    ].filter(Boolean);
-
-    kartlar.push(kartOlustur({ ifade, tur: (tur || 'kelime').toLowerCase(), tr, cumleler, not: not || '' }));
-  });
-
-  return { kartlar, hatalar };
-}
-
 /** İlk kullanım için Hafta 1 uyumlu 6 örnek başlangıç kartı. */
 export function ornekKartlar() {
   return [
@@ -265,7 +230,7 @@ export const HATA_KATALOGU = {
 };
 
 /**
- * Gemini Prompt 1b / 2b çıktısındaki "kod | yanlış | doğru" satırlarını ayrıştırır.
+ * "kod | yanlış | doğru" satırlarını hata defteri kaydına çevirir (Hata defteri formu kullanır).
  */
 export function hataDefteriCoz(metin, kaynak = 'yazi', tarih = '') {
   const satirlar = String(metin || '').replace(/\r\n?/g, '\n').split('\n');

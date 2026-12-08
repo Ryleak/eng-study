@@ -3167,7 +3167,7 @@
         "id": "sa-haftalik-senaryo",
         "seviye": "A2–B1",
         "baslik": "Haftalık Senaryo Dökümü (Görev 7 → Görev 8)",
-        "aciklama": "Claude/Gemini ile yaptığın sesli senaryo konuşmasının metnini buraya yapıştır veya doğrudan mikrofonla prova yap.",
+        "aciklama": "Haftanın senaryosunu mikrofonla sesli konuş; döküm bu kutuya yazılır ve yerel rapor anında güncellenir.",
         "hedefKaliplar": [
           "could I",
           "actually",

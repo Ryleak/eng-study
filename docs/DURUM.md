@@ -7,6 +7,13 @@
 
 ## Son yapılanlar
 
+- 2026-12-08 (Faz 2, site içi çalışma kararı — ADR-0015):
+  - Kullanıcı kararı: her görev sitenin içinde biter. Yapay zekâ ürün adı ve bağlantısı, "oradan kopyala, buraya yapıştır" akışı ve başka yerden bilgi isteyen belirsiz adım kaldırıldı. Karar ADR-0015'e, CLAUDE.md değişmez 9'a ve belleğe yazıldı; `test/icerik.test.mjs` bunu her push'ta denetler.
+  - Hafta 0 çekirdek anlatı: konu sitede **Konuyu göster** düğmesiyle o an çekilir (`plan.json` `hafta0.olcumKonulari`, 12 anlatı konusu). Görev kutularında kelime sayacı; konuşma kutularında mikrofonla dikte (`site/js/lib/mikrofon.js`, ses kaydı tutulmaz).
+  - Görev 4 "Öz-kontrol ve yeniden yazma", görev 7–8 kutuda mikrofonla konuşma + 3 cümleyi kendin düzeltme oldu. Yazma Stüdyosu'nda prompt düğmeleri yerine açık öz-kontrol listesi; Konuşma analizinde prompt turu yerine düzeltme turu; Hata defteri yapıştırma kutusu yerine kod / yanlış / doğru formu; Kart ekle'deki toplu içe aktarma kaldırıldı. Günlük, İş ve Rastgele konu'daki yapay zekâ prompt düğmeleri kaldırıldı.
+  - "Yapay zekâ promptları" sayfası, `promptlar.json` ve üreticisi kaldırıldı (eski bağlantı Bugün'e düşer). Pazar kapanışı sitede: form + "Kapanış raporunu göster". Write & Improve bağlantıları kaldırıldı (yapıştırma gerektiriyor).
+  - Metot belgelerine (01, 03–06) ve prompt şablonlarına ADR-0015 notu eklendi; `/haftalik-paket` skill'i kurala bağlandı; `ogrenci/drive/` arşivi olduğu gibi bırakıldı. `sw.js` `eng-study-v53`.
+
 - 2026-12-08 (Faz 2, arayüz sadeleştirme turu):
   - Site sayfa sayfa gezildi; karmaşıklığın ana kaynağı modüllerin üç yerde tekrar listelenmesi (yan menü, Dashboard "Çalışma Alanları", Daha sayfası) ve her modül sayfasının üstteki sayaç + filtre katmanları olarak saptandı.
   - Kullanıcı kararı: yan menüde modüller açılır kapanır gruplarda kalsın (plan dışı serbest çalışma tek tık). Plan (Dashboard, Haftalar, Yol haritası) üstte; **Serbest çalış**: Konuş (Stüdyo, Günlük, İş, Rastgele konu), Yaz (Yazma, Promptlar), Oku & dinle (Okuma, Dizi/video), Kelime & gramer (Kartlar, Phrasal, Gramer, Tarama); altta İlerleme ve ayarlar. Açık gruplar `ayar.menuGruplari` alanında (Gist + yedek). `sw.js` `eng-study-v43`.
@@ -153,9 +160,9 @@
 
 ## Sıradaki adım
 
-1. Öğrenci: Sal 24 Kas EF SET (<https://efset.org/ef-set-50>), Çar–Per NGSL taraması, Cum çekirdek anlatı (Claude o gün konu verir).
-2. Paz 29 Kas: puanlama (Claude, Gemini, Write & Improve), hata defteri, `/haftalik-paket` ile 1. hafta paketi (model ders: L1-16, shadowing parçası aynı dersten).
-3. Paket sırasında aksayan adımlar skill'de düzeltilir; Faz 2'nin kalan kutuları kapanır.
+1. Öğrenci: Hafta 0 görevlerini sitede yap (Bugün sayfası): site kurulumu, EF SET, NGSL taraması, çekirdek anlatı (konu sitede çekilir), ilk kartlar.
+2. Hafta 0 kapanışı sitede (Haftalar → Pazar Kapanışı). Rubrikle öz-puan; 1. hafta paketi gerekirse `/haftalik-paket` ile ADR-0015'e uygun yazılır.
+3. ADR-0011/0012'deki yapay zekâ puanlayıcısının yerine gelen öz-puanın güvenilirliği 4. hafta kontrolünde gözden geçirilir.
 
 ## Bekleyen kararlar
 

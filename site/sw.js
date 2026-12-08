@@ -1,7 +1,7 @@
 // Çevrimdışı çalışma için hafif service worker.
 // Kabuk dosyaları önbellekten hızlı gelir, veri/paket dosyaları ağ öncelikli güncellenir.
 
-const ONBELLEK = 'eng-study-v52';
+const ONBELLEK = 'eng-study-v53';
 const KABUK = [
   './',
   './index.html',
@@ -21,6 +21,7 @@ const KABUK = [
   './js/lib/sayfalama.js',
   './js/lib/konusmaAnaliz.js',
   './js/lib/filtreKutu.js',
+  './js/lib/mikrofon.js',
   './js/sayfalar/bugun.js',
   './js/sayfalar/hafta.js',
   './js/sayfalar/yol.js',
@@ -39,7 +40,6 @@ const KABUK = [
   './veri/haftalar.json',
   './veri/haritalar.json',
   './veri/tarama.json',
-  './veri/promptlar.json',
   './veri/havuz.json',
   './veri/okuma.json',
   './veri/gramer.json',

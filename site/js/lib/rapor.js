@@ -1,5 +1,5 @@
 // Pazar kapanış raporu üreticisi (01 §4, 04 §6, 05 §6).
-// Tek tıkla kopyalanıp Claude/Antigravity oturumuna yapıştırılır.
+// Hafta sayfasındaki kapanış sekmesinde gösterilir.
 
 import { haftaGunleri, haftaGorevleri, haftaGunu, bitmeDurumu, tabanYapildi } from './takvim.js';
 import { haftaDurumuAl } from './depo.js';

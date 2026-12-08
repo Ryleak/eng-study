@@ -1,5 +1,7 @@
 # 03 — Kelime sistemi
 
+> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+
 > Durum: **Onaylı** · 2026-11-23 (kararlar ADR-0010)
 > Dayandığı kararlar: ADR-0003 (açık lisans), ADR-0006 (FSRS, NGSL), ADR-0007 (Anki, kart biçimi B, Gemini), ADR-0008 (ayar düğmeleri), ADR-0009 (şevkli günde yeni kart yok). İlkeler: İ4, İ5, İ9 (`00-ilkeler.md`). Kaynak: `arastirma/03` §4, `arastirma/04` (SRS bölümleri).
 

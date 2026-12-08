@@ -9,7 +9,7 @@
     {
       "kod": "CD2",
       "metin": "Tanıdık bir konuda görüşümü söyler, kısaca gerekçelendirir, karşı görüşü anarım.",
-      "olcumGorevi": "150 kelimelik görüş paragrafı + Claude'la 5 dk tartışma"
+      "olcumGorevi": "150 kelimelik görüş paragrafı + 5 dk sesli görüş anlatımı (sitede mikrofonla)"
     },
     {
       "kod": "CD3",

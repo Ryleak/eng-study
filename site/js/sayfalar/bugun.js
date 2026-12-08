@@ -1,4 +1,4 @@
-// Bugün — Dashboard: birleşik KPI özeti, bugünün görevleri, 7 günlük akış, modül ilerlemeleri ve 4 kol / Can-do takibi.
+// Bugün: birleşik KPI özeti, bugünün görevleri, 7 günlük akış, modül ilerlemeleri ve 4 kol / Can-do takibi.
 
 import {
   konum,
@@ -16,6 +16,7 @@ import { bugunKuyrugu, son7GunIstatistik } from '../lib/srs.js';
 import { kacir } from '../lib/md.js';
 import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
+import { dikteBagla, kelimeSay } from '../lib/mikrofon.js';
 
 const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -78,7 +79,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     }
     if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
     if (g.id === 3) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
-    if (g.id === 4) baglar.push({ ad: '🤖 Promptlar', url: '#promptlar', dis: false });
+    if (g.id === 4) baglar.push({ ad: '✍️ Öz-kontrol ve 2. tur', url: '#yazma', dis: false }, { ad: '📓 Hata defteri', url: '#kartlar/hatalar', dis: false });
     if (g.id === 5) baglar.push({ ad: '🎬 Dizi / Belgesel', url: '#kaynaklar', dis: false });
     if (g.id === 6) {
       baglar.push({ ad: '💬 Konuşma Senaryosu', url: '#gunluk', dis: false });
@@ -112,7 +113,7 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
       baglar.push({ ad: '✉️ İş Mailleri & Ton', url: '#is', dis: false });
       baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     }
-    if (g.id === 4) baglar.push({ ad: '🤖 Revizyon Promptları', url: '#promptlar', dis: false });
+    if (g.id === 4) baglar.push({ ad: '✍️ Öz-kontrol ve 2. tur', url: '#yazma', dis: false }, { ad: '📓 Hata defteri', url: '#kartlar/hatalar', dis: false });
     if (g.id === 5) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
     if (g.id === 6) {
       baglar.push({ ad: '⏱️ 4/3/2 Sunum Lab', url: '#konusma/akicilik', dis: false });
@@ -121,7 +122,6 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     if (g.id === 7 || g.id === 8) {
       baglar.push({ ad: '⚡ İş Refleks & Sözlü Çeviri', url: '#konusma/refleks', dis: false });
       baglar.push({ ad: '🔬 Döküm Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
-      baglar.push({ ad: '🤖 Konuşma Promptu', url: '#promptlar', dis: false });
     }
     if (g.id === 9) {
       baglar.push({ ad: '🎧 Shadowing Lab (US/UK)', url: '#konusma/shadowing', dis: false });
@@ -148,7 +148,6 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     }
     if (g.id === 4 || g.id === 8) {
       baglar.push({ ad: '🔬 Döküm Analizi & Görev 7→8', url: '#konusma/akicilik', dis: false });
-      baglar.push({ ad: '🤖 Sesli Rol Yapma Promptu', url: '#promptlar', dis: false });
     }
     if (g.id === 5) baglar.push({ ad: '🎬 Dizi Seçimi', url: '#kaynaklar', dis: false });
     if (g.id === 6) {
@@ -193,12 +192,10 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     baglar.push({ ad: `Model ders · ${haftaBilgi.model.kod} ${haftaBilgi.model.baslik}`, url: haftaBilgi.model.url, dis: true });
     baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
     baglar.push({ ad: '⚡ Refleks & Kurtarıcılar', url: '#konusma/refleks', dis: false });
-    baglar.push({ ad: '🤖 Konuşma prompt’u', url: '#promptlar', dis: false });
   } else if (g.id === 7 || g.id === 8) {
     baglar.push({ ad: '💬 Günlük / İş Senaryoları', url: '#gunluk', dis: false });
     baglar.push({ ad: '⚡ Refleks & Sözlü Çeviri', url: '#konusma/refleks', dis: false });
     baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
-    baglar.push({ ad: '🤖 Konuşma prompt’u', url: '#promptlar', dis: false });
   }
   if (g.id === 10) {
     baglar.push({ ad: '🎧 Shadowing Lab (54 Sahne)', url: '#konusma/shadowing', dis: false });
@@ -208,8 +205,8 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
     }
   }
   if (g.id === 4) {
-    baglar.push({ ad: 'Gemini', url: 'https://gemini.google.com', dis: true });
-    baglar.push({ ad: 'Prompt 1 & 1b', url: '#promptlar', dis: false });
+    baglar.push({ ad: '✍️ Öz-kontrol ve 2. tur', url: '#yazma', dis: false });
+    baglar.push({ ad: '📓 Hata defteri', url: '#kartlar/hatalar', dis: false });
   }
   return baglar;
 }
@@ -308,20 +305,49 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       continue;
     }
     const sar = document.createElement('div');
-    sar.className = `alan${alan.tur === 'metin' ? ' tam' : ''}`;
+    sar.className = `alan${alan.tur === 'metin' || alan.tur === 'konu' ? ' tam' : ''}`;
     const uid = `k-${takvimHaftasi}-${g.id}-${alan.id}`;
     const deger = hd.kayit[alan.id] ?? '';
+    const kaydet = (v) => haftaYaz(takvimHaftasi, (h) => { h.kayit[alan.id] = v; }, false);
+
+    if (alan.tur === 'konu') {
+      // Ölçüm konusu sitede, o an çekilir; bir kez çekilince sabit kalır.
+      const ciz = (konu) => {
+        sar.innerHTML = konu
+          ? `<label>${kacir(alan.ad)}</label><div class="olcum-konu">${kacir(konu)}</div>`
+          : `<label>${kacir(alan.ad)}</label><div class="satir-btn"><button type="button" class="btn birincil ince">Konuyu göster</button><span class="kucuk-yazi">Hazır olunca bas; konu o an çekilir.</span></div>`;
+        sar.querySelector('button')?.addEventListener('click', () => {
+          const liste = plan.hafta0?.olcumKonulari || [];
+          if (!liste.length) return;
+          const secilen = liste[Math.floor(Math.random() * liste.length)];
+          kaydet(secilen);
+          ciz(secilen);
+        });
+      };
+      ciz(deger);
+      kutuSar.appendChild(sar);
+      continue;
+    }
+
     if (alan.tur === 'metin') {
-      sar.innerHTML = `<label for="${uid}">${kacir(alan.ad)}</label><textarea id="${uid}" placeholder="Buraya yaz veya yapıştır…">${kacir(deger)}</textarea>`;
+      sar.innerHTML = `<label for="${uid}">${kacir(alan.ad)}</label>
+        <textarea id="${uid}" placeholder="${alan.mikrofon ? 'Mikrofona bas ve konuş ya da buraya yaz…' : 'Buraya yaz…'}">${kacir(deger)}</textarea>
+        <div class="kutu-alt">
+          <span class="kucuk-yazi kutu-sayac">${kelimeSay(deger)} kelime</span>
+          ${alan.mikrofon ? '<button type="button" class="btn ince kutu-mik">🎙️ Mikrofon</button>' : ''}
+        </div>`;
     } else {
       sar.innerHTML = `<label for="${uid}">${kacir(alan.ad)}</label><input id="${uid}" type="${alan.tur === 'sayi' ? 'number' : 'text'}" value="${kacir(deger)}" placeholder="${kacir(alan.ornek || '')}">`;
     }
     const girdi = sar.querySelector('input, textarea');
-    girdi.addEventListener('input', () => {
-      haftaYaz(takvimHaftasi, (h) => {
-        h.kayit[alan.id] = girdi.value;
-      }, false);
-    });
+    const sayac = sar.querySelector('.kutu-sayac');
+    const guncelle = () => {
+      kaydet(girdi.value);
+      if (sayac) sayac.textContent = `${kelimeSay(girdi.value)} kelime`;
+    };
+    girdi.addEventListener('input', guncelle);
+    const mik = sar.querySelector('.kutu-mik');
+    if (mik) dikteBagla(mik, girdi, guncelle, (m) => baglam.bildir?.(m));
     kutuSar.appendChild(sar);
   }
 

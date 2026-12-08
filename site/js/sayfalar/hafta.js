@@ -18,7 +18,7 @@ import { son7GunIstatistik, odakHataHesapla } from '../lib/srs.js';
 import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
-  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, paketGetir, panoyaKopyala, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
+  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, paketGetir, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
   const simdi = baglam.bugunTarih();
   const k = konum(plan, simdi, durum.ayar);
   const varsayilanP = k.durum === 'aktif' ? k.planHaftasi : 0;
@@ -359,7 +359,7 @@ export function haftaCiz(kok, baglam, param) {
         durumEl.className = 'hap mavi';
         govdeEl.innerHTML = `
           <div class="uyari mavi">
-            <strong>Haftalık paket nedir?</strong> Bu haftaya özel seviyelendirilmiş okuma metni, alıştırmalar, hata defterine göre seçilmiş odak hata ve doldurulmuş Gemini/Claude prompt’ları bir önceki Pazar kapanışında üretilip <code>site/icerik/hafta-${String(p).padStart(2, '0')}.md</code> olarak buraya eklenir.
+            <strong>Haftalık paket nedir?</strong> Bu haftaya özel seviyelendirilmiş okuma metni, alıştırmalar, hata defterine göre seçilmiş odak hata bir önceki Pazar kapanışında üretilip <code>site/icerik/hafta-${String(p).padStart(2, '0')}.md</code> olarak buraya eklenir.
           </div>
           ${haftaBilgi ? `
             <h3 style="margin-top:16px">Bu haftanın kesinleşmiş kaynakları</h3>
@@ -383,7 +383,6 @@ export function haftaCiz(kok, baglam, param) {
               </table>
             </div>
             <div class="satir-btn" style="margin-top:14px">
-              <a href="#promptlar" class="btn ince">Prompt şablonlarını aç</a>
               <a href="#kaynaklar" class="btn ince">Tüm kaynak havuzu</a>
             </div>
           ` : ''}
@@ -397,7 +396,7 @@ export function haftaCiz(kok, baglam, param) {
     kapanisKart.className = 'kart';
     kapanisKart.innerHTML = `
       <h2>Pazar kapanış formu (~20 dk)</h2>
-      <p class="alt-yazi">Hafta bittiğinde bu formu doldur, <strong>Kapanış raporunu kopyala</strong> düğmesine bas ve sohbete yapıştır. Böylece bir sonraki haftanın paketi ve kelime kartları hata defterine göre hazırlanır.</p>
+      <p class="alt-yazi">Hafta bittiğinde bu formu doldur; yazdıkların burada kayıtlı kalır. <strong>Kapanış raporunu göster</strong> düğmesi haftanın özetini (biten görevler, telafi, hata defteri, kartlar) bu sayfada açar.</p>
       <div class="uyari" style="margin-top:12px">
         <strong>Hafta sonu karar kuralları:</strong>
         ${p === 0
@@ -406,8 +405,7 @@ export function haftaCiz(kok, baglam, param) {
       </div>
       <div id="kapanis-alanlar" style="margin-top:12px"></div>
       <div class="satir-btn" style="margin-top:18px;flex-wrap:wrap;gap:8px">
-        <button type="button" class="btn birincil" id="rapor-kopyala">Kapanış raporunu kopyala</button>
-        <button type="button" class="btn" id="rapor-onizle">Raporu göster</button>
+        <button type="button" class="btn birincil" id="rapor-onizle">Kapanış raporunu göster</button>
         ${p >= 1 ? '<button type="button" class="btn ince" id="rapor-oto-doldur">⚡ Yazı &amp; Doğaçlamalarımı Otomatik Çek</button>' : ''}
       </div>
       <div id="rapor-kutu" hidden style="margin-top:14px"></div>
@@ -447,10 +445,6 @@ export function haftaCiz(kok, baglam, param) {
       planHaftasi: p,
       harita,
       gramerSifirdanAktif,
-    });
-
-    kapanisKart.querySelector('#rapor-kopyala').addEventListener('click', () => {
-      panoyaKopyala(raporUret(), 'Kapanış raporu kopyalandı');
     });
 
     kapanisKart.querySelector('#rapor-oto-doldur')?.addEventListener('click', () => {

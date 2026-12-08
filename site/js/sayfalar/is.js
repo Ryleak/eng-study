@@ -1,7 +1,7 @@
 // İş İngilizcesi (Business English) modülü (#is ve #is/<senaryoId>).
 // 4 bütünleşik alan:
 //   1. Konuşma Senaryoları (toplantı, stand-up, sunum, mülakat, pazarlık, geri bildirim, hayır deme, telefon)
-//   2. E-posta & Slack/Teams Şablon Stüdyosu (canlı düzenlenebilir, tek tık kopyalama + AI ton kontrol promptu)
+//   2. E-posta & Slack/Teams Şablon Stüdyosu (canlı düzenlenebilir, tek tık kopyalama)
 //   3. Diplomatik Dil Dönüştürücü (Sert → Profesyonel + kendini test et modu)
 //   4. İş Terimleri, Deyimler & Kısaltmalar (TTS + tek tık SRS kart + öğrendim takibi)
 
@@ -98,36 +98,6 @@ function kartaEkle({ ifade, seviye = 'B1', tr, not = '', cumleEn = '', cumleTr =
     );
   }, false);
   bildir(`"${ifade}" → Kelime Kartları (#kartlar) destene eklendi`);
-}
-
-function aiRolPromptOlustur(senaryo) {
-  const kaliplar = (senaryo.kaliplar || []).slice(0, 6).map((k) => `- ${k.en}`).join('\n');
-  return [
-    `Let's do a realistic Business English spoken roleplay at CEFR ${senaryo.seviye} level.`,
-    `Workplace Scenario: ${senaryo.enBaslik} (${senaryo.baslik}).`,
-    `You play the colleague, manager, interviewer, or client; I will play myself.`,
-    `Rules:`,
-    `1. Keep each turn concise and realistic (2–3 sentences), then wait for my spoken reply.`,
-    `2. Gently challenge me once (e.g., ask a follow-up question, push back on a deadline, or ask for clarification).`,
-    `3. Give me natural opportunities to practice phrases such as:`,
-    kaliplar,
-    `4. Do NOT break character during the roleplay. After 8 turns, give brief feedback in Turkish: 3 strong moments and 3 more diplomatic/natural workplace alternatives.`,
-    `Start the meeting or call now!`,
-  ].join('\n');
-}
-
-function aiMailPromptOlustur(konu, govde, ton) {
-  return [
-    `Act as an experienced global Business English communication coach.`,
-    `Please review my workplace message below (Target tone: ${ton}).`,
-    `1. Fix any grammar, preposition, or unnatural phrasing issues.`,
-    `2. Make sure the tone is clear, concise, and diplomatic — neither too stiff nor too blunt.`,
-    `3. Return: (a) Polished version ready to send, (b) 3 short bullet points in Turkish explaining the most useful improvements.`,
-    ``,
-    `Subject: ${konu}`,
-    ``,
-    govde,
-  ].join('\n');
 }
 
 const HIZLI_IS_ARAMALAR = ['toplantı', 'itiraz', 'sunum', 'mülakat', 'pazarlık', 'hayır', 'standup', 'telefon', 'geri bildirim'];
@@ -565,7 +535,6 @@ export function isCiz(kok, baglam, seciliId) {
         <div class="satir-btn" style="flex-wrap:wrap;gap:8px;margin-bottom:16px">
           <button type="button" class="btn birincil" id="mail-kopyala-tum">📋 Konu + Metni Kopyala</button>
           <button type="button" class="btn ince" id="mail-kopyala-metin">Sadece metni kopyala</button>
-          <button type="button" class="btn ince" id="mail-ai-prompt">🤖 AI ile Ton Kontrolü Promptu</button>
           <button type="button" class="btn ince" id="mail-sifirla">↺ Şablonu sıfırla</button>
         </div>
 
@@ -595,12 +564,6 @@ export function isCiz(kok, baglam, seciliId) {
       });
       editorEl.querySelector('#mail-kopyala-metin').addEventListener('click', () => {
         panoyaKopyala(govdeEl.value, 'Mesaj metni kopyalandı');
-      });
-      editorEl.querySelector('#mail-ai-prompt').addEventListener('click', () => {
-        panoyaKopyala(
-          aiMailPromptOlustur(konuEl.value, govdeEl.value, m.ton),
-          'AI ton kontrol promptu kopyalandı! Claude veya Gemini’ye yapıştır.'
-        );
       });
       editorEl.querySelector('#mail-sifirla').addEventListener('click', () => {
         delete taslaklar[m.id];
@@ -991,11 +954,7 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       ${onceki ? `<a class="btn ince" href="#is/${onceki.id}">← Önceki</a>` : ''}
       ${sonraki ? `<a class="btn ince" href="#is/${sonraki.id}">Sonraki →</a>` : ''}
     </div>
-    <button type="button" class="btn birincil ince" id="is-ai-rol">🤖 AI Sesli Rol Yapma Promptu Kopyala</button>
   `;
-  ustBar.querySelector('#is-ai-rol').addEventListener('click', () => {
-    panoyaKopyala(aiRolPromptOlustur(senaryo), 'İş İngilizcesi rol yapma promptu kopyalandı!');
-  });
   kok.appendChild(ustBar);
 
   const baslikKart = document.createElement('section');

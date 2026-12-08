@@ -90,13 +90,13 @@
         },
         {
           "id": 4,
-          "ad": "Yapay Zekâ Revizyonu & Ton Kontrolü",
+          "ad": "Öz-kontrol, Revizyon & Ton Kontrolü",
           "kol": "D",
           "dk": 15,
           "gun": 2,
-          "kisa": "Yazını Gemini ile kontrol et, kendin yeniden yaz.",
+          "kisa": "Yazını öz-kontrol listesiyle denetle, kendin yeniden yaz.",
           "adimlar": [
-            "Yazını geri bildirim promptuyla değerlendir.",
+            "Yazma Stüdyosu'ndaki öz-kontrol listesini madde madde uygula; ton ve dil hatalarını işaretle.",
             "İşaretlenen 2–3 ton/dil hatasını düzeltip yeniden yaz."
           ],
           "sira": {
@@ -135,9 +135,9 @@
           "kol": "Ç",
           "dk": 30,
           "gun": 4,
-          "kisa": "Claude sesli modda toplantı, mülakat veya müşteri senaryosu.",
+          "kisa": "Toplantı, mülakat veya müşteri senaryosunu sesli konuş.",
           "adimlar": [
-            "Senaryo promptunu yapıştır ve sesli konuş (~15 dk).",
+            "İş İngilizcesi sayfasında senaryoyu aç, iki rolü de üstlenerek mikrofonla sesli konuş (~15 dk).",
             "Konuşma dökümünden 3 cümleyi daha profesyonel tona yükselt."
           ],
           "sira": {
@@ -464,13 +464,13 @@
         },
         {
           "id": 4,
-          "ad": "Sesli Rol Yapma (Claude / Partner)",
+          "ad": "Sesli Rol Yapma (tek başına ya da partnerle)",
           "kol": "Ç",
           "dk": 25,
           "gun": 3,
           "kisa": "Haftanın senaryosunda 15 dk kesintisiz sesli diyalog.",
           "adimlar": [
-            "Konuşma promptunu sesli modda başlat.",
+            "Günlük Konuşma sayfasında haftanın senaryosunu aç, iki rolü de üstlenerek sesli konuş.",
             "Hata yapmaktan korkmadan akışı sürdür, sonda 3 cümleni düzelt."
           ],
           "sira": {
@@ -1292,9 +1292,9 @@
           "kol": "D",
           "dk": 15,
           "gun": 2,
-          "kisa": "Prompt 1 ile hatalarını gör, yazını kendin baştan iyileştir.",
+          "kisa": "Öz-kontrol listesiyle hatalarını bul, yazını kendin baştan iyileştir.",
           "adimlar": [
-            "Gemini geri bildirimini al.",
+            "Yazma Stüdyosu'ndaki öz-kontrol listesini uygula, en fazla 3 hata türü işaretle.",
             "Metni temiz haliyle yeniden yaz ve hata kodlarını not et."
           ],
           "sira": {
@@ -1321,7 +1321,7 @@
           "kol": "Ç",
           "dk": 25,
           "gun": 4,
-          "kisa": "Claude sesli modda veya partnerle haftanın konuşma senaryosu.",
+          "kisa": "Haftanın konuşma senaryosunu tek başına ya da partnerle sesli konuş.",
           "adimlar": [
             "Model kalıplara göz at, 15 dk sesli konuş.",
             "3 cümleyi geliştirip kaydet."

@@ -155,7 +155,7 @@
       ],
       "baslangiclar": [],
       "kaliplar": ["last month", "I've recently", "we're going to", "let me know"],
-      "model": "Ölçüm haftasında model metin yerine kendi doğal üretimin esastır. Bitirdikten sonra metnini Prompt 5 (Ölçüm puanlaması) ve Write & Improve ile değerlendirebilirsin."
+      "model": "Ölçüm haftasında model metin yerine kendi doğal üretimin esastır. Bitirdikten sonra metnini İlerleme sayfasındaki rubrikle kendin puanla."
     },
     {
       "id": "h07-yer-kisi",
@@ -285,7 +285,7 @@
       ],
       "baslangiclar": [],
       "kaliplar": ["in my view", "looking ahead", "I plan to", "I hope to"],
-      "model": "Ölçüm haftasında model metin verilmez. Metnini bitirdikten sonra Prompt 5 ve Write & Improve ile puanlayıp İlerleme sayfasına kaydet."
+      "model": "Ölçüm haftasında model metin verilmez. Metnini bitirdikten sonra İlerleme sayfasındaki rubrikle kendin puanla ve kaydet."
     }
   ],
   "ekKonular": [

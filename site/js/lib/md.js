@@ -1,5 +1,5 @@
 // Hafif, bağımlılıksız, güvenli Markdown -> HTML çevirici.
-// Haftalık paketler (ogrenci/paket/hafta-NN.md) ve prompt şablonları için.
+// Haftalık paketler (site/icerik/hafta-NN.md) için.
 
 export function kacir(metin) {
   return String(metin)

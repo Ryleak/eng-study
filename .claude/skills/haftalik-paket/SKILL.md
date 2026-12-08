@@ -12,7 +12,9 @@ Kaynak kurallar (bu skill onları tekrar etmez, yürütür):
 - Düzeltme, hata kataloğu, odak hata, haftalık dosya: `docs/metot/04-uretim.md` §4–§6
 - Haftalık sayaçlar ve ölçüm haftaları: `docs/metot/05-olcme.md` §1, §6, §7
 - Telafi ve kayma: `docs/metot/06-takvim-telafi.md`
-- Prompt şablonları: `docs/metot/promptlar/gemini.md`, `docs/metot/promptlar/claude-konusma.md`
+- Site içi çalışma kuralı: ADR-0015 ve CLAUDE.md değişmez 9
+
+> **ADR-0015 (2026-12-08, bağlayıcı):** Pakete giren hiçbir metinde yapay zekâ ürün adı ya da bağlantısı, doldurulmuş prompt, "kopyala / buraya yapıştır" adımı ya da başka yerden öğrenilmesi gereken belirsiz istek olmaz. Öğrencinin bütün işi sitede biter: yazı ve dökümler görev kutularına, hatalar Hata defteri formuna, kartlar Kelime kartları sayfasına girer. Kapanış formu ve raporu sitededir; öğrenci raporu hiçbir sohbete taşımaz. Bu skill yalnız proje sahibi gelecek haftanın paketini hazırlamak istediğinde, sitedeki kayıtlar üzerinden çalışır.
 
 > Durum: Faz 1'de akış ve denetim listesi olarak yazıldı. Faz 2'de 1. haftanın paketiyle denenecek. Denemede aksayan adım düzeltilir (ADR-0007 ek 2).
 
@@ -20,7 +22,7 @@ Kaynak kurallar (bu skill onları tekrar etmez, yürütür):
 
 1. Oku: `ogrenci/takvim.md` (hangi hafta, kayma var mı), `ogrenci/paket/hafta-NN.md` (biten haftanın paketi ve "Kayıtlarım" bölümü), `ogrenci/hata-defteri.md` (yalnız son 2 haftanın tablosu), `ogrenci/kaynaklar.md` (yalnız gelecek haftanın satırı).
 2. 02 §3'ten yalnız gelecek haftanın satırını oku. Bütün metot dosyalarını baştan okuma; adımda gereken bölüme git.
-3. Öğrenciden kapanış formunu iste (01 §4). Gelmeden 1. adıma geçme.
+3. Kapanış formu ve raporu sitededir (Haftalar → Pazar Kapanışı). Proje sahibi gerekli sayıları (bitme oranı, kart ortalaması, odak hata) kendisi söyler; öğrenciden rapor yapıştırması istenmez.
 
 ## 1. Telafi ve kayma kararı (06)
 
@@ -37,9 +39,8 @@ Kayma varsa `ogrenci/takvim.md`'ye satır ekle. İskeleti hızlandırma ya da te
 
 ## 2. Haftalık düzeltme (~20 dk, öğrenciyle)
 
-1. Görev 4 ve 7'nin HATA DEFTERİ bloklarını denetle (04 §4 madde 7). Yanlış yapay zekâ düzeltmesini say, satırı düzelt.
-2. En çok 1–3 hata türü seç (İ7). Öğrenci yeniden yazar ya da söyler. Claude metni öğrencinin yerine yeniden yazmaz.
-3. Satırları `ogrenci/hata-defteri.md`'ye haftası ve kaynağıyla taşı; kod başına haftalık sayıyı güncelle (04 §5.2).
+1. Düzeltme sitede yapılır: öğrenci öz-kontrol listesiyle 1–3 hata türü seçer (İ7), metni kendisi yeniden yazar, hataları Hata defteri formuna kaydeder.
+2. Paket yazılırken odak hata, sitedeki Hata defteri özetinden alınır; metin öğrencinin yerine yeniden yazılmaz.
 
 ## 3. Sayaçlar ve düğmeler
 
@@ -54,19 +55,16 @@ Kayma varsa `ogrenci/takvim.md`'ye satır ekle. İskeleti hızlandırma ya da te
 
 Her düğme değişikliğini tek satırla gerekçesiyle öğrenciye söyle.
 
-## 4. Anki listesi (Gemini turu)
+## 4. Kelime kartları
 
-1. Gelecek haftanın öğe listesini çıkar (03 §3, payları ve §3.1 kuralı). Hata kartları hata defterinden, önce odak hata.
-2. Prompt 3'ü listeyle doldurup ver. Öğrenci Gemini'ye yapıştırır, çıktıyı geri getirir.
-3. Denetle: başlık satırları, sütun sayısı, noktalı virgül yok, `{{c1::}}` her cümlede, cümle 6–14 kelime, çeviri cevabı ele vermiyor, seviye uygun. Örneklem değil, hepsi; liste kısa.
-4. Hatalı satırı kendin düzelt ya da Gemini'ye geri gönderttir. Dosya: `ogrenci/paket/hafta-NN-anki.txt`.
+1. Gelecek haftanın öğe listesini çıkar (03 §3, payları ve §3.1 kuralı). Hata kartları sitedeki Hata defterinden otomatik üretilir.
+2. Kartlar sitenin Kelime kartları sayfasında eklenir (NGSL taramasından tek tık ya da Tek kart ekle). Pakette içe aktarma ya da yapıştırma adımı olmaz; pakete yalnız haftanın öğe listesi girer.
 
-## 5. Okuma metinleri (Claude yazar, ADR-0007 ek 2)
+## 5. Okuma metinleri (pakete hazır yazılır, ADR-0007 ek 2)
 
 - Görev 2: 250–350 kelime, 02 §3'teki okuma konusu, haftanın yapısı ≥ 5 kez, yeni öğelerin en az yarısı. 3 doğrudan + 2 çıkarım sorusu, cevap anahtarı.
 - Görev 9: 200–300 kelime, daha kolay, bilinen yapılar. 3 genel soru.
 - Sayım: metnin kelimelerini NGSL 1.2 (`veri/`) ve `ogrenci/kelime-tarama.md` ile karşılaştır. Hedef: görev 2'de %2–5, görev 9'da < %2 bilinmeyen kelime. Tutmazsa metni düzelt. NGSL dosyası yoksa sayımı tahmin et ve pakete "tahmini" yaz.
-- Token darsa Prompt 4'ü (yedek) doldurup öğrenciye ver, sayımı yine sen yap.
 
 ## 6. Bağlantılar (kaynak havuzu)
 
@@ -79,10 +77,10 @@ Her düğme değişikliğini tek satırla gerekçesiyle öğrenciye söyle.
 
 Başlık bölümü:
 - Hafta no, tarih aralığı, can-do hedefi, haftanın yapısı, odak hata
-- Anki: yeni kart/gün, birikme eşiği N, içe aktarma talimatı (tek adım)
+- Kelime kartları: yeni kart/gün, birikme eşiği N
 - Varsa: telafi listesi, engel planı, hafif hafta ya da yeniden giriş notu
 
-Gün bölümleri (Pzt … Paz), 01 §3 gün planına göre. Her gün: Anki → o günün görevleri sırasıyla → her görevin altında 01 §9 tablosundaki her şey, hazır ve tıklanabilir. Doldurulmuş prompt'lar (1, 1b, 2, 2b, Claude konuşma) ilgili günün altında, `[ODAK HATA]` ve senaryo alanları dolu.
+Gün bölümleri (Pzt … Paz), 01 §3 gün planına göre. Her gün: Anki → o günün görevleri sırasıyla → her görevin altında 01 §9 tablosundaki her şey, hazır ve tıklanabilir. Senaryo ve odak hata görev metninde yazılı; prompt ya da yapıştırma adımı yok (ADR-0015).
 
 Ölçüm haftasıysa ölçüm görevleri görev 3 ve 7'nin yerine geçer, koşullar (05 §2) ve rubrik tablosu pakete girer. 4. ve 8. haftada 20 öğelik üretim testi Pazar bölümüne girer (05 §7).
 
@@ -96,6 +94,7 @@ Sonda: "Ek (serbest menü)" bağlantıları ve boş başlıklı "Kayıtlarım" b
 - [ ] Yeni kart sayısı şevkli gün için artırılmadı; sonraki haftanın yapısı pakete girmedi (ADR-0009).
 - [ ] Okuma metni sayımı yazıldı (kesin ya da "tahmini").
 - [ ] Pakette gerçek ad, e-posta, ses dosyası yok (değişmez 8).
+- [ ] Pakette yapay zekâ ürün adı, prompt, "yapıştır" adımı ya da belirsiz istek yok (ADR-0015); `node --test test/icerik.test.mjs` geçti.
 - [ ] Doğrulanmamış bir şey "doğrulandı" diye yazılmadı.
 
 ## 9. Kapanış
@@ -103,7 +102,7 @@ Sonda: "Ek (serbest menü)" bağlantıları ve boş başlıklı "Kayıtlarım" b
 1. `ogrenci/takvim.md`'yi güncelle (kayma, ölçüm).
 2. `docs/DURUM.md`'ye tek satır: hafta NN kapandı, bitme oranı, düğme değişiklikleri, kayma.
 3. Commit: `faz-3: hafta NN kapanış ve paket` (Faz 2'deki deneme haftasında `faz-2: ...`).
-4. **Web sitesi yayını** (ADR-0014, CLAUDE.md §7). Açılışta (§0) öğrenci sitedeki **Hafta → Kapanış raporunu kopyala** düğmesiyle haftanın özetini, kayıtlarını ve formunu sohbete yapıştırır. Kapanışta:
+4. **Web sitesi yayını** (ADR-0014, CLAUDE.md §7). Kapanışta:
    - Yeni haftanın paketini `site/icerik/hafta-NN.md` olarak kaydet (terimler açık, adımlar numaralı, bağlantılar tıklanabilir).
    - Kayma olduysa `site/veri/plan.json` içindeki `pilot.kaymalar` dizisine ekle.
    - `node scripts/plan-uret.mjs` ve `node scripts/dogrula.mjs` çalıştır; bütün testlerin geçtiğini doğrula.
