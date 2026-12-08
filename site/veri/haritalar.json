@@ -2490,6 +2490,1692 @@
       ]
     },
     {
+      "id": "b1-c1-12ay",
+      "ad": "B1 → C1 Uzun Yol",
+      "kisaAd": "B1 → C1 (12 Ay)",
+      "kategori": "yetiskin",
+      "kategoriAd": "Yetişkin Seviye",
+      "onerilen": false,
+      "rozet": "12 Ay · Haftada 1 gramer konusu",
+      "seviyeAraligi": "B1 → C1",
+      "hedefSeviye": "C1",
+      "sureEtiket": "12 Ay · 48 Hafta",
+      "haftaSayisi": 48,
+      "gunlukTempo": "60–90 dk/gün",
+      "sablon": "yetiskin-12",
+      "gramerSifirdanDestek": false,
+      "gramerSifirdanVarsayilan": true,
+      "olcumHaftalari": [
+        0,
+        12,
+        24,
+        36,
+        48
+      ],
+      "ozet": "B1’den C1 hedefine 12 ayda, acele etmeden: haftada 1 gramer konusu (A1’den C1’e 48 konu) ve dört beceri birlikte.",
+      "hedefKitle": "C1’i hedefleyen ve bunu bir yıla yaymak isteyen B1 öğrenciler.",
+      "oneCikanlar": [
+        "48 hafta, haftada 1 gramer konusu (A1 → C1)",
+        "3, 6, 9 ve 12. ayda ölçüm",
+        "Beceri görevleri A2–B1’den başlayıp C1’e çıkar"
+      ],
+      "cando": [
+        {
+          "kod": "CD1",
+          "metin": "Karmaşık deneyimleri, süreçleri ve vakaları akıcı, kesintisiz ve doğal bağlaçlarla anlatırım.",
+          "olcumGorevi": "3 dk kesintisiz anlatı + 250 kelimelik analiz"
+        },
+        {
+          "kod": "CD2",
+          "metin": "Soyut ve güncel konularda karşıt görüşleri tartıp nüanslı, ikna edici argüman kurarım.",
+          "olcumGorevi": "300 kelimelik C1 essay + 5 dk canlı münazara"
+        },
+        {
+          "kod": "CD3",
+          "metin": "Gündelik, yarı resmî ve profesyonel/akademik tonda temiz, hatasız metinler yazarım.",
+          "olcumGorevi": "Profesyonel rapor / e-posta + ton kontrolü"
+        },
+        {
+          "kod": "CD4",
+          "metin": "Doğal hızdaki dizi, konuşma ve makaleleri ana fikir + ima düzeyinde anlayıp anında özetlerim.",
+          "olcumGorevi": "EF SET C1 bandı + anlık sözlü özet"
+        }
+      ],
+      "moduller": [
+        {
+          "id": "h0",
+          "ad": "Başlangıç — Seviye fotoğrafı ve kurulum",
+          "etiket": "Hafta 00",
+          "haftalar": [
+            0
+          ],
+          "ozet": "Başlamadan önce EF SET puanını, NGSL kelime eksiklerini ve ilk yazı/konuşma kaydını alırsın.",
+          "hedef": "12. ayda kıyaslayacağın başlangıç çizgisini kaydetmek."
+        },
+        {
+          "id": "d1",
+          "ad": "1. Dönem — Temeli onar, B1’e otur",
+          "etiket": "Hafta 01 – 12",
+          "haftalar": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "ozet": "A1–A2 gramer tekrarı ve günlük anlatım.",
+          "hedef": "Takılmadan günlük olayları anlatmak."
+        },
+        {
+          "id": "d2",
+          "ad": "2. Dönem — B1 üretimi",
+          "etiket": "Hafta 13 – 24",
+          "haftalar": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "ozet": "B1 yapıları, görüş ve deneyim anlatımı.",
+          "hedef": "6. ayda B2 kapısına gelmek."
+        },
+        {
+          "id": "d3",
+          "ad": "3. Dönem — B2 derinliği",
+          "etiket": "Hafta 25 – 36",
+          "haftalar": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "ozet": "B2 yapıları, tartışma ve resmî yazışma.",
+          "hedef": "Karşıt görüşü gerekçeyle tartışmak."
+        },
+        {
+          "id": "d4",
+          "ad": "4. Dönem — C1’e yükseliş",
+          "etiket": "Hafta 37 – 48",
+          "haftalar": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "ozet": "Akademik bağlama, vurgu yapıları ve ton.",
+          "hedef": "4 C1 can-do görevini denemek."
+        }
+      ],
+      "haftalar": [
+        {
+          "no": 1,
+          "kisaBaslik": "Geçmişi anlatma: Past Simple",
+          "cando": [
+            "CD1"
+          ],
+          "candoMetin": "CD1",
+          "baglama": "first, then, after that, finally",
+          "aktarim": "did + V2 hatası (\"Did you went?\")",
+          "yazi": "100 kelime: Geçen hafta sonum",
+          "senaryo": "Arkadaşa hafta sonunu anlatma",
+          "okuma": "A2 Kısa gezi anlatısı",
+          "okumaSeviye": "A2",
+          "yeniKart": 9,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E13",
+            "gorev11": "S01E14"
+          },
+          "yapi": "To Be (am / is / are) & Kişi Zamirleri",
+          "gramerIds": [
+            {
+              "id": "to-be-zamirler",
+              "ad": "To Be (am / is / are) & Kişi Zamirleri",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "To Be (am / is / are) & Kişi Zamirleri konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 100 kelime: Geçen hafta sonum. Konuşma: Arkadaşa hafta sonunu anlatma.",
+          "ipucu": "Bu hafta özellikle dikkat et: did + V2 hatası (\"Did you went?\")."
+        },
+        {
+          "no": 2,
+          "kisaBaslik": "Geçmişte arka plan & hikâye akışı",
+          "cando": [
+            "CD1"
+          ],
+          "candoMetin": "CD1",
+          "baglama": "when, while, suddenly",
+          "aktarim": "was/were + -ing ile Past Simple ayrımı",
+          "yazi": "110 kelime: Başıma gelen ilginç bir olay",
+          "senaryo": "Bir anıyı detay sorularıyla anlatma",
+          "okuma": "A2 Küçük bir macera",
+          "okumaSeviye": "A2",
+          "yeniKart": 9,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E15",
+            "gorev11": "S01E16"
+          },
+          "yapi": "Present Simple (Geniş Zaman)",
+          "gramerIds": [
+            {
+              "id": "present-simple",
+              "ad": "Present Simple (Geniş Zaman)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "Present Simple (Geniş Zaman) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 110 kelime: Başıma gelen ilginç bir olay. Konuşma: Bir anıyı detay sorularıyla anlatma.",
+          "ipucu": "Bu hafta özellikle dikkat et: was/were + -ing ile Past Simple ayrımı."
+        },
+        {
+          "no": 3,
+          "kisaBaslik": "Gelecek planlar & davetler",
+          "cando": [
+            "CD4",
+            "CD3"
+          ],
+          "candoMetin": "CD4, CD3",
+          "baglama": "because, so, this weekend",
+          "aktarim": "her gelecek cümlede will kullanma",
+          "yazi": "120 kelime: Hafta sonu davet e-postası",
+          "senaryo": "Buluşma planlama, teklif ve nazik red",
+          "okuma": "A2 Etkinlik duyurusu",
+          "okumaSeviye": "A2",
+          "yeniKart": 10,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E17",
+            "gorev11": "S01E18"
+          },
+          "yapi": "Present Continuous (Şimdiki Zaman)",
+          "gramerIds": [
+            {
+              "id": "present-continuous",
+              "ad": "Present Continuous (Şimdiki Zaman)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "Present Continuous (Şimdiki Zaman) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 120 kelime: Hafta sonu davet e-postası. Konuşma: Buluşma planlama, teklif ve nazik red.",
+          "ipucu": "Bu hafta özellikle dikkat et: her gelecek cümlede will kullanma."
+        },
+        {
+          "no": 4,
+          "kisaBaslik": "Karşılaştırma & tavsiye verme",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "in my opinion, for example",
+          "aktarim": "more + -er çift karşılaştırma",
+          "yazi": "125 kelime: İki şehri/seçeneği kıyaslama",
+          "senaryo": "Tavsiye isteme ve verme senaryosu",
+          "okuma": "A2 Karşılaştırma yazısı",
+          "okumaSeviye": "A2",
+          "yeniKart": 10,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E19",
+            "gorev11": "S01E20"
+          },
+          "yapi": "Articles: a / an / the / Ø (Tanımlıklar)",
+          "gramerIds": [
+            {
+              "id": "articles",
+              "ad": "Articles: a / an / the / Ø (Tanımlıklar)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "Articles: a / an / the / Ø (Tanımlıklar) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 125 kelime: İki şehri/seçeneği kıyaslama. Konuşma: Tavsiye isteme ve verme senaryosu.",
+          "ipucu": "Bu hafta özellikle dikkat et: more + -er çift karşılaştırma."
+        },
+        {
+          "no": 5,
+          "kisaBaslik": "Yaşam deneyimleri: Present Perfect",
+          "cando": [
+            "CD1",
+            "CD3"
+          ],
+          "candoMetin": "CD1, CD3",
+          "baglama": "ever, never, already, yet",
+          "aktarim": "belirli geçmiş zamanda Present Perfect kullanma",
+          "yazi": "130 kelime: Arkadaşa son haberler e-postası",
+          "senaryo": "\"Have you ever...?\" deneyim sohbeti",
+          "okuma": "A2/B1 Gezgin deneyimleri",
+          "okumaSeviye": "A2",
+          "yeniKart": 10,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E21",
+            "gorev11": "S01E22"
+          },
+          "yapi": "Quantifiers (some, any, much, many, a lot of, a few, a little)",
+          "gramerIds": [
+            {
+              "id": "sayilabilen-quantifiers",
+              "ad": "Quantifiers (some, any, much, many, a lot of, a few, a little)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "Quantifiers (some, any, much, many, a lot of, a few, a little) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 130 kelime: Arkadaşa son haberler e-postası. Konuşma: \"Have you ever...?\" deneyim sohbeti.",
+          "ipucu": "Bu hafta özellikle dikkat et: belirli geçmiş zamanda Present Perfect kullanma."
+        },
+        {
+          "no": 6,
+          "kisaBaslik": "Süreç anlatımı & geçmişin geçmişi",
+          "cando": [
+            "CD1"
+          ],
+          "candoMetin": "CD1",
+          "baglama": "since, for, before, by the time",
+          "aktarim": "for/since ayrımı, Past Perfect zaman sırası",
+          "yazi": "150 kelime: Uzun süredir sürdürdüğüm bir hedef",
+          "senaryo": "Bir beceriyi nasıl öğrendiğini anlatma",
+          "okuma": "B1 Başarı hikâyesi",
+          "okumaSeviye": "B1",
+          "yeniKart": 10,
+          "olcum": {
+            "tur": "Hafif kontrol",
+            "ayrinti": "25–30 öğelik aktif kelime kontrolü + 2 dk konuşma"
+          },
+          "dizi": {
+            "gorev5": "S01E25",
+            "gorev11": "S01E26"
+          },
+          "yapi": "Yer ve Zaman Edatları (in / on / at)",
+          "gramerIds": [
+            {
+              "id": "edatlar-yer-zaman",
+              "ad": "Yer ve Zaman Edatları (in / on / at)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "Yer ve Zaman Edatları (in / on / at) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 150 kelime: Uzun süredir sürdürdüğüm bir hedef. Konuşma: Bir beceriyi nasıl öğrendiğini anlatma.",
+          "ipucu": "Bu hafta özellikle dikkat et: for/since ayrımı, Past Perfect zaman sırası."
+        },
+        {
+          "no": 7,
+          "kisaBaslik": "Alışkanlıklar & fiil birleşimleri",
+          "cando": [
+            "CD1",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD4",
+          "baglama": "in the past, nowadays, however",
+          "aktarim": "used to do vs be used to doing",
+          "yazi": "155 kelime: Çocukluktan bugüne değişen alışkanlıklar",
+          "senaryo": "Eski ve yeni yaşam tarzı karşılaştırması",
+          "okuma": "B1 Değişen yaşam alışkanlıkları",
+          "okumaSeviye": "B1",
+          "yeniKart": 11,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E27",
+            "gorev11": "S01E28"
+          },
+          "yapi": "There is / There are, Emirler & Question Tags (Değil mi?)",
+          "gramerIds": [
+            {
+              "id": "there-is-imperatives-tags",
+              "ad": "There is / There are, Emirler & Question Tags (Değil mi?)",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "There is / There are, Emirler & Question Tags (Değil mi?) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 155 kelime: Çocukluktan bugüne değişen alışkanlıklar. Konuşma: Eski ve yeni yaşam tarzı karşılaştırması.",
+          "ipucu": "Bu hafta özellikle dikkat et: used to do vs be used to doing."
+        },
+        {
+          "no": 8,
+          "kisaBaslik": "Koşullar & tanımlama cümleleri",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "if, unless, which, where",
+          "aktarim": "if cümlesinde will/would kullanma",
+          "yazi": "165 kelime: \"Şehrimde neyi değiştirirdim?\" görüş yazısı",
+          "senaryo": "Bir kişi/mekân tarif etme ve varsayımsal fikirler",
+          "okuma": "B1 Şehir ve çevre yazısı",
+          "okumaSeviye": "B1",
+          "yeniKart": 11,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E29",
+            "gorev11": "S01E30"
+          },
+          "yapi": "İşaret Sıfatları (this, that, these, those) & one / ones",
+          "gramerIds": [
+            {
+              "id": "demonstratives-one-ones",
+              "ad": "İşaret Sıfatları (this, that, these, those) & one / ones",
+              "seviye": "A1"
+            }
+          ],
+          "amac": "İşaret Sıfatları (this, that, these, those) & one / ones konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 165 kelime: \"Şehrimde neyi değiştirirdim?\" görüş yazısı. Konuşma: Bir kişi/mekân tarif etme ve varsayımsal fikirler.",
+          "ipucu": "Bu hafta özellikle dikkat et: if cümlesinde will/would kullanma."
+        },
+        {
+          "no": 9,
+          "kisaBaslik": "Edilgen çatı & ince B1 kalıpları",
+          "cando": [
+            "CD3"
+          ],
+          "candoMetin": "CD3",
+          "baglama": "firstly, subsequently, finally",
+          "aktarim": "aktif/pasif özne seçimi, remember/stop farkı",
+          "yazi": "170 kelime: Bir ürün veya sürecin aşamaları",
+          "senaryo": "Hizmet sorunu çözme ve süreç açıklama",
+          "okuma": "B1 Bilim ve üretim süreci",
+          "okumaSeviye": "B1",
+          "yeniKart": 11,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E31",
+            "gorev11": "S01E32"
+          },
+          "yapi": "Past Simple (Geçmiş Zaman)",
+          "gramerIds": [
+            {
+              "id": "past-simple",
+              "ad": "Past Simple (Geçmiş Zaman)",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Past Simple (Geçmiş Zaman) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 170 kelime: Bir ürün veya sürecin aşamaları. Konuşma: Hizmet sorunu çözme ve süreç açıklama.",
+          "ipucu": "Bu hafta özellikle dikkat et: aktif/pasif özne seçimi, remember/stop farkı."
+        },
+        {
+          "no": 10,
+          "kisaBaslik": "Kibar sorular & belirleyiciler",
+          "cando": [
+            "CD3"
+          ],
+          "candoMetin": "CD3",
+          "baglama": "in order to, so that",
+          "aktarim": "dolaylı soruda devrik yapı yapmama",
+          "yazi": "180 kelime: Yarı resmî talep veya şikâyet e-postası",
+          "senaryo": "Otel/müşteri hizmetlerinde kibar çözüm üretme",
+          "okuma": "B1+ Resmî duyuru ve tüketici hakları",
+          "okumaSeviye": "B1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E33",
+            "gorev11": "S01E34"
+          },
+          "yapi": "Past Continuous & When / While",
+          "gramerIds": [
+            {
+              "id": "past-continuous",
+              "ad": "Past Continuous & When / While",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Past Continuous & When / While konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 180 kelime: Yarı resmî talep veya şikâyet e-postası. Konuşma: Otel/müşteri hizmetlerinde kibar çözüm üretme.",
+          "ipucu": "Bu hafta özellikle dikkat et: dolaylı soruda devrik yapı yapmama."
+        },
+        {
+          "no": 11,
+          "kisaBaslik": "Dönem tekrarı: zayıf yerlerini kapat",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Dönemin bağlaçları",
+          "aktarim": "Hata defterindeki en sık 3 hata",
+          "yazi": "Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır",
+          "senaryo": "Dönemin en zorlandığın senaryosunu tekrar et",
+          "okuma": "Dönemin bir metnini yeniden, hızlı oku",
+          "okumaSeviye": "B1",
+          "yeniKart": 5,
+          "olcum": null,
+          "yapi": "Gelecek Zamanlar: will vs going to vs Present Continuous",
+          "gramerIds": [
+            {
+              "id": "future-forms",
+              "ad": "Gelecek Zamanlar: will vs going to vs Present Continuous",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Gelecek Zamanlar: will vs going to vs Present Continuous konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır. Konuşma: Dönemin en zorlandığın senaryosunu tekrar et.",
+          "ipucu": "Bu hafta özellikle dikkat et: Hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 12,
+          "kisaBaslik": "3. ay sonu: Ara ölçüm",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Son dönemin bağlaç tekrarı",
+          "aktarim": "Kişisel hata defterindeki en sık 3 hata",
+          "yazi": "180 kelime: yardımsız anlatı",
+          "senaryo": "3 dk anlatı + 2 dk görüş",
+          "okuma": "B1 seviye ölçüm okuması",
+          "okumaSeviye": "B1",
+          "yeniKart": 5,
+          "olcum": {
+            "tur": "Ara ölçüm",
+            "ayrinti": "3. ay: EF SET + yardımsız yazı ve konuşma, 0. hafta ile kıyas"
+          },
+          "yapi": "Karşılaştırma & Üstünlük (Comparatives & Superlatives)",
+          "gramerIds": [
+            {
+              "id": "comparatives-superlatives",
+              "ad": "Karşılaştırma & Üstünlük (Comparatives & Superlatives)",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Karşılaştırma & Üstünlük (Comparatives & Superlatives) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 180 kelime: yardımsız anlatı. Konuşma: 3 dk anlatı + 2 dk görüş.",
+          "ipucu": "Bu hafta özellikle dikkat et: Kişisel hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 13,
+          "kisaBaslik": "B1+ akıcı kendini ifade",
+          "cando": [
+            "CD1",
+            "CD3"
+          ],
+          "candoMetin": "CD1, CD3",
+          "baglama": "and, but, whereas, in fact, actually",
+          "aktarim": "Konuşmada a/an/the düşürme, in/on/at karışıklığı ve 3. tekil -s atlama",
+          "yazi": "150–170 kelime: Mevcut profilin, günlük sistemin ve 12 aylık C1 hedefin (artikel/edat denetimiyle)",
+          "senaryo": "Yeni bir uluslararası ekipte kendini, projeni ve bakış açını detaylı anlatma (15 dk)",
+          "okuma": "B1/B1+ Modern çalışma alışkanlıkları ve verimlilik metni",
+          "okumaSeviye": "B1",
+          "yeniKart": 10,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E01",
+            "gorev11": "S01E02"
+          },
+          "yapi": "Temel Kipler (can, could, should, must, have to)",
+          "gramerIds": [
+            {
+              "id": "temel-modals",
+              "ad": "Temel Kipler (can, could, should, must, have to)",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Temel Kipler (can, could, should, must, have to) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 150–170 kelime: Mevcut profilin, günlük sistemin ve 12 aylık C1 hedefin (artikel/edat denetimiyle). Konuşma: Yeni bir uluslararası ekipte kendini, projeni ve bakış açını detaylı anlatma (15 dk).",
+          "ipucu": "Bu hafta özellikle dikkat et: Konuşmada a/an/the düşürme, in/on/at karışıklığı ve 3. tekil -s atlama."
+        },
+        {
+          "no": 14,
+          "kisaBaslik": "Geçmiş anlatım keskinliği & kelime çeşitliliği",
+          "cando": [
+            "CD1"
+          ],
+          "candoMetin": "CD1",
+          "baglama": "while, as soon as, meanwhile, eventually",
+          "aktarim": "Past Simple vs Past Continuous seçimi, question tag ve sayılabilen/sayılamayan (much/many/less/fewer)",
+          "yazi": "160–180 kelime: Hayatında/işinde bir dönüm noktası veya zorlu bir problem çözme hikâyesi",
+          "senaryo": "Bir deneyimi sahne sahne anlatma ve dinleyicinin keskin detay sorularını yanıtlama",
+          "okuma": "B1+ Biyografi veya karar alma psikolojisi parçası",
+          "okumaSeviye": "B1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E03",
+            "gorev11": "S01E04"
+          },
+          "yapi": "Present Perfect (have/has + V3) & Past Simple Farkı",
+          "gramerIds": [
+            {
+              "id": "present-perfect",
+              "ad": "Present Perfect (have/has + V3) & Past Simple Farkı",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Present Perfect (have/has + V3) & Past Simple Farkı konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 160–180 kelime: Hayatında/işinde bir dönüm noktası veya zorlu bir problem çözme hikâyesi. Konuşma: Bir deneyimi sahne sahne anlatma ve dinleyicinin keskin detay sorularını yanıtlama.",
+          "ipucu": "Bu hafta özellikle dikkat et: Past Simple vs Past Continuous seçimi, question tag ve sayılabilen/sayılamayan (much/many/less/fewer)."
+        },
+        {
+          "no": 15,
+          "kisaBaslik": "Gelecek, deneyim ve kıyas",
+          "cando": [
+            "CD2",
+            "CD4"
+          ],
+          "candoMetin": "CD2, CD4",
+          "baglama": "compared to, unlike, as a result, therefore",
+          "aktarim": "Present Perfect vs Past Simple, bored/boring ve will/going to/Present Continuous ayrımı",
+          "yazi": "180 kelime: İki teknoloji, şehir veya çalışma modelini gerekçeli karşılaştırma",
+          "senaryo": "Bir arkadaşına veya meslektaşına stratejik tavsiye verme, artı/eksi tartma",
+          "okuma": "B1+/B2 Teknoloji ve yaşam tarzı karşılaştırması",
+          "okumaSeviye": "B1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E05",
+            "gorev11": "S01E06"
+          },
+          "yapi": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites",
+          "gramerIds": [
+            {
+              "id": "zamirler-possessives-reflexives",
+              "ad": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 180 kelime: İki teknoloji, şehir veya çalışma modelini gerekçeli karşılaştırma. Konuşma: Bir arkadaşına veya meslektaşına stratejik tavsiye verme, artı/eksi tartma.",
+          "ipucu": "Bu hafta özellikle dikkat et: Present Perfect vs Past Simple, bored/boring ve will/going to/Present Continuous ayrımı."
+        },
+        {
+          "no": 16,
+          "kisaBaslik": "B1 zaman derinliği, alışkanlıklar",
+          "cando": [
+            "CD1",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD4",
+          "baglama": "ever since, by the time, prior to, consequently",
+          "aktarim": "used to do vs be used to doing, Past Perfect sırası ve fiil sonrası -ing / to seçimi",
+          "yazi": "190–200 kelime: \"Son birkaç yılda alışkanlıklarım ve bakış açım nasıl evrildi?\" süreç analizi",
+          "senaryo": "Uzun vadeli bir dönüşümü, engelleri ve adaptasyon sürecini anlatma + takip soruları",
+          "okuma": "B2 Değişim yönetimi veya kişisel gelişim makalesi",
+          "okumaSeviye": "B2",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E07",
+            "gorev11": "S01E08"
+          },
+          "yapi": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+          "gramerIds": [
+            {
+              "id": "sifati-zarfi-ed-ing",
+              "ad": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+              "seviye": "A2"
+            }
+          ],
+          "amac": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 190–200 kelime: \"Son birkaç yılda alışkanlıklarım ve bakış açım nasıl evrildi?\" süreç analizi. Konuşma: Uzun vadeli bir dönüşümü, engelleri ve adaptasyon sürecini anlatma + takip soruları.",
+          "ipucu": "Bu hafta özellikle dikkat et: used to do vs be used to doing, Past Perfect sırası ve fiil sonrası -ing / to seçimi."
+        },
+        {
+          "no": 17,
+          "kisaBaslik": "B1’den B2’ye köprü",
+          "cando": [
+            "CD2",
+            "CD3"
+          ],
+          "candoMetin": "CD2, CD3",
+          "baglama": "although, however, on the other hand",
+          "aktarim": "zaman kaydırma ve say/tell farkı",
+          "yazi": "190 kelime: Bir röportajı veya görüşmeyi aktarma",
+          "senaryo": "Başkasının fikrini aktarıp kendi yorumunu ekleme",
+          "okuma": "B2 Röportaj / haber analizi",
+          "okumaSeviye": "B2",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E35",
+            "gorev11": "S01E36"
+          },
+          "yapi": "Present Perfect Continuous (have/has been + V-ing)",
+          "gramerIds": [
+            {
+              "id": "present-perfect-continuous",
+              "ad": "Present Perfect Continuous (have/has been + V-ing)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Present Perfect Continuous (have/has been + V-ing) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 190 kelime: Bir röportajı veya görüşmeyi aktarma. Konuşma: Başkasının fikrini aktarıp kendi yorumunu ekleme.",
+          "ipucu": "Bu hafta özellikle dikkat et: zaman kaydırma ve say/tell farkı."
+        },
+        {
+          "no": 18,
+          "kisaBaslik": "Geçmiş çıkarımları & zaman uyumu",
+          "cando": [
+            "CD1",
+            "CD2"
+          ],
+          "candoMetin": "CD1, CD2",
+          "baglama": "presumably, apparently, by then",
+          "aktarim": "must have vs should have anlam ayrımı",
+          "yazi": "200 kelime: Bir başarının veya hatanın nedenlerini analiz etme",
+          "senaryo": "Bir olayın arkasındaki nedenleri tartışma",
+          "okuma": "B2 Gizem / araştırma yazısı",
+          "okumaSeviye": "B2",
+          "yeniKart": 12,
+          "olcum": {
+            "tur": "Hafif kontrol",
+            "ayrinti": "25–30 öğelik aktif kelime kontrolü + 2 dk konuşma"
+          },
+          "dizi": {
+            "gorev5": "S01E37",
+            "gorev11": "S01E38"
+          },
+          "yapi": "Past Perfect (had + V3 — Geçmişin Geçmişi)",
+          "gramerIds": [
+            {
+              "id": "past-perfect",
+              "ad": "Past Perfect (had + V3 — Geçmişin Geçmişi)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Past Perfect (had + V3 — Geçmişin Geçmişi) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 200 kelime: Bir başarının veya hatanın nedenlerini analiz etme. Konuşma: Bir olayın arkasındaki nedenleri tartışma.",
+          "ipucu": "Bu hafta özellikle dikkat et: must have vs should have anlam ayrımı."
+        },
+        {
+          "no": 19,
+          "kisaBaslik": "Geçmiş koşullar & pişmanlıklar",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "if only, otherwise, instead",
+          "aktarim": "would have / had + V3 eşleşmesi",
+          "yazi": "210 kelime: \"Farklı bir karar alsaydım...\" denemesi",
+          "senaryo": "Alternatif senaryolar ve tercihler sohbeti",
+          "okuma": "B2 Karar alma psikolojisi",
+          "okumaSeviye": "B2",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E39",
+            "gorev11": "S01E40"
+          },
+          "yapi": "Gerunds (-ing) & Infinitives (to + V1) — Temel Kurallar",
+          "gramerIds": [
+            {
+              "id": "gerunds-infinitives-temel",
+              "ad": "Gerunds (-ing) & Infinitives (to + V1) — Temel Kurallar",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Gerunds (-ing) & Infinitives (to + V1) — Temel Kurallar konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 210 kelime: \"Farklı bir karar alsaydım...\" denemesi. Konuşma: Alternatif senaryolar ve tercihler sohbeti.",
+          "ipucu": "Bu hafta özellikle dikkat et: would have / had + V3 eşleşmesi."
+        },
+        {
+          "no": 20,
+          "kisaBaslik": "Ettirgen yapı & gelişmiş kıyaslama",
+          "cando": [
+            "CD2",
+            "CD3"
+          ],
+          "candoMetin": "CD2, CD3",
+          "baglama": "whereas, while, the more... the more...",
+          "aktarim": "have something done vs have someone do",
+          "yazi": "215 kelime: Modern hizmetler ve tüketim alışkanlıkları",
+          "senaryo": "İki yaklaşımı derinlemesine kıyaslama",
+          "okuma": "B2 Ekonomi ve yaşam kalitesi",
+          "okumaSeviye": "B2",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E41",
+            "gorev11": "S01E42"
+          },
+          "yapi": "Gerund vs Infinitive: Anlamı Değişen Fiiller",
+          "gramerIds": [
+            {
+              "id": "gerunds-infinitives-anlam",
+              "ad": "Gerund vs Infinitive: Anlamı Değişen Fiiller",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Gerund vs Infinitive: Anlamı Değişen Fiiller konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 215 kelime: Modern hizmetler ve tüketim alışkanlıkları. Konuşma: İki yaklaşımı derinlemesine kıyaslama.",
+          "ipucu": "Bu hafta özellikle dikkat et: have something done vs have someone do."
+        },
+        {
+          "no": 21,
+          "kisaBaslik": "Güçlü bağlaçlar & isim cümlecikleri",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "despite, nevertheless, not only... but also",
+          "aktarim": "despite + isim vs although + cümle",
+          "yazi": "230 kelime: Çift taraflı görüş essay’i (karşı tezle)",
+          "senaryo": "Katılıyorum/katılmıyorum B2 münazarası",
+          "okuma": "B2 Köşe yazısı ve tartışma metni",
+          "okumaSeviye": "B2",
+          "yeniKart": 13,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E43",
+            "gorev11": "S01E44"
+          },
+          "yapi": "Used to / Be used to / Get used to",
+          "gramerIds": [
+            {
+              "id": "used-to-would",
+              "ad": "Used to / Be used to / Get used to",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Used to / Be used to / Get used to konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 230 kelime: Çift taraflı görüş essay’i (karşı tezle). Konuşma: Katılıyorum/katılmıyorum B2 münazarası.",
+          "ipucu": "Bu hafta özellikle dikkat et: despite + isim vs although + cümle."
+        },
+        {
+          "no": 22,
+          "kisaBaslik": "Cümle kısaltma & doğal edat/phrasal verbs",
+          "cando": [
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD3, CD4",
+          "baglama": "in light of, due to, as soon as",
+          "aktarim": "to + V-ing yapıları ve kalıp edatlar",
+          "yazi": "240 kelime: Profesyonel öneri veya değerlendirme yazısı",
+          "senaryo": "İş/akademik senaryoda akıcı problem çözme",
+          "okuma": "B2+ Uzun makale ve özet çıkarma",
+          "okumaSeviye": "B2",
+          "yeniKart": 13,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E45",
+            "gorev11": "S01E46"
+          },
+          "yapi": "Koşul Cümleleri (Zero, First & Second Conditional)",
+          "gramerIds": [
+            {
+              "id": "conditionals-0-1-2",
+              "ad": "Koşul Cümleleri (Zero, First & Second Conditional)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Koşul Cümleleri (Zero, First & Second Conditional) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 240 kelime: Profesyonel öneri veya değerlendirme yazısı. Konuşma: İş/akademik senaryoda akıcı problem çözme.",
+          "ipucu": "Bu hafta özellikle dikkat et: to + V-ing yapıları ve kalıp edatlar."
+        },
+        {
+          "no": 23,
+          "kisaBaslik": "Dönem tekrarı: zayıf yerlerini kapat",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Dönemin bağlaçları",
+          "aktarim": "Hata defterindeki en sık 3 hata",
+          "yazi": "Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır",
+          "senaryo": "Dönemin en zorlandığın senaryosunu tekrar et",
+          "okuma": "Dönemin bir metnini yeniden, hızlı oku",
+          "okumaSeviye": "B2",
+          "yeniKart": 5,
+          "olcum": null,
+          "yapi": "Passive Voice (Edilgen Çatı)",
+          "gramerIds": [
+            {
+              "id": "passive-voice",
+              "ad": "Passive Voice (Edilgen Çatı)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Passive Voice (Edilgen Çatı) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır. Konuşma: Dönemin en zorlandığın senaryosunu tekrar et.",
+          "ipucu": "Bu hafta özellikle dikkat et: Hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 24,
+          "kisaBaslik": "6. ay sonu: Ara ölçüm",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Son dönemin bağlaç tekrarı",
+          "aktarim": "Kişisel hata defterindeki en sık 3 hata",
+          "yazi": "220 kelime: görüş yazısı",
+          "senaryo": "3 dk anlatı + 3 dk tartışma",
+          "okuma": "B2 seviye ölçüm okuması",
+          "okumaSeviye": "B2",
+          "yeniKart": 5,
+          "olcum": {
+            "tur": "Ara ölçüm",
+            "ayrinti": "6. ay: B2 kapısı. EF SET + yardımsız yazı ve konuşma"
+          },
+          "yapi": "Relative Clauses (who, which, that, whose, where)",
+          "gramerIds": [
+            {
+              "id": "relative-clauses",
+              "ad": "Relative Clauses (who, which, that, whose, where)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Relative Clauses (who, which, that, whose, where) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 220 kelime: görüş yazısı. Konuşma: 3 dk anlatı + 3 dk tartışma.",
+          "ipucu": "Bu hafta özellikle dikkat et: Kişisel hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 25,
+          "kisaBaslik": "B1 cümle mimarisi: Koşul, Edilgen & İlgi Cümleleri",
+          "cando": [
+            "CD2",
+            "CD3"
+          ],
+          "candoMetin": "CD2, CD3",
+          "baglama": "provided that, in case, which explains why, furthermore",
+          "aktarim": "remember/stop/try + V-ing vs to V1 anlam kayması ve 2. koşulda would/were kullanımı",
+          "yazi": "200–220 kelime: Bir sürecin/sistemin nasıl işlediğini anlatan nesnel analiz + varsayımsal çözüm önerisi",
+          "senaryo": "Karmaşık bir soruna varsayımsal senaryolarla (\"If we were to...\") çözüm üretme toplantısı",
+          "okuma": "B2 Bilim, tasarım veya ekonomi süreç analizi",
+          "okumaSeviye": "B2",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E09",
+            "gorev11": "S01E10"
+          },
+          "yapi": "Forms of OTHER (another, other, the other, others, the others)",
+          "gramerIds": [
+            {
+              "id": "other-another-forms",
+              "ad": "Forms of OTHER (another, other, the other, others, the others)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Forms of OTHER (another, other, the other, others, the others) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 200–220 kelime: Bir sürecin/sistemin nasıl işlediğini anlatan nesnel analiz + varsayımsal çözüm önerisi. Konuşma: Karmaşık bir soruna varsayımsal senaryolarla (\"If we were to...\") çözüm üretme toplantısı.",
+          "ipucu": "Bu hafta özellikle dikkat et: remember/stop/try + V-ing vs to V1 anlam kayması ve 2. koşulda would/were kullanımı."
+        },
+        {
+          "no": 26,
+          "kisaBaslik": "B2 derinliği: Aktarım, geçmiş çıkarım & zaman uyumu",
+          "cando": [
+            "CD1",
+            "CD3"
+          ],
+          "candoMetin": "CD1, CD3",
+          "baglama": "apparently, presumably, by contrast, once",
+          "aktarim": "should have done (pişmanlık) vs must have done (güçlü çıkarım) ve zaman bağlacı sonrası gelecek kullanmama",
+          "yazi": "220 kelime: Bir olayı/toplantıyı veya haberi aktarırken eleştirel çıkarım ve değerlendirme yapma",
+          "senaryo": "Geçmiş bir proje/karar hakkında ekip değerlendirmesi (ne olmalıydı, neden oldu?)",
+          "okuma": "B2/C1 Araştırma haberi veya iş vakası analizi",
+          "okumaSeviye": "B2",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E13",
+            "gorev11": "S01E14"
+          },
+          "yapi": "Too vs Enough & So...that vs Such...that",
+          "gramerIds": [
+            {
+              "id": "too-enough-so-such",
+              "ad": "Too vs Enough & So...that vs Such...that",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Too vs Enough & So...that vs Such...that konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 220 kelime: Bir olayı/toplantıyı veya haberi aktarırken eleştirel çıkarım ve değerlendirme yapma. Konuşma: Geçmiş bir proje/karar hakkında ekip değerlendirmesi (ne olmalıydı, neden oldu?).",
+          "ipucu": "Bu hafta özellikle dikkat et: should have done (pişmanlık) vs must have done (güçlü çıkarım) ve zaman bağlacı sonrası gelecek kullanmama."
+        },
+        {
+          "no": 27,
+          "kisaBaslik": "Varsayım, pişmanlık, ettirgen yapı",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "had it not been for, the more... the more..., rather than",
+          "aktarim": "Mixed conditional zaman eşleşmesi (geçmiş koşul → bugünkü sonuç), would rather + Past Simple",
+          "yazi": "230 kelime: \"Tarihte veya kariyerimde bir karar farklı olsaydı ne değişirdi?\" analitik kompozisyon",
+          "senaryo": "Alternatif senaryolar, tercihler (would rather) ve stratejik pişmanlık/ders çıkarma sohbeti",
+          "okuma": "B2+/C1 Strateji, psikoloji veya tarih perspektifi yazısı",
+          "okumaSeviye": "B2",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E15",
+            "gorev11": "S01E16"
+          },
+          "yapi": "Soru Yapıları (Subject vs Object Questions) & Dolaylı Sorular",
+          "gramerIds": [
+            {
+              "id": "soru-yapilari-dolayli-sorular",
+              "ad": "Soru Yapıları (Subject vs Object Questions) & Dolaylı Sorular",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Soru Yapıları (Subject vs Object Questions) & Dolaylı Sorular konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 230 kelime: \"Tarihte veya kariyerimde bir karar farklı olsaydı ne değişirdi?\" analitik kompozisyon. Konuşma: Alternatif senaryolar, tercihler (would rather) ve stratejik pişmanlık/ders çıkarma sohbeti.",
+          "ipucu": "Bu hafta özellikle dikkat et: Mixed conditional zaman eşleşmesi (geçmiş koşul → bugünkü sonuç), would rather + Past Simple."
+        },
+        {
+          "no": 28,
+          "kisaBaslik": "Akademik bağlama, karşıt tez & C1 okuma girişi",
+          "cando": [
+            "CD2",
+            "CD3"
+          ],
+          "candoMetin": "CD2, CD3",
+          "baglama": "despite the fact that, albeit, nevertheless, not only... but also",
+          "aktarim": "Despite + isim/V-ing vs Although + tam cümle; Noun Clause içinde soru devriği yapmama",
+          "yazi": "250 kelime: Çift taraflı tartışma essay’i (tez + güçlü karşı tez + çürütme + sentez)",
+          "senaryo": "Yapılandırılmış C1 münazarası: tartışmalı bir konuda nüanslı itiraz ve uzlaşma",
+          "okuma": "C1 Köşe yazısı / eleştirel deneme (yazarın tonu ve iması)",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E17",
+            "gorev11": "S01E18"
+          },
+          "yapi": "Determiners (all, whole, both, either, neither, each, every, none)",
+          "gramerIds": [
+            {
+              "id": "determiners-all-both-each-every",
+              "ad": "Determiners (all, whole, both, either, neither, each, every, none)",
+              "seviye": "B1"
+            }
+          ],
+          "amac": "Determiners (all, whole, both, either, neither, each, every, none) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 250 kelime: Çift taraflı tartışma essay’i (tez + güçlü karşı tez + çürütme + sentez). Konuşma: Yapılandırılmış C1 münazarası: tartışmalı bir konuda nüanslı itiraz ve uzlaşma.",
+          "ipucu": "Bu hafta özellikle dikkat et: Despite + isim/V-ing vs Although + tam cümle; Noun Clause içinde soru devriği yapmama."
+        },
+        {
+          "no": 29,
+          "kisaBaslik": "Cümle sıkıştırma, ileri fiil tuzakları & profesyonel ton",
+          "cando": [
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD3, CD4",
+          "baglama": "with regard to, in light of, coupled with, thereby",
+          "aktarim": "look forward to + V-ing, object to + V-ing ve öznesi eşleşmeyen kısaltma (dangling modifier) hatası",
+          "yazi": "260 kelime: Profesyonel öneri raporu / iş teklifi (kısa, yoğun ve diplomatik üslupla)",
+          "senaryo": "Müzakere, kriz yönetimi veya üst düzey iş görüşmesi canlandırması + doğaçlama sorular",
+          "okuma": "C1 İş stratejisi, politika veya uzun analiz makalesi",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E19",
+            "gorev11": "S01E20"
+          },
+          "yapi": "Reported Speech (Dolaylı Anlatım)",
+          "gramerIds": [
+            {
+              "id": "reported-speech",
+              "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Reported Speech (Dolaylı Anlatım) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 260 kelime: Profesyonel öneri raporu / iş teklifi (kısa, yoğun ve diplomatik üslupla). Konuşma: Müzakere, kriz yönetimi veya üst düzey iş görüşmesi canlandırması + doğaçlama sorular.",
+          "ipucu": "Bu hafta özellikle dikkat et: look forward to + V-ing, object to + V-ing ve öznesi eşleşmeyen kısaltma (dangling modifier) hatası."
+        },
+        {
+          "no": 30,
+          "kisaBaslik": "C1 ustalık yapıları: Vurgu, devrik yapı & akıcı sunum",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD4",
+          "baglama": "not only did..., rarely have..., what stands out is..., by the time",
+          "aktarim": "Inversion’da yardımcı fiilin özne önüne gelmesi ve Participle Clause özne uyumu",
+          "yazi": "280 kelime: İkna edici C1 makalesi (en az 1 inversion, 1 cleft sentence ve 1 participle clause ile)",
+          "senaryo": "4 dk kesintisiz C1 sunum/konuşma + zorlayıcı anlık doğaçlama soru-cevap",
+          "okuma": "C1 Uzun deneme, akademik özet veya dergi makalesi (ima & ton analizi)",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": {
+            "tur": "Hafif kontrol",
+            "ayrinti": "25–30 öğelik aktif kelime kontrolü + 2 dk konuşma"
+          },
+          "dizi": {
+            "gorev5": "S01E21",
+            "gorev11": "S01E22"
+          },
+          "yapi": "Tahmin & Geçmiş Kipleri (must have, might have, can’t have, should have)",
+          "gramerIds": [
+            {
+              "id": "modals-of-deduction",
+              "ad": "Tahmin & Geçmiş Kipleri (must have, might have, can’t have, should have)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Tahmin & Geçmiş Kipleri (must have, might have, can’t have, should have) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 280 kelime: İkna edici C1 makalesi (en az 1 inversion, 1 cleft sentence ve 1 participle clause ile). Konuşma: 4 dk kesintisiz C1 sunum/konuşma + zorlayıcı anlık doğaçlama soru-cevap.",
+          "ipucu": "Bu hafta özellikle dikkat et: Inversion’da yardımcı fiilin özne önüne gelmesi ve Participle Clause özne uyumu."
+        },
+        {
+          "no": 31,
+          "kisaBaslik": "B2→C1 ince hata temizliği: Bağlaçlar & eşli yapılar",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "albeit, notwithstanding, not only... but also",
+          "aktarim": "despite/although, eşli bağlaç özne-fiil uyumu",
+          "yazi": "250 kelime: Güncel bir sorunda tez ve karşı tez analizi",
+          "senaryo": "Nüanslı görüş bildirme ve diplomasi",
+          "okuma": "C1 Köşe yazısı (eleştirel okuma)",
+          "okumaSeviye": "C1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E01",
+            "gorev11": "S01E02"
+          },
+          "yapi": "Third & Mixed Conditionals (Geçmiş Koşullar)",
+          "gramerIds": [
+            {
+              "id": "third-mixed-conditionals",
+              "ad": "Third & Mixed Conditionals (Geçmiş Koşullar)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Third & Mixed Conditionals (Geçmiş Koşullar) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 250 kelime: Güncel bir sorunda tez ve karşı tez analizi. Konuşma: Nüanslı görüş bildirme ve diplomasi.",
+          "ipucu": "Bu hafta özellikle dikkat et: despite/although, eşli bağlaç özne-fiil uyumu."
+        },
+        {
+          "no": 32,
+          "kisaBaslik": "Cümle yoğunluğu: Kısaltmalar & isim cümlecikleri",
+          "cando": [
+            "CD3"
+          ],
+          "candoMetin": "CD3",
+          "baglama": "what remains unclear is, thereby",
+          "aktarim": "dangling modifier ve noun clause söz dizimi",
+          "yazi": "260 kelime: Karmaşık bir konuyu net ve yoğun özetleme",
+          "senaryo": "Bir makale/rapor üzerine soru-cevap tartışması",
+          "okuma": "C1 Akademik inceleme metni",
+          "okumaSeviye": "C1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E03",
+            "gorev11": "S01E04"
+          },
+          "yapi": "Wish / If only & Would rather",
+          "gramerIds": [
+            {
+              "id": "wish-if-only",
+              "ad": "Wish / If only & Would rather",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Wish / If only & Would rather konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 260 kelime: Karmaşık bir konuyu net ve yoğun özetleme. Konuşma: Bir makale/rapor üzerine soru-cevap tartışması.",
+          "ipucu": "Bu hafta özellikle dikkat et: dangling modifier ve noun clause söz dizimi."
+        },
+        {
+          "no": 33,
+          "kisaBaslik": "İleri fiil tuzakları, kalıp edatlar & phrasal nüansları",
+          "cando": [
+            "CD1",
+            "CD3"
+          ],
+          "candoMetin": "CD1, CD3",
+          "baglama": "in light of, with a view to + V-ing",
+          "aktarim": "to + V-ing yapıları ve resmi/gündelik phrasal eşleşmesi",
+          "yazi": "270 kelime: Profesyonel eleştiri / öneri mektubu",
+          "senaryo": "Doğal phrasal verbs ile akıcı iş/sosyal diyalog",
+          "okuma": "C1 Kültür ve iletişim makalesi",
+          "okumaSeviye": "C1",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E05",
+            "gorev11": "S01E06"
+          },
+          "yapi": "Causatives (have / get something done — Ettirgen Çatı)",
+          "gramerIds": [
+            {
+              "id": "causatives",
+              "ad": "Causatives (have / get something done — Ettirgen Çatı)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Causatives (have / get something done — Ettirgen Çatı) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 270 kelime: Profesyonel eleştiri / öneri mektubu. Konuşma: Doğal phrasal verbs ile akıcı iş/sosyal diyalog.",
+          "ipucu": "Bu hafta özellikle dikkat et: to + V-ing yapıları ve resmi/gündelik phrasal eşleşmesi."
+        },
+        {
+          "no": 34,
+          "kisaBaslik": "Hipotez, pişmanlık",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "had it not been for, were we to",
+          "aktarim": "koşulda if düşürme (inverted conditionals)",
+          "yazi": "280 kelime: Karşı-olgusal (counterfactual) tarih veya iş analizi",
+          "senaryo": "Varsayımsal kriz yönetimi tartışması",
+          "okuma": "C1 Politika ve karar bilimi metni",
+          "okumaSeviye": "C1",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E07",
+            "gorev11": "S01E08"
+          },
+          "yapi": "Bağlaçlar (Although, Despite, However, Unless, Whereas)",
+          "gramerIds": [
+            {
+              "id": "baglaclar-linkers",
+              "ad": "Bağlaçlar (Although, Despite, However, Unless, Whereas)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Bağlaçlar (Although, Despite, However, Unless, Whereas) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 280 kelime: Karşı-olgusal (counterfactual) tarih veya iş analizi. Konuşma: Varsayımsal kriz yönetimi tartışması.",
+          "ipucu": "Bu hafta özellikle dikkat et: koşulda if düşürme (inverted conditionals)."
+        },
+        {
+          "no": 35,
+          "kisaBaslik": "Dönem tekrarı: zayıf yerlerini kapat",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Dönemin bağlaçları",
+          "aktarim": "Hata defterindeki en sık 3 hata",
+          "yazi": "Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır",
+          "senaryo": "Dönemin en zorlandığın senaryosunu tekrar et",
+          "okuma": "Dönemin bir metnini yeniden, hızlı oku",
+          "okumaSeviye": "C1",
+          "yeniKart": 5,
+          "olcum": null,
+          "yapi": "Past Perfect Continuous (had been + V-ing)",
+          "gramerIds": [
+            {
+              "id": "past-perfect-continuous",
+              "ad": "Past Perfect Continuous (had been + V-ing)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Past Perfect Continuous (had been + V-ing) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır. Konuşma: Dönemin en zorlandığın senaryosunu tekrar et.",
+          "ipucu": "Bu hafta özellikle dikkat et: Hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 36,
+          "kisaBaslik": "9. ay sonu: Ara ölçüm",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Son dönemin bağlaç tekrarı",
+          "aktarim": "Kişisel hata defterindeki en sık 3 hata",
+          "yazi": "250 kelime: karşıt görüşlü essay",
+          "senaryo": "4 dk argüman + takip soruları",
+          "okuma": "C1 seviye ölçüm okuması",
+          "okumaSeviye": "C1",
+          "yeniKart": 5,
+          "olcum": {
+            "tur": "Ara ölçüm",
+            "ayrinti": "9. ay: C1 yolunda. EF SET + yardımsız yazı ve konuşma"
+          },
+          "yapi": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar)",
+          "gramerIds": [
+            {
+              "id": "gelismis-karsilastirma",
+              "ad": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 250 kelime: karşıt görüşlü essay. Konuşma: 4 dk argüman + takip soruları.",
+          "ipucu": "Bu hafta özellikle dikkat et: Kişisel hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 37,
+          "kisaBaslik": "Participle Clauses ile akıcı üslup",
+          "cando": [
+            "CD1",
+            "CD3"
+          ],
+          "candoMetin": "CD1, CD3",
+          "baglama": "having considered, given that, broadly speaking",
+          "aktarim": "yan cümle ve ana cümle özne eşleşmesi",
+          "yazi": "290 kelime: Uzun soluklu vaka anlatısı ve analiz",
+          "senaryo": "Kesintisiz 3 dk hikâye anlatımı + yorum",
+          "okuma": "C1 Uzun anlatısal gazetecilik parçası",
+          "okumaSeviye": "C1",
+          "yeniKart": 14,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E09",
+            "gorev11": "S01E10"
+          },
+          "yapi": "Noun Clauses (İsim Cümlecikleri: that, whether, what, -ever)",
+          "gramerIds": [
+            {
+              "id": "noun-clauses",
+              "ad": "Noun Clauses (İsim Cümlecikleri: that, whether, what, -ever)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Noun Clauses (İsim Cümlecikleri: that, whether, what, -ever) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 290 kelime: Uzun soluklu vaka anlatısı ve analiz. Konuşma: Kesintisiz 3 dk hikâye anlatımı + yorum.",
+          "ipucu": "Bu hafta özellikle dikkat et: yan cümle ve ana cümle özne eşleşmesi."
+        },
+        {
+          "no": 38,
+          "kisaBaslik": "Retorik güç: Inversion (Devrik Vurgu)",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "seldom, rarely, under no circumstances, only then",
+          "aktarim": "yardımcı fiil + özne sırası ve doğal dozaj",
+          "yazi": "300 kelime: İkna edici köşe yazısı / manifesto",
+          "senaryo": "Güçlü açılış ve kapanışla münazara",
+          "okuma": "C1 Retorik ve liderlik konuşmaları",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E11",
+            "gorev11": "S01E12"
+          },
+          "yapi": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması)",
+          "gramerIds": [
+            {
+              "id": "relative-reduction",
+              "ad": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 300 kelime: İkna edici köşe yazısı / manifesto. Konuşma: Güçlü açılış ve kapanışla münazara.",
+          "ipucu": "Bu hafta özellikle dikkat et: yardımcı fiil + özne sırası ve doğal dozaj."
+        },
+        {
+          "no": 39,
+          "kisaBaslik": "Odak ve vurgu: Cleft Sentences & zaman ufku",
+          "cando": [
+            "CD2",
+            "CD4"
+          ],
+          "candoMetin": "CD2, CD4",
+          "baglama": "what strikes me most is, by the time",
+          "aktarim": "bilgi vurgusunu doğru öğeye yerleştirme",
+          "yazi": "300 kelime: 10 yıllık sektör/teknoloji öngörü raporu",
+          "senaryo": "Gelecek trendleri üzerine panel simülasyonu",
+          "okuma": "C1 Fütürizm ve teknoloji makalesi",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E13",
+            "gorev11": "S01E14"
+          },
+          "yapi": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri",
+          "gramerIds": [
+            {
+              "id": "gerund-infinitive-ileri",
+              "ad": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 300 kelime: 10 yıllık sektör/teknoloji öngörü raporu. Konuşma: Gelecek trendleri üzerine panel simülasyonu.",
+          "ipucu": "Bu hafta özellikle dikkat et: bilgi vurgusunu doğru öğeye yerleştirme."
+        },
+        {
+          "no": 40,
+          "kisaBaslik": "Sıkıştırma, gönderim & söylem akışı",
+          "cando": [
+            "CD3"
+          ],
+          "candoMetin": "CD3",
+          "baglama": "as does, nor is it, far from being",
+          "aktarim": "paralel yapı ve gereksiz tekrarı atma (ellipsis)",
+          "yazi": "320 kelime: İki farklı makalenin karşılaştırmalı sentezi",
+          "senaryo": "Karşılıklı fikir geliştirme ve ekleme sohbeti",
+          "okuma": "C1/C2 Karşılaştırmalı edebiyat / bilim metni",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E17",
+            "gorev11": "S01E18"
+          },
+          "yapi": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı",
+          "gramerIds": [
+            {
+              "id": "dependent-prepositions-phrasals",
+              "ad": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 320 kelime: İki farklı makalenin karşılaştırmalı sentezi. Konuşma: Karşılıklı fikir geliştirme ve ekleme sohbeti.",
+          "ipucu": "Bu hafta özellikle dikkat et: paralel yapı ve gereksiz tekrarı atma (ellipsis)."
+        },
+        {
+          "no": 41,
+          "kisaBaslik": "Hedging, mesafe dili & akademik nesnellik",
+          "cando": [
+            "CD2",
+            "CD3"
+          ],
+          "candoMetin": "CD2, CD3",
+          "baglama": "it could be argued that, to some extent, ostensibly",
+          "aktarim": "kesin/agresif ifadeleri bilimsel ölçülülüğe çekme",
+          "yazi": "330 kelime: Kanıta dayalı eleştirel değerlendirme (review)",
+          "senaryo": "Akademik/profesyonel savunma ve ihtiyatlı yanıtlar",
+          "okuma": "C1/C2 Hakemli makale özeti ve tartışma bölümü",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E19",
+            "gorev11": "S01E20"
+          },
+          "yapi": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also)",
+          "gramerIds": [
+            {
+              "id": "paired-conjunctions",
+              "ad": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 330 kelime: Kanıta dayalı eleştirel değerlendirme (review). Konuşma: Akademik/profesyonel savunma ve ihtiyatlı yanıtlar.",
+          "ipucu": "Bu hafta özellikle dikkat et: kesin/agresif ifadeleri bilimsel ölçülülüğe çekme."
+        },
+        {
+          "no": 42,
+          "kisaBaslik": "Ton değişimi (Register Shifting): Gündelik ↔ Diplomatik ↔ Akademik",
+          "cando": [
+            "CD3"
+          ],
+          "candoMetin": "CD3",
+          "baglama": "with all due respect, putting it mildly, in layman’s terms",
+          "aktarim": "aynı fikri 3 farklı kitleye uygun dilde ifade etme",
+          "yazi": "320 kelime: Aynı krizi hem ekibe (samimi) hem yönetim kuruluna (resmî) yazma",
+          "senaryo": "Zor müşteri / yönetim kurulu diplomatik müzakeresi",
+          "okuma": "C1/C2 Diplomasi ve stratejik iletişim metni",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": {
+            "tur": "Hafif kontrol",
+            "ayrinti": "25–30 öğelik aktif kelime kontrolü + 2 dk konuşma"
+          },
+          "dizi": {
+            "gorev5": "S01E21",
+            "gorev11": "S01E22"
+          },
+          "yapi": "Zaman Bağlaçları & Zaman Uyumu (Adverb Clauses of Time)",
+          "gramerIds": [
+            {
+              "id": "zaman-baglaclari-uyumu",
+              "ad": "Zaman Bağlaçları & Zaman Uyumu (Adverb Clauses of Time)",
+              "seviye": "B2"
+            }
+          ],
+          "amac": "Zaman Bağlaçları & Zaman Uyumu (Adverb Clauses of Time) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 320 kelime: Aynı krizi hem ekibe (samimi) hem yönetim kuruluna (resmî) yazma. Konuşma: Zor müşteri / yönetim kurulu diplomatik müzakeresi.",
+          "ipucu": "Bu hafta özellikle dikkat et: aynı fikri 3 farklı kitleye uygun dilde ifade etme."
+        },
+        {
+          "no": 43,
+          "kisaBaslik": "Deyimler, metaforlar",
+          "cando": [
+            "CD1",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD4",
+          "baglama": "by and large, a double-edged sword, in the wake of",
+          "aktarim": "deyimleri zorlama değil doğal bağlamda kullanma",
+          "yazi": "340 kelime: Kültürel fenomen veya kitap/film eleştirisi",
+          "senaryo": "Mizah, ironi ve alt metin içeren doğal sohbet",
+          "okuma": "C1/C2 Deneme ve kültür eleştirisi",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E23",
+            "gorev11": "S01E24"
+          },
+          "yapi": "Participle Clauses (Kısaltılmış Cümlecikler: V-ing / V3 / Having V3)",
+          "gramerIds": [
+            {
+              "id": "participle-clauses",
+              "ad": "Participle Clauses (Kısaltılmış Cümlecikler: V-ing / V3 / Having V3)",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Participle Clauses (Kısaltılmış Cümlecikler: V-ing / V3 / Having V3) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 340 kelime: Kültürel fenomen veya kitap/film eleştirisi. Konuşma: Mizah, ironi ve alt metin içeren doğal sohbet.",
+          "ipucu": "Bu hafta özellikle dikkat et: deyimleri zorlama değil doğal bağlamda kullanma."
+        },
+        {
+          "no": 44,
+          "kisaBaslik": "Uzun argüman mimarisi & karşı-argüman çürütme",
+          "cando": [
+            "CD2"
+          ],
+          "candoMetin": "CD2",
+          "baglama": "granted that, seductive though it may seem, conversely",
+          "aktarim": "paragraf içi tutarlılık (cohesion) ve akış",
+          "yazi": "350 kelime: Karmaşık etik/toplumsal ikilemde pozisyon makalesi",
+          "senaryo": "Şeytanın avukatı (devil’s advocate) canlı münazarası",
+          "okuma": "C1/C2 Felsefe, etik veya kamu politikası makalesi",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E25",
+            "gorev11": "S01E26"
+          },
+          "yapi": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
+          "gramerIds": [
+            {
+              "id": "inversion",
+              "ad": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Inversion (Devrik Vurgu: Never have I..., Not only did...) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 350 kelime: Karmaşık etik/toplumsal ikilemde pozisyon makalesi. Konuşma: Şeytanın avukatı (devil’s advocate) canlı münazarası.",
+          "ipucu": "Bu hafta özellikle dikkat et: paragraf içi tutarlılık (cohesion) ve akış."
+        },
+        {
+          "no": 45,
+          "kisaBaslik": "Alt metin, ironi ve hızlı sentez okuma",
+          "cando": [
+            "CD4"
+          ],
+          "candoMetin": "CD4",
+          "baglama": "tellingly, subtly implying, beneath the surface",
+          "aktarim": "yazarın açıkça söylemediği varsayımı yakalama",
+          "yazi": "360 kelime: Bir makalenin gizli varsayımlarını eleştiren yanıt yazısı",
+          "senaryo": "Podcast/konuşma sonrası anlık 4 dk eleştirel özet",
+          "okuma": "C1/C2 Satirik/eleştirel uzun deneme",
+          "okumaSeviye": "C1",
+          "yeniKart": 15,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E27",
+            "gorev11": "S01E28"
+          },
+          "yapi": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+          "gramerIds": [
+            {
+              "id": "cleft-sentences",
+              "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 360 kelime: Bir makalenin gizli varsayımlarını eleştiren yanıt yazısı. Konuşma: Podcast/konuşma sonrası anlık 4 dk eleştirel özet.",
+          "ipucu": "Bu hafta özellikle dikkat et: yazarın açıkça söylemediği varsayımı yakalama."
+        },
+        {
+          "no": 46,
+          "kisaBaslik": "Doğaçlama ustalık, hikâyeleme ve hızlı ikna",
+          "cando": [
+            "CD1",
+            "CD2"
+          ],
+          "candoMetin": "CD1, CD2",
+          "baglama": "to cut a long story short, that being said, all things considered",
+          "aktarim": "hazırlıksız konuşmada yapıyı bozmadan akıcılık",
+          "yazi": "380 kelime: Özgün fikir yazısı (yayına hazır üslup)",
+          "senaryo": "5 dk hazırlıksız sunum + yoğun çapraz sorgu",
+          "okuma": "C1/C2 TED / uzun konferans çözümlemesi",
+          "okumaSeviye": "C1",
+          "yeniKart": 12,
+          "olcum": null,
+          "dizi": {
+            "gorev5": "S01E29",
+            "gorev11": "S01E30"
+          },
+          "yapi": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
+          "gramerIds": [
+            {
+              "id": "future-perfect-continuous",
+              "ad": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Future Continuous & Future Perfect (will be V-ing / will have V3) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 380 kelime: Özgün fikir yazısı (yayına hazır üslup). Konuşma: 5 dk hazırlıksız sunum + yoğun çapraz sorgu.",
+          "ipucu": "Bu hafta özellikle dikkat et: hazırlıksız konuşmada yapıyı bozmadan akıcılık."
+        },
+        {
+          "no": 47,
+          "kisaBaslik": "Dönem tekrarı: zayıf yerlerini kapat",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Dönemin bağlaçları",
+          "aktarim": "Hata defterindeki en sık 3 hata",
+          "yazi": "Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır",
+          "senaryo": "Dönemin en zorlandığın senaryosunu tekrar et",
+          "okuma": "Dönemin bir metnini yeniden, hızlı oku",
+          "okumaSeviye": "C1",
+          "yeniKart": 5,
+          "olcum": null,
+          "yapi": "Subjunctive (suggest that he BE) & It’s high time we LEFT",
+          "gramerIds": [
+            {
+              "id": "subjunctive-high-time",
+              "ad": "Subjunctive (suggest that he BE) & It’s high time we LEFT",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Subjunctive (suggest that he BE) & It’s high time we LEFT konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: Dönemin bir yazısını baştan yaz ve eskisiyle karşılaştır. Konuşma: Dönemin en zorlandığın senaryosunu tekrar et.",
+          "ipucu": "Bu hafta özellikle dikkat et: Hata defterindeki en sık 3 hata."
+        },
+        {
+          "no": 48,
+          "kisaBaslik": "12. ay sonu: Final ölçüm",
+          "cando": [
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4"
+          ],
+          "candoMetin": "CD1, CD2, CD3, CD4",
+          "baglama": "Son dönemin bağlaç tekrarı",
+          "aktarim": "Kişisel hata defterindeki en sık 3 hata",
+          "yazi": "300 kelime: C1 essay",
+          "senaryo": "3 dk anlatı + 5 dk tartışma",
+          "okuma": "C1 seviye ölçüm okuması",
+          "okumaSeviye": "C1",
+          "yeniKart": 5,
+          "olcum": {
+            "tur": "Final ölçüm",
+            "ayrinti": "12. ay: 4 C1 can-do görevi + EF SET + 0. hafta ile kıyas"
+          },
+          "yapi": "Zarf Cümleciği Kısaltması & So do I / Neither do I",
+          "gramerIds": [
+            {
+              "id": "adverbial-reduction-so-neither",
+              "ad": "Zarf Cümleciği Kısaltması & So do I / Neither do I",
+              "seviye": "C1"
+            }
+          ],
+          "amac": "Zarf Cümleciği Kısaltması & So do I / Neither do I konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
+          "kazanim": "Yazı: 300 kelime: C1 essay. Konuşma: 3 dk anlatı + 5 dk tartışma.",
+          "ipucu": "Bu hafta özellikle dikkat et: Kişisel hata defterindeki en sık 3 hata."
+        }
+      ],
+      "sonrakiDonem": [
+        {
+          "ay": "Sonraki Adım 1",
+          "baslik": "İleri Seviye Ustalık (B2 → C2 · 4 Ay)",
+          "yapilar": "Retorik, hedging, ironi, register shifting ve C2 üslup",
+          "baglama": "İleri söylem işaretçileri",
+          "hedef": "C1’i doğal ana dil akıcılığına ve C2 derinliğine taşımak."
+        }
+      ]
+    },
+    {
       "id": "a1-b2",
       "ad": "Sıfırdan İleriye",
       "kisaAd": "A1 → B2 (6 Ay)",

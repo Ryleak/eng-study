@@ -400,12 +400,12 @@ test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler ge�
 });
 
 // ---- Çoklu Yol Haritası Kataloğu (9 Program) ----
-test('haritalar.json: 9 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 48/48 tam gramer kapsamı', () => {
+test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 48/48 tam gramer kapsamı', () => {
   const hv = JSON.parse(oku('site/veri/haritalar.json'));
   const gramerIdler = new Set(gramer.konular.map((k) => k.id));
-  assert.equal(hv.haritalar.length, 9);
+  assert.equal(hv.haritalar.length, 10);
 
-  const beklenenIdler = ['b1-c1', 'a1-b2', 'b2-c2', 'a2-b1', 'is-b1-c1', 'konusma-8h', 'ilkokul-6ay', 'ortaokul-6ay', 'lise-6ay'];
+  const beklenenIdler = ['b1-c1', 'b1-c1-12ay', 'a1-b2', 'b2-c2', 'a2-b1', 'is-b1-c1', 'konusma-8h', 'ilkokul-6ay', 'ortaokul-6ay', 'lise-6ay'];
   for (const id of beklenenIdler) {
     assert.ok(hv.haritalar.some((h) => h.id === id), `eksik harita: ${id}`);
   }

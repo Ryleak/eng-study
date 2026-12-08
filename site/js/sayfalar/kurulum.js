@@ -1,6 +1,6 @@
 // Yol haritası seçim ve ilk kurulum ekranı (#secim ve ilk açılış).
 // İlk açılışta 3 adımlı sihirbaz: (1) kimin için, (2) hedef ve seviye, (3) önerilen program +
-// gramer modu + başlangıç tarihi. 9 programın tam listesi "Tüm programlar" altında katlanır durur.
+// gramer modu + başlangıç tarihi. 10 programın tam listesi "Tüm programlar" altında katlanır durur.
 // Yol haritası değiştirirken doğrudan 3. adımdan (mevcut harita seçili) açılır.
 
 import { kacir } from '../lib/md.js';
@@ -24,6 +24,7 @@ export const HEDEF_SECENEKLERI = [
   { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1–A2 · 6 ayda bağımsız B2', harita: 'a1-b2' },
   { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
   { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
+  { id: 'b1-yil', ad: 'Orta seviyedeyim, bir yılda C1 hedefliyorum', alt: 'B1 · 48 hafta, haftada 1 gramer konusu', harita: 'b1-c1-12ay' },
   { id: 'b2', ad: 'İleri seviyedeyim, ustalaşmak istiyorum', alt: 'B2+ · retorik, üslup, C1–C2', harita: 'b2-c2' },
   { id: 'is', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
   { id: 'konusma', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
@@ -86,7 +87,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
           <h1 class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</h1>
           <p class="alt-yazi">${adim === 3
             ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Bugün</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
-            : 'Birkaç soruyla sana uygun programı önerelim. Sonunda istersen 9 programın hepsine de bakabilirsin.'}</p>
+            : 'Birkaç soruyla sana uygun programı önerelim. Sonunda istersen 10 programın hepsine de bakabilirsin.'}</p>
         </div>
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
       </div>
