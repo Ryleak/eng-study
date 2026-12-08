@@ -476,7 +476,7 @@ export function kaynaklarCiz(kok, baglam) {
       <div class="kart-baslik">
         <div>
           <h1 class="sayfa-baslik">🎬 Dizi Seçimi &amp; Kendi Dizini Ekle</h1>
-          <p class="alt-yazi">Tek bir diziye bağlı kalmak zorunda değilsin! Aşağıdan sevdiğin diziyi seç, kendi izlediğin diziyi ekle ya da her haftaya farklı bir dizi &amp; bölüm ata. Seçimin <strong>Dashboard</strong> ve <strong>Haftalar</strong> sayfalarına otomatik yansır.</p>
+          <p class="alt-yazi">Tek bir diziye bağlı kalmak zorunda değilsin! Aşağıdan sevdiğin diziyi seç, kendi izlediğin diziyi ekle ya da her haftaya farklı bir dizi &amp; bölüm ata. Seçimin <strong>Bugün</strong> ve <strong>Haftalar</strong> sayfalarına otomatik yansır.</p>
         </div>
         <button type="button" class="btn ${yeniDiziAcik ? 'ince' : 'birincil'}" id="yeni-dizi-ac">
           ${yeniDiziAcik ? 'Formu kapat' : '+ Yeni Dizi Ekle'}
@@ -876,7 +876,7 @@ export function rehberCiz(kok, baglam) {
       <div class="hafta-ozet-kutu">
         <div class="ho-etiket">1. Günlük Düzen</div>
         <div class="ho-deger">Her gün ~10 dk Kart + Günün Görevi</div>
-        <div class="ho-alt">Sabah veya akşam fark etmez. Dashboard’ı aç, günlük kelime kartlarını bitir ve o günün görevlerini yap.</div>
+        <div class="ho-alt">Sabah veya akşam fark etmez. Bugün sayfasını aç, günlük kelime kartlarını bitir ve o günün görevlerini yap.</div>
       </div>
       <div class="hafta-ozet-kutu">
         <div class="ho-etiket">2. Kötü / Yoğun Gün</div>

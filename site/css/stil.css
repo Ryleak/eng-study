@@ -2998,3 +2998,11 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
   .gorev-tik { position: relative; }
   .gorev-tik::after { content: ''; position: absolute; inset: -9px; }
 }
+
+/* Görev satırındaki doğrudan "Başla" düğmesi */
+.gorev-basla { flex-shrink: 0; white-space: nowrap; }
+.gorev-kart.bitti .gorev-basla { display: none; }
+@media (max-width: 480px) {
+  .gorev-ust { gap: 10px; padding: 14px; }
+  .gorev-basla { padding: 0 12px; }
+}

@@ -245,6 +245,8 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   const kayitAlanlari = (planHaftasi === 0 ? plan.hafta0.kayitlar : plan.kayitlar)[String(g.id)] || [];
   const baglar = gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi, harita);
   const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum);
+  // Satırdaki "Başla": görevin ilk site içi bağlantısı, yoksa dış bağlantısı
+  const hedef = baglar.find((b) => !b.dis) || baglar.find((b) => b.dis) || null;
 
   const kart = document.createElement('article');
   kart.className = `gorev-kart${bitti ? ' bitti' : ''}`;
@@ -266,6 +268,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
           ${bitti ? `<span class="hap ok">Bitti · ${tarihGoster(hd.yapilan[g.id])}</span>` : ''}
         </div>
       </div>
+      ${hedef && !bitti ? `<a class="btn ince birincil gorev-basla" href="${kacir(hedef.url)}"${hedef.dis ? ' target="_blank" rel="noopener noreferrer"' : ''} title="${kacir(hedef.ad)}">Başla ${hedef.dis ? '↗' : '→'}</a>` : ''}
       <button type="button" class="gorev-ac-btn" aria-expanded="${acik}" aria-label="Ayrıntıları aç">${acik ? '▴' : '▾'}</button>
     </div>
     <div class="gorev-govde"${acik ? '' : ' hidden'}>
@@ -783,33 +786,42 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         <a href="#ayarlar" class="btn ince">Tarihi değiştir</a>
       </div>
     `;
+    // Program başlamadan da "Bugün": Hafta 0 hazırlık görevleri doğrudan işaretlenir ve başlatılır
+    const kalanH0 = plan.hafta0.gorevler.filter((g) => !gosterHd.yapilan[g.id]);
+    const biteH0 = plan.hafta0.gorevler.filter((g) => gosterHd.yapilan[g.id]);
+    const h0Dk = kalanH0.reduce((t, g) => t + (Number(g.dk) || 0), 0);
+    const bugunBaslik = document.createElement('div');
+    bugunBaslik.className = 'bugun-baslik';
+    bugunBaslik.innerHTML = `
+      <h1 class="sayfa-baslik">Bugün</h1>
+      <span class="kucuk-yazi">${plan.gunAdlari[haftaGunu(tarih)]} · ${tarihGoster(tarih)} · <strong>${kalanH0.length ? `Hafta 0 hazırlığı: ${kalanH0.length} görev · ~${h0Dk} dk` : 'Hafta 0 hazırlığı bitti'}</strong></span>
+    `;
+    sol.appendChild(bugunBaslik);
+    if (kalanH0.length) {
+      sol.appendChild(siradakiGorevKarti({ g: kalanH0[0], baglam, haftaBilgi: null, etiket: '', toplam: kalanH0.length }));
+    }
+    for (const g of [...kalanH0, ...biteH0]) {
+      const gKart = gorevKartiOlustur({
+        g,
+        baglam,
+        takvimHaftasi: 0,
+        planHaftasi: 0,
+        tarih,
+        haftaBilgi: null,
+        kaynakEtiketi: '',
+        acik: false,
+      });
+      gKart.dataset.gorevId = String(g.id);
+      sol.appendChild(gKart);
+    }
+    // Program bilgisi bugünün altında
+    hero.classList.remove('hero');
+    hero.querySelector('h1').outerHTML = `<h2 style="margin-top:6px">Program ${tarihGoster(durum.ayar.hafta0Pazartesi || plan.pilot.hafta0Pazartesi)} tarihinde başlıyor</h2>`;
     sol.appendChild(hero);
-    sol.appendChild(modulHubOlustur(ist));
 
     const sag = document.createElement('div');
     sag.className = 'sutun-yigin yapiskan';
 
-    const h0Ozet = document.createElement('section');
-    h0Ozet.className = 'kart';
-    h0Ozet.innerHTML = `
-      <div class="kart-baslik" style="margin-bottom:8px">
-        <div>
-          <h2>Hafta 00 kontrol listesi</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Başlamadan önce tamamlanacak ${plan.hafta0.gorevler.length} adım:</p>
-        </div>
-        <span class="hap${haftaBitme.biten === haftaBitme.toplam ? ' ok' : ' mavi'}">${haftaBitme.biten}/${haftaBitme.toplam}</span>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:8px">
-        ${plan.hafta0.gorevler.map((g) => {
-          const ok = !!gosterHd.yapilan[g.id];
-          return `<a href="#hafta/0" class="taban-oge${ok ? ' tamam' : ''}" style="min-height:46px;padding:10px 12px">
-            <span>${ok ? '✅' : '⬜'}</span>
-            <span><span class="taban-ad" style="font-size:14px">${kacir(g.ad)}</span><span class="taban-alt">${plan.gunKisa[g.gun]} · ~${g.dk} dk</span></span>
-          </a>`;
-        }).join('')}
-      </div>
-    `;
-    sag.appendChild(h0Ozet);
     sag.appendChild(candoOzetKarti(haftalarVeri, ist.sonCando));
 
     iz.appendChild(sol);
@@ -958,7 +970,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
           tarih,
           haftaBilgi,
           kaynakEtiketi: etiket,
-          acik: oneri.liste.length <= 2,
+          acik: false,
         });
         gKart.dataset.gorevId = String(g.id);
         sol.appendChild(gKart);

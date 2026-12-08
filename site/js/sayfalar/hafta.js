@@ -322,7 +322,7 @@ export function haftaCiz(kok, baglam, param) {
               tarih: gunTarih,
               haftaBilgi,
               kaynakEtiketi: plan.gunKisa[g.gun],
-              acik: seciliGun !== 'hepsi',
+              acik: false,
             })
           );
         }

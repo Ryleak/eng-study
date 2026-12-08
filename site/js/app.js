@@ -353,7 +353,7 @@ async function baslat() {
   });
 
   const SAYFA_BASLIK = {
-    bugun: 'Dashboard',
+    bugun: 'Bugün',
     hafta: 'Haftalar',
     yol: 'Yol haritası',
     secim: 'Yol haritası seçimi',
