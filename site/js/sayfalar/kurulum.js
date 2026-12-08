@@ -85,7 +85,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
           <span class="hap mavi">${ilkAcilis ? 'Hoş geldin · İlk Kurulum' : 'Yol Haritası Değiştir'} · Adım ${adim}/3</span>
           <h1 class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</h1>
           <p class="alt-yazi">${adim === 3
-            ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Dashboard</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
+            ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Bugün</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
             : 'Birkaç soruyla sana uygun programı önerelim. Sonunda istersen 9 programın hepsine de bakabilirsin.'}</p>
         </div>
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
