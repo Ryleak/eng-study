@@ -6,6 +6,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bolum, tablolar, nesneler, sade, hucreler } from '../site/js/lib/mdtablo.js';
 import { uret, taramaUret, havuzUret } from '../scripts/plan-uret.mjs';
+import { KIM_SECENEKLERI, HEDEF_SECENEKLERI } from '../site/js/sayfalar/kurulum.js';
 
 const KOK = join(dirname(fileURLToPath(import.meta.url)), '..');
 const oku = (y) => readFileSync(join(KOK, y), 'utf8');
@@ -490,4 +491,12 @@ test('konusma.json: Shadowing (24), Refleks (40+40+20), Telaffuz (12) ve 4/3/2 (
   assert.ok(Array.isArray(kn.akicilik?.konular432) && kn.akicilik.konular432.length >= 12);
   assert.ok(Array.isArray(kn.akicilik?.senaryoAnaliz) && kn.akicilik.senaryoAnaliz.length >= 6);
   assert.equal(kn.akicilik?.rubrikOlcutleri?.length, 5);
+});
+
+test('kurulum sihirbazı: her cevap var olan bir yol haritasına bağlanır', () => {
+  const ids = new Set(JSON.parse(oku('site/veri/haritalar.json')).haritalar.map((h) => h.id));
+  for (const o of KIM_SECENEKLERI) if (o.harita) assert.ok(ids.has(o.harita), `${o.id} -> ${o.harita}`);
+  for (const o of HEDEF_SECENEKLERI) assert.ok(ids.has(o.harita), `${o.id} -> ${o.harita}`);
+  // yetişkin dışındaki her seçenek doğrudan haritaya gider, yetişkin 2. adıma geçer
+  assert.equal(KIM_SECENEKLERI.filter((o) => !o.harita).map((o) => o.id).join(), 'yetiskin');
 });

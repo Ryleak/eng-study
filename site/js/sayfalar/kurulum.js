@@ -1,5 +1,7 @@
 // Yol haritası seçim ve ilk kurulum ekranı (#secim ve ilk açılış).
-// Tüm 9 yol haritasını kategorilere göre sunar, "grameri sıfırdan başlat" ayarını ve başlangıç tarihini kaydeder.
+// İlk açılışta 3 adımlı sihirbaz: (1) kimin için, (2) hedef ve seviye, (3) önerilen program +
+// gramer modu + başlangıç tarihi. 9 programın tam listesi "Tüm programlar" altında katlanır durur.
+// Yol haritası değiştirirken doğrudan 3. adımdan (mevcut harita seçili) açılır.
 
 import { kacir } from '../lib/md.js';
 import { haritalariListele, haritaBul, VARSAYILAN_HARITA_ID } from '../lib/haritalar.js';
@@ -10,6 +12,23 @@ function buHaftaPazartesi(bugunStr) {
   const fark = g === 0 ? -6 : 1 - g;
   return gunEkle(bugunStr, fark);
 }
+
+// Sihirbaz soruları. Her cevap bir haritaya bağlanır; eşleme veri olarak burada durur.
+export const KIM_SECENEKLERI = [
+  { id: 'yetiskin', ad: 'Kendim için (yetişkin)', alt: 'Genel İngilizce, iş İngilizcesi ya da konuşma akıcılığı' },
+  { id: 'lise', ad: 'Lise öğrencisi (15–18 yaş)', alt: 'Okul + üniversite hazırlık temeli, konuşma ve essay', harita: 'lise-6ay' },
+  { id: 'ortaokul', ad: 'Ortaokul öğrencisi (11–14 yaş)', alt: 'Okul konuları + gerçek hayat diyalogları', harita: 'ortaokul-6ay' },
+  { id: 'ilkokul', ad: 'İlkokul öğrencisi (7–10 yaş)', alt: 'Şarkı, oyun ve resimli kartlarla, gramer terimi olmadan', harita: 'ilkokul-6ay' },
+];
+export const HEDEF_SECENEKLERI = [
+  { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1–A2 · 6 ayda bağımsız B2', harita: 'a1-b2' },
+  { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
+  { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
+  { id: 'b2', ad: 'İleri seviyedeyim, ustalaşmak istiyorum', alt: 'B2+ · retorik, üslup, C1–C2', harita: 'b2-c2' },
+  { id: 'is', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
+  { id: 'konusma', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
+  { id: 'bilmiyorum', ad: 'Seviyemi bilmiyorum', alt: 'Rahat tempolu programla başla; Hafta 0’daki EF SET sonucuna göre istersen değiştir', harita: 'a2-b1' },
+];
 
 export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
   const { haritalarVeri, basePlan, durum, durumDegistir, bildir } = baglam;
@@ -23,6 +42,31 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
     ? !!durum.ayar.gramerSifirdan
     : !!(ilkMeta?.gramerSifirdanVarsayilan ?? true);
   let basTarih = durum.ayar.hafta0Pazartesi || buHaftaPazartesi(baglam.bugunTarih());
+  // Sihirbaz: ilk açılışta 1. adımdan, harita değiştirirken 3. adımdan başlar.
+  let adim = ilkAcilis ? 1 : 3;
+  let kim = null;
+  let hedef = null;
+  let tumuAcik = false;
+
+  function haritaSec(id) {
+    const h = haritaBul(haritalarVeri, id);
+    if (!h) return;
+    seciliId = id;
+    if (h.gramerSifirdanDestek) gramerSifirdan = !!h.gramerSifirdanVarsayilan;
+  }
+
+  function secenekHtml(liste, secili, veri) {
+    return `<div class="gramer-mod-kutu sihirbaz-secenekler" role="radiogroup">
+      ${liste.map((o) => `
+        <button type="button" role="radio" aria-checked="${secili === o.id}" class="gramer-mod-secenek${secili === o.id ? ' aktif' : ''}" data-${veri}="${o.id}">
+          <span class="harita-secim-isaret" aria-hidden="true">${secili === o.id ? '✓' : ''}</span>
+          <div class="gramer-mod-metin">
+            <div class="gramer-mod-baslik">${kacir(o.ad)}</div>
+            <div class="kucuk-yazi">${kacir(o.alt)}</div>
+          </div>
+        </button>`).join('')}
+    </div>`;
+  }
 
   function ciz() {
     const seciliMeta = haritaBul(haritalarVeri, seciliId) || tumHaritalar[0];
@@ -32,32 +76,80 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
 
     kok.innerHTML = '';
 
-    // 1. Üst başlık kartı
+    // 1. Üst başlık + adım göstergesi
     const hero = document.createElement('section');
     hero.className = 'kart hero';
     hero.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <span class="hap mavi">${ilkAcilis ? 'Hoş geldin · İlk Kurulum' : 'Yol Haritası Değiştir'}</span>
-          <h1 class="sayfa-baslik" style="margin-top:8px">Sana Uygun Yol Haritasını Seç</h1>
-          <p class="alt-yazi">Seçtiğin harita ayarlarına kaydedilir; <strong>Dashboard</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre otomatik şekillenir. İstediğin zaman <strong>Ayarlar</strong>’dan harita değiştirebilirsin — eski haritandaki ilerlemen silinmez.</p>
+          <span class="hap mavi">${ilkAcilis ? 'Hoş geldin · İlk Kurulum' : 'Yol Haritası Değiştir'} · Adım ${adim}/3</span>
+          <h1 class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</h1>
+          <p class="alt-yazi">${adim === 3
+            ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Dashboard</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
+            : 'Birkaç soruyla sana uygun programı önerelim. Sonunda istersen 9 programın hepsine de bakabilirsin.'}</p>
         </div>
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
       </div>
-
-      <div class="sekme-bar" style="margin-top:14px" role="tablist" aria-label="Yol haritası kategorileri">
-        <button type="button" role="tab" aria-selected="${aktifKategori === 'tumu'}" class="sekme-btn${aktifKategori === 'tumu' ? ' aktif' : ''}" data-kat="tumu">Tümü (${tumHaritalar.length})</button>
-        ${kategoriler.map((k) => {
-          const sayi = tumHaritalar.filter((h) => h.kategori === k.id).length;
-          return `<button type="button" role="tab" aria-selected="${aktifKategori === k.id}" class="sekme-btn${aktifKategori === k.id ? ' aktif' : ''}" data-kat="${kacir(k.id)}">${kacir(k.ad)} (${sayi})</button>`;
-        }).join('')}
-      </div>
+      <div class="cubuk-sar" style="margin-top:14px"><div class="cubuk-ic" style="width:${Math.round((adim / 3) * 100)}%"></div></div>
     `;
     kok.appendChild(hero);
 
-    // 2. Harita kartları ızgarası
-    const izgara = document.createElement('section');
+    if (adim === 1 || adim === 2) {
+      const soru = document.createElement('section');
+      soru.className = 'kart';
+      soru.innerHTML = `
+        ${adim === 1 ? secenekHtml(KIM_SECENEKLERI, kim, 'kim') : secenekHtml(HEDEF_SECENEKLERI, hedef, 'hedef')}
+        <div class="satir-btn" style="margin-top:16px;justify-content:space-between">
+          ${adim === 2 ? '<button type="button" class="btn ince" id="sihirbaz-geri">← Geri</button>' : '<span></span>'}
+          <button type="button" class="btn ince" id="sihirbaz-atla">Soruları atla, tüm programları göster</button>
+        </div>
+      `;
+      soru.querySelectorAll('[data-kim]').forEach((b) => b.addEventListener('click', () => {
+        kim = b.dataset.kim;
+        const o = KIM_SECENEKLERI.find((x) => x.id === kim);
+        if (o.harita) { haritaSec(o.harita); adim = 3; } else { adim = 2; }
+        ciz();
+      }));
+      soru.querySelectorAll('[data-hedef]').forEach((b) => b.addEventListener('click', () => {
+        hedef = b.dataset.hedef;
+        haritaSec(HEDEF_SECENEKLERI.find((x) => x.id === hedef).harita);
+        adim = 3;
+        ciz();
+      }));
+      soru.querySelector('#sihirbaz-geri')?.addEventListener('click', () => { adim = 1; ciz(); });
+      soru.querySelector('#sihirbaz-atla').addEventListener('click', () => { adim = 3; tumuAcik = true; ciz(); });
+      kok.appendChild(soru);
+      return;
+    }
+
+    // 2. Tüm programlar: katlanır, kategori sekmeli tam liste
+    const tumu = document.createElement('details');
+    tumu.className = 'kart rehber-katla';
+    tumu.open = tumuAcik;
+    tumu.addEventListener('toggle', () => { tumuAcik = tumu.open; });
+    tumu.innerHTML = `
+      <summary class="rehber-ozet">
+        <div class="kart-baslik" style="margin-bottom:0">
+          <div>
+            <h2>Tüm programlar (${tumHaritalar.length})</h2>
+            <p class="kucuk-yazi" style="margin:3px 0 0">Öneri yerine başka bir program seçmek için aç.</p>
+          </div>
+        </div>
+        <svg class="grup-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </summary>
+      <div class="rehber-govde">
+        <div class="sekme-bar" role="tablist" aria-label="Yol haritası kategorileri">
+          <button type="button" role="tab" aria-selected="${aktifKategori === 'tumu'}" class="sekme-btn${aktifKategori === 'tumu' ? ' aktif' : ''}" data-kat="tumu">Tümü (${tumHaritalar.length})</button>
+          ${kategoriler.map((k) => {
+            const sayi = tumHaritalar.filter((h) => h.kategori === k.id).length;
+            return `<button type="button" role="tab" aria-selected="${aktifKategori === k.id}" class="sekme-btn${aktifKategori === k.id ? ' aktif' : ''}" data-kat="${kacir(k.id)}">${kacir(k.ad)} (${sayi})</button>`;
+          }).join('')}
+        </div>
+      </div>
+    `;
+    const izgara = document.createElement('div');
     izgara.className = 'harita-secim-izgara';
+    izgara.style.marginTop = '14px';
     for (const h of filtreli) {
       const seciliMi = h.id === seciliId;
       const kayitliMi = durum.ayar.yolHaritasiId === h.id;
@@ -88,15 +180,13 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         ` : ''}
       `;
       kart.addEventListener('click', () => {
-        seciliId = h.id;
-        if (h.gramerSifirdanDestek) {
-          gramerSifirdan = !!h.gramerSifirdanVarsayilan;
-        }
+        haritaSec(h.id);
         ciz();
+        kok.querySelector('.harita-onay-kart')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
       izgara.appendChild(kart);
     }
-    kok.appendChild(izgara);
+    tumu.querySelector('.rehber-govde').appendChild(izgara);
 
     // 3. Seçili harita özelleştirme ve kaydetme çubuğu
     const altKart = document.createElement('section');
@@ -105,10 +195,13 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
     altKart.innerHTML = `
       <div class="kart-baslik" style="margin-bottom:12px">
         <div>
-          <span class="hap ok">Seçili Program</span>
+          <span class="hap ok">${adim === 3 && (kim || hedef) ? 'Cevaplarına göre öneri' : 'Seçili Program'}</span>
           <h2 style="margin-top:6px">${kacir(seciliMeta.ad)} (${kacir(seciliMeta.seviyeAraligi)} · ${kacir(seciliMeta.sureEtiket)})</h2>
           <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(seciliMeta.hedefKitle || seciliMeta.ozet)}${sablonBilgi ? ` · <strong>${kacir(sablonBilgi.ad)}</strong>` : ''}</p>
+          <p class="kucuk-yazi" style="margin:4px 0 0">⏱ ${kacir(seciliMeta.gunlukTempo)}</p>
+          ${seciliMeta.oneCikanlar?.length ? `<ul class="harita-kart-liste" style="margin-top:8px">${seciliMeta.oneCikanlar.map((m) => `<li>${kacir(m)}</li>`).join('')}</ul>` : ''}
         </div>
+        <button type="button" class="btn ince" id="sihirbaz-bastan">↺ Soruları baştan cevapla</button>
       </div>
 
       <div class="kayit-izgara">
@@ -160,9 +253,16 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
       </div>
     `;
     kok.appendChild(altKart);
+    kok.appendChild(tumu);
 
     // Olay dinleyicileri
-    hero.querySelectorAll('[data-kat]').forEach((btn) => {
+    altKart.querySelector('#sihirbaz-bastan').addEventListener('click', () => {
+      adim = 1;
+      kim = null;
+      hedef = null;
+      ciz();
+    });
+    tumu.querySelectorAll('[data-kat]').forEach((btn) => {
       btn.addEventListener('click', () => {
         aktifKategori = btn.dataset.kat;
         ciz();
