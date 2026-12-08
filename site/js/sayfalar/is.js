@@ -6,6 +6,7 @@
 //   4. İş Terimleri, Deyimler & Kısaltmalar (TTS + tek tık SRS kart + öğrendim takibi)
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { konusmaEslestir } from '../lib/konusmaAnaliz.js';
@@ -266,14 +267,17 @@ export function isCiz(kok, baglam, seciliId) {
           <input type="text" id="is-ara" value="${kacir(senAra)}" placeholder="Örn: toplantı, itiraz, sunum, mülakat, pazarlık, hayır, blocker, STAR…">
         </div>
 
-        <div class="hafta-secici" style="margin-bottom:12px">
+        ${senAra ? '<div class="satir-btn" style="margin-bottom:10px"><button type="button" class="btn ince" id="is-ara-temizle">Aramayı temizle</button></div>' : ''}
+        ${filtreKutusu('is-senaryo', `
+        <div class="alan"><label>Hızlı aramalar</label>
+        <div class="hafta-secici" style="margin-top:4px">
           ${HIZLI_IS_ARAMALAR.map(
             (e) => `<button type="button" class="hafta-hap${senAra.trim().toLowerCase() === e ? ' aktif' : ''}" data-hizli="${kacir(e)}" style="cursor:pointer;font-size:.82rem"># ${kacir(e)}</button>`
           ).join('')}
-          ${senAra ? '<button type="button" class="btn ince" id="is-ara-temizle">Temizle</button>' : ''}
-        </div>
+        </div></div>
 
-        <div class="hafta-secici">
+        <div class="alan"><label>Kategori</label>
+        <div class="hafta-secici" style="margin-top:4px">
           <button type="button" class="hafta-hap${senKat === 'hepsi' ? ' aktif' : ''}" data-kat="hepsi" style="cursor:pointer">Tümü <span style="opacity:.7">${senaryolar.length}</span></button>
           ${kategoriler
             .map((kat) => {
@@ -281,7 +285,8 @@ export function isCiz(kok, baglam, seciliId) {
               return `<button type="button" class="hafta-hap${senKat === kat ? ' aktif' : ''}" data-kat="${kacir(kat)}" style="cursor:pointer">${kacir(kat)} <span style="opacity:.7">${n}</span></button>`;
             })
             .join('')}
-        </div>
+        </div></div>
+        `, senKat !== 'hepsi' ? 1 : 0)}
       `;
 
       filtreKart.querySelector('#is-ara').addEventListener('input', (e) => {

@@ -4,6 +4,7 @@
 // tek tıkla SRS kart ekleme, AI sesli rol yapma prompt'u ve mini durum quizi.
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { konusmaEslestir } from '../lib/konusmaAnaliz.js';
@@ -183,12 +184,14 @@ export function gunlukCiz(kok, baglam, seciliId) {
         <input type="text" id="gunluk-ara" value="${kacir(arama)}" placeholder="Örn: hesap, kahve, bagaj, alerji, özür, split the bill, recommend…">
       </div>
 
-      <div class="hafta-secici" style="margin-bottom:14px">
+      ${arama ? '<div class="satir-btn" style="margin-bottom:10px"><button type="button" class="btn ince" id="gunluk-ara-temizle">Aramayı temizle</button></div>' : ''}
+      ${filtreKutusu('gunluk', `
+      <div class="alan"><label>Hızlı aramalar</label>
+      <div class="hafta-secici" style="margin-top:4px">
         ${HIZLI_ARAMALAR.map(
           (etiket) => `<button type="button" class="hafta-hap${arama.trim().toLowerCase() === etiket ? ' aktif' : ''}" data-hizli="${kacir(etiket)}" style="cursor:pointer;font-size:.82rem"># ${kacir(etiket)}</button>`
         ).join('')}
-        ${arama ? '<button type="button" class="btn ince" id="gunluk-ara-temizle">Temizle</button>' : ''}
-      </div>
+      </div></div>
 
       <div class="kayit-izgara">
         <div class="alan">
@@ -215,6 +218,7 @@ export function gunlukCiz(kok, baglam, seciliId) {
           </div>
         </div>
       </div>
+      `, (kategori !== 'hepsi') + (seviye !== 'hepsi'))}
     `;
 
     const araInput = filtreKart.querySelector('#gunluk-ara');

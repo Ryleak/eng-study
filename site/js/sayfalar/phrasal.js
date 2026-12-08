@@ -4,6 +4,7 @@
 // ayrılabilir/ayrılmaz rozeti, tek tıkla Cloze SRS kart ekleme ve 10 soruluk bağlam quizi.
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
@@ -300,11 +301,11 @@ export function phrasalCiz(kok, baglam) {
           <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
         </div>
 
-        <div class="kayit-izgara" style="margin-bottom:12px">
-          <div class="alan">
-            <label for="pv-ara">Ara (İngilizce veya Türkçe anlam)</label>
-            <input type="text" id="pv-ara" value="${kacir(pvAra)}" placeholder="Örn: ertele, figure out, vazgeç, run out, check…">
-          </div>
+        <div class="alan" style="margin-bottom:10px">
+          <label for="pv-ara">Ara (İngilizce veya Türkçe anlam)</label>
+          <input type="text" id="pv-ara" value="${kacir(pvAra)}" placeholder="Örn: ertele, figure out, vazgeç, run out, check…">
+        </div>
+        ${filtreKutusu('phrasal', `
           <div class="alan">
             <label for="pv-tema">Tema</label>
             <select id="pv-tema">
@@ -312,7 +313,6 @@ export function phrasalCiz(kok, baglam) {
               ${temalar.map((t) => `<option value="${kacir(t)}"${pvTema === t ? ' selected' : ''}>${kacir(t)}</option>`).join('')}
             </select>
           </div>
-        </div>
 
         <div class="alan" style="margin-bottom:10px">
           <label>Kök fiile göre süz</label>
@@ -340,6 +340,7 @@ export function phrasalCiz(kok, baglam) {
             ${pvSadeceOgrenmedim ? '✓ Sadece öğrenmediklerim' : 'Sadece öğrenmediklerimi göster'}
           </button>
         </div>
+        `, (pvTema !== 'hepsi') + (pvKok !== 'hepsi') + (pvSeviye !== 'hepsi') + (pvSadeceOgrenmedim ? 1 : 0))}
       `;
 
       filtreKart.querySelector('#pv-ara').addEventListener('input', (e) => {

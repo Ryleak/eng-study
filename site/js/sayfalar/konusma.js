@@ -7,6 +7,7 @@
 // Gizlilik (Değişmez 8): Ses kayıtları yalnız oturum içi geçici RAM Blob URL olarak çalınır; localStorage, Gist veya repoya asla yazılmaz.
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import {
@@ -701,29 +702,32 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
           <span class="hap kol-A">Akıcılık · A kolu</span>
         </div>
 
-        <div class="hafta-secici" style="margin-bottom:12px">
+        <div class="alan" style="margin-bottom:10px">
+          <label for="sh-ara">Sahne veya konu ara</label>
+          <input type="text" id="sh-ara" value="${kacir(arama)}" placeholder="Örn: restoran, toplantı, mülakat, otel, gecikme…">
+        </div>
+        ${filtreKutusu('shadowing', `
+        <div class="alan"><label>Kaynak</label>
+        <div class="hafta-secici" style="margin-top:4px">
           <button type="button" class="hafta-hap${kaynak === 'hepsi' ? ' aktif' : ''}" data-sh-kaynak="hepsi" style="cursor:pointer">Tümü (${parcalar.length})</button>
           <button type="button" class="hafta-hap${kaynak === 'studyo' ? ' aktif' : ''}" data-sh-kaynak="studyo" style="cursor:pointer">🎙️ Stüdyo (${sayStudyo})</button>
           <button type="button" class="hafta-hap${kaynak === 'gunluk' ? ' aktif' : ''}" data-sh-kaynak="gunluk" style="cursor:pointer">💬 Günlük Hayat (${sayGunluk})</button>
           <button type="button" class="hafta-hap${kaynak === 'is' ? ' aktif' : ''}" data-sh-kaynak="is" style="cursor:pointer">💼 İş &amp; Toplantı (${sayIs})</button>
-        </div>
+        </div></div>
 
-        <div class="kayit-izgara" style="margin-bottom:12px">
-          <div class="alan">
-            <label for="sh-ara">Sahne veya konu ara</label>
-            <input type="text" id="sh-ara" value="${kacir(arama)}" placeholder="Örn: restoran, toplantı, mülakat, otel, gecikme…">
-          </div>
           <div class="alan">
             <label for="sh-kat-sec">Kategori</label>
             <select id="sh-kat-sec">
               ${kategoriler.map((k) => `<option value="${kacir(k)}"${kategori === k ? ' selected' : ''}>${k === 'hepsi' ? `Tüm kategoriler (${kaynakHavuz.length})` : kacir(k)}</option>`).join('')}
             </select>
           </div>
-        </div>
 
-        <div class="hafta-secici" style="margin-bottom:14px">
+        <div class="alan"><label>Seviye</label>
+        <div class="hafta-secici" style="margin-top:4px">
           ${seviyeler.map((s) => `<button type="button" class="hafta-hap${seviye === s ? ' aktif' : ''}" data-sh-sev="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tüm seviyeler' : s}</button>`).join('')}
-        </div>
+        </div></div>
+        `, (kaynak !== 'hepsi') + (kategori !== 'hepsi') + (seviye !== 'hepsi'))}
+        <div style="height:12px"></div>
 
         <div class="kn-parca-liste">
           ${gosterilen.length
