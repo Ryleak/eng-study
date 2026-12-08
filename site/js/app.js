@@ -404,29 +404,32 @@ async function baslat() {
     menuGruplariniGuncelle(sayfa);
   }
 
-  // Yan menü grupları: kullanıcının açtığı gruplar ayarda saklanır;
-  // açık olan sayfanın grubu her zaman açılır ve vurgulanır.
-  let grupProgramatik = false;
+  // Yan menü grupları (akordeon): aynı anda yalnız bir grup açık kalır.
+  // Sayfa değişince yalnız açık sayfanın grubu açılır, diğerleri kapanır;
+  // bir grup elle açılınca öbürleri kapanır.
+  const navGruplari = [...document.querySelectorAll('.nav-grup')];
   function menuGruplariniGuncelle(sayfa) {
-    const kayitli = durum.ayar.menuGruplari || {};
-    grupProgramatik = true;
-    document.querySelectorAll('.nav-grup').forEach((g) => {
+    navGruplari.forEach((g) => {
       const icerir = (g.dataset.sekmeler || '').split(' ').includes(sayfa);
       g.classList.toggle('icerir', icerir);
-      const acik = icerir || kayitli[g.dataset.grup] === true;
-      if (g.open !== acik) g.open = acik;
+      if (g.open !== icerir) g.open = icerir;
     });
-    // toggle olayı eşzamansız gelir; bayrağı bir sonraki turda kaldır
-    setTimeout(() => { grupProgramatik = false; }, 0);
   }
-  document.querySelectorAll('.nav-grup').forEach((g) => {
+  navGruplari.forEach((g) => {
     g.addEventListener('toggle', () => {
-      if (grupProgramatik) return;
-      durumDegistir((d) => {
-        d.ayar.menuGruplari = { ...(d.ayar.menuGruplari || {}), [g.dataset.grup]: g.open };
-      }, false);
+      if (!g.open) return;
+      navGruplari.forEach((o) => { if (o !== g && o.open) o.open = false; });
     });
   });
+
+  // Modül sayfalarında sayaçlar tek satırlık şeride iner (CSS); gizlenen
+  // alt açıklama kaybolmasın diye sayacın üzerine gelince ipucu olarak gösterilir.
+  new MutationObserver(() => {
+    icerikEl.querySelectorAll('.kpi-kart:not([title])').forEach((k) => {
+      const alt = k.querySelector('.kpi-alt')?.textContent.trim();
+      k.title = alt || '';
+    });
+  }).observe(icerikEl, { childList: true, subtree: true });
 
   function rotaCiz() {
     const ham = (location.hash || '#bugun').replace(/^#/, '');
@@ -437,6 +440,7 @@ async function baslat() {
     ustBilgiGuncelle(sayfa);
 
     icerikEl.innerHTML = '';
+    icerikEl.dataset.sayfa = sayfa;
     if (sayfa === 'secim') kurulumCiz(icerikEl, baglam, { ilkAcilis: ilkKurulum });
     else if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
     else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);

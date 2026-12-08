@@ -5,6 +5,7 @@
 // - 5 dk Serbest Yazma (Akıcılık) sprint modu ve kişisel yazı arşivi
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { konum } from '../lib/takvim.js';
 import { sayfalamaOlustur } from '../lib/sayfalama.js';
 
@@ -271,19 +272,21 @@ export function yazmaCiz(kok, baglam, seciliId) {
     filtreKart.className = 'kart';
     const seviyeler = ['hepsi', 'A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1'];
     const essaySayi = ekKonular.filter((k) => String(k.tur || '').startsWith('Essay')).length;
-    filtreKart.innerHTML = `
-      <div class="satir-btn" style="margin-bottom:12px">
+    filtreKart.innerHTML = filtreKutusu('yazma-konu', `
+      <div class="alan"><label>Konu kaynağı</label>
+      <div class="satir-btn" style="margin-top:4px">
         ${[
           ['hepsi', `Tümü (${tumKonular.length})`],
           ['haftalik', `12 Haftalık Plan (${haftalik.length})`],
           ['essay', `Essay / IELTS (${essaySayi})`],
           ['ek', `Tüm Ek Konular (${ekKonular.length})`],
         ].map(([id, ad]) => `<button type="button" class="btn ince${kaynakFiltre === id ? ' birincil' : ''}" data-kf="${id}">${ad}</button>`).join('')}
-      </div>
-      <div class="hafta-secici" style="margin-bottom:0">
+      </div></div>
+      <div class="alan"><label>Seviye</label>
+      <div class="hafta-secici" style="margin-top:4px">
         ${seviyeler.map((s) => `<button type="button" class="hafta-hap${seviyeFiltre === s ? ' aktif' : ''}" data-sf="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tüm seviyeler' : s}</button>`).join('')}
-      </div>
-    `;
+      </div></div>
+    `, (kaynakFiltre !== 'hepsi') + (seviyeFiltre !== 'hepsi'));
     filtreKart.querySelectorAll('[data-kf]').forEach((b) => {
       b.addEventListener('click', () => { kaynakFiltre = b.dataset.kf; konuSayfa = 1; ciz(); });
     });

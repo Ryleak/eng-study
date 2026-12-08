@@ -13,7 +13,6 @@ export function bosDurum() {
       hafta0Pazartesi: null, // null -> plan.json'daki tarih kullanılır
       yolHaritasiId: null, // null -> ilk açılışta yol haritası seçim ekranı açılır
       gramerSifirdan: true, // true -> beceri seviyesinden bağımsız gramer A1'den başlar
-      menuGruplari: {}, // yan menüde açık bırakılan gruplar: { konus: true, ... }
     },
     // haftaAnahtari ("h0", "h1", ...) -> klasik pilot (a2-b1) ilerlemesi
     haftalar: {},
@@ -173,11 +172,6 @@ export function gocEt(ham) {
     }
     if (typeof ham.ayar.gramerSifirdan === 'boolean') {
       temel.ayar.gramerSifirdan = ham.ayar.gramerSifirdan;
-    }
-    if (ham.ayar.menuGruplari && typeof ham.ayar.menuGruplari === 'object') {
-      for (const [k, v] of Object.entries(ham.ayar.menuGruplari)) {
-        if (/^[a-z-]+$/.test(k) && typeof v === 'boolean') temel.ayar.menuGruplari[k] = v;
-      }
     }
   }
   if (ham.haftalar && typeof ham.haftalar === 'object') {
