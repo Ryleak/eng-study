@@ -1,5 +1,5 @@
 {
-  "_not": "Ulter Günlük Konuşma & Gerçek Hayat Senaryoları (%100 özgün içerik, ADR-0003). 16 mekan ve sosyal beceri senaryosu: doğal diyalog, temel kalıplar, kibarlık ipuçları ve durum quizi.",
+  "_not": "Ulter Günlük Konuşma & Gerçek Hayat Senaryoları (%100 özgün içerik, ADR-0003). A2'den C2'ye mekân, sosyal beceri ve iş senaryoları: doğal diyalog, temel kalıplar, kibarlık ipuçları ve durum quizi.",
   "senaryolar": [
     {
       "id": "restoran",
@@ -899,6 +899,1117 @@
           "secenekler": ["Let's wrap up here.", "Let's fold down here.", "Let's close out the room.", "Let's cut off the table."],
           "dogru": 0,
           "aciklama": "'Wrap up' bir toplantıyı veya işi toparlayıp sonlandırmak demektir."
+        }
+      ]
+    },
+    {
+      "id": "ucus-iptal-hak",
+      "seviye": "B2",
+      "kategori": "Seyahat & Ulaşım",
+      "ikon": "🛫",
+      "baslik": "İptal Edilen Uçuş: Hakkını Kibarca Ama Net İstemek",
+      "enBaslik": "Cancelled Flight: Asserting Your Rights Politely",
+      "ozet": "Uçuşun iptal olunca gişede sakin kalıp alternatif uçuş, otel ve tazminat talep etmek.",
+      "etiketler": ["havaalanı", "iptal", "tazminat", "şikayet", "hak", "seyahat", "otel", "rötar"],
+      "diyalog": [
+        {
+          "kisi": "Sen",
+          "en": "Hi, I've just found out my flight to Lisbon has been cancelled. I was hoping you could tell me what my options are.",
+          "tr": "Merhaba, Lizbon uçuşumun iptal edildiğini az önce öğrendim. Seçeneklerimin neler olduğunu söyleyebilir misiniz diye umuyordum."
+        },
+        {
+          "kisi": "Görevli",
+          "en": "I'm sorry about that. The earliest seat we have is tomorrow afternoon.",
+          "tr": "Bunun için üzgünüm. En erken yerimiz yarın öğleden sonra."
+        },
+        {
+          "kisi": "Sen",
+          "en": "I see. Given that it's an overnight delay, would the airline be covering my accommodation?",
+          "tr": "Anlıyorum. Gecelik bir gecikme olduğuna göre, havayolu konaklamamı karşılayacak mı?"
+        },
+        {
+          "kisi": "Görevli",
+          "en": "Yes, we'll provide a hotel voucher and a meal allowance.",
+          "tr": "Evet, otel kuponu ve yemek ödeneği vereceğiz."
+        },
+        {
+          "kisi": "Sen",
+          "en": "That's helpful, thanks. And I'd also like to make a claim for compensation — could you point me in the right direction?",
+          "tr": "Bu işime yarar, teşekkürler. Bir de tazminat talebinde bulunmak istiyorum — beni doğru yere yönlendirebilir misiniz?"
+        },
+        {
+          "kisi": "Görevli",
+          "en": "Of course. You can submit it online; I'll write the reference number down for you.",
+          "tr": "Tabii. Çevrimiçi başvurabilirsiniz; referans numarasını sizin için yazayım."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "I was hoping you could...",
+          "tr": "...yapabilir misiniz diye umuyordum.",
+          "not": "Geçmiş zaman + 'hoping' isteği yumuşatır; doğrudan 'Can you...?'dan daha kibardır."
+        },
+        {
+          "en": "Given that..., would...?",
+          "tr": "...olduğuna göre, ... olur mu?",
+          "not": "Talebini bir gerekçeye bağlar; itiraz etmesi zorlaşır."
+        },
+        {
+          "en": "I'd like to make a claim for compensation.",
+          "tr": "Tazminat talebinde bulunmak istiyorum.",
+          "not": "'make a claim' resmi talep için kalıp eşdizimdir."
+        },
+        {
+          "en": "Could you point me in the right direction?",
+          "tr": "Beni doğru yere yönlendirebilir misiniz?",
+          "not": "Kime/nereye başvuracağını bilmediğinde."
+        },
+        {
+          "en": "Is there anything else I'm entitled to?",
+          "tr": "Hak ettiğim başka bir şey var mı?",
+          "not": "'be entitled to' = bir şeye hakkı olmak."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** B2'de öfkeyi kelimeyle değil yapıyla gösterirsin. 'This is unacceptable!' yerine 'I'd appreciate it if this could be sorted out today' hem daha etkili hem daha kibar duyulur.",
+        "**Hızlı Kontrol:** Görevlinin söylediği referans numarasını ve adını not et: 'Could I take your name, just for my records?' resmi şikayette işini kolaylaştırır."
+      ],
+      "quiz": [
+        {
+          "soru": "Görevliden tazminat hakkını kibarca sormak için en uygun cümle hangisi?",
+          "secenekler": [
+            "Give me my money back now.",
+            "Is there anything else I'm entitled to?",
+            "You must pay me.",
+            "What do you give me?"
+          ],
+          "dogru": 1,
+          "aciklama": "'be entitled to' hak sorusunu kişisel saldırı olmadan, nesnel biçimde sorar."
+        },
+        {
+          "soru": "'Given that it's an overnight delay...' cümlesindeki 'given that' ne işe yarar?",
+          "secenekler": [
+            "Bir hediye verildiğini söyler",
+            "Talebe gerekçe sunar",
+            "Geçmişteki bir olayı anlatır",
+            "Teşekkür eder"
+          ],
+          "dogru": 1,
+          "aciklama": "'Given that' = '...olduğu düşünülürse / olduğuna göre'; isteğini mantıklı bir zemine oturtur."
+        },
+        {
+          "soru": "Kime başvuracağını bilmiyorsun. Ne dersin?",
+          "secenekler": [
+            "Could you point me in the right direction?",
+            "Could you point me?",
+            "Show me the right finger.",
+            "Where is direction?"
+          ],
+          "dogru": 0,
+          "aciklama": "'point someone in the right direction' = birini doğru kişiye/yere yönlendirmek."
+        }
+      ]
+    },
+    {
+      "id": "komsu-gurultu",
+      "seviye": "B2",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🏢",
+      "baslik": "Komşuyla Gürültü Meselesi: İlişkiyi Bozmadan Konuşmak",
+      "enBaslik": "Talking to a Neighbour About Noise",
+      "ozet": "Komşuna suçlamadan bir sorunu açmak, ortak çözüm önermek ve konuşmayı iyi bitirmek.",
+      "etiketler": ["komşu", "gürültü", "sorun", "diplomasi", "rica", "ev", "çatışma"],
+      "diyalog": [
+        {
+          "kisi": "Sen",
+          "en": "Hi, sorry to bother you. Have you got a minute? There's something I've been meaning to mention.",
+          "tr": "Merhaba, rahatsız ettiğim için kusura bakma. Bir dakikan var mı? Bir süredir söylemek istediğim bir şey var."
+        },
+        {
+          "kisi": "Komşu",
+          "en": "Sure, what's up?",
+          "tr": "Tabii, ne oldu?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "It's just that the music has been quite loud late at night recently, and I've got to be up early for work.",
+          "tr": "Şöyle ki son zamanlarda gece geç saatte müzik epey yüksek oluyor ve benim iş için erken kalkmam gerekiyor."
+        },
+        {
+          "kisi": "Komşu",
+          "en": "Oh, I had no idea it carried that much. I'm really sorry.",
+          "tr": "Ah, sesin o kadar gittiğinden haberim yoktu. Gerçekten özür dilerim."
+        },
+        {
+          "kisi": "Sen",
+          "en": "No worries, I know these walls are thin. Would it be possible to turn it down after eleven on weeknights?",
+          "tr": "Sorun değil, bu duvarların ince olduğunu biliyorum. Hafta içi saat on birden sonra kısmak mümkün olur mu?"
+        },
+        {
+          "kisi": "Komşu",
+          "en": "Absolutely, that's fair enough. Just knock if it ever happens again.",
+          "tr": "Kesinlikle, gayet makul. Bir daha olursa kapıyı çalman yeterli."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "There's something I've been meaning to mention.",
+          "tr": "Bir süredir söylemek istediğim bir şey var.",
+          "not": "Hassas konuya yumuşak giriş; Present Perfect Continuous bunun yeni olmadığını gösterir."
+        },
+        {
+          "en": "It's just that...",
+          "tr": "Şöyle ki... / Sadece şu...",
+          "not": "Şikayeti küçültür, suçlama tonunu azaltır."
+        },
+        {
+          "en": "Would it be possible to...?",
+          "tr": "...mümkün olur mu?",
+          "not": "'Can you...?'dan daha dolaylı ve kibar istek."
+        },
+        {
+          "en": "turn it down",
+          "tr": "(sesi) kısmak",
+          "not": "Zıttı 'turn it up'. 'turn down an offer' ise teklifi reddetmektir."
+        },
+        {
+          "en": "That's fair enough.",
+          "tr": "Gayet makul / Haklısın.",
+          "not": "Karşı tarafın isteğini kabul ettiğini nazikçe söyler."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Sorunu 'you' ile değil durumla anlat: 'You're too loud' yerine 'The music has been quite loud' — özne kişi değil müzik olunca karşı taraf savunmaya geçmez.",
+        "**İpucu:** Bir bahane payı bırak ('I know these walls are thin'). Karşı tarafın yüzünü kurtarmak, isteğinin kabul edilme şansını artırır."
+      ],
+      "quiz": [
+        {
+          "soru": "Hangisi şikayeti en az suçlayıcı biçimde açar?",
+          "secenekler": [
+            "You are always so noisy.",
+            "It's just that the music has been quite loud lately.",
+            "Stop your music!",
+            "Your music is a problem."
+          ],
+          "dogru": 1,
+          "aciklama": "'It's just that...' ve öznenin müzik olması tonu yumuşatır."
+        },
+        {
+          "soru": "'Turn it down' bu diyalogda ne anlama gelir?",
+          "secenekler": [
+            "Reddetmek",
+            "Sesi kısmak",
+            "Ters çevirmek",
+            "Kapatıp gitmek"
+          ],
+          "dogru": 1,
+          "aciklama": "Ses/ısı için 'turn down' = azaltmak. Teklif için kullanılırsa 'reddetmek' olur."
+        }
+      ]
+    },
+    {
+      "id": "is-gorusmesi-zor-soru",
+      "seviye": "B2",
+      "kategori": "İş & Günlük",
+      "ikon": "🤝",
+      "baslik": "İş Görüşmesi: Zor Sorulara Yapılandırılmış Yanıt",
+      "enBaslik": "Job Interview: Handling Tough Questions",
+      "ozet": "Zayıf yön, başarısızlık ve 'neden biz?' sorularını STAR düzeniyle, abartmadan yanıtlamak.",
+      "etiketler": ["mülakat", "iş", "kariyer", "zayıf yön", "başarı", "star", "özgeçmiş"],
+      "diyalog": [
+        {
+          "kisi": "Görüşmeci",
+          "en": "Tell me about a time something didn't go according to plan.",
+          "tr": "Bir şeyin plana göre gitmediği bir zamanı anlat."
+        },
+        {
+          "kisi": "Sen",
+          "en": "Sure. In my last role, we were three weeks away from launching when a key supplier pulled out.",
+          "tr": "Tabii. Önceki görevimde, lansmana üç hafta kala önemli bir tedarikçi çekildi."
+        },
+        {
+          "kisi": "Sen",
+          "en": "I put together a shortlist of alternatives, and we managed to switch without missing the deadline.",
+          "tr": "Alternatiflerden kısa bir liste hazırladım ve son tarihi kaçırmadan geçiş yapmayı başardık."
+        },
+        {
+          "kisi": "Görüşmeci",
+          "en": "And what would you say is your main weakness?",
+          "tr": "Peki ana zayıf yönün ne derdin?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "I used to find it hard to delegate. I've been working on it by setting clear check-in points, and it's made a real difference.",
+          "tr": "Eskiden iş devretmekte zorlanırdım. Net ara kontrol noktaları belirleyerek bunun üzerinde çalışıyorum ve gerçekten fark yarattı."
+        },
+        {
+          "kisi": "Görüşmeci",
+          "en": "That's a good answer. Do you have any questions for us?",
+          "tr": "Güzel bir yanıt. Bize sormak istediğin bir şey var mı?"
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "...didn't go according to plan.",
+          "tr": "...plana göre gitmedi.",
+          "not": "Başarısızlığı yumuşak ve profesyonel anlatma kalıbı."
+        },
+        {
+          "en": "We managed to...",
+          "tr": "...yapmayı başardık.",
+          "not": "'manage to' zorluğa rağmen başarıyı vurgular; 'could' bunu tam karşılamaz."
+        },
+        {
+          "en": "I used to find it hard to...",
+          "tr": "Eskiden ...mekte zorlanırdım.",
+          "not": "'used to' zayıflığın geçmişte kaldığını ima eder."
+        },
+        {
+          "en": "I've been working on it by...",
+          "tr": "...yaparak bunun üzerinde çalışıyorum.",
+          "not": "Zayıf yönü bir eylem planıyla bitirmek görüşmecinin aradığı şeydir."
+        },
+        {
+          "en": "It's made a real difference.",
+          "tr": "Gerçekten fark yarattı.",
+          "not": "Sonucu somut bir etkiye bağlar."
+        }
+      ],
+      "ipuclari": [
+        "**STAR düzeni:** Situation (durum) → Task (görev) → Action (eylem) → Result (sonuç). Anlatırken 'we' yerine kendi katkın için 'I' kullan.",
+        "**Dikkat:** Zayıf yön sorusuna 'I'm a perfectionist' gibi klişe yanıt verme. Gerçek ama işi bitirmeyen bir zayıflık seç ve mutlaka nasıl geliştirdiğini ekle."
+      ],
+      "quiz": [
+        {
+          "soru": "Zor bir durumu aşmayı en doğru anlatan fiil hangisi?",
+          "secenekler": [
+            "We could switch.",
+            "We managed to switch.",
+            "We were able switch.",
+            "We succeeded to switch."
+          ],
+          "dogru": 1,
+          "aciklama": "'manage to + V' zorluğa rağmen başarıyı anlatır. 'succeed in -ing' olurdu; 'succeed to' yanlış."
+        },
+        {
+          "soru": "Zayıf yön sorusunu en iyi kapatan cümle hangisi?",
+          "secenekler": [
+            "I have no weaknesses.",
+            "I'm a perfectionist.",
+            "I've been working on it by setting clear check-in points.",
+            "My weakness is my boss."
+          ],
+          "dogru": 2,
+          "aciklama": "Görüşmeci farkındalık ve somut gelişim planı bekler."
+        }
+      ]
+    },
+    {
+      "id": "gundem-tartisma",
+      "seviye": "B2",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "📰",
+      "baslik": "Gündem Sohbeti: Karşı Görüşe Saygıyla Katılmamak",
+      "enBaslik": "Discussing the News: Disagreeing Respectfully",
+      "ozet": "Uzaktan çalışma gibi bir konuda fikir savunmak, kısmen katılmak ve ortak noktada buluşmak.",
+      "etiketler": ["tartışma", "fikir", "katılmamak", "gündem", "uzaktan çalışma", "argüman"],
+      "diyalog": [
+        {
+          "kisi": "Arkadaş",
+          "en": "I read that more companies are ending remote work. Honestly, I think it's the right call.",
+          "tr": "Daha fazla şirketin uzaktan çalışmayı bitirdiğini okudum. Açıkçası bence doğru karar."
+        },
+        {
+          "kisi": "Sen",
+          "en": "I can see where you're coming from, but I'm not entirely convinced.",
+          "tr": "Ne demek istediğini anlıyorum ama tam olarak ikna olmuş değilim."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "Why not? People collaborate better face to face.",
+          "tr": "Neden? İnsanlar yüz yüze daha iyi iş birliği yapıyor."
+        },
+        {
+          "kisi": "Sen",
+          "en": "That's true to some extent. But it depends on the job — for focused work, a lot of people are more productive at home.",
+          "tr": "Bir dereceye kadar doğru. Ama işe bağlı — odaklanma isteyen işlerde birçok insan evde daha verimli."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "Fair point. So maybe a mix is the answer?",
+          "tr": "Haklı bir nokta. O zaman belki karma bir düzen çözümdür?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "Exactly. I think that's where we agree.",
+          "tr": "Aynen. Sanırım bu noktada hemfikiriz."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "I can see where you're coming from, but...",
+          "tr": "Ne demek istediğini anlıyorum ama...",
+          "not": "Karşı görüşü tanıyarak katılmamanın en yaygın yolu."
+        },
+        {
+          "en": "I'm not entirely convinced.",
+          "tr": "Tam olarak ikna olmuş değilim.",
+          "not": "'I disagree'dan çok daha yumuşaktır."
+        },
+        {
+          "en": "That's true to some extent.",
+          "tr": "Bir dereceye kadar doğru.",
+          "not": "Kısmen katılma; ardından 'But...' ile kendi görüşünü ekle."
+        },
+        {
+          "en": "It depends on...",
+          "tr": "...a bağlı.",
+          "not": "Genellemeyi kırar; 'depends on' + isim, 'depend of' yanlış."
+        },
+        {
+          "en": "That's where we agree.",
+          "tr": "Bu noktada hemfikiriz.",
+          "not": "Tartışmayı ortak zeminde kapatır."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Önce karşı tarafın haklı olduğu kısmı kabul et, sonra 'but' ile kendi noktana geç. Bu 'yes, but' düzeni B2 konuşmasının imzasıdır.",
+        "**Hızlı Kontrol:** 'I'm agree' yanlış; doğrusu 'I agree'. 'agree' zaten fiildir, önüne 'am' gelmez."
+      ],
+      "quiz": [
+        {
+          "soru": "Hangisi dil bilgisi olarak doğrudur?",
+          "secenekler": [
+            "I'm agree with you.",
+            "I agree with you.",
+            "I am agreeing you.",
+            "I agree to you about it."
+          ],
+          "dogru": 1,
+          "aciklama": "'agree' fiildir: 'I agree with you'. 'I'm agree' Türkçe düşünmekten gelen yaygın hatadır."
+        },
+        {
+          "soru": "Karşı görüşü kabul ederek katılmamak için hangisini kullanırsın?",
+          "secenekler": [
+            "You're wrong.",
+            "I can see where you're coming from, but...",
+            "No way.",
+            "That's stupid."
+          ],
+          "dogru": 1,
+          "aciklama": "Önce empati, sonra kendi görüşün: saygılı katılmamanın kalıbı."
+        }
+      ]
+    },
+    {
+      "id": "ev-kiralama-pazarlik",
+      "seviye": "B2",
+      "kategori": "İş & Günlük",
+      "ikon": "🔑",
+      "baslik": "Ev Kiralama: Sözleşme Öncesi Soru ve Pazarlık",
+      "enBaslik": "Renting a Flat: Questions and Negotiation",
+      "ozet": "Ev sahibine eksikleri sormak, depozito ve kira üzerinde makul bir uzlaşma önermek.",
+      "etiketler": ["kira", "ev", "depozito", "sözleşme", "pazarlık", "ev sahibi"],
+      "diyalog": [
+        {
+          "kisi": "Ev sahibi",
+          "en": "So, what do you think of the place?",
+          "tr": "Evet, evi nasıl buldunuz?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "I really like it. Before I commit, though, I wanted to ask about the damp patch in the bedroom.",
+          "tr": "Gerçekten beğendim. Ama karar vermeden önce yatak odasındaki rutubet lekesini sormak istedim."
+        },
+        {
+          "kisi": "Ev sahibi",
+          "en": "Ah, yes. We're planning to get that sorted next month.",
+          "tr": "Ah, evet. Onu önümüzdeki ay hallettirmeyi planlıyoruz."
+        },
+        {
+          "kisi": "Sen",
+          "en": "Would you be willing to put that in writing in the contract?",
+          "tr": "Bunu sözleşmeye yazılı olarak eklemeye razı olur musunuz?"
+        },
+        {
+          "kisi": "Ev sahibi",
+          "en": "I suppose so. Anything else?",
+          "tr": "Sanırım olur. Başka bir şey var mı?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "If I sign for two years rather than one, would there be any flexibility on the rent?",
+          "tr": "Bir yerine iki yıllık imzalarsam kirada bir esneklik olur mu?"
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "Before I commit, though,...",
+          "tr": "Ama karar vermeden önce...",
+          "not": "'commit' bağlayıcı bir karar vermek; 'though' cümle sonunda/arada 'ama' anlamı verir."
+        },
+        {
+          "en": "get something sorted",
+          "tr": "bir şeyi hallettirmek",
+          "not": "Gündelik İngiliz İngilizcesinde çok yaygın."
+        },
+        {
+          "en": "Would you be willing to...?",
+          "tr": "...maya razı olur musunuz?",
+          "not": "Pazarlıkta karşı tarafa baskı yapmadan teklif sunar."
+        },
+        {
+          "en": "put it in writing",
+          "tr": "yazılı hâle getirmek",
+          "not": "Sözlü vaadi güvenceye almak için."
+        },
+        {
+          "en": "Would there be any flexibility on...?",
+          "tr": "...konusunda bir esneklik olur mu?",
+          "not": "Doğrudan 'indirim yapın' demeden fiyat pazarlığı."
+        }
+      ],
+      "ipuclari": [
+        "**Pazarlık ipucu:** Bir şey isterken karşılığında bir şey sun ('If I sign for two years...'). Koşullu teklif, tek taraflı istekten daha kolay kabul görür.",
+        "**Dikkat:** Sözlü söz verilen her onarımı 'Would you mind putting that in the contract?' ile yazıya döktür."
+      ],
+      "quiz": [
+        {
+          "soru": "Fiyat indirimi istemenin en diplomatik yolu hangisi?",
+          "secenekler": [
+            "Make it cheaper.",
+            "Would there be any flexibility on the rent?",
+            "I want discount.",
+            "The rent is bad."
+          ],
+          "dogru": 1,
+          "aciklama": "'flexibility on' ile istek bir soru olarak sunulur ve karşı tarafa hareket alanı bırakır."
+        },
+        {
+          "soru": "'Get that sorted' ne demektir?",
+          "secenekler": [
+            "Onu sıralamak",
+            "Onu hallettirmek / düzeltmek",
+            "Onu satmak",
+            "Onu ayırmak"
+          ],
+          "dogru": 1,
+          "aciklama": "Gündelik dilde 'sort something out / get something sorted' = bir sorunu çözmek."
+        }
+      ]
+    },
+    {
+      "id": "maas-muzakere",
+      "seviye": "C1",
+      "kategori": "İş & Günlük",
+      "ikon": "📈",
+      "baslik": "Maaş Müzakeresi: Değerini Kanıtla Konuşmak",
+      "enBaslik": "Negotiating a Pay Rise",
+      "ozet": "Yöneticiyle zam görüşmesinde somut katkıya dayanmak, ret karşısında alternatif ve takvim istemek.",
+      "etiketler": ["maaş", "zam", "müzakere", "kariyer", "yönetici", "performans"],
+      "diyalog": [
+        {
+          "kisi": "Sen",
+          "en": "Thanks for making time. I'd like to discuss my compensation in light of how my role has evolved this year.",
+          "tr": "Zaman ayırdığın için teşekkürler. Bu yıl rolümün nasıl geliştiğini göz önünde bulundurarak ücretimi konuşmak istiyorum."
+        },
+        {
+          "kisi": "Yönetici",
+          "en": "Go ahead.",
+          "tr": "Buyur."
+        },
+        {
+          "kisi": "Sen",
+          "en": "Since taking over the client accounts, I've brought retention up by twelve percent, which goes well beyond my original remit.",
+          "tr": "Müşteri hesaplarını devraldığımdan beri müşteriyi elde tutma oranını yüzde on iki artırdım; bu, asıl görev tanımımın çok ötesinde."
+        },
+        {
+          "kisi": "Yönetici",
+          "en": "That's been noticed. The thing is, budgets are tight until the next financial year.",
+          "tr": "Bu fark edildi. Mesele şu ki gelecek mali yıla kadar bütçeler kısıtlı."
+        },
+        {
+          "kisi": "Sen",
+          "en": "I appreciate that. In that case, could we agree on a figure now and put a review in the diary for April?",
+          "tr": "Bunu anlıyorum. O hâlde şimdi bir rakamda anlaşıp Nisan için takvime bir değerlendirme koyabilir miyiz?"
+        },
+        {
+          "kisi": "Yönetici",
+          "en": "That seems reasonable. Let me take it to HR and come back to you by Friday.",
+          "tr": "Makul görünüyor. İK'ya götürüp Cumaya kadar sana döneyim."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "in light of...",
+          "tr": "...ışığında / göz önünde bulundurarak",
+          "not": "Talebini nesnel bir gerekçeye dayandıran resmi bağlaç."
+        },
+        {
+          "en": "...goes well beyond my original remit.",
+          "tr": "...asıl görev tanımımın çok ötesine geçiyor.",
+          "not": "'remit' = sorumluluk alanı; C1 iş dilinde sık geçer."
+        },
+        {
+          "en": "The thing is,...",
+          "tr": "Mesele şu ki...",
+          "not": "Karşı tarafın 'hayır'ı yumuşatma kalıbı; sen de kullanabilirsin."
+        },
+        {
+          "en": "Could we agree on a figure now and...?",
+          "tr": "Şimdi bir rakamda anlaşıp ... yapabilir miyiz?",
+          "not": "Reddi ertelemeye çevirir: müzakerede 'conditional yes' aramak."
+        },
+        {
+          "en": "put something in the diary",
+          "tr": "takvime koymak",
+          "not": "İngiliz İngilizcesi; Amerikan karşılığı 'put it on the calendar'."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Zammı ihtiyaca ('I need more money') değil katkıya dayandır. Rakam + etki ('brought retention up by 12%') C1 düzeyinde ikna edici konuşmanın temelidir.",
+        "**İpucu:** 'Hayır' yanıtını kapatma; bir koşul ve tarihe bağla ('a review in April'). Müzakerede amaç kazanmak değil, ilerlemeyi kayda geçirmektir."
+      ],
+      "quiz": [
+        {
+          "soru": "Talebini nesnel bir gerekçeye bağlayan resmi ifade hangisi?",
+          "secenekler": [
+            "because I want",
+            "in light of",
+            "by the light",
+            "lighting on"
+          ],
+          "dogru": 1,
+          "aciklama": "'in light of' = '...ışığında / göz önünde bulundurarak'."
+        },
+        {
+          "soru": "Yönetici bütçe yok dedi. En stratejik yanıt hangisi?",
+          "secenekler": [
+            "Then I quit.",
+            "Okay, never mind.",
+            "Could we agree on a figure now and review it in April?",
+            "Budgets are always tight."
+          ],
+          "dogru": 2,
+          "aciklama": "Reddi takvimli bir taahhüde çevirmek müzakereyi açık tutar."
+        },
+        {
+          "soru": "'remit' kelimesinin bu bağlamdaki anlamı nedir?",
+          "secenekler": [
+            "Para transferi",
+            "Görev/sorumluluk alanı",
+            "Affetmek",
+            "İstifa"
+          ],
+          "dogru": 1,
+          "aciklama": "İş bağlamında 'remit' bir kişinin ya da kurumun yetki ve sorumluluk alanıdır."
+        }
+      ]
+    },
+    {
+      "id": "yapici-elestiri",
+      "seviye": "C1",
+      "kategori": "İş & Günlük",
+      "ikon": "🧭",
+      "baslik": "Meslektaşa Yapıcı Eleştiri: Doğrudan Ama İncitmeden",
+      "enBaslik": "Giving Constructive Criticism to a Colleague",
+      "ozet": "Bir meslektaşın işindeki sorunu kanıta dayalı söylemek, onun bakışını dinlemek ve ortak plan yapmak.",
+      "etiketler": ["geri bildirim", "eleştiri", "ekip", "iletişim", "hassas konu", "yönetim"],
+      "diyalog": [
+        {
+          "kisi": "Sen",
+          "en": "Could I give you a bit of feedback on the report? I think there's a lot that works, but there's one area I'd flag.",
+          "tr": "Rapor hakkında biraz geri bildirim verebilir miyim? Bence işe yarayan çok şey var ama işaret edeceğim bir alan var."
+        },
+        {
+          "kisi": "Meslektaş",
+          "en": "Sure, go for it.",
+          "tr": "Tabii, söyle."
+        },
+        {
+          "kisi": "Sen",
+          "en": "The conclusions are strong, but the data section doesn't quite back them up. A reader might struggle to see how you got there.",
+          "tr": "Sonuçlar güçlü ama veri bölümü onları tam olarak desteklemiyor. Okuyucu oraya nasıl vardığını görmekte zorlanabilir."
+        },
+        {
+          "kisi": "Meslektaş",
+          "en": "Hm. To be fair, I was working off last quarter's figures — the new ones weren't out yet.",
+          "tr": "Hımm. Açıkçası geçen çeyreğin rakamlarıyla çalışıyordum — yenileri henüz çıkmamıştı."
+        },
+        {
+          "kisi": "Sen",
+          "en": "That makes sense, and it's not a criticism of the analysis itself. Would it help if I sent you the updated set?",
+          "tr": "Bu mantıklı ve bu analizin kendisine yönelik bir eleştiri değil. Güncel veri setini göndersem işine yarar mı?"
+        },
+        {
+          "kisi": "Meslektaş",
+          "en": "That'd be great. I'll rework that section and run it past you on Thursday.",
+          "tr": "Harika olur. O bölümü yeniden düzenleyip Perşembe sana göstereyim."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "There's one area I'd flag.",
+          "tr": "İşaret edeceğim bir alan var.",
+          "not": "'flag' = dikkat çekmek; eleştiriyi tek ve sınırlı bir noktaya indirger."
+        },
+        {
+          "en": "...doesn't quite back them up.",
+          "tr": "...onları tam olarak desteklemiyor.",
+          "not": "'not quite' olumsuzluğu yumuşatır; 'back up' = desteklemek, kanıtlamak."
+        },
+        {
+          "en": "A reader might struggle to...",
+          "tr": "Okuyucu ...mekte zorlanabilir.",
+          "not": "Eleştiriyi kişiden okura kaydırır: 'you didn't' yerine üçüncü bir bakış açısı."
+        },
+        {
+          "en": "It's not a criticism of...",
+          "tr": "Bu ...a yönelik bir eleştiri değil.",
+          "not": "Eleştirinin kapsamını sınırlayarak savunmayı düşürür."
+        },
+        {
+          "en": "run it past someone",
+          "tr": "birine göstermek / fikrini almak",
+          "not": "Onay ya da görüş almak için gündelik iş deyimi."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Davranışı ya da çıktıyı eleştir, kişiyi değil. 'You're careless' yerine 'The data section doesn't quite back up the conclusions.'",
+        "**C1 ipucu:** 'might', 'not quite', 'a bit' gibi yumuşatıcılar (hedging) doğrudanlığı öldürmeden tonu ayarlar. Hepsini aynı cümlede yığma; bir veya ikisi yeter."
+      ],
+      "quiz": [
+        {
+          "soru": "Eleştiriyi kişiden alıp okur bakışına taşıyan cümle hangisi?",
+          "secenekler": [
+            "You did it wrong.",
+            "A reader might struggle to see how you got there.",
+            "This is bad.",
+            "You never check data."
+          ],
+          "dogru": 1,
+          "aciklama": "Üçüncü bir bakış açısı (okur) eleştiriyi kişisel olmaktan çıkarır."
+        },
+        {
+          "soru": "'back up' bu bağlamda ne anlama gelir?",
+          "secenekler": [
+            "Geri gitmek",
+            "Yedeklemek",
+            "Desteklemek / kanıtlamak",
+            "Vazgeçmek"
+          ],
+          "dogru": 2,
+          "aciklama": "Argüman bağlamında 'back up a claim' = bir iddiayı kanıtla desteklemek."
+        }
+      ]
+    },
+    {
+      "id": "sunum-zor-soru",
+      "seviye": "C1",
+      "kategori": "İş & Günlük",
+      "ikon": "🎤",
+      "baslik": "Sunum Sonrası Soru-Cevap: Zor Soruyu Yönetmek",
+      "enBaslik": "Handling a Tough Question After a Talk",
+      "ozet": "Sunumdan sonra itiraz eden bir soruya zaman kazanmak, sınırı kabul etmek ve çerçeveyi geri almak.",
+      "etiketler": ["sunum", "soru-cevap", "konferans", "itiraz", "akademik", "kamuya konuşma"],
+      "diyalog": [
+        {
+          "kisi": "Dinleyici",
+          "en": "Your sample was fairly small. Doesn't that undermine the whole conclusion?",
+          "tr": "Örnekleminiz oldukça küçüktü. Bu, sonucun tamamını zayıflatmıyor mu?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "That's a fair challenge, and it's one I've grappled with myself.",
+          "tr": "Bu haklı bir itiraz ve benim de üzerine kafa yorduğum bir konu."
+        },
+        {
+          "kisi": "Sen",
+          "en": "I'd stop short of saying it undermines the conclusion, though. What it does is limit how far we can generalise.",
+          "tr": "Yine de sonucu zayıflattığını söyleyecek kadar ileri gitmem. Yaptığı şey, ne kadar genelleme yapabileceğimizi sınırlamak."
+        },
+        {
+          "kisi": "Dinleyici",
+          "en": "So you'd accept the findings might not hold more broadly?",
+          "tr": "Yani bulguların daha geniş ölçekte geçerli olmayabileceğini kabul ediyorsunuz?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "Within the context we studied, the pattern was consistent. Whether it holds elsewhere is precisely what the follow-up study is designed to test.",
+          "tr": "İncelediğimiz bağlamda örüntü tutarlıydı. Başka yerde geçerli olup olmadığı, tam da takip çalışmasının test etmek için tasarlandığı şey."
+        },
+        {
+          "kisi": "Moderatör",
+          "en": "Thank you — I think that's a good point to move on.",
+          "tr": "Teşekkürler — sanırım devam etmek için iyi bir nokta."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "That's a fair challenge.",
+          "tr": "Bu haklı bir itiraz.",
+          "not": "Soruyu sahiplenir, savunmacı görünmeden zaman kazandırır."
+        },
+        {
+          "en": "...one I've grappled with myself.",
+          "tr": "...benim de üzerine kafa yorduğum bir konu.",
+          "not": "'grapple with' = bir sorunla boğuşmak; C1 düzey fiil."
+        },
+        {
+          "en": "I'd stop short of saying...",
+          "tr": "...demeye kadar gitmem.",
+          "not": "Karşı tarafın iddiasını kısmen reddetmenin zarif yolu."
+        },
+        {
+          "en": "What it does is...",
+          "tr": "Yaptığı şey...",
+          "not": "Vurgu yapısı (pseudo-cleft): asıl noktayı öne çıkarır."
+        },
+        {
+          "en": "...is precisely what... is designed to...",
+          "tr": "...tam da ...nın ... için tasarlandığı şey.",
+          "not": "Eleştiriyi kendi planının bir parçasına dönüştürür."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Zor soruya üç adım: kabul et ('That's a fair challenge'), sınırla ('I'd stop short of...'), çerçeveyi geri al ('What it does is...').",
+        "**Dilbilgisi vurgusu:** 'What it does is limit...' yapısında 'is'ten sonra yalın fiil (to'suz) gelebilir. Bu pseudo-cleft yapısı konuşmada vurguyu senin kontrolüne verir."
+      ],
+      "quiz": [
+        {
+          "soru": "Karşı tarafın iddiasını kısmen reddetmenin en zarif yolu hangisi?",
+          "secenekler": [
+            "You're totally wrong.",
+            "I'd stop short of saying it undermines the conclusion.",
+            "No, it doesn't.",
+            "Whatever."
+          ],
+          "dogru": 1,
+          "aciklama": "'stop short of' = bir noktaya kadar gidip orada durmak; tam ret yerine sınırlı kabul."
+        },
+        {
+          "soru": "Hangisi vurgu yapan bir 'pseudo-cleft' cümledir?",
+          "secenekler": [
+            "It limits generalisation.",
+            "What it does is limit generalisation.",
+            "It is limiting.",
+            "Limiting it does."
+          ],
+          "dogru": 1,
+          "aciklama": "'What X does is...' yapısı asıl bilgiyi cümlenin sonuna, vurgulu konuma taşır."
+        }
+      ]
+    },
+    {
+      "id": "ince-ironi-sohbet",
+      "seviye": "C2",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🎭",
+      "baslik": "İroni ve Alttan Alma: Söylenmeyeni Okumak",
+      "enBaslik": "Irony and Understatement in Conversation",
+      "ozet": "İngiliz tarzı alttan alma, ironi ve deyimlerle örülmüş bir sohbette asıl anlamı yakalamak ve aynı tonda yanıt vermek.",
+      "etiketler": ["ironi", "mizah", "deyim", "understatement", "kültür", "ton", "ima"],
+      "diyalog": [
+        {
+          "kisi": "Arkadaş",
+          "en": "How was the camping trip, then?",
+          "tr": "Kamp gezisi nasıldı peki?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "Well, it was a touch on the damp side. The tent gave up the ghost on the second night.",
+          "tr": "Şey, biraz rutubetli taraftaydı. Çadır ikinci gece ruhunu teslim etti."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "Sounds idyllic. I take it you won't be rushing back?",
+          "tr": "Kulağa cennet gibi geliyor. Anladığım kadarıyla koşa koşa geri dönmeyeceksin?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "Let's just say I've developed a newfound appreciation for central heating.",
+          "tr": "Diyelim ki merkezi ısıtmaya karşı yepyeni bir takdir geliştirdim."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "Character-building, though, surely?",
+          "tr": "Ama karakter geliştirici olmuştur, değil mi?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "If by character-building you mean I now flinch at the sound of rain, then yes, enormously.",
+          "tr": "Karakter geliştirmekten kastın artık yağmur sesinde irkilmemse, evet, muazzam ölçüde."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "a touch on the ... side",
+          "tr": "biraz ... taraftaydı",
+          "not": "Alttan alma (understatement): 'sırılsıklamdık' demek yerine olayı küçültür; dinleyen asıl durumu anlar."
+        },
+        {
+          "en": "give up the ghost",
+          "tr": "ruhunu teslim etmek / çalışmayı bırakmak",
+          "not": "Eşyalar için şakacı deyim: 'My laptop finally gave up the ghost.'"
+        },
+        {
+          "en": "Sounds idyllic.",
+          "tr": "Kulağa cennet gibi geliyor.",
+          "not": "Burada ironik: tam tersini kastediyor. Tonlama ve bağlam anlamı belirler."
+        },
+        {
+          "en": "Let's just say...",
+          "tr": "Diyelim ki... / Şöyle diyeyim...",
+          "not": "Açıkça söylemeden ima etmek için; dinleyen boşluğu doldurur."
+        },
+        {
+          "en": "If by X you mean Y, then yes.",
+          "tr": "X'ten kastın Y ise, evet.",
+          "not": "Karşı tarafın kelimesini ironik biçimde yeniden tanımlayarak yanıt vermek."
+        }
+      ],
+      "ipuclari": [
+        "**C2 ipucu:** Bu düzeyde anlam çoğu zaman sözcükte değil aradadır. 'Not bad at all' çok iyi, 'quite interesting' bazen sıkıcı demektir. Tonlamaya ve bağlama kulak ver.",
+        "**Dikkat:** İroniyi yalnız ortak zemin olan kişiyle kullan. Resmi ortamda ya da yazılı iletişimde yanlış anlaşılma riski yüksektir."
+      ],
+      "quiz": [
+        {
+          "soru": "'It was a touch on the damp side' ile konuşan aslında ne demek istiyor?",
+          "secenekler": [
+            "Hava hafif nemliydi, sorun yoktu.",
+            "Çok yağmur yağdı ve her şey ıslandı.",
+            "Hava kuru ve güzeldi.",
+            "Çadıra dokunmak ıslatıyordu."
+          ],
+          "dogru": 1,
+          "aciklama": "Understatement: olumsuz durumu küçülterek anlatmak; asıl anlam çok daha kötüdür."
+        },
+        {
+          "soru": "Bu bağlamda 'Sounds idyllic' nasıl anlaşılmalı?",
+          "secenekler": [
+            "İçten bir övgü",
+            "İronik: aslında kötü olduğunu anladım",
+            "Kampa gitmek istiyor",
+            "Soru soruyor"
+          ],
+          "dogru": 1,
+          "aciklama": "Önceki cümle olumsuz olduğu için 'idyllic' ironiktir."
+        },
+        {
+          "soru": "'My old car finally gave up the ghost.' ne anlama gelir?",
+          "secenekler": [
+            "Araba hayaletli çıktı.",
+            "Araba sonunda tamamen bozuldu.",
+            "Arabayı birine verdim.",
+            "Araba çok hızlandı."
+          ],
+          "dogru": 1,
+          "aciklama": "'give up the ghost' = (makine/eşya) artık çalışmamak, ölmek."
+        }
+      ]
+    },
+    {
+      "id": "kriz-aciklamasi",
+      "seviye": "C2",
+      "kategori": "İş & Günlük",
+      "ikon": "🛡️",
+      "baslik": "Kriz Anında Açıklama: Ölçülü, Sorumlu ve Net",
+      "enBaslik": "Speaking Under Pressure: A Crisis Statement",
+      "ozet": "Bir hizmet kesintisi sonrası müşteri temsilcileriyle görüşmede sorumluluk almak, belirsizliği dürüstçe söylemek ve taahhüt vermek.",
+      "etiketler": ["kriz", "açıklama", "sorumluluk", "basın", "kesinti", "güven", "hedging"],
+      "diyalog": [
+        {
+          "kisi": "Temsilci",
+          "en": "Our members were locked out for six hours. Frankly, the silence from your side made it worse.",
+          "tr": "Üyelerimiz altı saat boyunca sisteme giremedi. Açıkçası sizin taraftaki sessizlik durumu daha da kötüleştirdi."
+        },
+        {
+          "kisi": "Sen",
+          "en": "You're right, and I won't try to dress that up. We should have communicated far sooner, and that's on us.",
+          "tr": "Haklısınız ve bunu süslemeye çalışmayacağım. Çok daha erken iletişim kurmalıydık; bu bizim sorumluluğumuz."
+        },
+        {
+          "kisi": "Temsilci",
+          "en": "Do you actually know what caused it?",
+          "tr": "Buna neyin yol açtığını gerçekten biliyor musunuz?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "We have a working hypothesis, but I'd rather not speculate until the review is complete — I'd sooner give you an accurate answer than a quick one.",
+          "tr": "Üzerinde çalıştığımız bir varsayım var ama inceleme tamamlanana kadar tahmin yürütmek istemem — size hızlı bir yanıttan çok doğru bir yanıt vermeyi tercih ederim."
+        },
+        {
+          "kisi": "Temsilci",
+          "en": "And in the meantime?",
+          "tr": "Peki bu arada?"
+        },
+        {
+          "kisi": "Sen",
+          "en": "In the meantime, you'll have a written update every forty-eight hours, and should anything change, you'll hear it from me first.",
+          "tr": "Bu arada her kırk sekiz saatte bir yazılı güncelleme alacaksınız ve bir şey değişirse ilk benden duyacaksınız."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "I won't try to dress that up.",
+          "tr": "Bunu süslemeye çalışmayacağım.",
+          "not": "'dress something up' = olduğundan iyi göstermek; dürüstlük sinyali verir."
+        },
+        {
+          "en": "That's on us.",
+          "tr": "Bu bizim sorumluluğumuz / suçumuz.",
+          "not": "Kısa, net sorumluluk kabulü; 'mistakes were made' gibi edilgen kaçamaklardan güçlüdür."
+        },
+        {
+          "en": "I'd rather not speculate until...",
+          "tr": "...a kadar tahmin yürütmek istemem.",
+          "not": "Bilinmeyeni dürüstçe sınırlamak; kaçamak değil, ölçülü yanıt."
+        },
+        {
+          "en": "I'd sooner X than Y.",
+          "tr": "Y yerine X'i tercih ederim.",
+          "not": "'would rather'ın daha edebi/İngiliz eşdeğeri."
+        },
+        {
+          "en": "Should anything change,...",
+          "tr": "Bir şey değişirse...",
+          "not": "Devrik koşul (inversion): 'If anything changes'in resmi ve vurgulu biçimi."
+        }
+      ],
+      "ipuclari": [
+        "**Altın kural:** Krizde üç şey: sorumluluğu sahiplen ('That's on us'), bilinmeyeni dürüstçe sınırla ('I'd rather not speculate'), somut taahhüt ver ('every forty-eight hours').",
+        "**C2 dilbilgisi:** 'Should anything change' / 'Were we to...' / 'Had we known...' gibi devrik koşullar resmi konuşmada otorite ve soğukkanlılık izlenimi verir."
+      ],
+      "quiz": [
+        {
+          "soru": "'If anything changes' cümlesinin resmi devrik biçimi hangisi?",
+          "secenekler": [
+            "Changes anything,",
+            "Should anything change,",
+            "Anything should change,",
+            "Did anything change,"
+          ],
+          "dogru": 1,
+          "aciklama": "Birinci tip koşulda 'If' düşürülüp 'Should' başa alınabilir: 'Should anything change, ...'"
+        },
+        {
+          "soru": "Sorumluluğu en net kabul eden ifade hangisi?",
+          "secenekler": [
+            "Mistakes were made.",
+            "That's on us.",
+            "It happens.",
+            "The system failed itself."
+          ],
+          "dogru": 1,
+          "aciklama": "'Mistakes were made' edilgen yapıyla faili gizler; 'That's on us' doğrudan sahiplenir."
+        }
+      ]
+    },
+    {
+      "id": "soyut-tartisma",
+      "seviye": "C2",
+      "kategori": "Sosyal Beceriler",
+      "ikon": "🏛️",
+      "baslik": "Soyut Tartışma: Teknoloji ve Özgür İrade",
+      "enBaslik": "An Abstract Debate: Technology and Free Will",
+      "ozet": "Soyut bir konuda nüanslı görüş kurmak, karşı argümanı güçlendirerek yanıtlamak ve ayrımlar yapmak.",
+      "etiketler": ["felsefe", "tartışma", "argüman", "nüans", "teknoloji", "soyut düşünce"],
+      "diyalog": [
+        {
+          "kisi": "Arkadaş",
+          "en": "Recommendation algorithms are just tools. We're still the ones making the choices.",
+          "tr": "Öneri algoritmaları sadece araç. Seçimleri yapan hâlâ biziz."
+        },
+        {
+          "kisi": "Sen",
+          "en": "In a narrow sense, yes. But I'd argue there's a meaningful distinction between choosing and choosing from a menu someone else has curated.",
+          "tr": "Dar anlamda, evet. Ama seçmek ile başkasının özenle hazırladığı bir menüden seçmek arasında anlamlı bir ayrım olduğunu savunurum."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "Hasn't that always been the case, though? Newspapers curated what we read.",
+          "tr": "Ama bu hep böyle değil miydi? Gazeteler de ne okuyacağımızı seçiyordu."
+        },
+        {
+          "kisi": "Sen",
+          "en": "That's the strongest version of your argument, and I'll grant it. The difference, I think, is one of degree verging on kind — a newspaper didn't adapt to you in real time.",
+          "tr": "Bu, argümanının en güçlü hâli ve bunu kabul ediyorum. Fark, bence, türe yaklaşan bir derece farkı — bir gazete sana anlık olarak uyum sağlamıyordu."
+        },
+        {
+          "kisi": "Arkadaş",
+          "en": "So it's the feedback loop that bothers you, not the curation as such.",
+          "tr": "Yani seni rahatsız eden seçkinin kendisi değil, geri besleme döngüsü."
+        },
+        {
+          "kisi": "Sen",
+          "en": "Precisely. Curation per se is benign; it's curation that learns your weaknesses that gives me pause.",
+          "tr": "Kesinlikle. Seçki kendi başına zararsız; beni düşündüren, zaafını öğrenen seçki."
+        }
+      ],
+      "kaliplar": [
+        {
+          "en": "In a narrow sense, yes. But...",
+          "tr": "Dar anlamda, evet. Ama...",
+          "not": "Kabulün kapsamını daraltarak itiraza zemin hazırlar."
+        },
+        {
+          "en": "There's a meaningful distinction between X and Y.",
+          "tr": "X ile Y arasında anlamlı bir ayrım var.",
+          "not": "Soyut tartışmanın ana aracı: kavramları ayırmak."
+        },
+        {
+          "en": "That's the strongest version of your argument, and I'll grant it.",
+          "tr": "Bu argümanının en güçlü hâli ve bunu kabul ediyorum.",
+          "not": "'steelmanning': karşı görüşü en güçlü hâliyle tanımak; güvenilirlik kazandırır."
+        },
+        {
+          "en": "a difference of degree verging on kind",
+          "tr": "türe yaklaşan bir derece farkı",
+          "not": "'difference of degree / of kind' ayrımı akademik ve felsefi tartışmada çok kullanılır."
+        },
+        {
+          "en": "X per se is..., it's Y that gives me pause.",
+          "tr": "X kendi başına ...; beni düşündüren Y.",
+          "not": "'per se' = kendi başına; 'give someone pause' = birini duraksatmak, düşündürmek."
+        }
+      ],
+      "ipuclari": [
+        "**C2 ipucu:** Soyut tartışmada kazanmak yerine netleştirmeyi hedefle. Karşı tarafın görüşünü kendi cümlenle özetlemek ('So it's the feedback loop that bothers you') konuşmayı derinleştirir.",
+        "**Dilbilgisi vurgusu:** 'It's X that...' (cleft) yapısı bir öğeyi diğerinden ayırıp vurgular: 'It's curation that learns your weaknesses that gives me pause.'"
+      ],
+      "quiz": [
+        {
+          "soru": "Karşı görüşü en güçlü hâliyle kabul edip yanıtlamaya ne denir?",
+          "secenekler": [
+            "Strawmanning",
+            "Steelmanning",
+            "Name-dropping",
+            "Hedging"
+          ],
+          "dogru": 1,
+          "aciklama": "'Steelmanning' karşı argümanı en güçlü biçimiyle ele almaktır; zıttı 'strawmanning' (çarpıtmak)."
+        },
+        {
+          "soru": "'give someone pause' ne demektir?",
+          "secenekler": [
+            "Birine mola vermek",
+            "Birini duraksatmak, düşündürmek",
+            "Birini susturmak",
+            "Birine söz vermek"
+          ],
+          "dogru": 1,
+          "aciklama": "Bir şeyin seni tereddüde düşürüp yeniden düşündürmesi."
+        },
+        {
+          "soru": "'Curation per se is benign' cümlesinde 'per se' ne anlam katar?",
+          "secenekler": [
+            "Kişi başına",
+            "Kendi başına / özünde",
+            "Her zaman",
+            "Belki"
+          ],
+          "dogru": 1,
+          "aciklama": "'per se' Latince kökenli; 'kendi başına, özü itibarıyla' demektir."
         }
       ]
     }
