@@ -663,6 +663,44 @@ function candoOzetKarti(haftalarVeri, sonCando) {
   return sec;
 }
 
+/**
+ * Dashboard'un en üstündeki "Sıradaki görev" kartı.
+ * Görevin ilk site içi bağlantısına (yoksa dış bağlantısına) gider;
+ * bağlantısı olmayan görevde aşağıdaki görev kartını açıp ona kaydırır.
+ */
+function siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam }) {
+  const { durum, haftaRehberi, harita } = baglam;
+  const baglar = gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi, harita);
+  const hedef = baglar.find((b) => !b.dis) || baglar.find((b) => b.dis) || null;
+
+  const kart = document.createElement('section');
+  kart.className = 'kart sirada-kart';
+  kart.innerHTML = `
+    <div class="sirada-govde">
+      <div class="sirada-etiket">Sıradaki görev${toplam > 1 ? ` · bugün ${toplam} görev` : ''}</div>
+      <div class="sirada-ad">${kacir(g.ad)}</div>
+      <div class="gorev-meta">
+        <span class="hap">~${g.dk} dk</span>
+        ${etiket ? `<span class="hap warn">${kacir(etiket)}</span>` : ''}
+        ${hedef ? `<span class="kucuk-yazi">→ ${kacir(hedef.ad)}</span>` : ''}
+      </div>
+    </div>
+    ${hedef
+      ? `<a class="btn birincil sirada-btn" href="${kacir(hedef.url)}"${hedef.dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>Başla ${hedef.dis ? '↗' : '→'}</a>`
+      : '<button type="button" class="btn birincil sirada-btn">Başla →</button>'}
+  `;
+  if (!hedef) {
+    kart.querySelector('button.sirada-btn').addEventListener('click', () => {
+      const gKart = document.querySelector(`.gorev-kart[data-gorev-id="${CSS.escape(String(g.id))}"]`);
+      if (!gKart) return;
+      const govde = gKart.querySelector('.gorev-govde');
+      if (govde?.hidden) gKart.querySelector('.gorev-ac-btn')?.click();
+      gKart.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+  return kart;
+}
+
 export function bugunCiz(kok, baglam, onizlemeTarih) {
   const { plan, haftalarVeri, durum, haftaYaz, harita, haftaRehberi, gramerSifirdanAktif } = baglam;
   const tarih = onizlemeTarih && /^\d{4}-\d{2}-\d{2}$/.test(onizlemeTarih) ? onizlemeTarih : baglam.bugunTarih();
@@ -887,6 +925,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       tamam.innerHTML = '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
       sol.appendChild(tamam);
     } else {
+      let ilk = true;
       for (const oge of oneri.liste) {
         const g = gorevBul(plan, p, oge.id);
         if (!g) continue;
@@ -895,25 +934,29 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
           : oge.kaynak === 'yetisme'
             ? 'Yetişme'
             : '';
-        sol.appendChild(
-          gorevKartiOlustur({
-            g,
-            baglam,
-            takvimHaftasi: tk,
-            planHaftasi: p,
-            tarih,
-            haftaBilgi,
-            kaynakEtiketi: etiket,
-            acik: oneri.liste.length <= 2,
-          })
-        );
+        if (ilk) {
+          // Sıradaki görev: listenin ilk görevi, tek düğmeyle ilgili modüle götürür
+          ust.before(siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam: oneri.liste.length }));
+          ilk = false;
+        }
+        const gKart = gorevKartiOlustur({
+          g,
+          baglam,
+          takvimHaftasi: tk,
+          planHaftasi: p,
+          tarih,
+          haftaBilgi,
+          kaynakEtiketi: etiket,
+          acik: oneri.liste.length <= 2,
+        });
+        gKart.dataset.gorevId = String(g.id);
+        sol.appendChild(gKart);
       }
     }
   }
 
-  // 7 günlük akış ve çalışma alanları hub'ı
+  // 7 günlük akış (modüllere serbest erişim yan menüde)
   sol.appendChild(haftaAkisOlustur({ plan, p, gunler, hd, tarih }));
-  sol.appendChild(modulHubOlustur(ist));
 
   // Sağ sütun: Her gün taban + 4 kol dengesi + Can-do + hızlı erişim
   const tabanKart = document.createElement('section');
@@ -964,19 +1007,6 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
   }
   sag.appendChild(candoOzetKarti(haftalarVeri, ist.sonCando));
 
-  const kisayol = document.createElement('section');
-  kisayol.className = 'kart';
-  kisayol.innerHTML = `
-    <h3>Hızlı erişim</h3>
-    <div class="satir-btn" style="margin-top:12px">
-      <a href="#yol" class="btn ince">Yol haritası</a>
-      <a href="#promptlar" class="btn ince">Promptlar</a>
-      <a href="#kaynaklar" class="btn ince">Kaynaklar</a>
-      <a href="#ilerleme" class="btn ince">İlerleme</a>
-      <a href="#rehber" class="btn ince">Rehber</a>
-    </div>
-  `;
-  sag.appendChild(kisayol);
 
   iz.appendChild(sol);
   iz.appendChild(sag);
