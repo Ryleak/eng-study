@@ -7,6 +7,7 @@
 
 ## Son yapılanlar
 
+- 2026-12-08 (Faz 2): Haftalar sayfasında yalnız Pazar kapanış formu kaldı (Görevler ve Haftalık Paket sekmeleri kaldırıldı; paket artık sitede görünmüyor). Bugün sayfasında sıradaki görevin ayrıntıları açık gelir. `sw.js` `eng-study-v56`.
 - 2026-12-08 (Faz 2, Bugün sadeleşti): Bugün sayfasında yalnız gün şeridi, seçili günün görevleri ve (program başladıktan sonra) her gün taban kaldı. Sayaç kutuları, Can-do kartı, program kartı, hafta özeti ve 4 kol kartı çıkarıldı. "Yol haritasını değiştir" düğmesi Yol haritası ve Ayarlar sayfalarından kaldırıldı; tek yeri yan menüdeki bağlantı. `sw.js` `eng-study-v55`.
 
 - 2026-12-08 (Faz 2, Bugün = yalnız bugün): Bugün sayfasının en üstüne gün şeridi geldi; bugün seçili açılır ve altında yalnız o günün görevleri (bugünse önceki günlerden kalanlar "Pzt’den kaldı" etiketiyle) durur. Başka güne tıklanınca o günün görevleri açılır, "Bugüne dön" geri getirir; seçim görev işaretlenince korunur. Program başlamadan Hafta 0 şeridinde bugünün haftagünü seçilir (önceden 6 görevin hepsi alt alta geliyordu). Alttaki "7 günlük akış" kartı kaldırıldı. `sw.js` `eng-study-v54`.
@@ -165,7 +166,7 @@
 ## Sıradaki adım
 
 1. Öğrenci: Hafta 0 görevlerini sitede yap (Bugün sayfası): site kurulumu, EF SET, NGSL taraması, çekirdek anlatı (konu sitede çekilir), ilk kartlar.
-2. Hafta 0 kapanışı sitede (Haftalar → Pazar Kapanışı). Rubrikle öz-puan; 1. hafta paketi gerekirse `/haftalik-paket` ile ADR-0015'e uygun yazılır.
+2. Hafta 0 kapanışı sitede (Haftalar sayfası). Rubrikle öz-puan; 1. hafta paketi gerekirse `/haftalik-paket` ile ADR-0015'e uygun yazılır.
 3. ADR-0011/0012'deki yapay zekâ puanlayıcısının yerine gelen öz-puanın güvenilirliği 4. hafta kontrolünde gözden geçirilir.
 
 ## Bekleyen kararlar
