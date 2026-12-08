@@ -423,7 +423,7 @@ function okuyucuCiz(kok, baglam, parca) {
 
   const ust = document.createElement('div');
   ust.className = 'satir-btn';
-  ust.innerHTML = `<a href="#okuma" class="btn ince">← Tüm okuma parçaları</a>`;
+  ust.innerHTML = `<a href="#okuma/${parca.seviye}" class="btn ince">← ${parca.seviye} parçaları</a>`;
   kok.appendChild(ust);
 
   const metinKart = document.createElement('article');

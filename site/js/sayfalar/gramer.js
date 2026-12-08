@@ -230,7 +230,7 @@ function konuDetayCiz(kok, baglam, konular, idx) {
   const ust = document.createElement('div');
   ust.className = 'gramer-ust-nav';
   ust.innerHTML = `
-    <a href="#gramer" class="btn ince">← Tüm konular</a>
+    <a href="#gramer/${konular[idx].seviye}" class="btn ince">← ${konular[idx].seviye} konuları</a>
     <div class="satir-btn">
       ${onceki ? `<a href="#gramer/${onceki.id}" class="btn ince">← Önceki</a>` : ''}
       ${sonraki ? `<a href="#gramer/${sonraki.id}" class="btn ince">Sonraki →</a>` : ''}

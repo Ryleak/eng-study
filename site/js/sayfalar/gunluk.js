@@ -3,6 +3,7 @@
 // anlık "Ne diyeceğim?" kalıp araması, sesli diyalog (TTS), Rol Yapma Modu (kendi satırlarını gizle),
 // tek tıkla SRS kart ekleme, ve mini durum quizi.
 
+import { katla } from '../lib/ekran.js';
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
@@ -877,4 +878,6 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
   kaliplariCiz();
   ipuclariniCiz();
   quizCiz();
+  // Diyalog açık gelir; kalıp, ipucu ve quiz tıklayınca açılır
+  katla(kok, [kalipKart, ipucuKart, quizKart]);
 }

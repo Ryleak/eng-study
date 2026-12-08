@@ -2,6 +2,7 @@
 // Kelime taraması (NGSL), Dizi & video kaynakları,
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
+import { katla } from '../lib/ekran.js';
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { odakHataHesapla } from '../lib/srs.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
@@ -683,6 +684,7 @@ export function kaynaklarCiz(kok, baglam) {
   diziSecimiCiz();
   tabloCiz();
   gunlukIzlemeCiz();
+  katla(kok, [diziSecimKart, tabloKart, gunlukIzlemeKart, ust], 1);
 }
 
 // ---- 4. Nasıl Çalışılır? ve Terim Sözlüğü (Sadeleştirilmiş) ----
@@ -763,6 +765,7 @@ export function rehberCiz(kok, baglam) {
   araEl.addEventListener('input', filtrele);
   filtrele();
   kok.appendChild(sozlukKart);
+  katla(kok, [nasil, sozlukKart], 0);
 }
 
 // ---- 5. İlerleme ve Ölçümler ----
@@ -915,6 +918,7 @@ export function ilerlemeCiz(kok, baglam) {
     </div>
   `;
   kok.appendChild(ozetKart);
+  katla(kok, [cdKart, ozetKart]);
 }
 
 // ---- 6. Ayarlar ve Yedek (Temel ayarlar üstte, teknik bulut eşitleme katlanır alanda) ----

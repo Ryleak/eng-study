@@ -903,7 +903,7 @@ function editorCiz(kok, baglam, konu) {
   const ust = document.createElement('div');
   ust.className = 'gramer-ust-nav';
   ust.innerHTML = `
-    <a href="#yazma" class="btn ince">← Tüm yazma konuları</a>
+    <a href="#yazma/konular" class="btn ince">← Konu listesi</a>
     <div class="satir-btn">
       ${konu.hafta ? `<a href="#hafta/${konu.hafta}" class="btn ince">Hafta ${String(konu.hafta).padStart(2, '0')}’ye git</a>` : ''}
     </div>

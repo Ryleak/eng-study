@@ -49,7 +49,7 @@ export function katla(kap, kartlar, acik = -1) {
     kutu.className = 'bolum-katla';
     kutu.open = i === acik;
     const ozet = document.createElement('summary');
-    ozet.textContent = kart.querySelector('h2, h3')?.textContent.trim() || 'Bölüm';
+    ozet.textContent = kart.querySelector('h1, h2, h3')?.textContent.trim() || 'Bölüm';
     kap.insertBefore(kutu, kart);
     kutu.append(ozet, kart);
   });

@@ -7,7 +7,7 @@
 
 ## Son yapılanlar
 
-- 2026-12-08 (Faz 2, modül ekranları): Kullanıcı onayıyla (A) modüller giriş → bölüm → çalışma ekranlarına ayrıldı (site/js/lib/ekran.js): Konuşma, Yazma, İş, Phrasal bölüm kartlarıyla; Okuma ve Gramer seviye kartlarıyla açılır; gölgelemede liste ve sahne ayrı. Modül sayfalarındaki sayaç kutuları kaldırıldı, kelime taraması 20’şerlik ekranlara bölündü, yol haritası aşamaları ve uzun yazma bölümleri katlanır oldu. sw.js eng-study-v60. Henüz main’e alınmadı.
+- 2026-12-08 (Faz 2, modül ekranları): Kullanıcı onayıyla (A) modüller giriş → bölüm → çalışma ekranlarına ayrıldı (site/js/lib/ekran.js): Konuşma, Yazma, İş, Phrasal bölüm kartlarıyla; Okuma ve Gramer seviye kartlarıyla açılır; gölgelemede liste ve sahne ayrı. Modül sayfalarındaki sayaç kutuları kaldırıldı, kelime taraması 20’şerlik ekranlara bölündü, yol haritası aşamaları ve uzun yazma bölümleri katlanır oldu. sw.js eng-study-v60. İkinci tur: dizi, rehber, ilerleme ve diyalog sayfalarında uzun bölümler katlanır oldu, geri düğmeleri gelinen listeye döner, kart listeleri 8’li. Henüz main’e alınmadı.
 
 - 2026-12-08 (Faz 2): Kullanıcı isteğiyle ayrı bir **B1 → C1 Uzun Yol** programı (12 ay, 48 hafta, `b1-c1-12ay`) eklendi; hafta içerikleri mevcut programlardan derlendi. 3 aylık Boost değişmedi (kullanıcının kendi planı, dokunulmaz). `sw.js` `eng-study-v59`.
 
