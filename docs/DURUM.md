@@ -7,6 +7,8 @@
 
 ## Son yapılanlar
 
+- 2026-12-09: Gramer modülü 48 → 59 konu (A1 +3, A2 +2, B2 +2, C1 +4; önbellek v67). Eklenen konular henüz yol haritalarının haftalarına bağlanmadı (karar bekliyor).
+
 - 2026-12-09 (Faz 2): Günlük konuşmaya B2 (5), C1 (3) ve C2 (3) senaryosu eklendi (uçuş iptali, komşu, mülakat, gündem tartışması, ev kiralama; maaş müzakeresi, yapıcı eleştiri, sunum soru-cevap; ironi, kriz açıklaması, soyut tartışma). Toplam 31 senaryo; seviye kartları veriden otomatik çıkar. `dogrula.mjs` 66/66. `sw.js` `eng-study-v66`. Main'e alındı.
 
 - 2026-12-08 (Faz 2, giriş ekranı tamamlandı): Kalan dört modül de giriş → bölüm → çalışma kalıbına çekildi. Günlük konuşma (seviye kartları), Rastgele konu (Konuş / Yaz), Kelime taraması (Ana 1.000 / Örneklem) ve Dizi ve video kaynakları (Dizi, Tablo, İzleme, Dış kaynaklar) artık tek sayfa yığını değil; her biri ayrı ekranda açılıyor ve "← Modül girişi" ile dönülüyor. Tarayıcıda tıklanarak doğrulandı; `dogrula.mjs` 66/66. `sw.js` `eng-study-v63`. Ek: Pazar kapanış formu Haftalar sayfasından kaldırıldı; yalnız Bugün'de (Pazar gününde) durur, iki yerde aynı form yok. Main'e alındı ve Pages yayımı başarılı (2026-12-08, run 48119566576).

@@ -1,5 +1,5 @@
 {
-  "_not": "A1–C1 baştan sona eksiksiz İngilizce gramer modülü (48 konu, 240 soru, trickler, detaylar ve referans tabloları)",
+  "_not": "A1–C1 İngilizce gramer modülü (59 konu, 295 soru, trickler, detaylar ve referans tabloları)",
   "konular": [
     {
       "id": "to-be-zamirler",
@@ -1159,8 +1159,456 @@
       ]
     },
     {
-      "id": "past-simple",
+      "id": "cogul-isimler-have-got",
       "sira": 9,
+      "seviye": "A1",
+      "kategori": "İsimler & Belirteçler",
+      "baslik": "Çoğul İsimler & Have got / Has got",
+      "ozet": "Birden fazla şeyden ve sahip olduklarından söz etmek.",
+      "mantik": "Türkçede \"üç kitap\" deriz, isim tekil kalır. İngilizcede sayı birden büyükse isim çoğul olur: \"three books\". Sahiplik için günlük dilde \"have got / has got\" ya da \"have / has\" kullanılır.",
+      "kalip": [
+        {
+          "etiket": "Çoğul",
+          "formul": "book → books · box → boxes · city → cities · knife → knives"
+        },
+        {
+          "etiket": "Olumlu",
+          "formul": "I/You/We/They have got · He/She/It has got"
+        },
+        {
+          "etiket": "Olumsuz / Soru",
+          "formul": "haven't got · hasn't got · Have you got...? · Has she got...?"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "I **have got** two **brothers**.",
+          "tr": "İki erkek kardeşim var."
+        },
+        {
+          "en": "She **has got** a new laptop.",
+          "tr": "Onun yeni bir dizüstü bilgisayarı var."
+        },
+        {
+          "en": "**Have** you **got** any **questions**?",
+          "tr": "Sorun var mı?"
+        },
+        {
+          "en": "The **children** are in the garden.",
+          "tr": "Çocuklar bahçede."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "I have three book.",
+          "dogru": "I have three **books**.",
+          "neden": "Sayı birden büyükse isim çoğul olur."
+        },
+        {
+          "yanlis": "She have got a car.",
+          "dogru": "She **has got** a car.",
+          "neden": "He/She/It ile \"has got\" kullanılır."
+        }
+      ],
+      "ipucu": "Önce özneye bak (have mi has mi), sonra sayıya bak (isim çoğul mu).",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "My sister ___ got a bike.",
+          "secenekler": [
+            "have",
+            "has",
+            "is",
+            "are"
+          ],
+          "dogru": 1,
+          "aciklama": "\"My sister\" (she) tekil olduğu için \"has got\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which plural is correct?",
+          "secenekler": [
+            "childs",
+            "childrens",
+            "children",
+            "childes"
+          ],
+          "dogru": 2,
+          "aciklama": "\"child\" düzensizdir: children."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "There are two ___ (city) on the map.",
+          "cevap": [
+            "cities"
+          ],
+          "aciklama": "Sessiz harf + y → -ies."
+        },
+        {
+          "tur": "coktan",
+          "soru": "___ you got a pen?",
+          "secenekler": [
+            "Do",
+            "Are",
+            "Have",
+            "Has"
+          ],
+          "dogru": 2,
+          "aciklama": "\"you\" ile \"Have you got...?\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "I need two ___ (box).",
+          "cevap": [
+            "boxes"
+          ],
+          "aciklama": "-x ile biten isimler -es alır."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"have got\" sorusunda \"do\" kullanılmaz: \"Have you got...?\" ya da \"Do you have...?\".",
+        "Altın kural: \"people, children, men, women\" zaten çoğuldur, sonuna -s gelmez."
+      ],
+      "detaylar": [
+        "\"have got\" yalnız geniş zamanda kullanılır; geçmişte \"had\" denir: \"I had a dog.\""
+      ],
+      "tablo": {
+        "baslik": "Çoğul yapma kuralları",
+        "sutunlar": [
+          "Tekil",
+          "Çoğul",
+          "Kural"
+        ],
+        "satirlar": [
+          [
+            "book",
+            "books",
+            "-s"
+          ],
+          [
+            "watch",
+            "watches",
+            "-es"
+          ],
+          [
+            "baby",
+            "babies",
+            "y → ies"
+          ],
+          [
+            "man",
+            "men",
+            "düzensiz"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soru-kelimeleri-kelime-sirasi",
+      "sira": 10,
+      "seviye": "A1",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Soru Kelimeleri & Temel Kelime Sırası",
+      "ozet": "Wh- soruları ve İngilizce cümlenin dizilişi.",
+      "mantik": "Türkçede fiil sona gelir, İngilizcede özneden hemen sonra gelir: Özne + Fiil + Nesne + Yer + Zaman. Soruda ise soru kelimesi başa geçer, ardından yardımcı fiil ve özne gelir.",
+      "kalip": [
+        {
+          "etiket": "Düz cümle",
+          "formul": "Özne + Fiil + Nesne + Yer + Zaman"
+        },
+        {
+          "etiket": "Soru",
+          "formul": "Wh- + yardımcı fiil + özne + fiil?"
+        },
+        {
+          "etiket": "To be ile soru",
+          "formul": "Wh- + am/is/are + özne?"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "I drink coffee **at home every morning**.",
+          "tr": "Her sabah evde kahve içerim."
+        },
+        {
+          "en": "**Where do** you work?",
+          "tr": "Nerede çalışıyorsun?"
+        },
+        {
+          "en": "**What time does** the film start?",
+          "tr": "Film saat kaçta başlıyor?"
+        },
+        {
+          "en": "**Why are** you tired?",
+          "tr": "Neden yorgunsun?"
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "Where you live?",
+          "dogru": "**Where do** you live?",
+          "neden": "Soruda yardımcı fiil gerekir."
+        },
+        {
+          "yanlis": "I like very much music.",
+          "dogru": "I like music **very much**.",
+          "neden": "Fiil ile nesne arasına zarf konmaz."
+        }
+      ],
+      "ipucu": "Soru kur: soru kelimesi → yardımcı fiil → özne → fiil.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "___ do you live? — In İzmir.",
+          "secenekler": [
+            "What",
+            "Where",
+            "Who",
+            "When"
+          ],
+          "dogru": 1,
+          "aciklama": "Yer sorusu \"Where\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Choose the correct sentence.",
+          "secenekler": [
+            "I every day English study.",
+            "I study English every day.",
+            "I study every day English.",
+            "Every day study I English."
+          ],
+          "dogru": 1,
+          "aciklama": "Özne + fiil + nesne + zaman."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "___ old are you?",
+          "cevap": [
+            "How",
+            "how"
+          ],
+          "aciklama": "Yaş \"How old\" ile sorulur."
+        },
+        {
+          "tur": "coktan",
+          "soru": "What time ___ she get up?",
+          "secenekler": [
+            "do",
+            "is",
+            "does",
+            "are"
+          ],
+          "dogru": 2,
+          "aciklama": "\"she\" ile \"does\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "___ is your teacher? — Mrs Brown.",
+          "cevap": [
+            "Who",
+            "who"
+          ],
+          "aciklama": "Kişi sorusu \"Who\"."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"does\" kullandıysan fiilde -s kalmaz: \"Where does he work?\"",
+        "Altın kural: Yer zamandan önce gelir: \"at school on Monday\"."
+      ],
+      "detaylar": [
+        "Sıklık zarfları (always, usually) fiilden önce, \"am/is/are\" fiilinden sonra gelir."
+      ],
+      "tablo": {
+        "baslik": "Soru kelimeleri",
+        "sutunlar": [
+          "Kelime",
+          "Neyi sorar",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "What",
+            "ne",
+            "What is this?"
+          ],
+          [
+            "Where",
+            "nerede",
+            "Where is it?"
+          ],
+          [
+            "When",
+            "ne zaman",
+            "When is the exam?"
+          ],
+          [
+            "Why",
+            "neden",
+            "Why are you late?"
+          ],
+          [
+            "How",
+            "nasıl",
+            "How are you?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nesne-zamirleri-like-would-like",
+      "sira": 11,
+      "seviye": "A1",
+      "kategori": "İsimler & Belirteçler",
+      "baslik": "Nesne Zamirleri & Like / Would like",
+      "ozet": "me, him, them ve \"severim\" ile \"isterim\" farkı.",
+      "mantik": "Fiilden ya da edattan sonra gelen kişi, nesne zamiri olur: \"I know him\". \"like + V-ing\" genel zevki anlatır; \"would like + to V1\" o anki kibar isteği anlatır.",
+      "kalip": [
+        {
+          "etiket": "Nesne zamirleri",
+          "formul": "me · you · him · her · it · us · them"
+        },
+        {
+          "etiket": "Genel zevk",
+          "formul": "like / love / hate + V-ing"
+        },
+        {
+          "etiket": "Kibar istek",
+          "formul": "would like ('d like) + isim / to V1"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "Can you help **me**?",
+          "tr": "Bana yardım edebilir misin?"
+        },
+        {
+          "en": "I **like swimming**.",
+          "tr": "Yüzmeyi severim."
+        },
+        {
+          "en": "I**'d like** a cup of tea, please.",
+          "tr": "Bir fincan çay rica ediyorum."
+        },
+        {
+          "en": "**Would** you **like to** join **us**?",
+          "tr": "Bize katılmak ister misin?"
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "She called I yesterday.",
+          "dogru": "She called **me** yesterday.",
+          "neden": "Fiilden sonra nesne zamiri gelir."
+        },
+        {
+          "yanlis": "I would like go home.",
+          "dogru": "I would like **to go** home.",
+          "neden": "\"would like\" sonrasında \"to\" gerekir."
+        }
+      ],
+      "ipucu": "Her zaman seviyorsan \"like + -ing\", şu an istiyorsan \"would like to\".",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "This is Tom. Do you know ___?",
+          "secenekler": [
+            "he",
+            "his",
+            "him",
+            "himself"
+          ],
+          "dogru": 2,
+          "aciklama": "Fiilden sonra \"him\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "I would like ___ a table for two.",
+          "secenekler": [
+            "book",
+            "booking",
+            "to book",
+            "booked"
+          ],
+          "dogru": 2,
+          "aciklama": "\"would like to V1\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "My parents love ___ (walk) in the park.",
+          "cevap": [
+            "walking"
+          ],
+          "aciklama": "\"love + V-ing\" genel zevk."
+        },
+        {
+          "tur": "coktan",
+          "soru": "The present is for ___.",
+          "secenekler": [
+            "they",
+            "them",
+            "their",
+            "theirs"
+          ],
+          "dogru": 1,
+          "aciklama": "Edattan sonra \"them\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "___ you like some water? (kibar teklif)",
+          "cevap": [
+            "Would",
+            "would"
+          ],
+          "aciklama": "Teklif \"Would you like...?\" ile yapılır."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"Do you like tea?\" zevki, \"Would you like tea?\" ikramı sorar.",
+        "Altın kural: Edattan sonra daima nesne zamiri: \"with her, for us\"."
+      ],
+      "detaylar": [
+        "Restoranda \"I want\" yerine \"I'd like\" daha kibardır."
+      ],
+      "tablo": {
+        "baslik": "Özne → nesne zamiri",
+        "sutunlar": [
+          "Özne",
+          "Nesne",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "I",
+            "me",
+            "Call me."
+          ],
+          [
+            "he",
+            "him",
+            "I see him."
+          ],
+          [
+            "she",
+            "her",
+            "Ask her."
+          ],
+          [
+            "we",
+            "us",
+            "Join us."
+          ],
+          [
+            "they",
+            "them",
+            "Tell them."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "past-simple",
+      "sira": 12,
       "seviye": "A2",
       "kategori": "Zamanlar",
       "baslik": "Past Simple (Geçmiş Zaman)",
@@ -1323,7 +1771,7 @@
     },
     {
       "id": "past-continuous",
-      "sira": 10,
+      "sira": 13,
       "seviye": "A2",
       "kategori": "Zamanlar",
       "baslik": "Past Continuous & When / While",
@@ -1439,7 +1887,7 @@
     },
     {
       "id": "future-forms",
-      "sira": 11,
+      "sira": 14,
       "seviye": "A2",
       "kategori": "Zamanlar",
       "baslik": "Gelecek Zamanlar: will vs going to vs Present Continuous",
@@ -1597,7 +2045,7 @@
     },
     {
       "id": "comparatives-superlatives",
-      "sira": 12,
+      "sira": 15,
       "seviye": "A2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Karşılaştırma & Üstünlük (Comparatives & Superlatives)",
@@ -1713,7 +2161,7 @@
     },
     {
       "id": "temel-modals",
-      "sira": 13,
+      "sira": 16,
       "seviye": "A2",
       "kategori": "Kipler & Yardımcı Fiiller",
       "baslik": "Temel Kipler (can, could, should, must, have to)",
@@ -1868,7 +2316,7 @@
     },
     {
       "id": "present-perfect",
-      "sira": 14,
+      "sira": 17,
       "seviye": "A2",
       "kategori": "Zamanlar",
       "baslik": "Present Perfect (have/has + V3) & Past Simple Farkı",
@@ -2014,7 +2462,7 @@
     },
     {
       "id": "zamirler-possessives-reflexives",
-      "sira": 15,
+      "sira": 18,
       "seviye": "A2",
       "kategori": "İsimler & Belirteçler",
       "baslik": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites",
@@ -2136,7 +2584,7 @@
     },
     {
       "id": "sifati-zarfi-ed-ing",
-      "sira": 16,
+      "sira": 19,
       "seviye": "A2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
@@ -2257,8 +2705,299 @@
       ]
     },
     {
+      "id": "temel-baglaclar-amac",
+      "sira": 20,
+      "seviye": "A2",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
+      "ozet": "İki fikri bağlamak, neden, sonuç ve amaç söylemek.",
+      "mantik": "Kısa cümleleri bağlaçla birleştirince anlatım akar. \"because\" nedeni, \"so\" sonucu, \"to + V1\" amacı söyler. Türkçedeki \"için\" çoğu zaman \"to\" ya da \"for\" olur.",
+      "kalip": [
+        {
+          "etiket": "Neden",
+          "formul": "... because + cümle"
+        },
+        {
+          "etiket": "Sonuç",
+          "formul": "..., so + cümle"
+        },
+        {
+          "etiket": "Amaç",
+          "formul": "to + V1 · for + isim · so that + cümle"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "I stayed at home **because** I was ill.",
+          "tr": "Hasta olduğum için evde kaldım."
+        },
+        {
+          "en": "It was raining, **so** we took a taxi.",
+          "tr": "Yağmur yağıyordu, o yüzden taksiye bindik."
+        },
+        {
+          "en": "She went out **to buy** bread.",
+          "tr": "Ekmek almak için dışarı çıktı."
+        },
+        {
+          "en": "I like tea, **but** I don’t like coffee.",
+          "tr": "Çayı severim ama kahveyi sevmem."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "I went to the shop for buy milk.",
+          "dogru": "I went to the shop **to buy** milk.",
+          "neden": "Amaç fiille anlatılırsa \"to + V1\"."
+        },
+        {
+          "yanlis": "Because I was tired, so I slept.",
+          "dogru": "**Because** I was tired, I slept.",
+          "neden": "\"because\" ve \"so\" aynı cümlede birlikte kullanılmaz."
+        }
+      ],
+      "ipucu": "Nedeni \"because\", sonucu \"so\", amacı \"to\" ile kur.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "I was hungry, ___ I made a sandwich.",
+          "secenekler": [
+            "because",
+            "but",
+            "so",
+            "or"
+          ],
+          "dogru": 2,
+          "aciklama": "Sonuç bildiriyor: so."
+        },
+        {
+          "tur": "coktan",
+          "soru": "He is studying hard ___ he wants to pass.",
+          "secenekler": [
+            "so",
+            "because",
+            "but",
+            "to"
+          ],
+          "dogru": 1,
+          "aciklama": "Neden bildiriyor: because."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "I called her ___ say thank you.",
+          "cevap": [
+            "to"
+          ],
+          "aciklama": "Amaç: to + V1."
+        },
+        {
+          "tur": "coktan",
+          "soru": "This knife is ___ cutting bread.",
+          "secenekler": [
+            "to",
+            "for",
+            "so",
+            "because"
+          ],
+          "dogru": 1,
+          "aciklama": "V-ing öncesi kullanım amacı \"for\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "The car is old ___ it works well. (zıtlık)",
+          "cevap": [
+            "but"
+          ],
+          "aciklama": "Zıtlık: but."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"for to go\" diye bir yapı yoktur.",
+        "Altın kural: \"so that\" sonrasında genellikle \"can / could\" gelir."
+      ],
+      "detaylar": [
+        "\"because of\" sonrasında cümle değil isim gelir: \"because of the rain\"."
+      ],
+      "tablo": {
+        "baslik": "Bağlaç seçimi",
+        "sutunlar": [
+          "Anlam",
+          "Bağlaç",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "ekleme",
+            "and",
+            "tea and cake"
+          ],
+          [
+            "zıtlık",
+            "but",
+            "small but nice"
+          ],
+          [
+            "neden",
+            "because",
+            "because it is late"
+          ],
+          [
+            "sonuç",
+            "so",
+            "so we left"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "temel-phrasal-verbs",
+      "sira": 21,
+      "seviye": "A2",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Temel Phrasal Verbs (get up, turn on, look for)",
+      "ozet": "Fiil + küçük kelime ile yeni anlam.",
+      "mantik": "Phrasal verb tek bir fiil gibi öğrenilir: \"look\" bakmak, \"look for\" aramaktır. Bazılarında nesne araya girebilir (\"turn the light on\"), bazılarında giremez (\"look for my keys\").",
+      "kalip": [
+        {
+          "etiket": "Nesnesiz",
+          "formul": "get up · wake up · sit down · come back"
+        },
+        {
+          "etiket": "Ayrılabilen",
+          "formul": "turn on/off · put on · take off · fill in"
+        },
+        {
+          "etiket": "Ayrılamayan",
+          "formul": "look for · look after · get on (otobüs)"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "I **get up** at seven.",
+          "tr": "Yedide kalkarım."
+        },
+        {
+          "en": "Please **turn** the TV **off**.",
+          "tr": "Lütfen televizyonu kapat."
+        },
+        {
+          "en": "I’m **looking for** my keys.",
+          "tr": "Anahtarlarımı arıyorum."
+        },
+        {
+          "en": "**Take** your shoes **off**.",
+          "tr": "Ayakkabılarını çıkar."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "Turn off it.",
+          "dogru": "Turn **it off**.",
+          "neden": "Ayrılabilen fiilde zamir araya girer."
+        },
+        {
+          "yanlis": "I look my sister after.",
+          "dogru": "I **look after** my sister.",
+          "neden": "\"look after\" ayrılmaz."
+        }
+      ],
+      "ipucu": "Zamir (it, them) kullanıyorsan ayrılabilen fiilde ortaya koy.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "It’s cold. ___ your coat.",
+          "secenekler": [
+            "Put on",
+            "Take off",
+            "Turn on",
+            "Look after"
+          ],
+          "dogru": 0,
+          "aciklama": "Giymek: put on."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which is correct?",
+          "secenekler": [
+            "Switch on it.",
+            "Switch it on.",
+            "It switch on.",
+            "On switch it."
+          ],
+          "dogru": 1,
+          "aciklama": "Zamir araya girer."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "I can’t find my phone. I’m looking ___ it.",
+          "cevap": [
+            "for"
+          ],
+          "aciklama": "Aramak: look for."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Who looks ___ your cat when you travel?",
+          "secenekler": [
+            "at",
+            "for",
+            "after",
+            "up"
+          ],
+          "dogru": 2,
+          "aciklama": "Bakmak/ilgilenmek: look after."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "Please fill ___ this form.",
+          "cevap": [
+            "in",
+            "out"
+          ],
+          "aciklama": "Form doldurmak: fill in / fill out."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: Phrasal verb’ü örnek cümlesiyle ezberle, tek kelime olarak değil.",
+        "Altın kural: Edattan sonra fiil gelirse -ing alır: \"give up smoking\"."
+      ],
+      "detaylar": [
+        "Aynı fiil farklı anlam taşıyabilir: \"The plane took off\" (kalktı)."
+      ],
+      "tablo": {
+        "baslik": "Sık kullanılanlar",
+        "sutunlar": [
+          "Fiil",
+          "Anlam",
+          "Ayrılır mı"
+        ],
+        "satirlar": [
+          [
+            "turn on",
+            "açmak",
+            "evet"
+          ],
+          [
+            "put on",
+            "giymek",
+            "evet"
+          ],
+          [
+            "look for",
+            "aramak",
+            "hayır"
+          ],
+          [
+            "give up",
+            "bırakmak",
+            "evet"
+          ]
+        ]
+      }
+    },
+    {
       "id": "present-perfect-continuous",
-      "sira": 17,
+      "sira": 22,
       "seviye": "B1",
       "kategori": "Zamanlar",
       "baslik": "Present Perfect Continuous (have/has been + V-ing)",
@@ -2377,7 +3116,7 @@
     },
     {
       "id": "past-perfect",
-      "sira": 18,
+      "sira": 23,
       "seviye": "B1",
       "kategori": "Zamanlar",
       "baslik": "Past Perfect (had + V3 — Geçmişin Geçmişi)",
@@ -2492,7 +3231,7 @@
     },
     {
       "id": "gerunds-infinitives-temel",
-      "sira": 19,
+      "sira": 24,
       "seviye": "B1",
       "kategori": "Fiilimsiler",
       "baslik": "Gerunds (-ing) & Infinitives (to + V1) — Temel Kurallar",
@@ -2642,7 +3381,7 @@
     },
     {
       "id": "gerunds-infinitives-anlam",
-      "sira": 20,
+      "sira": 25,
       "seviye": "B1",
       "kategori": "Fiilimsiler",
       "baslik": "Gerund vs Infinitive: Anlamı Değişen Fiiller",
@@ -2802,7 +3541,7 @@
     },
     {
       "id": "used-to-would",
-      "sira": 21,
+      "sira": 26,
       "seviye": "B1",
       "kategori": "Fiilimsiler",
       "baslik": "Used to / Be used to / Get used to",
@@ -2921,7 +3660,7 @@
     },
     {
       "id": "conditionals-0-1-2",
-      "sira": 22,
+      "sira": 27,
       "seviye": "B1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Koşul Cümleleri (Zero, First & Second Conditional)",
@@ -3080,7 +3819,7 @@
     },
     {
       "id": "passive-voice",
-      "sira": 23,
+      "sira": 28,
       "seviye": "B1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Passive Voice (Edilgen Çatı)",
@@ -3247,7 +3986,7 @@
     },
     {
       "id": "relative-clauses",
-      "sira": 24,
+      "sira": 29,
       "seviye": "B1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Relative Clauses (who, which, that, whose, where)",
@@ -3414,7 +4153,7 @@
     },
     {
       "id": "other-another-forms",
-      "sira": 25,
+      "sira": 30,
       "seviye": "B1",
       "kategori": "İsimler & Belirteçler",
       "baslik": "Forms of OTHER (another, other, the other, others, the others)",
@@ -3577,7 +4316,7 @@
     },
     {
       "id": "too-enough-so-such",
-      "sira": 26,
+      "sira": 31,
       "seviye": "B1",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Too vs Enough & So...that vs Such...that",
@@ -3699,7 +4438,7 @@
     },
     {
       "id": "soru-yapilari-dolayli-sorular",
-      "sira": 27,
+      "sira": 32,
       "seviye": "B1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Soru Yapıları (Subject vs Object Questions) & Dolaylı Sorular",
@@ -3820,7 +4559,7 @@
     },
     {
       "id": "determiners-all-both-each-every",
-      "sira": 28,
+      "sira": 33,
       "seviye": "B1",
       "kategori": "İsimler & Belirteçler",
       "baslik": "Determiners (all, whole, both, either, neither, each, every, none)",
@@ -3972,7 +4711,7 @@
     },
     {
       "id": "reported-speech",
-      "sira": 29,
+      "sira": 34,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Reported Speech (Dolaylı Anlatım)",
@@ -4128,7 +4867,7 @@
     },
     {
       "id": "modals-of-deduction",
-      "sira": 30,
+      "sira": 35,
       "seviye": "B2",
       "kategori": "Kipler & Yardımcı Fiiller",
       "baslik": "Tahmin & Geçmiş Kipleri (must have, might have, can’t have, should have)",
@@ -4289,7 +5028,7 @@
     },
     {
       "id": "third-mixed-conditionals",
-      "sira": 31,
+      "sira": 36,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Third & Mixed Conditionals (Geçmiş Koşullar)",
@@ -4404,7 +5143,7 @@
     },
     {
       "id": "wish-if-only",
-      "sira": 32,
+      "sira": 37,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Wish / If only & Would rather",
@@ -4524,7 +5263,7 @@
     },
     {
       "id": "causatives",
-      "sira": 33,
+      "sira": 38,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Causatives (have / get something done — Ettirgen Çatı)",
@@ -4635,7 +5374,7 @@
     },
     {
       "id": "baglaclar-linkers",
-      "sira": 34,
+      "sira": 39,
       "seviye": "B2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Bağlaçlar (Although, Despite, However, Unless, Whereas)",
@@ -4798,7 +5537,7 @@
     },
     {
       "id": "past-perfect-continuous",
-      "sira": 35,
+      "sira": 40,
       "seviye": "B2",
       "kategori": "Zamanlar",
       "baslik": "Past Perfect Continuous (had been + V-ing)",
@@ -4918,7 +5657,7 @@
     },
     {
       "id": "gelismis-karsilastirma",
-      "sira": 36,
+      "sira": 41,
       "seviye": "B2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar)",
@@ -5039,7 +5778,7 @@
     },
     {
       "id": "noun-clauses",
-      "sira": 37,
+      "sira": 42,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Noun Clauses (İsim Cümlecikleri: that, whether, what, -ever)",
@@ -5160,7 +5899,7 @@
     },
     {
       "id": "relative-reduction",
-      "sira": 38,
+      "sira": 43,
       "seviye": "B2",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması)",
@@ -5281,7 +6020,7 @@
     },
     {
       "id": "gerund-infinitive-ileri",
-      "sira": 39,
+      "sira": 44,
       "seviye": "B2",
       "kategori": "Fiilimsiler",
       "baslik": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri",
@@ -5433,7 +6172,7 @@
     },
     {
       "id": "dependent-prepositions-phrasals",
-      "sira": 40,
+      "sira": 45,
       "seviye": "B2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı",
@@ -5594,7 +6333,7 @@
     },
     {
       "id": "paired-conjunctions",
-      "sira": 41,
+      "sira": 46,
       "seviye": "B2",
       "kategori": "Sıfatlar, Zarflar & Edatlar",
       "baslik": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also)",
@@ -5715,7 +6454,7 @@
     },
     {
       "id": "zaman-baglaclari-uyumu",
-      "sira": 42,
+      "sira": 47,
       "seviye": "B2",
       "kategori": "Zamanlar",
       "baslik": "Zaman Bağlaçları & Zaman Uyumu (Adverb Clauses of Time)",
@@ -5836,8 +6575,293 @@
       ]
     },
     {
+      "id": "passive-ileri-raporlama",
+      "sira": 48,
+      "seviye": "B2",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "İleri Passive: It is said that... / He is said to...",
+      "ozet": "Haber ve rapor dilinde \"söyleniyor, sanılıyor\" demek.",
+      "mantik": "Kimin söylediği önemsizse bilgi edilgen aktarılır. İki yol vardır: sahte özne \"It\" ile cümle kurmak ya da asıl kişiyi özne yapıp \"to\" mastarıyla devam etmek. Eylem daha önce olduysa \"to have V3\" gelir.",
+      "kalip": [
+        {
+          "etiket": "It yapısı",
+          "formul": "It is said / believed / reported that + cümle"
+        },
+        {
+          "etiket": "Kişi yapısı",
+          "formul": "Özne + is said / believed + to V1"
+        },
+        {
+          "etiket": "Geçmişe gönderme",
+          "formul": "Özne + is said + to have V3"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "**It is believed that** the company is losing money.",
+          "tr": "Şirketin para kaybettiğine inanılıyor."
+        },
+        {
+          "en": "The company **is believed to be** losing money.",
+          "tr": "Şirketin para kaybettiği sanılıyor."
+        },
+        {
+          "en": "He **is said to have left** the country.",
+          "tr": "Ülkeden ayrıldığı söyleniyor."
+        },
+        {
+          "en": "She **was given** a second chance.",
+          "tr": "Ona ikinci bir şans verildi."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "He is said that he is rich.",
+          "dogru": "**It is said that** he is rich. / He **is said to be** rich.",
+          "neden": "Kişi özne olunca \"that\" değil \"to\" gelir."
+        },
+        {
+          "yanlis": "The thief is believed to escape last night.",
+          "dogru": "The thief is believed **to have escaped** last night.",
+          "neden": "Geçmiş eylem \"to have V3\" ister."
+        }
+      ],
+      "ipucu": "\"that\" varsa özne \"It\"; özne gerçek kişiyse \"to\".",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "___ is thought that prices will rise.",
+          "secenekler": [
+            "He",
+            "It",
+            "There",
+            "What"
+          ],
+          "dogru": 1,
+          "aciklama": "Sahte özne \"It\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "The painting is believed ___ stolen in 1990.",
+          "secenekler": [
+            "to be",
+            "to have been",
+            "being",
+            "that it was"
+          ],
+          "dogru": 1,
+          "aciklama": "Geçmişte olmuş: to have been."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "She is said ___ speak five languages.",
+          "cevap": [
+            "to"
+          ],
+          "aciklama": "Kişi yapısı: is said to V1."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Two people are reported ___ injured.",
+          "secenekler": [
+            "be",
+            "to have been",
+            "having",
+            "that"
+          ],
+          "dogru": 1,
+          "aciklama": "Rapordan önce olmuş: to have been."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "It ___ (report, present passive) that talks have failed.",
+          "cevap": [
+            "is reported"
+          ],
+          "aciklama": "am/is/are + V3."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: Söyleme zamanı ile eylem zamanı farklıysa \"to have V3\".",
+        "Altın kural: İki nesneli fiillerde kişi özne olur: \"I was offered the job.\""
+      ],
+      "detaylar": [
+        "Süren eylem için \"to be V-ing\": \"He is thought to be hiding.\""
+      ],
+      "tablo": {
+        "baslik": "Zaman ilişkisi",
+        "sutunlar": [
+          "Anlam",
+          "Yapı",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "şimdi",
+            "to V1",
+            "is said to live here"
+          ],
+          [
+            "sürüyor",
+            "to be V-ing",
+            "is said to be living"
+          ],
+          [
+            "önce",
+            "to have V3",
+            "is said to have lived"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reporting-verbs",
+      "sira": 49,
+      "seviye": "B2",
+      "kategori": "Fiilimsiler",
+      "baslik": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
+      "ozet": "\"said\" yerine niyeti taşıyan fiiller ve kalıpları.",
+      "mantik": "Her aktarma fiili kendi kalıbını ister. Bu yüzden fiili kalıbıyla birlikte öğrenmek gerekir: \"agree to do\", \"deny doing\", \"warn someone not to do\", \"accuse someone of doing\".",
+      "kalip": [
+        {
+          "etiket": "to V1",
+          "formul": "agree · offer · refuse · promise · threaten"
+        },
+        {
+          "etiket": "kişi + to V1",
+          "formul": "advise · warn · remind · invite · encourage"
+        },
+        {
+          "etiket": "V-ing / edat + V-ing",
+          "formul": "deny · admit · suggest · apologise for · accuse sb of"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "She **offered to help** me.",
+          "tr": "Bana yardım etmeyi teklif etti."
+        },
+        {
+          "en": "He **denied taking** the money.",
+          "tr": "Parayı aldığını inkâr etti."
+        },
+        {
+          "en": "They **warned us not to swim** there.",
+          "tr": "Orada yüzmememiz konusunda bizi uyardılar."
+        },
+        {
+          "en": "I **apologised for being** late.",
+          "tr": "Geç kaldığım için özür diledim."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "He suggested me to go.",
+          "dogru": "He **suggested going**. / He suggested that I (should) go.",
+          "neden": "\"suggest\" kişi + to V1 almaz."
+        },
+        {
+          "yanlis": "She accused him for lying.",
+          "dogru": "She accused him **of lying**.",
+          "neden": "\"accuse ... of\" kalıbıdır."
+        }
+      ],
+      "ipucu": "Fiili tek başına değil, arkasındaki kalıpla ezberle.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "He admitted ___ the window.",
+          "secenekler": [
+            "to break",
+            "breaking",
+            "break",
+            "for breaking"
+          ],
+          "dogru": 1,
+          "aciklama": "\"admit + V-ing\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "The teacher reminded us ___ our homework.",
+          "secenekler": [
+            "bringing",
+            "to bring",
+            "bring",
+            "of bring"
+          ],
+          "dogru": 1,
+          "aciklama": "\"remind sb to V1\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "She apologised ___ forgetting my birthday.",
+          "cevap": [
+            "for"
+          ],
+          "aciklama": "\"apologise for + V-ing\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "They refused ___ the contract.",
+          "secenekler": [
+            "signing",
+            "to sign",
+            "sign",
+            "that sign"
+          ],
+          "dogru": 1,
+          "aciklama": "\"refuse to V1\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "He insisted ___ paying the bill.",
+          "cevap": [
+            "on"
+          ],
+          "aciklama": "\"insist on + V-ing\"."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"explain me\" yanlıştır, \"explain to me\" denir.",
+        "Altın kural: Olumsuz mastarda \"not\" \"to\"dan önce gelir: \"not to go\"."
+      ],
+      "detaylar": [
+        "\"suggest that\" sonrasında yalın fiil de kullanılabilir (subjunctive)."
+      ],
+      "tablo": {
+        "baslik": "Kalıp tablosu",
+        "sutunlar": [
+          "Fiil",
+          "Kalıp",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "promise",
+            "to V1",
+            "promised to call"
+          ],
+          [
+            "advise",
+            "sb to V1",
+            "advised me to wait"
+          ],
+          [
+            "deny",
+            "V-ing",
+            "denied lying"
+          ],
+          [
+            "accuse",
+            "sb of V-ing",
+            "accused her of cheating"
+          ]
+        ]
+      }
+    },
+    {
       "id": "participle-clauses",
-      "sira": 43,
+      "sira": 50,
       "seviye": "C1",
       "kategori": "Fiilimsiler",
       "baslik": "Participle Clauses (Kısaltılmış Cümlecikler: V-ing / V3 / Having V3)",
@@ -5956,7 +6980,7 @@
     },
     {
       "id": "inversion",
-      "sira": 44,
+      "sira": 51,
       "seviye": "C1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
@@ -6075,7 +7099,7 @@
     },
     {
       "id": "cleft-sentences",
-      "sira": 45,
+      "sira": 52,
       "seviye": "C1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
@@ -6194,7 +7218,7 @@
     },
     {
       "id": "future-perfect-continuous",
-      "sira": 46,
+      "sira": 53,
       "seviye": "C1",
       "kategori": "Zamanlar",
       "baslik": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
@@ -6305,7 +7329,7 @@
     },
     {
       "id": "subjunctive-high-time",
-      "sira": 47,
+      "sira": 54,
       "seviye": "C1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Subjunctive (suggest that he BE) & It’s high time we LEFT",
@@ -6427,7 +7451,7 @@
     },
     {
       "id": "adverbial-reduction-so-neither",
-      "sira": 48,
+      "sira": 55,
       "seviye": "C1",
       "kategori": "Cümle Yapıları & İleri Gramer",
       "baslik": "Zarf Cümleciği Kısaltması & So do I / Neither do I",
@@ -6546,6 +7570,574 @@
           "aciklama": "\"Although + sıfat\" (\"Although it was relatively inexpensive\") zıtlık kısaltmasıdır."
         }
       ]
+    },
+    {
+      "id": "hedging-temkinli-dil",
+      "sira": 56,
+      "seviye": "C1",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
+      "ozet": "Akademik ve profesyonel dilde iddiayı yumuşatmak.",
+      "mantik": "İleri düzey yazıda \"Bu böyledir\" demek yerine kanıtın gücü kadar iddia edilir. Bunun için kip fiilleri, \"seem / appear / tend to\" ve \"arguably, to some extent\" gibi ifadeler kullanılır.",
+      "kalip": [
+        {
+          "etiket": "Fiil",
+          "formul": "seem / appear / tend + to V1"
+        },
+        {
+          "etiket": "Kip",
+          "formul": "may · might · could · may well"
+        },
+        {
+          "etiket": "Çerçeve",
+          "formul": "It would seem that... · There is some evidence that..."
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "Young people **tend to** sleep later.",
+          "tr": "Gençler genellikle daha geç uyur."
+        },
+        {
+          "en": "The results **appear to** support the theory.",
+          "tr": "Sonuçlar kuramı destekliyor görünüyor."
+        },
+        {
+          "en": "This **may well** be the main cause.",
+          "tr": "Ana neden pekâlâ bu olabilir."
+        },
+        {
+          "en": "**Arguably**, it is her best work.",
+          "tr": "En iyi eseri olduğu söylenebilir."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "It seems that to be true.",
+          "dogru": "It **seems to be** true.",
+          "neden": "\"that\" cümlesiyle mastar karıştırılmaz."
+        },
+        {
+          "yanlis": "This definitely might prove it.",
+          "dogru": "This **might** prove it.",
+          "neden": "Kesinlik zarfı temkin ifadesiyle çelişir."
+        }
+      ],
+      "ipucu": "Kanıtın zayıfsa fiili yumuşat: proves → suggests → may suggest.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "The data ___ to indicate a decline.",
+          "secenekler": [
+            "seems",
+            "seeming",
+            "is seem",
+            "seem that"
+          ],
+          "dogru": 0,
+          "aciklama": "\"The data seems to...\" temkinli ifadedir."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which sentence is the most cautious?",
+          "secenekler": [
+            "Diet causes it.",
+            "Diet definitely causes it.",
+            "Diet may contribute to it.",
+            "Diet will cause it."
+          ],
+          "dogru": 2,
+          "aciklama": "\"may contribute\" iddiayı sınırlar."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "Prices tend ___ rise in summer.",
+          "cevap": [
+            "to"
+          ],
+          "aciklama": "\"tend to V1\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "It would ___ that the plan has failed.",
+          "cevap": [
+            "seem",
+            "appear"
+          ],
+          "aciklama": "\"It would seem/appear that\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "This is true ___ some extent.",
+          "secenekler": [
+            "in",
+            "at",
+            "to",
+            "for"
+          ],
+          "dogru": 2,
+          "aciklama": "\"to some extent\"."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: Bir cümleye tek yumuşatıcı yeter; \"may possibly perhaps\" yığma.",
+        "Altın kural: Genellemede \"all\" yerine \"most\" ya da \"tend to\"."
+      ],
+      "detaylar": [
+        "Sınav yazılarında temkinli dil, kesin genellemeden daha güçlü görünür."
+      ],
+      "tablo": {
+        "baslik": "Kesinlik derecesi",
+        "sutunlar": [
+          "Güç",
+          "İfade",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "yüksek",
+            "shows / will",
+            "This shows that..."
+          ],
+          [
+            "orta",
+            "suggests / is likely to",
+            "This is likely to..."
+          ],
+          [
+            "düşük",
+            "might / could",
+            "This might..."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ellipsis-substitution",
+      "sira": 57,
+      "seviye": "C1",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Ellipsis & Substitution (so, do so, one, to)",
+      "ozet": "Tekrarı atarak ya da kısa bir sözle değiştirerek doğal konuşmak.",
+      "mantik": "İngilizce, bağlamdan anlaşılan kelimeyi tekrar etmekten kaçınır. Fiil öbeği yardımcı fiille, isim \"one\" ile, cümle \"so / not\" ile, mastar yalnız \"to\" ile temsil edilir.",
+      "kalip": [
+        {
+          "etiket": "Yardımcı fiille",
+          "formul": "I can’t swim, but she can."
+        },
+        {
+          "etiket": "so / not",
+          "formul": "I think so. · I hope not."
+        },
+        {
+          "etiket": "Mastar",
+          "formul": "I’d love to. · You don’t have to."
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "He earns more than I **do**.",
+          "tr": "Benden çok kazanıyor."
+        },
+        {
+          "en": "“Is it open?” “I think **so**.”",
+          "tr": "“Açık mı?” “Sanırım.”"
+        },
+        {
+          "en": "“Come with us.” “I’d love **to**.”",
+          "tr": "“Bizimle gel.” “Çok isterim.”"
+        },
+        {
+          "en": "She asked me to apologise, and I **did so**.",
+          "tr": "Özür dilememi istedi, ben de diledim."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "“Will it rain?” “I hope no.”",
+          "dogru": "“I hope **not**.”",
+          "neden": "Olumsuz cümle yerine \"not\" gelir."
+        },
+        {
+          "yanlis": "“Do you want to join?” “Yes, I’d like.”",
+          "dogru": "“Yes, I’d like **to**.”",
+          "neden": "Mastar düşse de \"to\" kalır."
+        }
+      ],
+      "ipucu": "Tekrar edeceğin yere yardımcı fiili ya da \"so / to / one\" koy.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "She didn’t call, but she should ___.",
+          "secenekler": [
+            "have",
+            "do",
+            "so",
+            "to"
+          ],
+          "dogru": 0,
+          "aciklama": "\"should have (called)\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "“Is he coming?” “I’m afraid ___.”",
+          "secenekler": [
+            "no",
+            "not",
+            "don’t",
+            "not so"
+          ],
+          "dogru": 1,
+          "aciklama": "\"I’m afraid not\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "You can leave if you want ___.",
+          "cevap": [
+            "to"
+          ],
+          "aciklama": "Mastarın fiili düşer, \"to\" kalır."
+        },
+        {
+          "tur": "coktan",
+          "soru": "I need a pen. Have you got ___?",
+          "secenekler": [
+            "it",
+            "one",
+            "so",
+            "that"
+          ],
+          "dogru": 1,
+          "aciklama": "Belirsiz tekil isim yerine \"one\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "He promised to help and he ___ so. (past)",
+          "cevap": [
+            "did"
+          ],
+          "aciklama": "\"did so\" önceki eylemi temsil eder."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: Yardımcı fiil, ilk cümledeki zamana uyar.",
+        "Altın kural: \"so\" ile \"think, hope, suppose, expect\" fiilleri sık gider."
+      ],
+      "detaylar": [
+        "\"I don’t think so\" olumsuzda en doğal biçimdir."
+      ],
+      "tablo": {
+        "baslik": "Neyin yerine ne gelir",
+        "sutunlar": [
+          "Atılan",
+          "Yerine",
+          "Örnek"
+        ],
+        "satirlar": [
+          [
+            "isim",
+            "one / ones",
+            "the red one"
+          ],
+          [
+            "fiil öbeği",
+            "yardımcı fiil",
+            "I have."
+          ],
+          [
+            "cümle",
+            "so / not",
+            "I guess so."
+          ],
+          [
+            "mastar",
+            "to",
+            "I want to."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "emphasis-fronting",
+      "sira": 58,
+      "seviye": "C1",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "Vurgu: Emphatic do & Fronting (Öne Alma)",
+      "ozet": "\"Gerçekten yaptım\" demek ve vurgulanacak öğeyi başa taşımak.",
+      "mantik": "Olumlu cümlede \"do / does / did\" eklemek itiraza karşı vurgu yapar. Bir öğeyi cümle başına almak (fronting) ise dikkati ona çeker; yer ifadesi başa gelince fiil özneden önce gelebilir.",
+      "kalip": [
+        {
+          "etiket": "Emphatic do",
+          "formul": "do / does / did + V1"
+        },
+        {
+          "etiket": "Nesne öne",
+          "formul": "This one I really like."
+        },
+        {
+          "etiket": "Yer öne + devrik",
+          "formul": "On the hill stood a castle."
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "I **did lock** the door.",
+          "tr": "Kapıyı gerçekten kilitledim."
+        },
+        {
+          "en": "She **does care** about you.",
+          "tr": "Seni gerçekten önemsiyor."
+        },
+        {
+          "en": "**That film** I will never forget.",
+          "tr": "O filmi hiç unutmayacağım."
+        },
+        {
+          "en": "**In the corner sat** an old man.",
+          "tr": "Köşede yaşlı bir adam oturuyordu."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "He did went there.",
+          "dogru": "He **did go** there.",
+          "neden": "\"did\" sonrasında fiil yalın kalır."
+        },
+        {
+          "yanlis": "Here comes he.",
+          "dogru": "Here **he comes**.",
+          "neden": "Özne zamirse devrik yapılmaz."
+        }
+      ],
+      "ipucu": "Vurgu \"do\"su yalnız olumlu cümlede kullanılır; fiil yalın kalır.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "I ___ tell you, but you weren’t listening.",
+          "secenekler": [
+            "did",
+            "do been",
+            "was",
+            "had"
+          ],
+          "dogru": 0,
+          "aciklama": "Geçmişte vurgu: did + V1."
+        },
+        {
+          "tur": "coktan",
+          "soru": "She ___ look tired today.",
+          "secenekler": [
+            "do",
+            "does",
+            "is",
+            "has"
+          ],
+          "dogru": 1,
+          "aciklama": "\"she\" ile \"does\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "At the top of the stairs ___ (stand, past) a woman.",
+          "cevap": [
+            "stood"
+          ],
+          "aciklama": "Yer öne alınınca fiil özneden önce gelir."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Which is correct?",
+          "secenekler": [
+            "Away ran they.",
+            "Away they ran.",
+            "Away did they ran.",
+            "They away ran."
+          ],
+          "dogru": 1,
+          "aciklama": "Zamir öznede sıra: they ran."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "He did ___ (apologise) in the end.",
+          "cevap": [
+            "apologise",
+            "apologize"
+          ],
+          "aciklama": "\"did\" sonrası yalın fiil."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: Konuşmada \"do\" vurgulu okunur; yazıda anlamı bağlam verir.",
+        "Altın kural: Fronting seyrek kullanılınca etkilidir."
+      ],
+      "detaylar": [
+        "Kibar ısrar için de kullanılır: \"Do sit down.\""
+      ],
+      "tablo": {
+        "baslik": "Vurgu yolları",
+        "sutunlar": [
+          "Yol",
+          "Düz",
+          "Vurgulu"
+        ],
+        "satirlar": [
+          [
+            "do",
+            "I like it.",
+            "I do like it."
+          ],
+          [
+            "öne alma",
+            "I don’t know why.",
+            "Why, I don’t know."
+          ],
+          [
+            "yer + devrik",
+            "A bus came.",
+            "Round the corner came a bus."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ileri-odunleme-concession",
+      "sira": 59,
+      "seviye": "C1",
+      "kategori": "Cümle Yapıları & İleri Gramer",
+      "baslik": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
+      "ozet": "\"Ne kadar ... olursa olsun\" demenin resmî yolları.",
+      "mantik": "Beklentiye aykırı durum yalnız \"although\" ile anlatılmaz. \"however / no matter how + sıfat\", \"sıfat + as/though + özne + be\" ve \"much as\" yapıları vurguyu artırır.",
+      "kalip": [
+        {
+          "etiket": "Ne kadar",
+          "formul": "However / No matter how + sıfat/zarf + özne + fiil"
+        },
+        {
+          "etiket": "Öne alınan sıfat",
+          "formul": "Sıfat + as / though + özne + be"
+        },
+        {
+          "etiket": "Her ne kadar",
+          "formul": "Much as + cümle · Try as + özne + might"
+        }
+      ],
+      "ornekler": [
+        {
+          "en": "**However hard** I try, I can’t sleep.",
+          "tr": "Ne kadar uğraşsam da uyuyamıyorum."
+        },
+        {
+          "en": "**Tired as** she was, she kept working.",
+          "tr": "Yorgun olsa da çalışmayı sürdürdü."
+        },
+        {
+          "en": "**Much as** I like him, I disagree.",
+          "tr": "Onu çok sevsem de katılmıyorum."
+        },
+        {
+          "en": "**Try as he might**, he couldn’t open it.",
+          "tr": "Ne kadar uğraştıysa da açamadı."
+        }
+      ],
+      "hatalar": [
+        {
+          "yanlis": "However I try hard, I fail.",
+          "dogru": "**However hard** I try, I fail.",
+          "neden": "Sıfat/zarf \"however\"ın hemen arkasından gelir."
+        },
+        {
+          "yanlis": "Despite tired she was, she continued.",
+          "dogru": "**Tired as** she was, she continued.",
+          "neden": "\"despite\" sonrasında cümle gelmez."
+        }
+      ],
+      "ipucu": "\"however\"dan sonra önce sıfat/zarf, sonra özne.",
+      "sorular": [
+        {
+          "tur": "coktan",
+          "soru": "___ expensive it is, I’ll buy it.",
+          "secenekler": [
+            "However",
+            "Despite",
+            "Much",
+            "Although how"
+          ],
+          "dogru": 0,
+          "aciklama": "\"However + sıfat\"."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "Strange ___ it may seem, it is true.",
+          "cevap": [
+            "as",
+            "though"
+          ],
+          "aciklama": "\"sıfat + as/though\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "___ as I admire her work, this book is weak.",
+          "secenekler": [
+            "However",
+            "Much",
+            "So",
+            "Even"
+          ],
+          "dogru": 1,
+          "aciklama": "\"Much as\"."
+        },
+        {
+          "tur": "coktan",
+          "soru": "Try as I ___, I couldn’t remember.",
+          "secenekler": [
+            "could",
+            "might",
+            "would",
+            "should"
+          ],
+          "dogru": 1,
+          "aciklama": "\"Try as I might\" kalıptır."
+        },
+        {
+          "tur": "bosluk",
+          "soru": "No ___ what you say, I won’t go.",
+          "cevap": [
+            "matter"
+          ],
+          "aciklama": "\"No matter what\"."
+        }
+      ],
+      "trickler": [
+        "Hızlı Kontrol: \"However\" virgülle tek başınaysa \"ancak\", sıfatla bitişikse \"ne kadar ... olsa da\".",
+        "Altın kural: Bu yapılar resmî yazıya uyar; günlük konuşmada \"even though\" yeter."
+      ],
+      "detaylar": [
+        "\"whatever, whoever, wherever\" aynı anlamı soru kelimesiyle kurar."
+      ],
+      "tablo": {
+        "baslik": "Eş anlamlı yapılar",
+        "sutunlar": [
+          "Düz",
+          "İleri",
+          "Not"
+        ],
+        "satirlar": [
+          [
+            "Although it is cold",
+            "Cold as it is",
+            "edebî"
+          ],
+          [
+            "Even if I try hard",
+            "However hard I try",
+            "resmî"
+          ],
+          [
+            "Although I like it",
+            "Much as I like it",
+            "görüş"
+          ]
+        ]
+      }
     }
   ]
 }
