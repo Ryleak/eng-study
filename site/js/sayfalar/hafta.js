@@ -215,129 +215,130 @@ export function haftaCiz(kok, baglam, param) {
   kok.appendChild(rehberKart);
 
   // 3. Pazar kapanışı
-  const icerikKap = document.createElement('div');
-  icerikKap.className = 'sutun-yigin';
-  kok.appendChild(icerikKap);
+  kok.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
+}
 
-  function kapanisSekmesi() {
-    const kapanisKart = document.createElement('section');
-    kapanisKart.className = 'kart';
-    kapanisKart.innerHTML = `
-      <h2>Pazar kapanış formu (~20 dk)</h2>
-      <p class="alt-yazi">Hafta bittiğinde bu formu doldur; yazdıkların burada kayıtlı kalır. <strong>Kapanış raporunu göster</strong> düğmesi haftanın özetini (biten görevler, telafi, hata defteri, kartlar) bu sayfada açar.</p>
-      <div class="uyari" style="margin-top:12px">
-        <strong>Hafta sonu karar kuralları:</strong>
-        ${p === 0
-          ? `Hafta 0 için en az ${bitme.esik}/${bitme.toplam} görev bittiğinde 1. haftaya geçilir.`
-          : `En az ${bitme.esik}/${bitme.toplam} görev bittiğinde sonraki haftaya ilerlenir; eksik kalan görevler sıkıştırılmadan telafi edilir.`}
-      </div>
-      <div id="kapanis-alanlar" style="margin-top:12px"></div>
-      <div class="satir-btn" style="margin-top:18px;flex-wrap:wrap;gap:8px">
-        <button type="button" class="btn birincil" id="rapor-onizle">Kapanış raporunu göster</button>
-        ${p >= 1 ? '<button type="button" class="btn ince" id="rapor-oto-doldur">⚡ Yazı &amp; Doğaçlamalarımı Otomatik Çek</button>' : ''}
-      </div>
-      <div id="rapor-kutu" hidden style="margin-top:14px"></div>
-    `;
+/** Pazar kapanış formu (Bugün ve Haftalar sayfalarında ortak). */
+export function kapanisKartiOlustur({ baglam, p, tk }) {
+  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, harita, gramerSifirdanAktif } = baglam;
+  const simdi = baglam.bugunTarih();
+  const hd = haftaDurumuAl(durum, tk);
+  const bitme = bitmeDurumu(plan, p, hd.yapilan);
 
-    const alanlarKap = kapanisKart.querySelector('#kapanis-alanlar');
-    const formAlanlari = p === 0 ? plan.hafta0.kapanisFormu : plan.kapanisFormu;
-    for (const a of formAlanlari) {
-      if (a.tur === 'cando') {
-        alanlarKap.appendChild(candoSeciciOlustur({ haftalarVeri, plan, hd, takvimHaftasi: tk, haftaYaz }));
-        continue;
-      }
-      const sar = document.createElement('div');
-      sar.className = 'alan';
-      const uid = `kap-${tk}-${a.id}`;
-      const deger = hd.kapanis[a.id] ?? '';
-      if (a.tur === 'metin') {
-        sar.innerHTML = `<label for="${uid}">${kacir(a.ad)}</label><textarea id="${uid}">${kacir(deger)}</textarea>`;
-      } else {
-        sar.innerHTML = `<label for="${uid}">${kacir(a.ad)}</label><input id="${uid}" type="${a.tur === 'sayi' ? 'number' : 'text'}" value="${kacir(deger)}">`;
-      }
-      const girdi = sar.querySelector('input, textarea');
-      girdi.addEventListener('input', () => {
-        haftaYaz(tk, (h) => {
-          h.kapanis[a.id] = girdi.value;
-        }, false);
-      });
-      alanlarKap.appendChild(sar);
+  const kapanisKart = document.createElement('section');
+  kapanisKart.className = 'kart';
+  kapanisKart.innerHTML = `
+    <h2>Pazar kapanış formu (~20 dk)</h2>
+    <p class="alt-yazi">Hafta bittiğinde bu formu doldur; yazdıkların burada kayıtlı kalır. <strong>Kapanış raporunu göster</strong> düğmesi haftanın özetini (biten görevler, telafi, hata defteri, kartlar) bu sayfada açar.</p>
+    <div class="uyari" style="margin-top:12px">
+      <strong>Hafta sonu karar kuralları:</strong>
+      ${p === 0
+        ? `Hafta 0 için en az ${bitme.esik}/${bitme.toplam} görev bittiğinde 1. haftaya geçilir.`
+        : `En az ${bitme.esik}/${bitme.toplam} görev bittiğinde sonraki haftaya ilerlenir; eksik kalan görevler sıkıştırılmadan telafi edilir.`}
+    </div>
+    <div id="kapanis-alanlar" style="margin-top:12px"></div>
+    <div class="satir-btn" style="margin-top:18px;flex-wrap:wrap;gap:8px">
+      <button type="button" class="btn birincil" id="rapor-onizle">Kapanış raporunu göster</button>
+      ${p >= 1 ? '<button type="button" class="btn ince" id="rapor-oto-doldur">⚡ Yazı &amp; Doğaçlamalarımı Otomatik Çek</button>' : ''}
+    </div>
+    <div id="rapor-kutu" hidden style="margin-top:14px"></div>
+  `;
+
+  const alanlarKap = kapanisKart.querySelector('#kapanis-alanlar');
+  const formAlanlari = p === 0 ? plan.hafta0.kapanisFormu : plan.kapanisFormu;
+  for (const a of formAlanlari) {
+    if (a.tur === 'cando') {
+      alanlarKap.appendChild(candoSeciciOlustur({ haftalarVeri, plan, hd, takvimHaftasi: tk, haftaYaz }));
+      continue;
     }
-
-    const raporUret = () => kapanisRaporuUret({
-      plan,
-      haftalarVeri,
-      taramaVeri,
-      durum: baglam.durum,
-      takvimHaftasi: tk,
-      planHaftasi: p,
-      harita,
-      gramerSifirdanAktif,
-    });
-
-    kapanisKart.querySelector('#rapor-oto-doldur')?.addEventListener('click', () => {
-      const eklenenler = [];
-      const hYazma = (baglam.yazmaVeri?.haftalik || []).find((x) => x.hafta === p);
-      const taslak = hYazma ? baglam.durum.yazma?.taslaklar?.[hYazma.id] : null;
-      const son432 = (baglam.durum.konusma?.akicilik || [])[0] || null;
-      const sonAnaliz = (baglam.durum.konusma?.analizler || [])[0] || null;
-      const sonKonusma = (baglam.durum.konular?.gecmis || []).find((g) => g.mod === 'konus' && g.kelime > 0);
-      const odakBilgi = odakHataHesapla(baglam.durum.hataDefteri || []);
-      const srs7 = son7GunIstatistik(baglam.durum.kartlar?.gecmis, simdi);
-
+    const sar = document.createElement('div');
+    sar.className = 'alan';
+    const uid = `kap-${tk}-${a.id}`;
+    const deger = hd.kapanis[a.id] ?? '';
+    if (a.tur === 'metin') {
+      sar.innerHTML = `<label for="${uid}">${kacir(a.ad)}</label><textarea id="${uid}">${kacir(deger)}</textarea>`;
+    } else {
+      sar.innerHTML = `<label for="${uid}">${kacir(a.ad)}</label><input id="${uid}" type="${a.tur === 'sayi' ? 'number' : 'text'}" value="${kacir(deger)}">`;
+    }
+    const girdi = sar.querySelector('input, textarea');
+    girdi.addEventListener('input', () => {
       haftaYaz(tk, (h) => {
-        if (taslak?.ilkTur?.trim() && !h.kayit.yaziIlk?.trim()) {
-          h.kayit.yaziIlk = taslak.ilkTur.trim();
-          eklenenler.push('Yazı 1. tur');
-        }
-        if (taslak?.ikinciTur?.trim() && !h.kayit.yaziYeni?.trim()) {
-          h.kayit.yaziYeni = taslak.ikinciTur.trim();
-          eklenenler.push('Yazı 2. tur');
-        }
-        if (!h.kayit.dortUcIki) {
-          const sonTurKelime = son432?.turlar?.[2]?.kelime || son432?.turlar?.[1]?.kelime || son432?.turlar?.[0]?.kelime || 0;
-          if (sonTurKelime > 0) {
-            h.kayit.dortUcIki = String(sonTurKelime);
-            eklenenler.push(`4/3/2 (${sonTurKelime} k.${son432.sonWpm ? ` · ${son432.sonWpm} k/dk` : ''})`);
-          } else if (sonKonusma) {
-            h.kayit.dortUcIki = String(sonKonusma.kelime);
-            eklenenler.push(`4/3/2 (${sonKonusma.kelime} k.)`);
-          }
-        }
-        if (sonAnaliz?.metin && !h.kayit.konusmaMetni?.trim()) {
-          h.kayit.konusmaMetni = sonAnaliz.metin;
-          eklenenler.push('Konuşma dökümü');
-        }
-        if (odakBilgi.odak && !h.kapanis.zorlandigim?.trim()) {
-          h.kapanis.zorlandigim = `${odakBilgi.odak.kod} — ${odakBilgi.odak.ad}`;
-          eklenenler.push(`Odak hata (${odakBilgi.odak.kod})`);
-        }
-        if (srs7.ortalama > 0 && !h.kapanis.ankiOrt) {
-          h.kapanis.ankiOrt = String(Math.round(srs7.ortalama));
-          eklenenler.push(`Kart ort. (${Math.round(srs7.ortalama)}/gün)`);
-        }
+        h.kapanis[a.id] = girdi.value;
       }, false);
-
-      baglam.bildir(
-        eklenenler.length
-          ? `Otomatik çekildi: ${eklenenler.join(', ')} (rapora eklendi)`
-          : 'Tüm alanlar zaten dolu veya bu hafta için yeni taslak bulunamadı; ek modül aktivitelerin rapora otomatik dahil edilir.'
-      );
-      icerikKap.innerHTML = '';
-      kapanisSekmesi();
     });
-
-    const raporKutu = kapanisKart.querySelector('#rapor-kutu');
-    kapanisKart.querySelector('#rapor-onizle').addEventListener('click', () => {
-      const ac = raporKutu.hidden;
-      raporKutu.hidden = !ac;
-      if (ac) {
-        raporKutu.innerHTML = `<div class="kod-kutu"><button type="button" class="kopyala-btn" data-kopyala>Kopyala</button><pre><code>${kacir(raporUret())}</code></pre></div>`;
-      }
-    });
-
-    icerikKap.appendChild(kapanisKart);
+    alanlarKap.appendChild(sar);
   }
 
-  kapanisSekmesi();
+  const raporUret = () => kapanisRaporuUret({
+    plan,
+    haftalarVeri,
+    taramaVeri,
+    durum: baglam.durum,
+    takvimHaftasi: tk,
+    planHaftasi: p,
+    harita,
+    gramerSifirdanAktif,
+  });
+
+  kapanisKart.querySelector('#rapor-oto-doldur')?.addEventListener('click', () => {
+    const eklenenler = [];
+    const hYazma = (baglam.yazmaVeri?.haftalik || []).find((x) => x.hafta === p);
+    const taslak = hYazma ? baglam.durum.yazma?.taslaklar?.[hYazma.id] : null;
+    const son432 = (baglam.durum.konusma?.akicilik || [])[0] || null;
+    const sonAnaliz = (baglam.durum.konusma?.analizler || [])[0] || null;
+    const sonKonusma = (baglam.durum.konular?.gecmis || []).find((g) => g.mod === 'konus' && g.kelime > 0);
+    const odakBilgi = odakHataHesapla(baglam.durum.hataDefteri || []);
+    const srs7 = son7GunIstatistik(baglam.durum.kartlar?.gecmis, simdi);
+
+    haftaYaz(tk, (h) => {
+      if (taslak?.ilkTur?.trim() && !h.kayit.yaziIlk?.trim()) {
+        h.kayit.yaziIlk = taslak.ilkTur.trim();
+        eklenenler.push('Yazı 1. tur');
+      }
+      if (taslak?.ikinciTur?.trim() && !h.kayit.yaziYeni?.trim()) {
+        h.kayit.yaziYeni = taslak.ikinciTur.trim();
+        eklenenler.push('Yazı 2. tur');
+      }
+      if (!h.kayit.dortUcIki) {
+        const sonTurKelime = son432?.turlar?.[2]?.kelime || son432?.turlar?.[1]?.kelime || son432?.turlar?.[0]?.kelime || 0;
+        if (sonTurKelime > 0) {
+          h.kayit.dortUcIki = String(sonTurKelime);
+          eklenenler.push(`4/3/2 (${sonTurKelime} k.${son432.sonWpm ? ` · ${son432.sonWpm} k/dk` : ''})`);
+        } else if (sonKonusma) {
+          h.kayit.dortUcIki = String(sonKonusma.kelime);
+          eklenenler.push(`4/3/2 (${sonKonusma.kelime} k.)`);
+        }
+      }
+      if (sonAnaliz?.metin && !h.kayit.konusmaMetni?.trim()) {
+        h.kayit.konusmaMetni = sonAnaliz.metin;
+        eklenenler.push('Konuşma dökümü');
+      }
+      if (odakBilgi.odak && !h.kapanis.zorlandigim?.trim()) {
+        h.kapanis.zorlandigim = `${odakBilgi.odak.kod} — ${odakBilgi.odak.ad}`;
+        eklenenler.push(`Odak hata (${odakBilgi.odak.kod})`);
+      }
+      if (srs7.ortalama > 0 && !h.kapanis.ankiOrt) {
+        h.kapanis.ankiOrt = String(Math.round(srs7.ortalama));
+        eklenenler.push(`Kart ort. (${Math.round(srs7.ortalama)}/gün)`);
+      }
+    }, false);
+
+    baglam.bildir(
+      eklenenler.length
+        ? `Otomatik çekildi: ${eklenenler.join(', ')} (rapora eklendi)`
+        : 'Tüm alanlar zaten dolu veya bu hafta için yeni taslak bulunamadı; ek modül aktivitelerin rapora otomatik dahil edilir.'
+    );
+    kapanisKart.replaceWith(kapanisKartiOlustur({ baglam, p, tk }));
+  });
+
+  const raporKutu = kapanisKart.querySelector('#rapor-kutu');
+  kapanisKart.querySelector('#rapor-onizle').addEventListener('click', () => {
+    const ac = raporKutu.hidden;
+    raporKutu.hidden = !ac;
+    if (ac) {
+      raporKutu.innerHTML = `<div class="kod-kutu"><button type="button" class="kopyala-btn" data-kopyala>Kopyala</button><pre><code>${kacir(raporUret())}</code></pre></div>`;
+    }
+  });
+
+  return kapanisKart;
 }

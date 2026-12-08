@@ -14,7 +14,8 @@ import {
 } from '../lib/takvim.js';
 import { haftaDurumuAl } from '../lib/depo.js';
 import { bugunKuyrugu, son7GunIstatistik } from '../lib/srs.js';
-import { kacir } from '../lib/md.js';
+import { kacir, mdToHtml, gorevBolumu } from '../lib/md.js';
+import { kapanisKartiOlustur } from './hafta.js';
 import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { dikteBagla, kelimeSay } from '../lib/mikrofon.js';
@@ -274,6 +275,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       <p class="alt-yazi" style="margin:0">${kacir(olcumOzel || g.kisa)}</p>
       ${g.adimlar?.length ? `<ol class="gorev-adimlar">${g.adimlar.map((a) => `<li>${kacir(a)}</li>`).join('')}</ol>` : ''}
       ${baglar.length ? `<div class="satir-btn">${baglar.map((b) => `<a class="btn ince" href="${kacir(b.url)}"${b.dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>${kacir(b.ad)}${b.dis ? ' ↗' : ''}</a>`).join('')}</div>` : ''}
+      <div class="gorev-paket md-icerik" hidden></div>
       <div class="kayit-alanlari"></div>
     </div>
   `;
@@ -295,6 +297,17 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       else h.yapilan[g.id] = tarih;
     });
   });
+
+  // Haftalık paketin bu göreve ait bölümü (okuma metni, alıştırma) görevin içinde gösterilir.
+  if (planHaftasi >= 1) {
+    baglam.paketGetir(planHaftasi).then((md) => {
+      const bolum = gorevBolumu(md, g.id);
+      if (!bolum) return;
+      const paketEl = kart.querySelector('.gorev-paket');
+      paketEl.innerHTML = mdToHtml(bolum);
+      paketEl.hidden = false;
+    });
+  }
 
   const kutuSar = kart.querySelector('.kayit-alanlari');
   if (kayitAlanlari.length) kutuSar.className = 'kayit-alanlari kayit-izgara';
@@ -691,10 +704,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
 
       listeKap.innerHTML = '';
       if (gNo === 0) {
-        const paz = document.createElement('div');
-        paz.className = 'uyari';
-        paz.innerHTML = 'Pazar kapanış günü. <a href="#hafta/0">Haftalar</a> sayfasında kapanış formunu doldur.';
-        listeKap.appendChild(paz);
+        listeKap.appendChild(kapanisKartiOlustur({ baglam, p: 0, tk: 0 }));
       } else if (!yapilacak.length && !biten.length) {
         const bos = document.createElement('div');
         bos.className = 'uyari';
@@ -795,10 +805,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     bugunBaslik.innerHTML = `<h1 class="sayfa-baslik">${plan.gunAdlari[gNo]}</h1><span class="kucuk-yazi">${tarihGoster(secili)} · <strong>${gNo === 0 ? 'Pazar kapanışı' : kalanSay ? `${kalanSay} görev · ~${dk} dk` : 'Bu günün görevleri bitti'}</strong></span><button type="button" class="btn ince" id="bugune-don">Bugüne dön</button>`;
     bugunBaslik.querySelector('#bugune-don').addEventListener('click', () => { secili = tarih; listeCiz(); });
     if (gNo === 0) {
-      const paz = document.createElement('div');
-      paz.className = 'uyari';
-      paz.innerHTML = `Pazar kapanış günü. <a href="#hafta/${p}">Haftalar</a> sayfasında kapanış formunu doldur.`;
-      listeKap.appendChild(paz);
+      listeKap.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
       return;
     }
     const sirali = [...gorevler.filter((g) => !hd.yapilan[g.id]), ...gorevler.filter((g) => hd.yapilan[g.id])];
@@ -832,14 +839,12 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         const paz = document.createElement('section');
         paz.className = 'kart';
         paz.innerHTML = `
-          <h2>Pazar kapanışı (~20 dk)</h2>
+          <h2>Hafta özeti</h2>
           <p class="alt-yazi">Hafta sonu özeti: <strong>${bitme.biten}/${bitme.toplam}</strong> görev bitti (iskelet: <strong>${bitme.karar}</strong>).</p>
           ${oneri.telafi.length ? `<p class="alt-yazi">Önerilen telafi (≤ 60 dk): görev ${oneri.telafi.join(', ')}. ${oneri.affedilen.length ? `Affedilen: ${oneri.affedilen.join(', ')}.` : ''}</p>` : '<p class="alt-yazi">Telafi edilecek görev yok.</p>'}
-          <div class="satir-btn" style="margin-top:12px">
-            <a href="#hafta/${p}" class="btn birincil">Kapanış formunu doldur</a>
-          </div>
         `;
         listeKap.appendChild(paz);
+        listeKap.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
       } else if (oneri.liste.length === 0) {
         const tamam = document.createElement('div');
         tamam.className = 'uyari yesil';

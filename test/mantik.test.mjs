@@ -1,3 +1,4 @@
+import { gorevBolumu } from '../site/js/lib/md.js';
 // A2: takvim, telafi, depo, kapanış raporu ve markdown çevirici testleri.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -516,4 +517,12 @@ test('konusmaAnaliz: dolgu kelime, Türkçe aktarım hataları, hedef kalıp, G�
   assert.match(html, /<strong class="kn-vurgu">worked<\/strong>/);
   assert.match(html, /&lt;script&gt;/);
   assert.match(html, /kn-durak/);
+});
+
+test('paket: görev bölümü yalnız kendi başlığının altını alır', () => {
+  const md = '# Paket\n\n### Görev 1 · Gramer\nbir\n\n#### Sorular\niki\n\n### Görev 12 · Diğer\nüç\n\n## Pazar\ndört';
+  assert.equal(gorevBolumu(md, 1), 'bir\n\n#### Sorular\niki');
+  assert.equal(gorevBolumu(md, 12), 'üç');
+  assert.equal(gorevBolumu(md, 2), '');
+  assert.equal(gorevBolumu(null, 1), '');
 });

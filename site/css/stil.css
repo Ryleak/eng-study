@@ -765,6 +765,7 @@ code {
 .menu-kart span { font-size: 13.5px; color: var(--ink-2); }
 
 /* Markdown içeriği ve kod kutusu */
+.gorev-paket { max-width: 70ch; line-height: 1.75; }
 .md-icerik h1 { font-size: 22px; margin: 16px 0 8px; }
 .md-icerik h2 { font-size: 18px; margin: 22px 0 10px; padding-top: 14px; border-top: 1px solid var(--border); }
 .md-icerik h3 { font-size: 15.5px; margin: 14px 0 6px; }
