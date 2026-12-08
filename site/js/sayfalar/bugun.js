@@ -667,41 +667,15 @@ function candoOzetKarti(haftalarVeri, sonCando) {
 }
 
 /**
- * Dashboard'un en üstündeki "Sıradaki görev" kartı.
- * Görevin ilk site içi bağlantısına (yoksa dış bağlantısına) gider;
- * bağlantısı olmayan görevde aşağıdaki görev kartını açıp ona kaydırır.
+ * Bugün listesinde sıradaki görevi ayrı kart yerine listenin ilk satırında vurgular
+ * (görev iki kez görünmesin, işaret kutusu ve Başla aynı satırda kalsın).
  */
-function siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam }) {
-  const { durum, haftaRehberi, harita } = baglam;
-  const baglar = gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi, harita);
-  const hedef = baglar.find((b) => !b.dis) || baglar.find((b) => b.dis) || null;
-
-  const kart = document.createElement('section');
-  kart.className = 'kart sirada-kart';
-  kart.innerHTML = `
-    <div class="sirada-govde">
-      <div class="sirada-etiket">Sıradaki görev${toplam > 1 ? ` · 1/${toplam}` : ''}</div>
-      <div class="sirada-ad">${kacir(g.ad)}</div>
-      <div class="gorev-meta">
-        <span class="hap">~${g.dk} dk</span>
-        ${etiket ? `<span class="hap warn">${kacir(etiket)}</span>` : ''}
-        ${hedef ? `<span class="kucuk-yazi">→ ${kacir(hedef.ad)}</span>` : ''}
-      </div>
-    </div>
-    ${hedef
-      ? `<a class="btn birincil sirada-btn" href="${kacir(hedef.url)}"${hedef.dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>Başla ${hedef.dis ? '↗' : '→'}</a>`
-      : '<button type="button" class="btn birincil sirada-btn">Başla →</button>'}
-  `;
-  if (!hedef) {
-    kart.querySelector('button.sirada-btn').addEventListener('click', () => {
-      const gKart = document.querySelector(`.gorev-kart[data-gorev-id="${CSS.escape(String(g.id))}"]`);
-      if (!gKart) return;
-      const govde = gKart.querySelector('.gorev-govde');
-      if (govde?.hidden) gKart.querySelector('.gorev-ac-btn')?.click();
-      gKart.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
-  return kart;
+function siradakiIsaretle(gKart, sira, toplam) {
+  gKart.classList.add('sirada');
+  const etiket = document.createElement('div');
+  etiket.className = 'sirada-etiket';
+  etiket.textContent = `Sıradaki görev${toplam > 1 ? ` · ${sira}/${toplam}` : ''}`;
+  gKart.querySelector('.gorev-bilgi')?.prepend(etiket);
 }
 
 export function bugunCiz(kok, baglam, onizlemeTarih) {
@@ -797,9 +771,6 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       <span class="kucuk-yazi">${plan.gunAdlari[haftaGunu(tarih)]} · ${tarihGoster(tarih)} · <strong>${kalanH0.length ? `Hafta 0 hazırlığı: ${kalanH0.length} görev · ~${h0Dk} dk` : 'Hafta 0 hazırlığı bitti'}</strong></span>
     `;
     sol.appendChild(bugunBaslik);
-    if (kalanH0.length) {
-      sol.appendChild(siradakiGorevKarti({ g: kalanH0[0], baglam, haftaBilgi: null, etiket: '', toplam: kalanH0.length }));
-    }
     for (const g of [...kalanH0, ...biteH0]) {
       const gKart = gorevKartiOlustur({
         g,
@@ -812,6 +783,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         acik: false,
       });
       gKart.dataset.gorevId = String(g.id);
+      if (g === kalanH0[0]) siradakiIsaretle(gKart, 1, kalanH0.length);
       sol.appendChild(gKart);
     }
     // Program bilgisi bugünün altında
@@ -957,11 +929,6 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
           : oge.kaynak === 'yetisme'
             ? 'Yetişme'
             : '';
-        if (ilk) {
-          // Sıradaki görev: listenin ilk görevi, tek düğmeyle ilgili modüle götürür
-          sol.appendChild(siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam: oneri.liste.length }));
-          ilk = false;
-        }
         const gKart = gorevKartiOlustur({
           g,
           baglam,
@@ -973,7 +940,21 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
           acik: false,
         });
         gKart.dataset.gorevId = String(g.id);
+        if (ilk) {
+          siradakiIsaretle(gKart, 1, oneri.liste.length);
+          ilk = false;
+        }
         sol.appendChild(gKart);
+      }
+    }
+
+    // Bugün bitirilenler listenin altında işaretli kalır (yanlış işaret buradan geri alınır)
+    if (!oneri.kapanis) {
+      for (const [id, gun] of Object.entries(hd.yapilan)) {
+        if (gun !== tarih) continue;
+        const g = gorevBul(plan, p, Number.isNaN(Number(id)) ? id : Number(id));
+        if (!g) continue;
+        sol.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: false }));
       }
     }
   }
