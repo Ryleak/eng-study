@@ -2966,3 +2966,15 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
   gap: 12px;
 }
 .filtre-ic .hafta-secici, .filtre-ic .kayit-izgara, .filtre-ic .alan, .filtre-ic .satir-btn { margin-top: 0 !important; margin-bottom: 0 !important; }
+
+/* Dashboard: "Bugün" başlığı ve altındaki ince hafta şeridi */
+.bugun-baslik {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 2px 0 -4px;
+}
+.bugun-baslik .sayfa-baslik { margin: 0; }
+.hafta-serit h2 { font-size: 17px; line-height: 1.35; margin: 0; }
+.hafta-serit .cubuk-sar { margin-top: 12px; }
