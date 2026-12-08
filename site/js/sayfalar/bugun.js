@@ -677,7 +677,7 @@ function siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam }) {
   kart.className = 'kart sirada-kart';
   kart.innerHTML = `
     <div class="sirada-govde">
-      <div class="sirada-etiket">Sıradaki görev${toplam > 1 ? ` · bugün ${toplam} görev` : ''}</div>
+      <div class="sirada-etiket">Sıradaki görev${toplam > 1 ? ` · 1/${toplam}` : ''}</div>
       <div class="sirada-ad">${kacir(g.ad)}</div>
       <div class="gorev-meta">
         <span class="hap">~${g.dk} dk</span>
@@ -854,21 +854,40 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
   const sag = document.createElement('div');
   sag.className = 'sutun-yigin yapiskan';
 
-  // Sol üst: Hafta hero kartı
+  // Sol üst: "Bugün" başlığı — günün adı, tarih, kalan görev sayısı ve süresi
+  const bugunGorevleri = gunKaydi.kotuGun || oneri.kapanis
+    ? []
+    : oneri.liste.map((o) => gorevBul(plan, p, o.id)).filter(Boolean);
+  const bugunDk = bugunGorevleri.reduce((t, g) => t + (Number(g.dk) || 0), 0);
+  const bugunOzet = gunKaydi.kotuGun
+    ? 'Kötü gün modu: yalnız taban'
+    : oneri.kapanis
+      ? 'Pazar kapanışı'
+      : bugunGorevleri.length
+        ? `${bugunGorevleri.length} görev · ~${bugunDk} dk`
+        : 'Bugünün görevleri bitti';
+  const bugunBaslik = document.createElement('div');
+  bugunBaslik.className = 'bugun-baslik';
+  bugunBaslik.innerHTML = `
+    <h1 class="sayfa-baslik">Bugün</h1>
+    <span class="kucuk-yazi">${plan.gunAdlari[k.gun]} · ${tarihGoster(tarih)} · <strong>${bugunOzet}</strong></span>
+  `;
+  sol.appendChild(bugunBaslik);
+
+  // Hafta şeridi: bugünün altında, ince özet (haftanın tamamı Haftalar sayfasında)
   const ust = document.createElement('section');
-  ust.className = 'kart hero';
+  ust.className = 'kart hafta-serit';
   ust.innerHTML = `
     <div class="kart-baslik">
-      <div>
-        <div class="gorev-meta" style="margin-top:0;margin-bottom:6px">
+      <div style="min-width:0">
+        <div class="gorev-meta" style="margin-top:0;margin-bottom:4px">
           <span class="hap mavi">${kacir(harita.kisaAd || harita.ad)}</span>
-          <span class="hap">${plan.gunAdlari[k.gun]} · ${tarihGoster(tarih)}</span>
           ${gramerSifirdanAktif && p >= 1 ? '<span class="hap ok">Sıfırdan Gramer</span>' : ''}
           ${haftaBilgi ? `<span class="hap">${kacir(haftaBilgi.candoMetin)}</span>` : ''}
           ${haftaBilgi?.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
         </div>
-        <h1 class="sayfa-baslik">Hafta ${String(p).padStart(2, '0')} — ${kacir(rehber ? rehber.kisaBaslik : (p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi))}</h1>
-        ${rehber ? `<p class="alt-yazi">${kacir(rehber.amac)}</p>` : ''}
+        <h2>Hafta ${String(p).padStart(2, '0')} — ${kacir(rehber ? rehber.kisaBaslik : (p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi))}</h2>
+        ${rehber ? `<p class="kucuk-yazi" style="margin:4px 0 0">${kacir(rehber.amac)}</p>` : ''}
       </div>
       <div class="satir-btn">
         <a href="#hafta/${p}" class="btn birincil ince">Haftayı aç</a>
@@ -879,14 +898,6 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     <div class="cubuk-sar"><div class="cubuk-ic" style="width:${Math.round((bitme.biten / bitme.toplam) * 100)}%"></div></div>
     <div class="kucuk-yazi" style="margin-top:8px">Bu hafta: <strong>${bitme.biten}/${bitme.toplam}</strong> görev · Toplam program: <strong>%${ist.yuzde}</strong> (${ist.biten}/${ist.toplam})</div>
   `;
-  sol.appendChild(ust);
-
-  // Bugünün görevleri başlığı ve listesi
-  const bugunBaslik = document.createElement('div');
-  bugunBaslik.className = 'bolum-baslik';
-  bugunBaslik.style.margin = '4px 0 -6px';
-  bugunBaslik.textContent = 'Bugünün görevleri';
-  sol.appendChild(bugunBaslik);
 
   if (gunKaydi.kotuGun) {
     const uy = document.createElement('div');
@@ -936,7 +947,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
             : '';
         if (ilk) {
           // Sıradaki görev: listenin ilk görevi, tek düğmeyle ilgili modüle götürür
-          ust.before(siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam: oneri.liste.length }));
+          sol.appendChild(siradakiGorevKarti({ g, baglam, haftaBilgi, etiket, toplam: oneri.liste.length }));
           ilk = false;
         }
         const gKart = gorevKartiOlustur({
@@ -955,7 +966,8 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     }
   }
 
-  // 7 günlük akış (modüllere serbest erişim yan menüde)
+  // Bugünün altında hafta şeridi ve 7 günlük akış
+  sol.appendChild(ust);
   sol.appendChild(haftaAkisOlustur({ plan, p, gunler, hd, tarih }));
 
   // Sağ sütun: Her gün taban + 4 kol dengesi + Can-do + hızlı erişim

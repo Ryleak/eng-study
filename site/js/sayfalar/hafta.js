@@ -236,7 +236,8 @@ export function haftaCiz(kok, baglam, param) {
   }
 
   function gorevlerSekmesi() {
-    let seciliGun = 'hepsi';
+    // İçinde bulunulan haftada sayfa bugünün görevleriyle açılır; tüm hafta bir tık uzakta.
+    let seciliGun = gunler.includes(simdi) ? simdi : 'hepsi';
     const serit = document.createElement('div');
     serit.className = 'gun-serit';
     const listeKap = document.createElement('div');
@@ -281,7 +282,7 @@ export function haftaCiz(kok, baglam, param) {
       if (seciliGun !== 'hepsi') {
         const bar = document.createElement('div');
         bar.className = 'satir-btn';
-        bar.innerHTML = `<span class="kucuk-yazi">Filtre: <strong>${plan.gunAdlari[haftaGunu(seciliGun)]} (${tarihGoster(seciliGun)})</strong></span><button type="button" class="btn ince" id="hepsi-btn">Tüm haftayı göster</button>`;
+        bar.innerHTML = `<span class="kucuk-yazi">${seciliGun === simdi ? 'Bugün' : 'Seçili gün'}: <strong>${plan.gunAdlari[haftaGunu(seciliGun)]} (${tarihGoster(seciliGun)})</strong></span><button type="button" class="btn ince" id="hepsi-btn">Tüm haftayı göster</button>`;
         bar.querySelector('#hepsi-btn').addEventListener('click', () => {
           seciliGun = 'hepsi';
           gunListesiCiz();
