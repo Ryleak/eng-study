@@ -693,7 +693,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       if (gNo === 0) {
         const paz = document.createElement('div');
         paz.className = 'uyari';
-        paz.innerHTML = 'Pazar kapanış günü. <a href="#hafta/0">Haftalar → Pazar Kapanışı</a> sekmesinde formu doldur.';
+        paz.innerHTML = 'Pazar kapanış günü. <a href="#hafta/0">Haftalar</a> sayfasında kapanış formunu doldur.';
         listeKap.appendChild(paz);
       } else if (!yapilacak.length && !biten.length) {
         const bos = document.createElement('div');
@@ -710,7 +710,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
           tarih,
           haftaBilgi: null,
           kaynakEtiketi: kalan.includes(g) ? `${plan.gunKisa[g.gun]}’den kaldı` : '',
-          acik: false,
+          acik: g === yapilacak[0],
         });
         gKart.dataset.gorevId = String(g.id);
         if (g === yapilacak[0]) siradakiIsaretle(gKart, 1, yapilacak.length);
@@ -797,13 +797,13 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     if (gNo === 0) {
       const paz = document.createElement('div');
       paz.className = 'uyari';
-      paz.innerHTML = `Pazar kapanış günü. <a href="#hafta/${p}">Haftalar → Pazar Kapanışı</a> sekmesinde formu doldur.`;
+      paz.innerHTML = `Pazar kapanış günü. <a href="#hafta/${p}">Haftalar</a> sayfasında kapanış formunu doldur.`;
       listeKap.appendChild(paz);
       return;
     }
     const sirali = [...gorevler.filter((g) => !hd.yapilan[g.id]), ...gorevler.filter((g) => hd.yapilan[g.id])];
     for (const g of sirali) {
-      listeKap.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: false }));
+      listeKap.appendChild(gorevKartiOlustur({ g, baglam, takvimHaftasi: tk, planHaftasi: p, tarih, haftaBilgi, kaynakEtiketi: '', acik: g === sirali[0] && !hd.yapilan[g.id] }));
     }
   };
 
@@ -863,7 +863,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
             tarih,
             haftaBilgi,
             kaynakEtiketi: etiket,
-            acik: false,
+            acik: ilk,
           });
           gKart.dataset.gorevId = String(g.id);
           if (ilk) {

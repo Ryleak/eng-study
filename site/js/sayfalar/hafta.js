@@ -1,24 +1,20 @@
-// Hafta sayfası: üst künye, açıklayıcı hafta rehberi ve 3 alt sekme (Görevler | Paket | Kapanış).
+// Hafta sayfası: üst künye, açıklayıcı hafta rehberi ve Pazar kapanış formu. Görevler Bugün sayfasındadır.
 
 import {
   konum,
   haftaGunleri,
-  haftaGorevleri,
-  gunGorevleri,
-  haftaGunu,
   bitmeDurumu,
   planHaftasininTakvimi,
 } from '../lib/takvim.js';
 import { haftaDurumuAl } from '../lib/depo.js';
 import { kapanisRaporuUret } from '../lib/rapor.js';
-import { mdToHtml, kacir } from '../lib/md.js';
-import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
+import { kacir } from '../lib/md.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { son7GunIstatistik, odakHataHesapla } from '../lib/srs.js';
-import { gorevKartiOlustur, candoSeciciOlustur, tarihGoster } from './bugun.js';
+import { candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
-  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, paketGetir, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
+  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
   const simdi = baglam.bugunTarih();
   const k = konum(plan, simdi, durum.ayar);
   const varsayilanP = k.durum === 'aktif' ? k.planHaftasi : 0;
@@ -218,178 +214,10 @@ export function haftaCiz(kok, baglam, param) {
   }
   kok.appendChild(rehberKart);
 
-  // 3. Üç ayrı alt sekme
-  let altSekme = 'gorevler'; // 'gorevler' | 'paket' | 'kapanis'
-  const sekmeBar = document.createElement('div');
-  sekmeBar.className = 'sekme-bar';
-  sekmeBar.setAttribute('role', 'tablist');
+  // 3. Pazar kapanışı
   const icerikKap = document.createElement('div');
   icerikKap.className = 'sutun-yigin';
-  kok.appendChild(sekmeBar);
   kok.appendChild(icerikKap);
-
-  function sekmeleriCiz() {
-    const sekmeler = [
-      ['gorevler', `Görevler (${bitme.biten}/${bitme.toplam})`],
-      ['paket', 'Haftalık Paket'],
-      ['kapanis', 'Pazar Kapanışı'],
-    ];
-    sekmeBar.innerHTML = sekmeler
-      .map(([id, ad]) => `<button type="button" role="tab" aria-selected="${altSekme === id}" class="sekme-btn${altSekme === id ? ' aktif' : ''}" data-s="${id}">${ad}</button>`)
-      .join('');
-    sekmeBar.querySelectorAll('.sekme-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        altSekme = btn.dataset.s;
-        sekmeleriCiz();
-      });
-    });
-
-    icerikKap.innerHTML = '';
-    if (altSekme === 'gorevler') gorevlerSekmesi();
-    else if (altSekme === 'paket') paketSekmesi();
-    else kapanisSekmesi();
-  }
-
-  function gorevlerSekmesi() {
-    // İçinde bulunulan haftada sayfa bugünün görevleriyle açılır; tüm hafta bir tık uzakta.
-    let seciliGun = gunler.includes(simdi) ? simdi : 'hepsi';
-    const serit = document.createElement('div');
-    serit.className = 'gun-serit';
-    const listeKap = document.createElement('div');
-    listeKap.className = 'sutun-yigin';
-
-    // 4 Kol açıklaması (küçük rehber şeridi)
-    if (p >= 1) {
-      const kolBar = document.createElement('div');
-      kolBar.className = 'kol-serit';
-      kolBar.innerHTML = KOL_ACIKLAMA
-        .map((kol) => `<span class="kol-serit-oge"><span class="hap kol-${kacir(kol.kod)}">${kacir(kol.kod)}</span><span>${kacir(kol.ad)}</span></span>`)
-        .join('');
-      icerikKap.appendChild(kolBar);
-    }
-
-    function gunListesiCiz() {
-      serit.innerHTML = '';
-      const tumGorevler = haftaGorevleri(plan, p);
-      for (const t of gunler) {
-        const gNo = haftaGunu(t);
-        const ids = gunGorevleri(plan, p, gNo);
-        const bitenSayi = ids.filter((id) => hd.yapilan[id]).length;
-        const gunDk = tumGorevler.filter((g) => g.gun === gNo).reduce((top, g) => top + (g.dk || 0), 0);
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `gun-kutu${seciliGun === t ? ' secili' : ''}${t === simdi ? ' bugun' : ''}${ids.length > 0 && bitenSayi === ids.length ? ' tamam' : ''}`;
-        const nokta = gNo === 0 ? 'Kapanış' : ids.length === 0 ? '—' : bitenSayi === ids.length ? '✓ Bitti' : `${bitenSayi}/${ids.length} · ~${gunDk}dk`;
-        btn.innerHTML = `<span class="gk-ad">${plan.gunKisa[gNo]}</span><span class="gk-no">${Number(t.slice(8))}</span><span class="gk-nokta">${nokta}</span>`;
-        btn.addEventListener('click', () => {
-          seciliGun = seciliGun === t ? 'hepsi' : t;
-          gunListesiCiz();
-        });
-        serit.appendChild(btn);
-      }
-
-      listeKap.innerHTML = '';
-      const gorevler = haftaGorevleri(plan, p);
-      const gosterilecek = seciliGun === 'hepsi'
-        ? gorevler
-        : gorevler.filter((g) => g.gun === haftaGunu(seciliGun));
-
-      if (seciliGun !== 'hepsi') {
-        const bar = document.createElement('div');
-        bar.className = 'satir-btn';
-        bar.innerHTML = `<span class="kucuk-yazi">${seciliGun === simdi ? 'Bugün' : 'Seçili gün'}: <strong>${plan.gunAdlari[haftaGunu(seciliGun)]} (${tarihGoster(seciliGun)})</strong></span><button type="button" class="btn ince" id="hepsi-btn">Tüm haftayı göster</button>`;
-        bar.querySelector('#hepsi-btn').addEventListener('click', () => {
-          seciliGun = 'hepsi';
-          gunListesiCiz();
-        });
-        listeKap.appendChild(bar);
-      }
-
-      if (gosterilecek.length === 0) {
-        const bos = document.createElement('div');
-        bos.className = 'uyari';
-        bos.innerHTML = 'Pazar kapanış günü (~20 dk). <strong>Pazar Kapanışı</strong> sekmesine geçip haftalık değerlendirme formunu doldurabilirsin.';
-        listeKap.appendChild(bos);
-      } else {
-        for (const g of gosterilecek) {
-          const gunTarih = gunler.find((t) => haftaGunu(t) === g.gun) || simdi;
-          listeKap.appendChild(
-            gorevKartiOlustur({
-              g,
-              baglam,
-              takvimHaftasi: tk,
-              planHaftasi: p,
-              tarih: gunTarih,
-              haftaBilgi,
-              kaynakEtiketi: plan.gunKisa[g.gun],
-              acik: false,
-            })
-          );
-        }
-      }
-    }
-
-    icerikKap.appendChild(serit);
-    icerikKap.appendChild(listeKap);
-    gunListesiCiz();
-  }
-
-  function paketSekmesi() {
-    const paketKart = document.createElement('section');
-    paketKart.className = 'kart';
-    paketKart.innerHTML = `
-      <div class="kart-baslik">
-        <h2>Hafta ${String(p).padStart(2, '0')} Paketi</h2>
-        <span class="hap" id="paket-durum">Yükleniyor…</span>
-      </div>
-      <div id="paket-govde" class="md-icerik"></div>
-    `;
-    icerikKap.appendChild(paketKart);
-
-    paketGetir(p).then((md) => {
-      const durumEl = paketKart.querySelector('#paket-durum');
-      const govdeEl = paketKart.querySelector('#paket-govde');
-      if (!durumEl || !govdeEl) return;
-      if (md) {
-        durumEl.textContent = 'Hazır';
-        durumEl.className = 'hap ok';
-        govdeEl.innerHTML = mdToHtml(md);
-      } else {
-        durumEl.textContent = 'Pazar kapanışında üretilir';
-        durumEl.className = 'hap mavi';
-        govdeEl.innerHTML = `
-          <div class="uyari mavi">
-            <strong>Haftalık paket nedir?</strong> Bu haftaya özel seviyelendirilmiş okuma metni, alıştırmalar, hata defterine göre seçilmiş odak hata bir önceki Pazar kapanışında üretilip <code>site/icerik/hafta-${String(p).padStart(2, '0')}.md</code> olarak buraya eklenir.
-          </div>
-          ${haftaBilgi ? `
-            <h3 style="margin-top:16px">Bu haftanın kesinleşmiş kaynakları</h3>
-            <div class="tablo-sar" style="margin-top:10px">
-              <table>
-                <tbody>
-                  <tr><th>Dil bilgisi (Görev 1)</th><td>${kacir(haftaBilgi.yapi)}</td></tr>
-                  <tr><th>Bağlama adımı</th><td>${kacir(haftaBilgi.baglama)}</td></tr>
-                  <tr><th>Aktarım odağı</th><td>${kacir(haftaBilgi.aktarim)}</td></tr>
-                  <tr><th>Yazı (Görev 3)</th><td>${kacir(haftaBilgi.yazi)}</td></tr>
-                  <tr><th>Senaryo (Görev 7–8)</th><td>${kacir(haftaBilgi.senaryo)}</td></tr>
-                  <tr><th>Okuma konusu (Görev 2)</th><td>${kacir(haftaBilgi.okuma)}</td></tr>
-                  <tr><th>Dizi (Görev 5 / 11)</th><td>${(() => {
-                    const db = haftaDiziBilgisi(durum, haftaBilgi);
-                    return `${kacir(db.diziAd)} · ${kacir(db.gorev5)} / ${kacir(db.gorev11)}`;
-                  })()} <a href="#kaynaklar" class="kucuk-yazi" style="margin-left:6px">(Değiştir)</a></td></tr>
-                  ${haftaBilgi.model ? `<tr><th>Model ders (Görev 7)</th><td><a href="${kacir(haftaBilgi.model.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.model.kod)} · ${kacir(haftaBilgi.model.baslik)} ↗</a>${haftaBilgi.modelNeden ? ` — ${kacir(haftaBilgi.modelNeden)}` : ''}</td></tr>` : ''}
-                  ${haftaBilgi.modelYedek ? `<tr><th>Yedek model ders</th><td><a href="${kacir(haftaBilgi.modelYedek.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.modelYedek.kod)} · ${kacir(haftaBilgi.modelYedek.baslik)} ↗</a></td></tr>` : ''}
-                  ${haftaBilgi.shadowing ? `<tr><th>Shadowing (Görev 10)</th><td><a href="${kacir(haftaBilgi.shadowing.url)}" target="_blank" rel="noopener noreferrer">${kacir(haftaBilgi.shadowing.kod)} · ${kacir(haftaBilgi.shadowing.baslik)} ↗</a></td></tr>` : ''}
-                </tbody>
-              </table>
-            </div>
-            <div class="satir-btn" style="margin-top:14px">
-              <a href="#kaynaklar" class="btn ince">Tüm kaynak havuzu</a>
-            </div>
-          ` : ''}
-        `;
-      }
-    });
-  }
 
   function kapanisSekmesi() {
     const kapanisKart = document.createElement('section');
@@ -495,7 +323,8 @@ export function haftaCiz(kok, baglam, param) {
           ? `Otomatik çekildi: ${eklenenler.join(', ')} (rapora eklendi)`
           : 'Tüm alanlar zaten dolu veya bu hafta için yeni taslak bulunamadı; ek modül aktivitelerin rapora otomatik dahil edilir.'
       );
-      sekmeleriCiz();
+      icerikKap.innerHTML = '';
+      kapanisSekmesi();
     });
 
     const raporKutu = kapanisKart.querySelector('#rapor-kutu');
@@ -510,5 +339,5 @@ export function haftaCiz(kok, baglam, param) {
     icerikKap.appendChild(kapanisKart);
   }
 
-  sekmeleriCiz();
+  kapanisSekmesi();
 }
