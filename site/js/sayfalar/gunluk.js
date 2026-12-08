@@ -122,8 +122,6 @@ export function gunlukCiz(kok, baglam, seciliId) {
   const seviyeler = ['hepsi', ...new Set(senaryolar.map((s) => s.seviye))];
   const toplamKalip = senaryolar.reduce((t, s) => t + (s.kaliplar?.length || 0), 0);
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
   const hizliSonucKap = document.createElement('div');
@@ -131,30 +129,12 @@ export function gunlukCiz(kok, baglam, seciliId) {
   iz.className = 'yol-izgara';
   const sayfaKap = document.createElement('div');
 
-  kok.appendChild(kpi);
   kok.appendChild(filtreKart);
   kok.appendChild(hizliSonucKap);
   kok.appendChild(iz);
   kok.appendChild(sayfaKap);
 
-  function kpiCiz() {
-    const kayitlar = durum.gunluk || {};
-    const bitenler = senaryolar.filter((s) => kayitlar[s.id]?.tamam);
-    const quizliler = Object.values(kayitlar).filter((r) => r && r.toplam > 0);
-    const ortBasari = quizliler.length
-      ? Math.round(quizliler.reduce((t, r) => t + (r.dogru / r.toplam) * 100, 0) / quizliler.length)
-      : null;
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Gerçek hayat senaryosu</div><div class="kpi-deger">${senaryolar.length}</div><div class="kpi-alt">${kategoriler.length} kategori · A2–B1</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Çalışılan senaryo</div><div class="kpi-deger" style="color:var(--ok)">${bitenler.length} / ${senaryolar.length}</div><div class="kpi-alt">Tamamlanan sahneler</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Hazır konuşma kalıbı</div><div class="kpi-deger" style="color:var(--accent-2)">${toplamKalip}</div><div class="kpi-alt">Dinle &amp; tek tık SRS kart</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Quiz başarısı</div><div class="kpi-deger">${ortBasari === null ? '—' : `%${ortBasari}`}</div><div class="kpi-alt">${quizliler.length ? `${quizliler.length} senaryo quizi` : 'Henüz çözülmedi'}</div></div>
-    `;
-  }
-
   function ustCiz() {
-    kpiCiz();
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>

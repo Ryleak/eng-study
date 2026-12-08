@@ -5,6 +5,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
@@ -140,13 +141,27 @@ function mevcutKartSeti(durum) {
   return new Set((durum.kartlar?.liste || []).map((k) => String(k.ifade || '').trim().toLowerCase()));
 }
 
-export function phrasalCiz(kok, baglam) {
+export function phrasalCiz(kok, baglam, param) {
   sesiDurdur();
   const { phrasalVeri, durum, durumDegistir, bildir } = baglam;
   const pvListe = phrasalVeri?.phrasalVerbs || [];
   const kalipListe = phrasalVeri?.kaliplar || [];
 
-  let sekme = 'phrasal'; // 'phrasal' | 'kaliplar' | 'quiz'
+  if (!['fiiller', 'kaliplar', 'quiz'].includes(param)) {
+    const ogrenilen = Object.keys(durum.phrasal?.ogrenilen || {}).length;
+    const rekor = durum.phrasal?.quizSayi ? `Rekor %${durum.phrasal.enIyiSkor || 0}` : '';
+    girisEkrani(kok, {
+      baslik: 'Phrasal verbs ve kalıplar',
+      aciklama: `${ogrenilen} / ${pvListe.length + kalipListe.length} öğrenildi işaretli.`,
+      kartlar: [
+        { href: '#phrasal/fiiller', ikon: '🔥', ad: 'Phrasal verbs', alt: 'Günlük konuşmanın fiil kalıpları', rozet: `${pvListe.length} fiil` },
+        { href: '#phrasal/kaliplar', ikon: '💬', ad: 'Eşdizim ve deyimler', alt: 'Türkçe tuzak uyarılarıyla', rozet: `${kalipListe.length} kalıp` },
+        { href: '#phrasal/quiz', ikon: '🎯', ad: 'Hızlı pratik', alt: '10 soruluk test', rozet: rekor },
+      ],
+    });
+    return;
+  }
+  const sekme = param === 'fiiller' ? 'phrasal' : param;
 
   // Phrasal filtreleri
   let pvAra = '';
@@ -181,14 +196,9 @@ export function phrasalCiz(kok, baglam) {
   const temalar = [...new Set(pvListe.map((p) => p.tema))].sort((a, b) => a.localeCompare(b, 'tr'));
   const kalipTurleri = [...new Set(kalipListe.map((k) => k.tur))].sort((a, b) => a.localeCompare(b, 'tr'));
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
-  const sekmeBar = document.createElement('div');
-  sekmeBar.className = 'sekme-bar';
   const icerikKap = document.createElement('div');
 
-  kok.appendChild(kpi);
-  kok.appendChild(sekmeBar);
+  geriSerit(kok, '#phrasal', 'Phrasal verbs');
   kok.appendChild(icerikKap);
 
   function ogrenilenMi(id) {
@@ -202,7 +212,6 @@ export function phrasalCiz(kok, baglam) {
       if (d.phrasal.ogrenilen[id]) delete d.phrasal.ogrenilen[id];
       else d.phrasal.ogrenilen[id] = true;
     }, false);
-    kpiCiz();
   }
 
   function pvKartaEkle(p) {
@@ -238,38 +247,6 @@ export function phrasalCiz(kok, baglam) {
       );
     }, false);
     bildir(`"${k.ifade}" → Kelime Kartları (#kartlar) destene eklendi`);
-  }
-
-  function kpiCiz() {
-    const ogrenilen = Object.keys(durum.phrasal?.ogrenilen || {}).length;
-    const toplam = pvListe.length + kalipListe.length;
-    const rekor = durum.phrasal?.enIyiSkor || 0;
-    const quizSayi = durum.phrasal?.quizSayi || 0;
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Sık Phrasal Verb</div><div class="kpi-deger">${pvListe.length}</div><div class="kpi-alt">Günlük konuşma odaklı</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Eşdizim &amp; Deyim</div><div class="kpi-deger" style="color:var(--accent-2)">${kalipListe.length}</div><div class="kpi-alt">Türkçe tuzak uyarılarıyla</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Öğrendim işaretli</div><div class="kpi-deger" style="color:var(--ok)">${ogrenilen} / ${toplam}</div><div class="kpi-alt">Kişisel ilerlemen</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Quiz rekoru</div><div class="kpi-deger">${quizSayi ? `%${rekor}` : '—'}</div><div class="kpi-alt">${quizSayi ? `${quizSayi} test tamamlandı` : '10 soruluk pratik'}</div></div>
-    `;
-  }
-
-  function sekmeleriCiz() {
-    const sekmeler = [
-      { id: 'phrasal', ad: `🔥 Phrasal Verbs (${pvListe.length})` },
-      { id: 'kaliplar', ad: `💬 Eşdizim & Deyimler (${kalipListe.length})` },
-      { id: 'quiz', ad: '🎯 Hızlı Pratik Quizi (10 Soru)' },
-    ];
-    sekmeBar.innerHTML = sekmeler
-      .map((s) => `<button type="button" class="sekme-btn${sekme === s.id ? ' aktif' : ''}" data-sekme="${s.id}">${s.ad}</button>`)
-      .join('');
-    sekmeBar.querySelectorAll('[data-sekme]').forEach((b) => {
-      b.addEventListener('click', () => {
-        sekme = b.dataset.sekme;
-        sekmeleriCiz();
-        icerigiCiz();
-      });
-    });
   }
 
   function icerigiCiz() {
@@ -849,7 +826,6 @@ export function phrasalCiz(kok, baglam) {
         d.phrasal.quizSayi = (d.phrasal.quizSayi || 0) + 1;
         d.phrasal.enIyiSkor = Math.max(d.phrasal.enIyiSkor || 0, yuzde);
       }, false);
-      kpiCiz();
       icerigiCiz();
       bildir(`Quiz bitti: ${skor}/${quizSorular.length} doğru (%${yuzde})`);
     });
@@ -857,7 +833,5 @@ export function phrasalCiz(kok, baglam) {
     icerikKap.appendChild(kart);
   }
 
-  kpiCiz();
-  sekmeleriCiz();
   icerigiCiz();
 }

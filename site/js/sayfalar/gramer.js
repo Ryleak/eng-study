@@ -3,6 +3,7 @@
 // sık yapılan hatalar (Yanlış/Doğru), konu testleri (çoktan seçmeli + boşluk doldurma)
 // ve seviye bazlı Karışık Test modu.
 
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { sayfalamaOlustur } from '../lib/sayfalama.js';
@@ -54,7 +55,23 @@ export function gramerCiz(kok, baglam, seciliId) {
     }
   }
 
-  let seviye = 'hepsi';
+  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri' };
+  if (seciliId !== 'hepsi' && !SEVIYELER[seciliId]) {
+    const bitti = (k) => durum.gramer?.[k.id]?.okundu || durum.gramer?.[k.id]?.toplam > 0;
+    const sayi = (l) => `${l.filter(bitti).length} / ${l.length} konu`;
+    girisEkrani(kok, {
+      baslik: 'Gramer',
+      aciklama: 'Seviyeni seç ya da karışık test çöz.',
+      kartlar: [
+        ...Object.entries(SEVIYELER).map(([s, alt]) => ({ href: `#gramer/${s}`, ikon: '📘', ad: s, alt, rozet: sayi(konular.filter((k) => k.seviye === s)) })),
+        { href: '#gramer/hepsi', ikon: '🔎', ad: 'Tüm konularda ara', alt: 'Bütün seviyeler', rozet: sayi(konular) },
+        { href: '#gramer/karma', ikon: '🎯', ad: 'Karışık test', alt: 'Farklı konulardan sorular' },
+      ],
+    });
+    return;
+  }
+
+  let seviye = seciliId;
   let kategori = 'hepsi';
   let sadeceEksik = false;
   let arama = '';
@@ -63,43 +80,23 @@ export function gramerCiz(kok, baglam, seciliId) {
 
   const kategoriler = [...new Set(konular.map((k) => k.kategori))];
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
   const sayfaKap = document.createElement('div');
 
-  kok.appendChild(kpi);
+  geriSerit(kok, '#gramer', 'Seviyeler');
   kok.appendChild(filtreKart);
   kok.appendChild(iz);
   kok.appendChild(sayfaKap);
 
   function ciz() {
-    const kayitlar = durum.gramer || {};
-    const tamamlanan = konular.filter((k) => kayitlar[k.id]?.okundu || kayitlar[k.id]?.toplam > 0);
-    const cozulenler = konular.filter((k) => kayitlar[k.id]?.toplam > 0);
-    const toplamDogru = cozulenler.reduce((a, k) => a + (kayitlar[k.id].dogru || 0), 0);
-    const toplamSoru = cozulenler.reduce((a, k) => a + (kayitlar[k.id].toplam || 0), 0);
-    const ort = toplamSoru ? Math.round((toplamDogru / toplamSoru) * 100) : 0;
-    const toplamHavuzSoru = konular.reduce((a, k) => a + k.sorular.length, 0);
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Toplam konu</div><div class="kpi-deger">${konular.length}</div><div class="kpi-alt">A1–C1 · ${toplamHavuzSoru} soru</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Tamamlanan</div><div class="kpi-deger" style="color:var(--ok)">${tamamlanan.length} / ${konular.length}</div><div class="kpi-alt">Çalışılan konu</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Test başarısı</div><div class="kpi-deger">${toplamSoru ? `%${ort}` : '—'}</div><div class="kpi-alt">${toplamDogru}/${toplamSoru} doğru</div></div>
-      <div class="kpi-kart gramer-karma-kpi">
-        <div class="kpi-etiket">Karma pratik</div>
-        <a href="#gramer/karma" class="btn birincil ince" style="margin-top:6px;width:100%">Karışık test başlat →</a>
-      </div>
-    `;
-
     const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h1 class="sayfa-baslik">Gramer (A1–C1)</h1>
+          <h1 class="sayfa-baslik">Gramer · ${seviye === 'hepsi' ? 'A1–C1' : seviye}</h1>
           <p class="alt-yazi">Baştan sona bütün İngilizce gramer konuları — boğmayan yalın anlatım, vurgulu örnekler, sık yapılan hatalar ve konu testleriyle. İstediğin konuyu seç veya sırayla ilerle.</p>
         </div>
       </div>

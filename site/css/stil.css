@@ -2977,3 +2977,32 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 .bugun-baslik #bugune-don { margin-left: auto; align-self: center; }
 .bugun-serit .gun-kutu .gk-no { min-height: 1.2em; }
 .bugun-tek { max-width: 880px; }
+
+details.yol-modul > summary, details.yol-katla > summary { cursor: pointer; list-style: none; position: relative; padding-right: 44px; }
+details.yol-modul > summary::-webkit-details-marker, details.yol-katla > summary::-webkit-details-marker { display: none; }
+details.yol-modul > summary::after, details.yol-katla > summary::after { content: '▾'; position: absolute; right: 14px; top: 12px; color: var(--ink-3); font-size: 20px; }
+details.yol-modul[open] > summary::after, details.yol-katla[open] > summary::after { content: '▴'; }
+details.yol-modul:not([open]) { display: block; }
+details.yol-modul > .yol-izgara { margin-top: 12px; }
+
+.bolum-katla > summary { cursor: pointer; padding: 16px 18px; font-weight: 700; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
+.bolum-katla > summary:hover { background: var(--surface-alt); }
+.bolum-katla[open] > summary { margin-bottom: 10px; border-color: var(--accent); }
+
+/* Modül giriş ekranı ve geri şeridi */
+.giris { display: flex; flex-direction: column; gap: 6px; }
+.giris-izgara { display: grid; gap: 12px; margin-top: 12px; }
+@media (min-width: 720px) { .giris-izgara { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.giris-kart {
+  display: flex; align-items: center; gap: 14px; padding: 18px;
+  background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm); color: var(--ink); text-decoration: none; min-height: 96px;
+}
+.giris-kart:hover { border-color: var(--accent); background: var(--surface-alt); }
+.giris-kart:focus-visible { outline: none; box-shadow: var(--ring); }
+.giris-ikon { font-size: 26px; }
+.giris-metin { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; flex: 1; min-width: 0; }
+.giris-ad { font-weight: 700; font-size: 16px; }
+.giris-alt { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
+.giris-ok { font-size: 24px; color: var(--ink-3); }
+.geri-serit { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 12px; }

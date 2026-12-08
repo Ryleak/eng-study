@@ -6,6 +6,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
+import { girisEkrani, geriSerit, katla } from '../lib/ekran.js';
 import { konum } from '../lib/takvim.js';
 import { sayfalamaOlustur } from '../lib/sayfalama.js';
 
@@ -68,7 +69,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
   const ekKonular = yazmaVeri?.ekKonular || [];
   const tumKonular = [...haftalik, ...ekKonular];
 
-  let baslangicSekme = 'konular';
+  let baslangicSekme = null;
   let baslangicCbHafta = 'hepsi';
   if (seciliId) {
     if (seciliId === 'birlestirme' || /^birlestirme-(\d+)$/.test(seciliId)) {
@@ -76,6 +77,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
       const m = /^birlestirme-(\d+)$/.exec(seciliId);
       if (m) baslangicCbHafta = Number(m[1]);
     } else {
+      if (['konular', 'atolye', 'rehber', 'serbest', 'arsiv'].includes(seciliId)) baslangicSekme = seciliId;
       const konu = tumKonular.find((k) => k.id === seciliId);
       if (konu) {
         editorCiz(kok, baglam, konu);
@@ -94,7 +96,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
     return durum.yazma;
   };
 
-  let altSekme = baslangicSekme; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv'
+  const altSekme = baslangicSekme; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv'
   let kaynakFiltre = 'hepsi'; // 'hepsi' | 'haftalik' | 'essay' | 'ek'
   let seviyeFiltre = 'hepsi';
   let konuSayfa = 1;
@@ -150,35 +152,21 @@ export function yazmaCiz(kok, baglam, seciliId) {
 
   let onerilen = oneriKonuSec(false);
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const oneriKart = document.createElement('section');
   oneriKart.className = 'kart hero';
-  const sekmeBar = document.createElement('div');
-  sekmeBar.className = 'sekme-bar';
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
-  kok.appendChild(kpi);
-  kok.appendChild(oneriKart);
-  kok.appendChild(sekmeBar);
-  kok.appendChild(govde);
+  if (altSekme) {
+    geriSerit(kok, '#yazma', 'Yazma stüdyosu');
+    kok.appendChild(govde);
+  } else {
+    kok.appendChild(oneriKart);
+  }
 
   function ciz() {
     const y = garantiYazma();
     const kayitlar = Object.values(y.taslaklar || {}).filter((t) => t && (t.ilkTur?.trim() || t.ikinciTur?.trim()));
-    const tamBiten = kayitlar.filter((t) => t.ikinciTur && t.ikinciTur.trim().length > 0).length;
-    const toplamKelime = kayitlar.reduce((a, t) => a + kelimeSay(t.ikinciTur || t.ilkTur), 0)
-      + (y.serbest || []).reduce((a, s) => a + (s.kelime || 0), 0);
-    const enIyiSerbest = (y.serbest || []).reduce((mx, s) => Math.max(mx, s.kelime || 0), 0);
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Yazılan konu</div><div class="kpi-deger" style="color:var(--accent-2)">${kayitlar.length} / ${tumKonular.length}</div><div class="kpi-alt">12 haftalık + ${ekKonular.length} ek konu</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">2. Tur (Yeniden Yazım)</div><div class="kpi-deger" style="color:var(--ok)">${tamBiten}</div><div class="kpi-alt">Düzeltilip pekiştirilen</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Toplam üretim</div><div class="kpi-deger">${toplamKelime}</div><div class="kpi-alt">İngilizce kelime yazıldı</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">5 dk serbest rekor</div><div class="kpi-deger">${enIyiSerbest ? `${enIyiSerbest} k.` : '—'}</div><div class="kpi-alt">${(y.serbest || []).length} akıcılık turu</div></div>
-    `;
-
     if (onerilen) {
       oneriKart.innerHTML = `
         <div class="kart-baslik">
@@ -204,24 +192,20 @@ export function yazmaCiz(kok, baglam, seciliId) {
       });
     }
 
-    const sekmeler = [
-      ['konular', `✍️ Konu Seç & Yaz (${tumKonular.length})`],
-      ['atolye', `🔗 Cümle Birleştirme & Bağlaçlar`],
-      ['rehber', `📚 Yazma Rehberi & Essay (${(yazmaVeri?.rehber || []).length})`],
-      ['serbest', '⏱️ 5 dk Serbest Yazma'],
-      ['arsiv', `🗂️ Yazılarım (${kayitlar.length + (y.serbest || []).length})`],
-    ];
-    sekmeBar.innerHTML = sekmeler
-      .map(([id, ad]) => `<button type="button" class="sekme-btn${altSekme === id ? ' aktif' : ''}" data-s="${id}">${ad}</button>`)
-      .join('');
-    sekmeBar.querySelectorAll('.sekme-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        sayaciDurdur();
-        serbestCalisiyor = false;
-        altSekme = btn.dataset.s;
-        ciz();
+    if (!altSekme) {
+      kok.querySelector('.giris')?.remove();
+      girisEkrani(kok, {
+        baslik: 'Ne yapmak istiyorsun?',
+        kartlar: [
+          { href: '#yazma/konular', ikon: '✍️', ad: 'Konu seç ve yaz', alt: 'Haftalık ve ek konular', rozet: `${kayitlar.length} / ${tumKonular.length} yazıldı` },
+          { href: '#yazma/atolye', ikon: '🔗', ad: 'Cümle birleştirme', alt: 'Bağlaçlar ve cümle yükseltme' },
+          { href: '#yazma/rehber', ikon: '📚', ad: 'Yazma rehberi', alt: 'Paragraf ve essay yapısı' },
+          { href: '#yazma/serbest', ikon: '⏱️', ad: '5 dk serbest yazma', alt: 'Durmadan yaz, akıcılık kazan' },
+          { href: '#yazma/arsiv', ikon: '🗂️', ad: 'Yazılarım', alt: 'Taslaklar ve eski yazılar', rozet: `${kayitlar.length + (y.serbest || []).length} kayıt` },
+        ],
       });
-    });
+      return;
+    }
 
     govde.innerHTML = '';
     if (altSekme === 'konular') konularSekmesi(y);
@@ -229,6 +213,10 @@ export function yazmaCiz(kok, baglam, seciliId) {
     else if (altSekme === 'atolye') atolyeSekmesi();
     else if (altSekme === 'serbest') serbestSekmesi(y);
     else arsivSekmesi(y);
+
+    // Uzun bölümler başlığa tıklanınca açılır
+    if (altSekme === 'atolye') katla(govde, [...govde.children], 0);
+    else if (altSekme === 'rehber') katla(govde, [...govde.children].slice(1));
   }
 
   function konularSekmesi(y) {

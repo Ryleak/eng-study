@@ -8,6 +8,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import {
@@ -410,6 +411,9 @@ function canliDokumDurdur() {
   }
 }
 
+// Sahne listeden seçildiyse 4 adım baştan başlar.
+let listedenGelen = false;
+
 const SEKMELER = [
   { id: 'shadowing', ad: '🎧 Gölgeleme (Shadowing)', kisa: 'Duyduğunu arkasından tekrar et' },
   { id: 'refleks', ad: '⚡ Refleks & Sözlü Çeviri', kisa: 'Soruya hemen cevap ver, Türkçeden çevir' },
@@ -472,20 +476,34 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
   const kd = garantiKonusmaDurum(durum);
   const birlesikShadowing = tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri);
 
-  const gecerliSekme = SEKMELER.some((s) => s.id === param) ? param : 'shadowing';
-  let aktifSekme = gecerliSekme;
+  if (!SEKMELER.some((s) => s.id === param)) {
+    const shBiten = birlesikShadowing.filter((s) => kd.shadowing?.[s.id]?.tamam).length;
+    const bekleyen = (kd.analizler || []).filter((a) => !a.tekrarYapildi && tekrarZamaniGeldiMi(a.tarih, baglam.bugunTarih())).length;
+    const rozetler = {
+      shadowing: `${shBiten} / ${birlesikShadowing.length} sahne`,
+      akicilik: bekleyen ? `${bekleyen} tekrar hazır` : '',
+    };
+    girisEkrani(kok, {
+      baslik: 'Konuşma stüdyosu',
+      aciklama: 'Bir bölüm seç. Nereden başlayacağını bilmiyorsan ilkinden başla.',
+      kartlar: SEKMELER.map((s) => {
+        const [ikon, ...ad] = s.ad.split(' ');
+        return { href: `#konusma/${s.id}`, ikon, ad: ad.join(' '), alt: s.kisa, rozet: rozetler[s.id] };
+      }),
+    });
+    return;
+  }
+  const aktifSekme = param;
   let aksan = 'en-US';
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
-  const ustKart = document.createElement('section');
-  ustKart.className = 'kart';
+  const detay = aktifSekme === 'shadowing' && birlesikShadowing.some((p) => p.id === altParam);
+  const ustKart = geriSerit(kok, detay ? '#konusma/shadowing' : '#konusma', detay ? 'Sahne listesi' : 'Konuşma stüdyosu');
+  const aksanKap = document.createElement('div');
+  ustKart.appendChild(aksanKap);
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
-  kok.appendChild(ustKart);
   kok.appendChild(govde);
-  kok.appendChild(kpi); // sayaçlar çalışmanın altında
 
   // Tekil takılınan kelimeyi sesli dinleme (tüm sekmelerde ortak)
   kok.addEventListener('click', (e) => {
@@ -495,86 +513,12 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     if (kelime) metinSeslendir(kelime, { hiz: 0.84, aksan });
   });
 
-  function kpiCiz() {
-    const shBiten = birlesikShadowing.filter((s) => kd.shadowing?.[s.id]?.tamam).length;
-    const refleksToplam = (kd.refleks?.soruSayi || 0) + (kd.refleks?.ceviriToplam || 0);
-    const telGruplar = konusmaVeri?.telaffuz?.minimalCiftler || [];
-    const telCalisilan = telGruplar.filter((g) => kd.telaffuz?.[g.id]?.enIyiSkor > 0 || kd.telaffuz?.[g.id]?.kulakToplam > 0).length;
-    const akicilikSay = (kd.akicilik || []).length;
-    const sonWpm = kd.akicilik?.[0]?.sonWpm || 0;
-    const bekleyenTekrar = (kd.analizler || []).filter(
-      (a) => !a.tekrarYapildi && tekrarZamaniGeldiMi(a.tarih, baglam.bugunTarih())
-    ).length;
-
-    // Henüz hiç çalışılmadıysa sıfır dolu sayaç gösterme
-    kpi.hidden = !(shBiten || refleksToplam || telCalisilan || akicilikSay || (kd.analizler || []).length);
-    kpi.innerHTML = `
-      <div class="kpi-kart">
-        <div class="kpi-etiket">Gölgeleme (Shadowing)</div>
-        <div class="kpi-deger" style="color:var(--ok)">${shBiten} / ${birlesikShadowing.length}</div>
-        <div class="kpi-alt">Stüdyo + Günlük + İş sahnesi</div>
-      </div>
-      <div class="kpi-kart">
-        <div class="kpi-etiket">Refleks &amp; Sözlü Çeviri</div>
-        <div class="kpi-deger" style="color:var(--accent-2)">${refleksToplam}</div>
-        <div class="kpi-alt">${kd.refleks?.soruSayi || 0} hızlı soru · ${kd.refleks?.ceviriDogru || 0}/${kd.refleks?.ceviriToplam || 0} çeviri</div>
-      </div>
-      <div class="kpi-kart">
-        <div class="kpi-etiket">Telaffuz Atölyesi</div>
-        <div class="kpi-deger">${telCalisilan} / ${telGruplar.length}</div>
-        <div class="kpi-alt">Türkçeye özel ses grubu</div>
-      </div>
-      <div class="kpi-kart">
-        <div class="kpi-etiket">4/3/2 &amp; Analiz</div>
-        <div class="kpi-deger">${sonWpm ? `${sonWpm} k/dk` : `${akicilikSay} tur`}</div>
-        <div class="kpi-alt">${bekleyenTekrar ? `🔁 ${bekleyenTekrar} ertesi gün tekrarı hazır` : `${(kd.analizler || []).length} kayıtlı konuşma analizi`}</div>
-      </div>
-    `;
-  }
-
   function ustCiz() {
-    kpiCiz();
-    ustKart.innerHTML = `
-      <div class="kart-baslik">
-        <div>
-          <h1 class="sayfa-baslik">🎙️ Konuşma Stüdyosu</h1>
-          <p class="alt-yazi">Konuşma pratiği için 4 bölüm. Nereden başlayacağını bilmiyorsan <strong>ilk bölümden</strong> başla.</p>
-        </div>
-        <div class="satir-btn">
-          <div class="kn-aksan-grup" role="group" aria-label="Konuşma aksanı">
-            <button type="button" class="kn-aksan-btn${aksan === 'en-US' ? ' aktif' : ''}" data-aksan="en-US">US · Amerikan</button>
-            <button type="button" class="kn-aksan-btn${aksan === 'en-GB' ? ' aktif' : ''}" data-aksan="en-GB">UK · İngiliz</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="kn-sekme-izgara" role="tablist" aria-label="Konuşma modülleri">
-        ${SEKMELER.map(
-          (s) => `
-          <button type="button" role="tab" aria-selected="${aktifSekme === s.id}" class="kn-sekme-kart${aktifSekme === s.id ? ' aktif' : ''}" data-kn-sekme="${s.id}">
-            <span class="kn-sekme-ad">${s.ad}</span>
-            <span class="kn-sekme-alt">${s.kisa}</span>
-          </button>`
-        ).join('')}
-      </div>
-
-      <div class="kn-gizlilik-serit">
-        <span>🔒 <strong>Gizlilik güvencesi:</strong> Mikrofon kayıtların yalnız bu oturumda cihazında anlık dinleme için bellekte tutulur; asla buluta veya repoya gönderilmez.</span>
-      </div>
-    `;
-
-    ustKart.querySelectorAll('[data-kn-sekme]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        if (aktifSekme === btn.dataset.knSekme) return;
-        tumArkaPlaniDurdur(false);
-        aktifSekme = btn.dataset.knSekme;
-        if (typeof history !== 'undefined' && history.replaceState) {
-          history.replaceState(null, '', `#konusma/${aktifSekme}`);
-        }
-        ustCiz();
-        sekmeCiz();
-      });
-    });
+    aksanKap.innerHTML = `
+      <div class="kn-aksan-grup" role="group" aria-label="Konuşma aksanı">
+        <button type="button" class="kn-aksan-btn${aksan === 'en-US' ? ' aktif' : ''}" data-aksan="en-US">US · Amerikan</button>
+        <button type="button" class="kn-aksan-btn${aksan === 'en-GB' ? ' aktif' : ''}" data-aksan="en-GB">UK · İngiliz</button>
+      </div>`;
 
     ustKart.querySelectorAll('[data-aksan]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -609,7 +553,8 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     const SAYFA_BOYUTU = 6;
 
     let seciliId = ilkHedef;
-    let adim = altParam && ilkParca ? 2 : 1; // Derin linkle gelindiyse direkt Adım 2 açılır
+    let adim = !listedenGelen && altParam && ilkParca ? 2 : 1; // Diyalogdan gelen bağlantı Adım 2’de açılır
+    listedenGelen = false;
     let hiz = 0.92;
     let trGoster = true;
     let korMetinAcik = false;
@@ -630,9 +575,12 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     const kalipKart = document.createElement('section');
     kalipKart.className = 'kart';
 
-    hedef.appendChild(seciciKart);
-    hedef.appendChild(sahneKart);
-    hedef.appendChild(kalipKart);
+    if (detay) {
+      hedef.appendChild(sahneKart);
+      hedef.appendChild(kalipKart);
+    } else {
+      hedef.appendChild(seciciKart);
+    }
 
     function aktifParca() {
       return parcalar.find((p) => p.id === seciliId) || parcalar[0];
@@ -648,17 +596,8 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
 
     function parcaDegistir(yeniId) {
       durdur();
-      if (kayitUrl) {
-        geciciUrlTemizle(kayitUrl);
-        kayitUrl = null;
-      }
-      seciliId = yeniId;
-      adim = 1;
-      korMetinAcik = false;
-      golgeMetin = '';
-      golgeSonuc = null;
-      ciz();
-      sahneKart.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      listedenGelen = true;
+      location.hash = `#konusma/shadowing/${yeniId}`;
     }
 
     function ciz() {
@@ -1148,7 +1087,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
             tarih: baglam.bugunTarih(),
           };
         }, false);
-        kpiCiz();
         bildir(`"${p.baslik}" tamamlandı olarak kaydedildi! 🎉`);
         ciz();
       });
@@ -1681,7 +1619,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
             k.refleks.soruSayi = (k.refleks.soruSayi || 0) + 1;
             k.refleks.tamamlananlar[s.id] = baglam.bugunTarih();
           }, false);
-          kpiCiz();
           bildir('Harika refleks! (+1 kaydedildi) ⚡');
           sonrakiSoru();
         });
@@ -1783,7 +1720,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
             k.refleks.ceviriToplam = (k.refleks.ceviriToplam || 0) + 1;
             if (basarili) k.refleks.ceviriDogru = (k.refleks.ceviriDogru || 0) + 1;
           }, false);
-          kpiCiz();
           ciz();
         }
 
@@ -2071,7 +2007,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
               tarih: baglam.bugunTarih(),
             };
           }, false);
-          kpiCiz();
           ciz();
         });
       });
@@ -2149,7 +2084,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
                   tarih: baglam.bugunTarih(),
                 };
               }, false);
-              kpiCiz();
               ciz();
             },
             onBit: () => {
@@ -2550,7 +2484,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
               dolguSayi: dolguToplam,
             });
           }, false);
-          kpiCiz();
           bildir(`4/3/2 oturumu kaydedildi (${sonWpm} k/dk)! 🎉`);
           ciz();
         });
@@ -2796,7 +2729,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
               tekrarTarih: null,
             });
           }, false);
-          kpiCiz();
           bildir('Konuşma kaydı arşive eklendi! Ertesi gün Görev 8 tekrar rozeti otomatik görünecek.');
           ciz();
         });
@@ -2851,7 +2783,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
                 hedefKayit.tekrarTarih = hedefKayit.tekrarYapildi ? bugunT : null;
               }
             }, false);
-            kpiCiz();
             bildir('Tekrar turu durumu güncellendi!');
             ciz();
           });
