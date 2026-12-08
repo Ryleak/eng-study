@@ -7,6 +7,7 @@
 //   - coktan (Ana fikir & çıkarım)
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 
@@ -182,23 +183,25 @@ export function okumaCiz(kok, baglam, seciliId) {
         </div>
         ${ttsDestekli() && parcalar.length ? '<button type="button" class="btn ince birincil" id="rastgele-dictogloss">🎧 Rastgele Dictogloss</button>' : ''}
       </div>
-      <div class="hafta-secici" style="margin-bottom:12px">
+      <div class="alan" style="margin-bottom:10px">
+        <input type="text" id="okuma-ara" value="${kacir(arama)}" placeholder="Başlık veya konu ara…" aria-label="Ara">
+      </div>
+      ${filtreKutusu('okuma', `
+      <div class="alan"><label>Seviye</label>
+      <div class="hafta-secici" style="margin-top:4px">
         ${seviyeler.map((s) => {
           const n = s === 'hepsi' ? parcalar.length : parcalar.filter((p) => p.seviye === s).length;
           return `<button type="button" class="hafta-hap${seviye === s ? ' aktif' : ''}" data-s="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tümü' : s} <span style="opacity:.7;font-weight:500">${n}</span></button>`;
         }).join('')}
-      </div>
-      <div class="kayit-izgara">
+      </div></div>
         <div class="alan">
-          <input type="text" id="okuma-ara" value="${kacir(arama)}" placeholder="Başlık veya konu ara…">
-        </div>
-        <div class="alan">
+          <label for="okuma-kat">Kategori</label>
           <select id="okuma-kat" aria-label="Kategori filtresi">
             <option value="hepsi"${kategori === 'hepsi' ? ' selected' : ''}>Tüm kategoriler (${kategoriler.length})</option>
             ${kategoriler.map((kat) => `<option value="${kacir(kat)}"${kategori === kat ? ' selected' : ''}>${kacir(kat)}</option>`).join('')}
           </select>
         </div>
-      </div>
+      `, (seviye !== 'hepsi') + (kategori !== 'hepsi'))}
     `;
 
     filtreKart.querySelectorAll('[data-s]').forEach((b) => {

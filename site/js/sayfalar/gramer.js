@@ -4,6 +4,7 @@
 // ve seviye bazlı Karışık Test modu.
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 import { sayfalamaOlustur } from '../lib/sayfalama.js';
 
 function vurguHtml(metin) {
@@ -102,26 +103,28 @@ export function gramerCiz(kok, baglam, seciliId) {
           <p class="alt-yazi">Baştan sona bütün İngilizce gramer konuları — boğmayan yalın anlatım, vurgulu örnekler, sık yapılan hatalar ve konu testleriyle. İstediğin konuyu seç veya sırayla ilerle.</p>
         </div>
       </div>
-      <div class="hafta-secici" style="margin-bottom:12px">
+      <div class="alan" style="margin-bottom:10px">
+        <input type="text" id="gramer-ara" value="${kacir(arama)}" placeholder="Konu ara (örn. gerund, passive, if, perfect)…" aria-label="Ara">
+      </div>
+      ${filtreKutusu('gramer', `
+      <div class="alan"><label>Seviye</label>
+      <div class="hafta-secici" style="margin-top:4px">
         ${seviyeler.map((s) => {
           const n = s === 'hepsi' ? konular.length : konular.filter((k) => k.seviye === s).length;
           return `<button type="button" class="hafta-hap${seviye === s ? ' aktif' : ''}" data-s="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tümü' : s} <span style="opacity:.7;font-weight:500">${n}</span></button>`;
         }).join('')}
-      </div>
-      <div class="kayit-izgara">
+      </div></div>
         <div class="alan">
-          <input type="text" id="gramer-ara" value="${kacir(arama)}" placeholder="Konu ara (örn. gerund, passive, if, perfect)…">
-        </div>
-        <div class="alan">
+          <label for="gramer-kat">Kategori</label>
           <select id="gramer-kat" aria-label="Kategori filtresi">
             <option value="hepsi"${kategori === 'hepsi' ? ' selected' : ''}>Tüm kategoriler (${kategoriler.length})</option>
             ${kategoriler.map((kat) => `<option value="${kacir(kat)}"${kategori === kat ? ' selected' : ''}>${kacir(kat)}</option>`).join('')}
           </select>
         </div>
-      </div>
-      <div class="satir-btn" style="margin-top:12px">
+      <div class="satir-btn">
         <button type="button" class="btn ince${sadeceEksik ? ' aktif-secim' : ''}" id="gramer-eksik">${sadeceEksik ? '✓ Sadece çalışmadıklarım' : 'Sadece çalışmadıklarımı göster'}</button>
       </div>
+      `, (seviye !== 'hepsi') + (kategori !== 'hepsi') + (sadeceEksik ? 1 : 0))}
     `;
 
     filtreKart.querySelectorAll('[data-s]').forEach((b) => {

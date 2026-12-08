@@ -7,7 +7,7 @@
 
 ## Son yapılanlar
 
-- 2026-12-08 (Faz 2, arayüz sadeleştirme 1. adım — yan menü):
+- 2026-12-08 (Faz 2, arayüz sadeleştirme turu):
   - Site sayfa sayfa gezildi; karmaşıklığın ana kaynağı modüllerin üç yerde tekrar listelenmesi (yan menü, Dashboard "Çalışma Alanları", Daha sayfası) ve her modül sayfasının üstteki sayaç + filtre katmanları olarak saptandı.
   - Kullanıcı kararı: yan menüde modüller açılır kapanır gruplarda kalsın (plan dışı serbest çalışma tek tık). Plan (Dashboard, Haftalar, Yol haritası) üstte; **Serbest çalış**: Konuş (Stüdyo, Günlük, İş, Rastgele konu), Yaz (Yazma, Promptlar), Oku & dinle (Okuma, Dizi/video), Kelime & gramer (Kartlar, Phrasal, Gramer, Tarama); altta İlerleme ve ayarlar. Açık gruplar `ayar.menuGruplari` alanında (Gist + yedek). `sw.js` `eng-study-v43`.
   - Dashboard: tekrar eden "Çalışma Alanları" ve "Hızlı erişim" kartları aktif haftadan kaldırıldı; en üste **Sıradaki görev** kartı geldi (bugünün ilk görevi, "Başla" ilgili modüle/bağlantıya gider, bağlantısız görevde görev kartını açar). Telefonda görev ilk ekranda; sayfa 5,9 → 4,1 ekran boyu. `sw.js` `eng-study-v44`.
@@ -15,7 +15,7 @@
   - Kullanıcı kararı (C): Dashboard "Bugün" başlığıyla açılır (gün, tarih, görev sayısı, toplam süre), altında sıradaki görev ve günün görev kartları; hafta kartı bunların altına ince şerit olarak indi (Haftayı aç, Harita, ilerleme korunur). Haftalar sayfası içinde bulunulan haftada bugünün günü seçili açılır, "Tüm haftayı göster" ile tamamı. `sw.js` `eng-study-v46`.
   - Haftalar: "Bu hafta neler yapacaksın / içerik ve hedefler" kartı katlanır oldu; içinde bulunulan haftada kapalı gelir, gün şeridi ilk ekrana çıktı. Diğer haftalarda açık gelir. `sw.js` `eng-study-v47`.
   - Kurulum 3 adımlı sihirbaz oldu (`kurulum.js`): (1) kimin için — yetişkin / lise / ortaokul / ilkokul (çocuk ve genç seçenekleri doğrudan programa gider), (2) hedef ve seviye — 7 seçenek, "Seviyemi bilmiyorum" A2+ → B1 Klasik Dengeli Pilot'a gider ve Hafta 0 EF SET sonucuyla değiştirilebilir, (3) önerilen program + gramer modu + başlangıç tarihi. 9 programın tam listesi "Tüm programlar" altında katlanır; "Soruları atla" ve "Soruları baştan cevapla" var. Yol haritası değiştirirken doğrudan 3. adımdan açılır. Cevap → harita eşlemesi testle denetlenir. `sw.js` `eng-study-v48`.
-  - Sırada (onay bekliyor): okuma/gramer/kartlar/konu sayfalarındaki tek satırlık filtreler, telefonda Phrasal dokunma alanları.
+  - Tur kapanışı: dokunmatik ve dar ekranda düğme, çip, sekme, ses ve filtre düğmeleri en az 44 px (görev işaret kutusunun dokunma alanı çevresine genişletildi; Phrasal'da 36 küçük hedef → 0). Okuma, Gramer ve Rastgele konu'da da filtreler "Filtrele" arkasına alındı (arama açıkta). Kelime kartları bilerek bırakıldı: seviye havuzu çipleri içerik seçimi, deste satırında silme düğmeleri var. `sw.js` `eng-study-v49`. Arayüz sadeleştirme turu kapandı.
 
 - 2026-12-07 (Faz 2, Metot Tam Uyum Paketi — İ10 Hata Defteri, ADR-0013 Birikme Koruması, Rapor & Gist Güvencesi):
   - **GitHub Gist Bulut Eşitlemesi kalıcı kural olarak korundu ve güçlendirildi (`CLAUDE.md §7`, `ADR-0014`, `app.js`, `depo.js`):** `bulut.js` hiç değiştirilmeden korundu; `app.js`'e sekme kapanırken/arka plana giderken (`visibilitychange` / `pagehide`) bekleyen Gist kaydını anında gönderme ve buluttan çekişte önbellek sıfırlama eklendi. Yeni eklenen `konusma` ve `hataDefteri` dahil tüm 16 durum alanının Gist gidiş-dönüş testi (`mantik.test.mjs`) eklendi.

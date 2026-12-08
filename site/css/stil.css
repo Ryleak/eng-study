@@ -2987,3 +2987,14 @@ th { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: v
 .rehber-ozet .grup-ok { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; flex-shrink: 0; }
 .rehber-katla[open] > .rehber-ozet .grup-ok { transform: rotate(90deg); }
 .rehber-govde { margin-top: 12px; }
+
+/* Dokunmatik ekranlar: dokunma alanları en az 44 px (WCAG 2.5.5 hedefi) */
+@media (pointer: coarse), (max-width: 640px) {
+  .btn.ince, .hafta-hap, .ses-mini-btn, .kn-aksan-btn, .filtre-ac, .sekme-btn, .gorev-ac-btn { min-height: 44px; }
+  .gorev-ac-btn { min-width: 44px; }
+  .ses-mini-btn { min-width: 44px; }
+  .hafta-hap { padding: 0 13px; }
+  /* Görev işaret kutusu görünüşte aynı kalır, dokunma alanı çevresine genişler */
+  .gorev-tik { position: relative; }
+  .gorev-tik::after { content: ''; position: absolute; inset: -9px; }
+}
