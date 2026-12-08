@@ -6,6 +6,7 @@
 //          ve Hızlı Yazma (5 dk / 10 dk + tek tık Gemini geri bildirim promptu)
 
 import { kacir } from '../lib/md.js';
+import { filtreKutusu } from '../lib/filtreKutu.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -176,15 +177,19 @@ export function konuCiz(kok, baglam) {
         </div>
         <button type="button" class="btn birincil" id="rastgele-cek">🎲 Rastgele Konu Çek</button>
       </div>
-      <div class="hafta-secici" style="margin:12px 0">
+      ${filtreKutusu('konu', `
+      <div class="alan"><label>Seviye</label>
+      <div class="hafta-secici" style="margin-top:4px">
         ${seviyeler.map((s) => `<button type="button" class="hafta-hap${seviye === s ? ' aktif' : ''}" data-s="${s}" style="cursor:pointer">${s === 'hepsi' ? 'Tüm seviyeler' : s}</button>`).join('')}
-      </div>
+      </div></div>
       <div class="alan" style="max-width:360px">
+        <label for="konu-kat">Kategori</label>
         <select id="konu-kat" aria-label="Kategori seç">
           <option value="hepsi"${kategori === 'hepsi' ? ' selected' : ''}>Tüm kategoriler (${konular.length} konu)</option>
           ${kategoriler.map((kat) => `<option value="${kacir(kat)}"${kategori === kat ? ' selected' : ''}>${kacir(kat)}</option>`).join('')}
         </select>
       </div>
+      `, (seviye !== 'hepsi') + (kategori !== 'hepsi'))}
     `;
 
     filtreKart.querySelector('#rastgele-cek').addEventListener('click', yeniKonuCek);
