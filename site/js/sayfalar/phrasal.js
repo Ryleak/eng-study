@@ -170,7 +170,7 @@ export function phrasalCiz(kok, baglam, param) {
   let pvTema = 'hepsi';
   let pvSadeceOgrenmedim = false;
   let pvSayfa = 1;
-  const PV_SAYFA_BOYUTU = 12;
+  const PV_SAYFA_BOYUTU = 8;
 
   // Kalıp filtreleri
   let klAra = '';
@@ -178,7 +178,7 @@ export function phrasalCiz(kok, baglam, param) {
   let klSeviye = 'hepsi';
   let klSadeceOgrenmedim = false;
   let klSayfa = 1;
-  const KL_SAYFA_BOYUTU = 12;
+  const KL_SAYFA_BOYUTU = 8;
 
   // Quiz durumu
   let quizHavuz = 'hepsi'; // 'hepsi' | 'A2' | 'B1B2' | 'ogrenmedim'

@@ -7,7 +7,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
-import { girisEkrani, geriSerit } from '../lib/ekran.js';
+import { girisEkrani, geriSerit, katla } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { konusmaEslestir } from '../lib/konusmaAnaliz.js';
@@ -159,7 +159,7 @@ export function isCiz(kok, baglam, seciliId) {
   let sozKat = 'hepsi';
   let sozSadeceEksik = false;
   let sozSayfa = 1;
-  const SOZ_SAYFA_BOYUTU = 12;
+  const SOZ_SAYFA_BOYUTU = 8;
 
   const icerikKap = document.createElement('div');
 
@@ -1388,4 +1388,6 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
   kaliplariCiz();
   ipuclariniCiz();
   quizCiz();
+  // Diyalog açık gelir; kalıp, ipucu ve quiz tıklayınca açılır
+  katla(kok, [kalipKart, ipucuKart, quizKart]);
 }

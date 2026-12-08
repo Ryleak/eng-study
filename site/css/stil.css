@@ -2989,6 +2989,9 @@ details.yol-modul > .yol-izgara { margin-top: 12px; }
 .bolum-katla > summary:hover { background: var(--surface-alt); }
 .bolum-katla[open] > summary { margin-bottom: 10px; border-color: var(--accent); }
 
+/* Katlanan bölümde başlık özet satırında; kart içinde tekrarlanmaz */
+.bolum-katla > .kart > h2:first-child, .bolum-katla > .kart > .kart-baslik h1, .bolum-katla > .kart > .kart-baslik h2 { display: none; }
+
 /* Modül giriş ekranı ve geri şeridi */
 .giris { display: flex; flex-direction: column; gap: 6px; }
 .giris-izgara { display: grid; gap: 12px; margin-top: 12px; }
