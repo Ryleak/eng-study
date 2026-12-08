@@ -1,4 +1,4 @@
-// Hafta sayfası: üst künye, açıklayıcı hafta rehberi ve Pazar kapanış formu. Görevler Bugün sayfasındadır.
+// Hafta sayfası: üst künye ve açıklayıcı hafta rehberi. Görevler ve Pazar kapanış formu Bugün sayfasındadır.
 
 import {
   konum,
@@ -213,9 +213,6 @@ export function haftaCiz(kok, baglam, param) {
     rehberKart.open = !gunler.includes(simdi);
   }
   kok.appendChild(rehberKart);
-
-  // 3. Pazar kapanışı
-  kok.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
 }
 
 /** Pazar kapanış formu (Bugün ve Haftalar sayfalarında ortak). */
