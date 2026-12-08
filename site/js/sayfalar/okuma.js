@@ -6,6 +6,7 @@
 //   - dy (True / False / Not Given)
 //   - coktan (Ana fikir & çıkarım)
 
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
@@ -139,7 +140,22 @@ export function okumaCiz(kok, baglam, seciliId) {
     }
   }
 
-  let seviye = 'hepsi';
+  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri' };
+  if (seciliId !== 'hepsi' && !SEVIYELER[seciliId]) {
+    const sayi = (l) => `${l.filter((p) => durum.okuma?.[p.id]).length} / ${l.length} okundu`;
+    girisEkrani(kok, {
+      baslik: 'Okuma parçaları',
+      aciklama: 'Seviyeni seç.',
+      kartlar: [
+        ...Object.entries(SEVIYELER).map(([s, alt]) => ({ href: `#okuma/${s}`, ikon: '📖', ad: s, alt, rozet: sayi(parcalar.filter((p) => p.seviye === s)) })),
+        { href: '#okuma/hepsi', ikon: '🔎', ad: 'Tümünde ara', alt: 'Bütün seviyeler, konu araması, dinle-yaz', rozet: sayi(parcalar) },
+      ],
+    });
+    ekKaynaklar(kok);
+    return;
+  }
+
+  let seviye = seciliId;
   let kategori = 'hepsi';
   let arama = '';
   let sayfa = 1;
@@ -147,38 +163,23 @@ export function okumaCiz(kok, baglam, seciliId) {
 
   const kategoriler = [...new Set(parcalar.map((p) => p.konu))].sort((a, b) => a.localeCompare(b, 'tr'));
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
   const sayfaKap = document.createElement('div');
 
-  kok.appendChild(kpi);
+  geriSerit(kok, '#okuma', 'Seviyeler');
   kok.appendChild(filtreKart);
   kok.appendChild(iz);
   kok.appendChild(sayfaKap);
 
   function ciz() {
-    const kayitlar = durum.okuma || {};
-    const bitenler = parcalar.filter((p) => kayitlar[p.id]);
-    const toplamDogru = bitenler.reduce((a, p) => a + (kayitlar[p.id].dogru || 0), 0);
-    const toplamSoru = bitenler.reduce((a, p) => a + (kayitlar[p.id].toplam || 0), 0);
-    const ort = toplamSoru ? Math.round((toplamDogru / toplamSoru) * 100) : 0;
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Toplam parça</div><div class="kpi-deger">${parcalar.length}</div><div class="kpi-alt">${kategoriler.length} kategori · A1–C1</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Tamamlanan</div><div class="kpi-deger" style="color:var(--ok)">${bitenler.length} / ${parcalar.length}</div><div class="kpi-alt">Çözülen metin</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Ortalama başarı</div><div class="kpi-deger">${toplamSoru ? `%${ort}` : '—'}</div><div class="kpi-alt">${toplamDogru}/${toplamSoru} doğru</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Soru formatı</div><div class="kpi-deger" style="font-size:17px">4 soru tipi</div><div class="kpi-alt">Referans · Kelime · T/F/NG · Çıkarım</div></div>
-    `;
-
     const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h1 class="sayfa-baslik">Okuma parçaları (A1–C1)</h1>
+          <h1 class="sayfa-baslik">Okuma parçaları · ${seviye === 'hepsi' ? 'A1–C1' : seviye}</h1>
           <p class="alt-yazi">Özgün vaka, bilim ve kültür metinleri — referans, metinden kelime bulma, True/False/Not Given, çıkarım soruları ve <strong>Dictogloss (Dinle-Yaz)</strong> egzersiziyle.</p>
         </div>
         ${ttsDestekli() && parcalar.length ? '<button type="button" class="btn ince birincil" id="rastgele-dictogloss">🎧 Rastgele Dictogloss</button>' : ''}
@@ -294,13 +295,14 @@ export function okumaCiz(kok, baglam, seciliId) {
   }
 
   ciz();
+}
 
-  // Ek açık kaynak okuma bağlantıları
-  const ek = document.createElement('section');
-  ek.className = 'kart';
+// Ek açık kaynak okuma bağlantıları
+function ekKaynaklar(kok) {
+  const ek = document.createElement('details');
+  ek.className = 'gramer-detay';
   ek.innerHTML = `
-    <h2>Ek ücretsiz okuma kaynakları (dış bağlantılar)</h2>
-    <p class="alt-yazi">Daha fazla okuma ve sesli dinleme pratiği için açık/ücretsiz kaynaklar:</p>
+    <summary>Ek ücretsiz okuma kaynakları (dış bağlantılar)</summary>
     <div class="satir-btn" style="margin-top:12px">
       <a class="btn ince" href="https://learningenglish.voanews.com" target="_blank" rel="noopener noreferrer">VOA Learning English (Kamu malı) ↗</a>
       <a class="btn ince" href="https://breakingnewsenglish.com" target="_blank" rel="noopener noreferrer">Breaking News English (7 seviye) ↗</a>

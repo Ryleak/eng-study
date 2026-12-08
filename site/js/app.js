@@ -450,7 +450,7 @@ async function baslat() {
     else if (sayfa === 'konu') konuCiz(icerikEl, baglam);
     else if (sayfa === 'gunluk') gunlukCiz(icerikEl, baglam, param);
     else if (sayfa === 'is') isCiz(icerikEl, baglam, param);
-    else if (sayfa === 'phrasal') phrasalCiz(icerikEl, baglam);
+    else if (sayfa === 'phrasal') phrasalCiz(icerikEl, baglam, param);
     else if (sayfa === 'gramer') gramerCiz(icerikEl, baglam, param);
     else if (sayfa === 'kaynaklar') kaynaklarCiz(icerikEl, baglam);
     else if (sayfa === 'rehber') rehberCiz(icerikEl, baglam);

@@ -61,15 +61,15 @@ export function yolCiz(kok, baglam) {
   kok.appendChild(ust);
 
   // 2. Can-do Hedefleri ve 4 Kol rehberi
-  const hedefKart = document.createElement('section');
-  hedefKart.className = 'kart';
+  const hedefKart = document.createElement('details');
+  hedefKart.className = 'kart yol-katla';
   hedefKart.innerHTML = `
-    <div class="kart-baslik" style="margin-bottom:10px">
+    <summary class="kart-baslik">
       <div>
         <h2>${plan.pilot.sonHafta} Haftanın 4 Somut Hedefi (${kacir(harita.hedefSeviye)} Can-do)</h2>
         <p class="kucuk-yazi" style="margin:4px 0 0">Program sonunda yapabileceğin 4 iş. Hafta kartlarındaki CD1–CD4, bu hedeflerin kısa numaralarıdır.</p>
       </div>
-    </div>
+    </summary>
     <div class="cando-izgara">
       ${haftalarVeri.cando.map((cd) => `
         <div class="cando-kutu">
@@ -108,10 +108,11 @@ export function yolCiz(kok, baglam) {
     }
     const modYuzde = modToplam ? Math.round((modBiten / modToplam) * 100) : 0;
 
-    const bol = document.createElement('section');
+    const bol = document.createElement('details');
     bol.className = 'yol-modul';
+    bol.open = mod.haftalar.some((p) => veri.get(p)?.durumKod === 'simdi');
     bol.innerHTML = `
-      <div class="yol-modul-baslik">
+      <summary class="yol-modul-baslik">
         <div class="yol-modul-ust">
           <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
             <span class="hap mavi">${kacir(mod.etiket)}</span>
@@ -121,7 +122,7 @@ export function yolCiz(kok, baglam) {
         </div>
         <p class="alt-yazi" style="margin:6px 0 4px">${kacir(mod.ozet)}</p>
         <p class="kucuk-yazi" style="margin:0"><strong>Aşama hedefi:</strong> ${kacir(mod.hedef)}</p>
-      </div>
+      </summary>
     `;
 
     const iz = document.createElement('div');
@@ -194,6 +195,11 @@ export function yolCiz(kok, baglam) {
 
     bol.appendChild(iz);
     kok.appendChild(bol);
+  }
+
+  if (!kok.querySelector('details.yol-modul[open]')) {
+    const ilk = kok.querySelector('details.yol-modul');
+    if (ilk) ilk.open = true;
   }
 
   // 4. Program sonrası sonraki adımlar

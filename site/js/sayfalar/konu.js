@@ -112,8 +112,6 @@ export function konuCiz(kok, baglam) {
 
   let aktifKonu = rastgeleSec();
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
   const sahneKart = document.createElement('section');
@@ -123,7 +121,6 @@ export function konuCiz(kok, baglam) {
   const gecmisKart = document.createElement('section');
   gecmisKart.className = 'kart';
 
-  kok.appendChild(kpi);
   kok.appendChild(filtreKart);
   kok.appendChild(sahneKart);
   kok.appendChild(aksiyonKart);
@@ -157,16 +154,6 @@ export function konuCiz(kok, baglam) {
   function ciz() {
     const kd = garantiKonuDurum();
     const gecmis = kd.gecmis || [];
-    const konusSay = gecmis.filter((g) => g.mod === 'konus').length;
-    const yazSay = gecmis.filter((g) => g.mod === 'yaz').length;
-    const benzersiz = new Set(gecmis.map((g) => g.konuId)).size;
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Konu havuzu</div><div class="kpi-deger">${konular.length}</div><div class="kpi-alt">${kategoriler.length} kategori · A2–C1</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Tamamlanan konu</div><div class="kpi-deger" style="color:var(--ok)">${benzersiz}</div><div class="kpi-alt">Toplam ${gecmis.length} pratik turu</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Doğaçlama konuşma</div><div class="kpi-deger" style="color:var(--accent-2)">${konusSay}</div><div class="kpi-alt">1-2-2 &amp; 4/3/2 turları</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Hızlı yazma</div><div class="kpi-deger">${yazSay}</div><div class="kpi-alt">5–10 dk paragraf</div></div>
-    `;
 
     const seviyeler = ['hepsi', 'A2', 'B1', 'B2', 'C1'];
     filtreKart.innerHTML = `

@@ -7,6 +7,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { konusmaEslestir } from '../lib/konusmaAnaliz.js';
@@ -118,7 +119,22 @@ export function isCiz(kok, baglam, seciliId) {
     }
   }
 
-  let sekme = 'senaryolar'; // 'senaryolar' | 'mailler' | 'ton' | 'sozluk'
+  if (!['senaryolar', 'mailler', 'ton', 'sozluk'].includes(seciliId)) {
+    const biten = senaryolar.filter((s) => durum.is?.senaryolar?.[s.id]?.tamam).length;
+    const ogrenilen = Object.keys(durum.is?.ogrenilen || {}).length;
+    girisEkrani(kok, {
+      baslik: 'İş İngilizcesi',
+      aciklama: 'Bir bölüm seç.',
+      kartlar: [
+        { href: '#is/senaryolar', ikon: '🤝', ad: 'Konuşma senaryoları', alt: 'Toplantı, sunum, mülakat, pazarlık', rozet: `${biten} / ${senaryolar.length} çalışıldı` },
+        { href: '#is/mailler', ikon: '✉️', ad: 'E-posta ve mesaj şablonları', alt: 'Düzenle ve kendi cümlene uyarla', rozet: `${mailler.length} şablon` },
+        { href: '#is/ton', ikon: '🎩', ad: 'Diplomatik dil', alt: 'Sert cümleyi profesyonel söyle', rozet: `${tonlar.length} örnek` },
+        { href: '#is/sozluk', ikon: '💼', ad: 'İş terimleri ve deyimler', alt: 'Dinle, öğren, kart yap', rozet: `${ogrenilen} / ${sozluk.length} öğrenildi` },
+      ],
+    });
+    return;
+  }
+  const sekme = seciliId;
 
   // Senaryo filtreleri
   let senAra = '';
@@ -145,14 +161,9 @@ export function isCiz(kok, baglam, seciliId) {
   let sozSayfa = 1;
   const SOZ_SAYFA_BOYUTU = 12;
 
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
-  const sekmeBar = document.createElement('div');
-  sekmeBar.className = 'sekme-bar';
   const icerikKap = document.createElement('div');
 
-  kok.appendChild(kpi);
-  kok.appendChild(sekmeBar);
+  geriSerit(kok, '#is', 'İş İngilizcesi');
   kok.appendChild(icerikKap);
 
   function ogrenilenMi(id) {
@@ -166,40 +177,6 @@ export function isCiz(kok, baglam, seciliId) {
       if (d.is.ogrenilen[id]) delete d.is.ogrenilen[id];
       else d.is.ogrenilen[id] = true;
     }, false);
-    kpiCiz();
-  }
-
-  function kpiCiz() {
-    const senKayit = durum.is?.senaryolar || {};
-    const bitenSen = senaryolar.filter((s) => senKayit[s.id]?.tamam).length;
-    const ogrenilenSay = Object.keys(durum.is?.ogrenilen || {}).length;
-
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">İş konuşma senaryosu</div><div class="kpi-deger" style="color:var(--ok)">${bitenSen} / ${senaryolar.length}</div><div class="kpi-alt">Toplantı · Sunum · Mülakat · Pazarlık</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">E-posta &amp; Chat şablonu</div><div class="kpi-deger" style="color:var(--accent-2)">${mailler.length}</div><div class="kpi-alt">Düzenle, kopyala ve gönder</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Diplomatik ton dönüşümü</div><div class="kpi-deger">${tonlar.length}</div><div class="kpi-alt">Sert → Profesyonel ifade</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">İş terimi &amp; deyimi</div><div class="kpi-deger">${ogrenilenSay} / ${sozluk.length}</div><div class="kpi-alt">Öğrendim işaretli</div></div>
-    `;
-  }
-
-  function sekmeleriCiz() {
-    const sekmeler = [
-      { id: 'senaryolar', ad: `🤝 Konuşma Senaryoları (${senaryolar.length})` },
-      { id: 'mailler', ad: `✉️ E-posta & Slack Şablonları (${mailler.length})` },
-      { id: 'ton', ad: `🎩 Diplomatik Dil (${tonlar.length})` },
-      { id: 'sozluk', ad: `💼 İş Terimleri & Deyimler (${sozluk.length})` },
-    ];
-    sekmeBar.innerHTML = sekmeler
-      .map((s) => `<button type="button" class="sekme-btn${sekme === s.id ? ' aktif' : ''}" data-sekme="${s.id}">${s.ad}</button>`)
-      .join('');
-    sekmeBar.querySelectorAll('[data-sekme]').forEach((b) => {
-      b.addEventListener('click', () => {
-        sesiDurdur();
-        sekme = b.dataset.sekme;
-        sekmeleriCiz();
-        icerigiCiz();
-      });
-    });
   }
 
   function icerigiCiz() {
@@ -914,8 +891,6 @@ export function isCiz(kok, baglam, seciliId) {
     listeyiCiz();
   }
 
-  kpiCiz();
-  sekmeleriCiz();
   icerigiCiz();
 }
 
@@ -950,7 +925,7 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
   ustBar.style.justifyContent = 'space-between';
   ustBar.innerHTML = `
     <div class="satir-btn" style="gap:8px">
-      <a class="btn ince" href="#is">← İş İngilizcesi</a>
+      <a class="btn ince" href="#is/senaryolar">← Senaryo listesi</a>
       ${onceki ? `<a class="btn ince" href="#is/${onceki.id}">← Önceki</a>` : ''}
       ${sonraki ? `<a class="btn ince" href="#is/${sonraki.id}">Sonraki →</a>` : ''}
     </div>

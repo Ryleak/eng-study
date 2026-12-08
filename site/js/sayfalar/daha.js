@@ -67,15 +67,14 @@ export function taramaCiz(kok, baglam) {
   let seciliIdx = 0;
   let cevapAcik = false;
   let kontrolEdildi = false;
+  let parcaNo = 0; // blok içinde 20'lik ekran
+  const PARCA = 20;
 
   const ust = document.createElement('section');
   ust.className = 'kart';
-  const kpi = document.createElement('section');
-  kpi.className = 'kpi-izgara';
   const govde = document.createElement('section');
   govde.className = 'kart';
   kok.appendChild(ust);
-  kok.appendChild(kpi);
   kok.appendChild(govde);
 
   const normalize = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
@@ -90,7 +89,6 @@ export function taramaCiz(kok, baglam) {
     const blokH = blok.maddeler.filter((m) => bilm[m.no]).map((m) => m.no);
     const blokYazilan = blok.maddeler.filter((m) => normalize(cevaplar[m.no]) !== '').length;
     const blokDogru = blok.maddeler.filter((m) => !bilm[m.no] && normalize(cevaplar[m.no]) === normalize(m.en)).length;
-    const blokKalan = blok.maddeler.length - blokYazilan;
     const blokBitti = !!tamam[blok.ad];
     const sonucGoster = kontrolEdildi || blokH.length > 0;
 
@@ -121,15 +119,9 @@ export function taramaCiz(kok, baglam) {
       ${blok.kisim === 'B' && blokH.length > 6 ? `<div class="uyari sari" style="margin-top:12px">Bu örneklemde bilemediğin sayı <strong>${blokH.length}</strong> (> 6, %30 üstü). Kurala göre bu 100’lük blok sonradan tam taranır.</div>` : ''}
     `;
 
-    kpi.innerHTML = `
-      <div class="kpi-kart"><div class="kpi-etiket">Blok</div><div class="kpi-deger" style="font-size:19px">${kacir(blok.ad.split(' ')[0] + ' ' + blok.ad.split(' ')[1])}</div><div class="kpi-alt">${blok.maddeler.length} kelime</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Doğru</div><div class="kpi-deger" style="color:var(--ok)">${sonucGoster ? blokDogru : '—'}</div><div class="kpi-alt">Kontrol sonrası</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Bilemedim</div><div class="kpi-deger" style="color:var(--err)">${sonucGoster ? blokH.length : '—'}</div><div class="kpi-alt">Yanlış veya boş</div></div>
-      <div class="kpi-kart"><div class="kpi-etiket">Yazılan</div><div class="kpi-deger">${blokYazilan} / ${blok.maddeler.length}</div><div class="kpi-alt">Boş: ${blokKalan}</div></div>
-    `;
-
     ust.querySelector('#blok-sec').addEventListener('change', (e) => {
       seciliIdx = Number(e.target.value);
+      parcaNo = 0;
       cevapAcik = false;
       kontrolEdildi = false;
       ciz();
@@ -188,10 +180,23 @@ export function taramaCiz(kok, baglam) {
         ${sonucGoster ? `<span class="hap${blokH.length ? ' err' : ' ok'}">Doğru: ${blokDogru} · Bilemedim: ${blokH.length}</span>` : `<span class="hap">${blokYazilan}/${blok.maddeler.length} yazıldı</span>`}
       </div>
       <div class="tarama-izgara"></div>
+      <div class="geri-serit" style="margin:14px 0 0">
+        <button type="button" class="btn ince" id="parca-geri"${parcaNo === 0 ? ' disabled' : ''}>← Önceki ${PARCA}</button>
+        <span class="kucuk-yazi">Ekran ${parcaNo + 1} / ${Math.ceil(blok.maddeler.length / PARCA)}</span>
+        <button type="button" class="btn ince birincil" id="parca-ileri"${(parcaNo + 1) * PARCA >= blok.maddeler.length ? ' disabled' : ''}>Sonraki ${PARCA} →</button>
+      </div>
     `;
+    const parcaGit = (adim) => {
+      parcaNo += adim;
+      ciz();
+      govde.querySelector('.kelime-input')?.focus();
+      govde.scrollIntoView({ block: 'start' });
+    };
+    govde.querySelector('#parca-geri').addEventListener('click', () => parcaGit(-1));
+    govde.querySelector('#parca-ileri').addEventListener('click', () => parcaGit(1));
 
     const iz = govde.querySelector('.tarama-izgara');
-    blok.maddeler.forEach((m, idx) => {
+    blok.maddeler.slice(parcaNo * PARCA, (parcaNo + 1) * PARCA).forEach((m, idx) => {
       const h = !!bilm[m.no];
       const yazilan = cevaplar[m.no] || '';
       const dogruMu = sonucGoster && !h && yazilan.trim() !== '' && normalize(yazilan) === normalize(m.en);
@@ -225,6 +230,7 @@ export function taramaCiz(kok, baglam) {
         if (e.key !== 'Enter') return;
         e.preventDefault();
         const sonraki = govde.querySelector(`.kelime-input[data-idx="${idx + 1}"]`);
+        if (!sonraki && (parcaNo + 1) * PARCA < blok.maddeler.length) parcaGit(1);
         if (sonraki) {
           sonraki.focus();
           sonraki.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
