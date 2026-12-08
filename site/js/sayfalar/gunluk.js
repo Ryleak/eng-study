@@ -3,7 +3,7 @@
 // anlık "Ne diyeceğim?" kalıp araması, sesli diyalog (TTS), Rol Yapma Modu (kendi satırlarını gizle),
 // tek tıkla SRS kart ekleme, ve mini durum quizi.
 
-import { katla } from '../lib/ekran.js';
+import { katla, girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
@@ -113,14 +113,32 @@ export function gunlukCiz(kok, baglam, seciliId) {
     }
   }
 
+  const seviyeListe = [...new Set(senaryolar.map((s) => s.seviye))];
+  if (!seciliId || (seciliId !== 'hepsi' && !seviyeListe.includes(seciliId))) {
+    girisEkrani(kok, {
+      baslik: 'Günlük konuşma',
+      aciklama: 'Gerçek hayattan kısa diyaloglar. Seviyeni seç ya da hepsine göz at.',
+      kartlar: [
+        { href: '#gunluk/hepsi', ikon: '🔎', ad: 'Tüm senaryolar', alt: 'Bütün seviyeler, arama ve kategori', rozet: `${senaryolar.length} senaryo` },
+        ...seviyeListe.map((s) => ({
+          href: `#gunluk/${s}`,
+          ikon: '💬',
+          ad: s,
+          alt: `${senaryolar.filter((x) => x.seviye === s).length} senaryo`,
+        })),
+      ],
+    });
+    return;
+  }
+
   let kategori = 'hepsi';
-  let seviye = 'hepsi';
+  let seviye = seviyeListe.includes(seciliId) ? seciliId : 'hepsi';
   let arama = '';
   let sayfa = 1;
   const SAYFA_BOYUTU = 12;
 
   const kategoriler = [...new Set(senaryolar.map((s) => s.kategori))];
-  const seviyeler = ['hepsi', ...new Set(senaryolar.map((s) => s.seviye))];
+  const seviyeler = ['hepsi', ...seviyeListe];
   const toplamKalip = senaryolar.reduce((t, s) => t + (s.kaliplar?.length || 0), 0);
 
   const filtreKart = document.createElement('section');
@@ -130,6 +148,7 @@ export function gunlukCiz(kok, baglam, seciliId) {
   iz.className = 'yol-izgara';
   const sayfaKap = document.createElement('div');
 
+  geriSerit(kok, '#gunluk', 'Modül girişi');
   kok.appendChild(filtreKart);
   kok.appendChild(hizliSonucKap);
   kok.appendChild(iz);

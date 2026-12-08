@@ -7,6 +7,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
+import { girisEkrani, geriSerit } from '../lib/ekran.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -58,7 +59,7 @@ if (typeof window !== 'undefined') {
   window.addEventListener('hashchange', temizleArkaPlan);
 }
 
-export function konuCiz(kok, baglam) {
+export function konuCiz(kok, baglam, param) {
   temizleArkaPlan();
   const { konularVeri, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
   const konular = konularVeri?.konular || [];
@@ -72,10 +73,23 @@ export function konuCiz(kok, baglam) {
     return durum.konular;
   };
 
+  if (param !== 'konus' && param !== 'yaz') {
+    girisEkrani(kok, {
+      baslik: 'Rastgele konu & doğaçlama',
+      aciklama: 'Rastgele bir konu çekilir. Sesli konuşmak mı, yazmak mı istediğini seç.',
+      kartlar: [
+        { href: '#konu/konus', ikon: '🎙️', ad: 'Doğaçlama konuş', alt: 'Sesli ya da yazılı, 1-2-2 / 4-3-2 zamanlayıcı', rozet: `${konular.length} konu` },
+        { href: '#konu/yaz', ikon: '✍️', ad: 'Hızlı paragraf yaz', alt: 'Kısa süreli yazı, sonra kendi kendini kontrol et' },
+      ],
+    });
+    return;
+  }
+
   let seviye = 'hepsi';
   let kategori = 'hepsi';
   let trAcik = false;
-  let mod = 'konus'; // 'konus' | 'yaz'
+  let mod = param; // 'konus' | 'yaz'
+  geriSerit(kok, '#konu', 'Modül girişi');
 
   // Konuşma zamanlayıcısı durumu
   let konusmaMod = '122'; // '122' (30s+2m) | 'hizli' (15s+1m) | '432' (4m/3m/2m)
