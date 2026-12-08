@@ -13,6 +13,7 @@
 
 - 2026-12-08 (Faz 2): Kullanıcı isteğiyle ayrı bir **B1 → C1 Uzun Yol** programı (12 ay, 48 hafta, `b1-c1-12ay`) eklendi; hafta içerikleri mevcut programlardan derlendi. 3 aylık Boost değişmedi (kullanıcının kendi planı, dokunulmaz). `sw.js` `eng-study-v59`.
 
+- 2026-12-08 (Faz 2): "Kötü gün" uyarı metni düzeltildi (kartın yeri ve telafi anlatımı). `sw.js` `eng-study-v64`.
 - 2026-12-08 (Faz 2, yeni kullanıcı düzeltmeleri): İlk görev metni Android ve bilgisayar menüsüne göre düzeltildi; ilk gelen "geride kaldın" yerine karşılama görür; Shadowing/SRS/Leech gibi etiketler sadeleşti; Konuşma ve Kartlar boşken sayaç göstermez. Menülere dokunulmadı (kullanıcı kararı). Açık: "B1 → C1, 3 ay" program vaadi konuşulacak. `sw.js` `eng-study-v58`.
 
 - 2026-12-08 (Faz 2): Haftalık paketin `### Görev N` bölümleri Bugün sayfasında ilgili görevin içinde görünür. Pazar kapanış formu Bugün sayfasında Pazar gününde açılır (Haftalar'da da durur). `sw.js` `eng-study-v57`.

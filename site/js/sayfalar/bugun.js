@@ -819,7 +819,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     if (gunKaydi.kotuGun) {
       const uy = document.createElement('div');
       uy.className = 'uyari yesil';
-      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız sağdaki günlük taban yeterli; çekirdek görevler yarının listesine eklenir.';
+      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız aşağıdaki günlük taban yeterli. Yapılmayan görevler silinmez; sonraki günlere ya da Cumartesiye kalır.';
       listeKap.appendChild(uy);
     } else {
       const ilkGelis = !Object.keys(hd.yapilan).length && !Object.keys(hd.gun || {}).length;
