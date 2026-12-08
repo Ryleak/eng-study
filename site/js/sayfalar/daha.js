@@ -1,5 +1,5 @@
 // Daha menüsü ve Araçlar alt sayfaları:
-// Kelime taraması (NGSL), Yapay zekâ promptları, Dizi & video kaynakları,
+// Kelime taraması (NGSL), Dizi & video kaynakları,
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
@@ -23,7 +23,7 @@ export function dahaCiz(kok) {
     ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', 'Restoran, kafe, havaalanı, otel, alışveriş, doktor, tanışma ve sosyal senaryolar — anlık kalıp arama ve sesli rol yapma.'],
     ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
     ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'En sık kullanılan 60 phrasal verb, 24 eşdizim/deyim, Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
-    ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma ve 2 turlu geri bildirim.'],
+    ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma turu.'],
     ['#konu', '🎲 Rastgele Konu & Doğaçlama', 'Rastgele konu çek, 30 sn düşün; ister 1-2-2 / 4-3-2 zamanlayıcıyla konuş ister 5 dk hızlı paragraf yaz.'],
     ['#okuma', '📖 Okuma Parçaları (A1–C1)', '160 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
     ['#kartlar', '🗂 Kelime Kartları (SRS)', 'Unutmak üzere olduğun kelimeleri otomatik hatırlatan akıllı kartlar ve A1–C2 seviye havuzu.'],
@@ -32,7 +32,6 @@ export function dahaCiz(kok) {
   ];
 
   const araclar = [
-    ['#promptlar', '🤖 Yapay Zekâ Promptları', 'Yazını kontrol ettirmek veya sesli konuşma pratiği yapmak için Gemini ve Claude’a hazır metinler.'],
     ['#kaynaklar', '🎬 Dizi ve Video Kaynakları', 'Hangi hafta hangi The Good Place bölümü ve hangi ücretsiz VOA konuşma dersi izlenecek.'],
     ['#rehber', '🧭 Nasıl Çalışılır? & Sözlük', 'Günlük düzen, bir gün kaçırırsan ne yapacağın ve terimlerin sade Türkçe açıklamaları.'],
     ['#ilerleme', '📈 İlerleme ve Ölçümler', 'Tüm modüllerdeki canlı istatistiklerin ve 0 / 6 / 12. hafta seviye kıyaslama tablon.'],
@@ -239,174 +238,6 @@ export function taramaCiz(kok, baglam) {
   ciz();
 }
 
-// ---- 2. Yapay Zekâ Promptları (Sadeleştirilmiş, hedef odaklı) ----
-const PROMPT_REHBER = {
-  p1: {
-    grup: 'yazi',
-    ad: '1. Tur — Yazımdaki Hatalara İpucu Ver',
-    ozet: 'Yazını bitirdikten sonra Gemini’de yeni sohbet aç, bunu yapıştır ve en alta kendi metnini ekle. Doğrudan cevabı vermez, en fazla 3 hata türüne Türkçe ipucu verir.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: 'Salı · Yazı görevi sonrası',
-  },
-  p1b: {
-    grup: 'yazi',
-    ad: '2. Tur — Yeniden Yazdığım Metni Kontrol Et',
-    ozet: 'İpuçlarına göre metnini baştan yazıp AYNI Gemini sohbetine yapıştır. Neyin düzeldiğini ve hata defteri özetini verir.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: 'Salı · Yeniden yazım sonrası',
-  },
-  'claude-konusma': {
-    grup: 'konusma',
-    ad: 'Sesli Konuşma Partneri Başlat (Rol Yapma)',
-    ozet: 'Telefonunda Claude uygulamasını aç, bunu yapıştır ve sesli konuşma moduna geç. Bitirmek istediğinde "Let’s finish" de.',
-    uygulama: { ad: 'Claude’u Aç', url: 'https://claude.ai' },
-    neZaman: 'Perşembe · Konuşma pratiği',
-  },
-  'claude-tekrar': {
-    grup: 'konusma',
-    ad: 'Cumartesi Tekrar Turu Eki (Aynı Senaryo, Yeni Sürpriz)',
-    ozet: 'Cumartesi günü aynı senaryoyu ezbere dönmeden tekrar etmek için yukarıdaki konuşma şablonunun en altına bu satırı ekle.',
-    uygulama: { ad: 'Claude’u Aç', url: 'https://claude.ai' },
-    neZaman: 'Cumartesi · Konuşma tekrarı',
-  },
-  p2: {
-    grup: 'konusma',
-    ad: '1. Tur — Konuşma Dökümümü İncele',
-    ozet: 'Sesli konuşma bitince sohbet metnini kopyala, Gemini’de yeni sohbete bu şablonla birlikte yapıştır. En önemli 3 hata türüne ipucu verir.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: 'Perşembe · Konuşma sonrası',
-  },
-  p2b: {
-    grup: 'konusma',
-    ad: '2. Tur — Düzelttiğim 3 Cümleyi Kontrol Et',
-    ozet: 'İpuçlarına göre düzelttiğin 3 cümleyi AYNI Gemini sohbetine yapıştır. Ayrıca daha doğal İngilizce alternatifler önerir.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: 'Perşembe · Düzeltme sonrası',
-  },
-  p3: {
-    grup: 'kart',
-    ad: 'Kelime Kartı (SRS) İçin Bağlam Cümlesi Üret',
-    ozet: 'Seçtiğin kelimeler için 4’er farklı günlük örnek cümle ürettir. Çıktıyı doğrudan Kelime Kartları → Kart Ekle sekmesine yapıştırabilirsin.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: 'Pazar · Yeni kart eklerken',
-  },
-  p5: {
-    grup: 'olcum',
-    ad: 'Seviye Ölçümü Puanlatma (Yalnız 0., 6. ve 12. Hafta)',
-    ozet: 'Sadece ölçüm haftalarında kullanılır. Metnini düzeltmeden CEFR seviyesine (A2 / A2+ / B1) göre puanlar.',
-    uygulama: { ad: 'Gemini’yi Aç', url: 'https://gemini.google.com' },
-    neZaman: '0., 6. ve 12. hafta',
-  },
-};
-
-export function promptlarCiz(kok, baglam) {
-  const { promptlarVeri, haftalarVeri, panoyaKopyala } = baglam;
-  let seciliHafta = 1;
-  let grupFiltre = 'hepsi'; // 'hepsi' | 'yazi' | 'konusma' | 'kart' | 'olcum'
-
-  const ust = document.createElement('section');
-  ust.className = 'kart';
-  const liste = document.createElement('div');
-  liste.className = 'sutun-yigin';
-  kok.appendChild(ust);
-  kok.appendChild(liste);
-
-  function ciz() {
-    const h = haftalarVeri.haftalar.find((x) => x.no === seciliHafta);
-    ust.innerHTML = `
-      <div class="kart-baslik">
-        <div>
-          <h1 class="sayfa-baslik">🤖 Yapay Zekâ Promptları</h1>
-          <p class="alt-yazi">Gemini veya Claude’a ne yazacağını düşünme. <strong>1) Haftanı seç</strong> → <strong>2) Yapacağın işe göre Kopyala’ya bas</strong> → <strong>3) Yeni bir sohbette yapıştır.</strong> (İpucu: Yazma Stüdyosu’nda yazını yazınca prompt zaten senin metninle otomatik hazır gelir!)</p>
-        </div>
-        <a href="#yazma" class="btn ince">✍️ Yazma Stüdyosu →</a>
-      </div>
-
-      <div class="kayit-izgara" style="margin-top:12px">
-        <div class="alan">
-          <label for="prompt-hafta">Hangi haftadasın? (Konu ve dil bilgisi otomatik dolar)</label>
-          <select id="prompt-hafta">
-            ${haftalarVeri.haftalar.map((x) => `<option value="${x.no}"${x.no === seciliHafta ? ' selected' : ''}>Hafta ${String(x.no).padStart(2, '0')} — ${kacir(x.yapi)}</option>`).join('')}
-          </select>
-        </div>
-      </div>
-
-      <div class="hafta-secici" style="margin:14px 0 0">
-        ${[
-          ['hepsi', 'Tümü'],
-          ['yazi', '✍️ Yazı Kontrolü'],
-          ['konusma', '🎙️ Sesli Konuşma'],
-          ['kart', '🃏 Kelime Kartı'],
-          ['olcum', '📏 Ölçüm (0/6/12)'],
-        ].map(([id, ad]) => `<button type="button" class="hafta-hap${grupFiltre === id ? ' aktif' : ''}" data-pg="${id}" style="cursor:pointer">${ad}</button>`).join('')}
-      </div>
-    `;
-
-    ust.querySelector('#prompt-hafta').addEventListener('change', (e) => {
-      seciliHafta = Number(e.target.value);
-      ciz();
-    });
-    ust.querySelectorAll('[data-pg]').forEach((b) => {
-      b.addEventListener('click', () => {
-        grupFiltre = b.dataset.pg;
-        ciz();
-      });
-    });
-
-    liste.innerHTML = '';
-    const gorunen = promptlarVeri.promptlar.filter((pr) => {
-      const r = PROMPT_REHBER[pr.id] || { grup: 'yazi' };
-      return grupFiltre === 'hepsi' || r.grup === grupFiltre;
-    });
-
-    for (const pr of gorunen) {
-      const r = PROMPT_REHBER[pr.id] || {
-        ad: pr.baslik,
-        ozet: pr.aciklama,
-        neZaman: pr.neZaman,
-        uygulama: { ad: pr.arac, url: 'https://gemini.google.com' },
-      };
-      const dolu = pr.metin
-        .replaceAll('[HAFTANIN YAPISI]', h.yapi)
-        .replaceAll('[SENARYO]', h.senaryo)
-        .replaceAll('[ODAK HATA]', h.aktarim);
-
-      const kart = document.createElement('article');
-      kart.className = 'kart';
-      kart.innerHTML = `
-        <div class="kart-baslik">
-          <div>
-            <div class="gorev-meta" style="margin:0 0 6px">
-              <span class="hap mavi">${kacir(pr.arac)}</span>
-              <span class="hap">${kacir(r.neZaman)}</span>
-            </div>
-            <h3>${kacir(r.ad)}</h3>
-            <p class="alt-yazi" style="margin:4px 0 0">${kacir(r.ozet)}</p>
-          </div>
-        </div>
-        <div class="satir-btn" style="margin-top:12px">
-          <button type="button" class="btn birincil ince" data-pr>📋 Prompt’u Kopyala</button>
-          <a href="${kacir(r.uygulama.url)}" target="_blank" rel="noopener noreferrer" class="btn ince">${kacir(r.uygulama.ad)} ↗</a>
-        </div>
-        <details class="gramer-detay" style="margin-top:12px">
-          <summary>Kopyalanacak tam metni incele</summary>
-          <div class="kod-kutu" style="margin-top:10px">
-            <button type="button" class="kopyala-btn" data-kopyala>Kopyala</button>
-            <pre><code>${kacir(dolu)}</code></pre>
-          </div>
-        </details>
-      `;
-      kart.querySelector('[data-pr]').addEventListener('click', () => {
-        panoyaKopyala(dolu, `Kopyalandı: ${r.ad}`);
-      });
-      liste.appendChild(kart);
-    }
-  }
-
-  ciz();
-}
-
-// ---- 3. Dizi Seçimi, Özel Dizi Ekleme ve Dış Kaynaklar ----
 export function kaynaklarCiz(kok, baglam) {
   const { haftalarVeri, durum, durumDegistir, bildir } = baglam;
   const bugunTarih = baglam.bugunTarih();
@@ -432,25 +263,11 @@ export function kaynaklarCiz(kok, baglam) {
       btn: 'VOA’ya Git ↗',
     },
     {
-      ad: 'Write & Improve (Cambridge)',
-      neZaman: 'İstediğin zaman · Ücretsiz yazı puanlama',
-      aciklama: 'Yazdığın İngilizce paragrafı yapıştır, saniyeler içinde ücretsiz CEFR seviye (A2/B1/B2) puanı ve ipucu al.',
-      url: 'https://writeandimprove.com',
-      btn: 'Write & Improve ↗',
-    },
-    {
       ad: 'EF SET 50 dk Seviye Testi',
       neZaman: '0., 6. ve 12. hafta ölçümlerinde',
       aciklama: 'Ücretsiz ve güvenilir okuma + dinleme seviye testi. Gelişimini net rakamla görmek için kullanılır.',
       url: 'https://efset.org/ef-set-50',
       btn: 'Testi Aç ↗',
-    },
-    {
-      ad: 'Gemini & Claude',
-      neZaman: 'Salı (Yazı kontrolü) ve Perşembe (Sesli konuşma)',
-      aciklama: 'Yazılarını 2 turlu kontrol ettirmek için Gemini’yi, telefonunda sesli rol yapma pratiği için Claude’u kullan.',
-      url: 'https://gemini.google.com',
-      btn: 'Gemini’yi Aç ↗',
     },
   ];
 
@@ -1000,7 +817,7 @@ export function ilerlemeCiz(kok, baglam) {
     </div>
     ${
       !hataOzet.toplam
-        ? '<p class="kucuk-yazi" style="margin:0">Henüz hata kaydı eklenmedi. Yazma (Prompt 1b) ve Konuşma (Prompt 2b) çıktılarındaki <code>kod | yanlış | doğru</code> satırlarını Hata Defteri’ne yapıştırarak odak hatanı takip edebilirsin.</p>'
+        ? '<p class="kucuk-yazi" style="margin:0">Henüz hata kaydı eklenmedi. Yazma ve konuşma düzeltme turunda bulduğun hataları <a href="#kartlar/hatalar">Hata defteri</a>ne kaydettikçe odak hatan burada görünür.</p>'
         : `<div class="satir-btn" style="gap:8px;margin-top:6px">
             <span class="hap warn">🎯 Odak Hata: ${kacir(hataOzet.odak.kod)} — ${kacir(hataOzet.odak.ad)} (×${hataOzet.odak.sayi})</span>
             ${hataOzet.dagilim.map((d) => `<span class="hap">${kacir(d.kod)}: ${d.sayi}</span>`).join('')}
@@ -1011,7 +828,7 @@ export function ilerlemeCiz(kok, baglam) {
 
   const metrikler = [
     ['efset', 'EF SET puanı (Okuma + Dinleme)', h0.kayit.efToplam ? `${h0.kayit.efToplam} (${h0.kayit.efSeviye || '?'})` : ''],
-    ['yazi', 'Yazma seviyesi (Write & Improve / Rubrik)', ''],
+    ['yazi', 'Yazma seviyesi (rubrikle öz-puan)', ''],
     ['konusma', 'Konuşma seviyesi (CEFR)', ''],
     ['hiz', '2 dk konuşmada kelime sayısı (Akıcılık)', ''],
     ['kelime', 'En sık 1.000 kelimeden bildiklerin', bilinen1000],

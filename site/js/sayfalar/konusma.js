@@ -3,7 +3,7 @@
 //   1. Shadowing Lab (Hamada 2016: 4 adım, vurgu/durak haritası, cümle 3x A-B döngüsü, A/B kendi sesini dinleme, LCS skor)
 //   2. Refleks & Sözlü Çeviri (Hızlı Soru-Cevap + Kör Dinleme, TR->EN sözlü çeviri sprinti, 12 Donup Kalma Kurtarıcısı)
 //   3. Telaffuz & Minimal Çiftler (10 Türkçe L1 tuzağı, kulak testi quizi, canlı mikrofon LCS cümle eşleştirme)
-//   4. 4/3/2 Akıcılık & Konuşma Analizi (Nation 1989 tur-tur WPM grafiği, yerel dolgu/TR aktarım tarayıcısı, 2 turlu Prompt 2/2b & Görev 8)
+//   4. 4/3/2 Akıcılık & Konuşma Analizi (Nation 1989 tur-tur WPM grafiği, yerel dolgu/TR aktarım tarayıcısı, düzeltme turu & Görev 8)
 // Gizlilik (Değişmez 8): Ses kayıtları yalnız oturum içi geçici RAM Blob URL olarak çalınır; localStorage, Gist veya repoya asla yazılmaz.
 
 import { kacir } from '../lib/md.js';
@@ -321,7 +321,7 @@ function yerelSesKaydiDurdur() {
 function canliDokumBaslat({ aksan = 'en-US', continuous = true, sessizlikMs = 0, onAraMetin = null, onMetin, onBit, onHata }) {
   const Ctor = SpeechRecCtor();
   if (!Ctor) {
-    onHata('Tarayıcın canlı ses dökümünü (Web Speech) desteklemiyor. Metni elle yazabilir veya yapıştırabilirsin.');
+    onHata('Tarayıcın canlı ses dökümünü (Web Speech) desteklemiyor. Metni kutuya kendin yazabilirsin.');
     return false;
   }
   canliDokumDurdur();
@@ -468,7 +468,7 @@ function tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri) {
 
 export function konusmaCiz(kok, baglam, param, altParam = null) {
   tumArkaPlaniDurdur(false);
-  const { konusmaVeri, gunlukVeri, isVeri, promptlarVeri, durum, durumDegistir, bildir, panoyaKopyala } = baglam;
+  const { konusmaVeri, gunlukVeri, isVeri, durum, durumDegistir, bildir, panoyaKopyala } = baglam;
   const kd = garantiKonusmaDurum(durum);
   const birlesikShadowing = tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri);
 
@@ -2201,7 +2201,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     const konular432 = konusmaVeri?.akicilik?.konular432 || [];
     const senaryoSablon = konusmaVeri?.akicilik?.senaryoAnaliz || [];
     const rubrikler = konusmaVeri?.akicilik?.rubrikOlcutleri || [];
-    const hataKodlari = promptlarVeri?.hataKodlari || 'ART | S3 | DO | SIRA | ILGI | PP | ZAMAN | EDAT | OZNE | COGUL | BAG | KELIME | DIGER';
 
     let altMod = '432'; // '432' | 'analiz'
 
@@ -2272,7 +2271,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
         <div class="kart-baslik">
           <div>
             <h2>⏱️ 4/3/2 Akıcılık &amp; 2 Turlu Konuşma Analizi</h2>
-            <p class="kucuk-yazi" style="margin:3px 0 0"><strong>Nation (1989) 4/3/2 tekniğiyle</strong> turlar arası kelime/dk hızlanmanı ölç ya da konuşma dökümünü <strong>Türkçe aktarım + dolgu kelime + Prompt 2/2b</strong> akışıyla analiz et.</p>
+            <p class="kucuk-yazi" style="margin:3px 0 0"><strong>Nation (1989) 4/3/2 tekniğiyle</strong> turlar arası kelime/dk hızlanmanı ölç ya da konuşma dökümünü <strong>Türkçe aktarım + dolgu kelime + düzeltme turu</strong> akışıyla analiz et.</p>
           </div>
           <div class="sekme-bar">
             <button type="button" class="sekme-btn${altMod === '432' ? ' aktif' : ''}" data-ak-mod="432">🏃 4/3/2 Akıcılık Lab</button>
@@ -2381,7 +2380,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
 
           <div class="alan" style="margin-top:12px">
             <label for="ak-metin">Tur ${aktifTurIdx + 1} dökümü (${kelimeSay(aktifTur.metin)} kelime · ${ozetAktif.dolgu.toplamDolgu} dolgu kelime)</label>
-            <textarea id="ak-metin" rows="4" placeholder="Canlı mikrofonla konuşurken burada birikir ya da telefonun Sesli Notlar dökümünü buraya yapıştırabilirsin…">${kacir(aktifTur.metin)}</textarea>
+            <textarea id="ak-metin" rows="4" placeholder="Canlı mikrofonla konuşurken burada birikir ya da kendin yazabilirsin…">${kacir(aktifTur.metin)}</textarea>
           </div>
 
           <div class="kn-wpm-kutu">
@@ -2522,7 +2521,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
         });
         anaKart.querySelector('#ak-analize-at').addEventListener('click', () => {
           const kaynak = turVeri[2].metin.trim() || turVeri[1].metin.trim() || turVeri[0].metin.trim();
-          if (!kaynak) return bildir('Önce en az bir turda döküm oluştur veya yapıştır.');
+          if (!kaynak) return bildir('Önce en az bir turda döküm oluştur.');
           durdur();
           analizMetin = kaynak;
           analizBaslik = konuId === 'ozel' ? (ozelKonu.trim() || '4/3/2 Konuşması') : seciliKonu.trBaslik;
@@ -2606,7 +2605,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
               <input type="number" id="an-sure" min="10" max="3600" value="${analizSureSn}">
             </div>
             <div class="alan">
-              <label>Mikrofon veya yapıştırma</label>
+              <label>Mikrofon</label>
               <div class="satir-btn" style="margin-top:2px">
                 ${sttVar ? `<button type="button" class="btn ince ${analizMic ? 'tehlike' : 'birincil'}" id="an-mic">${analizMic ? '⏹ Dinlemeyi Durdur' : '🎙️ Doğrudan Konuş (EN)'}</button>` : ''}
                 <button type="button" class="btn ince" id="an-temizle">Temizle</button>
@@ -2615,13 +2614,13 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
           </div>
 
           <div class="alan">
-            <label for="an-metin">Konuşma dökümün (Claude/Gemini sesli sohbetinden yapıştır veya mikrofonla oluştur)</label>
-            <textarea id="an-metin" rows="6" placeholder="İngilizce konuşma metnini buraya yapıştır. Yazdığın anda yerel analiz raporu aşağıda canlı güncellenir…">${kacir(analizMetin)}</textarea>
+            <label for="an-metin">Konuşma dökümün (mikrofonla oluştur ya da kendin yaz)</label>
+            <textarea id="an-metin" rows="6" placeholder="Doğrudan Konuş düğmesine bas ya da konuşmanı buraya yaz. Yazdığın anda yerel analiz raporu aşağıda canlı güncellenir…">${kacir(analizMetin)}</textarea>
           </div>
 
           <div class="kn-analiz-panel">
             <div class="kart-baslik" style="margin-bottom:10px">
-              <h3>🔬 Anlık Yerel Konuşma Raporu (AI’sız Ön Kontrol)</h3>
+              <h3>🔬 Anlık Yerel Konuşma Raporu (Ön Kontrol)</h3>
               <span class="hap mavi">Canlı tarama</span>
             </div>
 
@@ -2698,20 +2697,17 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
           </details>
 
           <div class="kn-iki-tur-kutu">
-            <h3>🤖 2 Turlu AI Geri Bildirim Akışı (İ7 · 04-uretim.md)</h3>
-            <p class="kucuk-yazi" style="margin:4px 0 12px">Önce Prompt 2 ile en fazla 3 hata türüne ipucu al, 3 cümleyi kendin düzelt, sonra Prompt 2b ile HATA DEFTERİ bloğunu üret.</p>
-
-            <div class="satir-btn" style="margin-bottom:12px">
-              <button type="button" class="btn birincil ince" id="an-p2-btn">1. 🤖 Gemini Prompt 2 Kopyala (İpucu Turu)</button>
-            </div>
+            <h3>✏️ Düzeltme turu (Görev 7 → 8)</h3>
+            <p class="kucuk-yazi" style="margin:4px 0 12px"><strong>Nasıl:</strong> Yukarıdaki yerel raporun işaretlediği cümlelere ve rubriğe bak. En önemli 3 cümleyi seç, doğrusunu kendin yaz. Sonra her hatayı <strong>Hata defteri</strong>ne kod, yanlış ve doğru cümle olarak kaydet.</p>
 
             <div class="alan">
-              <label for="an-duzeltme">2. Kendin düzelttiğin 3 cümle (Prompt 2 ipuçlarına göre)</label>
-              <textarea id="an-duzeltme" rows="3" placeholder="1) ...\n2) ...\n3) ...">${kacir(analizDuzeltme)}</textarea>
+              <label for="an-duzeltme">Kendin düzelttiğin 3 cümle</label>
+              <textarea id="an-duzeltme" rows="3" placeholder="1) ...
+2) ...
+3) ...">${kacir(analizDuzeltme)}</textarea>
             </div>
 
             <div class="satir-btn" style="margin-top:12px">
-              <button type="button" class="btn ince" id="an-p2b-btn">3. 🤖 Prompt 2b Kopyala (Kontrol &amp; HATA DEFTERİ)</button>
               <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterine İşle →</a>
               <button type="button" class="btn birincil" id="an-kaydet">💾 Konuşma Arşivine Kaydet</button>
             </div>
@@ -2780,35 +2776,6 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
             rubrikPuan[b.dataset.rbId] = Number(b.dataset.rbP);
             ciz();
           });
-        });
-        anaKart.querySelector('#an-p2-btn').addEventListener('click', () => {
-          if (kelimeSay(analizMetin) < 10) return bildir('Önce en az birkaç cümlelik konuşma metni ekle.');
-          const pr = `Sen İngilizce öğretmenisin. Öğrencin yetişkin, ana dili Türkçe, seviye ${sablon?.seviye || 'B1'}.
-Konu: ${analizBaslik.trim() || sablon?.baslik || 'Serbest konuşma'}
-Hata kodları (yalnız bunları kullan):
-${hataKodlari}
-
-Aşağıdaki sesli konuşma dökümünü değerlendir. Kurallar:
-1. Ses tanıma hatalarını, noktalamayı ve doğal yarım cümleleri hata sayma.
-2. En önemli EN FAZLA 3 hata türü seç. DOĞRU CEVABI BU TURDA VERME.
-3. Her hata türü için: kod + yanlış cümlem + Türkçe ipucu yaz.
-4. Sonunda 1 iyi yanımı söyle ve işaretli cümlelerden 3'ünü kendim düzeltmemi iste.
-
-Konuşma dökümüm:
-${analizMetin.trim()}`;
-          panoyaKopyala(pr, 'Prompt 2 (İpucu Turu) + dökümün kopyalandı!');
-        });
-        anaKart.querySelector('#an-p2b-btn').addEventListener('click', () => {
-          if (kelimeSay(analizDuzeltme) < 4) return bildir('Önce düzelttiğin 3 cümleyi yukarıdaki kutuya yaz.');
-          const pr = `İşaretlediğin cümleleri kendim düzelttim. Yalnız az önceki 3 hata türüne bak, yeni tür ekleme.
-Her biri için "düzeldi" veya "hâlâ var + doğrusu + 1 cümle Türkçe açıklama" yaz.
-En sona şu biçimde blok koy:
-HATA DEFTERİ
-kod | yanlış | doğru
-
-Düzelttiğim cümleler:
-${analizDuzeltme.trim()}`;
-          panoyaKopyala(pr, 'Prompt 2b (Kontrol & HATA DEFTERİ) kopyalandı!');
         });
         anaKart.querySelector('#an-kaydet').addEventListener('click', () => {
           if (kelimeSay(analizMetin) < 8) return bildir('Kaydetmek için en az birkaç cümlelik döküm olmalı.');

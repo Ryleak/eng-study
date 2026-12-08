@@ -13,7 +13,7 @@ Başlangıç (öz değerlendirme, Faz 2'de test edilecek): anlama ~B1, üretim ~
 | Kod | Can-do (B1) | CV 2020 ölçeği | Hangi haftalarda kurulur | Ölçüm görevi (12. hafta) |
 |---|---|---|---|---|
 | **CD1** | Bir deneyimi ya da olayı sıralı ve bağlı cümlelerle anlatırım (ne oldu, ne zaman, neden, nasıl hissettim). | Spoken production / Writing: sustained monologue, describing experience | 2, 3, 4, 10 | 2 dk sesli anlatı + 120 kelimelik yazılı anlatı |
-| **CD2** | Tanıdık bir konuda görüşümü söyler, kısaca gerekçelendirir, karşı görüşü anarım. | Spoken production: giving reasons; Writing: reports and essays (B1 ucu) | 8, 9 | 150 kelimelik görüş paragrafı + Claude'la 5 dk tartışma |
+| **CD2** | Tanıdık bir konuda görüşümü söyler, kısaca gerekçelendirir, karşı görüşü anarım. | Spoken production: giving reasons; Writing: reports and essays (B1 ucu) | 8, 9 | 150 kelimelik görüş paragrafı + 5 dk sesli görüş anlatımı (sitede mikrofonla) |
 | **CD3** | Arkadaşa ve yarı resmî bir muhataba kısa e-posta yazarım (haber, davet, istek, şikâyet). | Written interaction: correspondence | 4, 5, 11 | 2 e-posta: biri kişisel, biri yarı resmî |
 | **CD4** | Planlarımı, niyetlerimi ve hedeflerimi anlatır, nedenini söylerim. | Spoken production: describing plans | 5, 12 | 2 dk sesli anlatım |
 
@@ -48,7 +48,7 @@ Sütunlar `01-oturum-ve-hafta.md` görevlerine bağlanır: Yapı → görev 1; Y
 | 11 | CD3 | Kibar istek ve öneri: could, would, would like; I'd like to… | so that, in order to | doğrudan Türkçe çeviri kibarlığı ("I want…") | Yarı resmî e-posta: istek ya da şikâyet (150 kelime) | Bir hizmette sorun çözme (otel, kargo, servis) | Resmî bir duyuru ya da kurallar metni | 10 | — |
 | 12 | Tekrar | **Karışık tekrar**: hafta 7–11; hedefler için want to / hope to / plan to | Tüm bağlama dizisi | hata defterinin ilk 3 türü | **Ölçüm yazısı**: görüş (CD2) + yarı resmî e-posta (CD3) + anlatı (CD1) | **Ölçüm konuşması**: anlatı (CD1), görüş tartışması (CD2), hedeflerim (CD4) | Serbest | 10 | **12. hafta ölçümü** (`05-olcme`) |
 
-Not: Dizi bölümleri (görev 5, 11) iskelete bağlı değildir; pilot boyunca Claude'un seçtiği aynı diziye devam edilir (İ9). Konuşma senaryosunun model videosu ve bütün kaynaklar haftalık pakette hazır gelir (`01` §9).
+Not: Dizi bölümleri (görev 5, 11) iskelete bağlı değildir; pilot boyunca Kaynaklar sayfasında seçilen aynı diziye devam edilir (İ9). Konuşma senaryosunun model videosu ve bütün kaynaklar haftalık pakette hazır gelir (`01` §9).
 
 ## 4. Kelime ekseni
 

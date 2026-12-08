@@ -1,5 +1,7 @@
 # 05 — Ölçme: rubrik, ölçüm haftaları, haftalık değerlendirme
 
+> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0006 (İ13, madde 7), ADR-0010 (gecikmeli üretim testi), ADR-0011 (iskeletsiz ölçüm yazıları), ADR-0012 (bu dosyanın kararları).
 > Ölçüm görevlerinin içeriği: `02-mufredat.md` §1 (CD1–CD4) ve §5. Hata kodları: `04-uretim.md` §5.1. Haftalık sayaçlar: `03-kelime.md` §7, `04-uretim.md` §7.

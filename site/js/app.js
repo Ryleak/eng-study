@@ -20,7 +20,6 @@ import { isCiz } from './sayfalar/is.js';
 import {
   dahaCiz,
   taramaCiz,
-  promptlarCiz,
   kaynaklarCiz,
   rehberCiz,
   ilerlemeCiz,
@@ -93,11 +92,10 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [basePlan, baseHaftalarVeri, taramaVeri, promptlarVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
+  const [basePlan, baseHaftalarVeri, taramaVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
-    fetch('./veri/promptlar.json').then((r) => r.json()),
     fetch('./veri/havuz.json').then((r) => r.json()),
     fetch('./veri/okuma.json').then((r) => r.json()),
     fetch('./veri/gramer.json').then((r) => r.json()),
@@ -256,7 +254,6 @@ async function baslat() {
     basePlan,
     haritalarVeri,
     taramaVeri,
-    promptlarVeri,
     havuzVeri,
     okumaVeri,
     gramerVeri,
@@ -368,14 +365,13 @@ async function baslat() {
     is: 'İş İngilizcesi',
     phrasal: 'Phrasal verbs & kalıplar',
     gramer: 'Gramer',
-    promptlar: 'Yapay zekâ promptları',
     kaynaklar: 'Dizi ve video kaynakları',
     rehber: 'Nasıl çalışılır?',
     ilerleme: 'İlerleme ve ölçümler',
     ayarlar: 'Ayarlar ve yedek',
   };
 
-  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konusma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'promptlar', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konusma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
   function ustBilgiGuncelle(sayfa) {
     const aktif = aktifCoz();
@@ -456,7 +452,6 @@ async function baslat() {
     else if (sayfa === 'is') isCiz(icerikEl, baglam, param);
     else if (sayfa === 'phrasal') phrasalCiz(icerikEl, baglam);
     else if (sayfa === 'gramer') gramerCiz(icerikEl, baglam, param);
-    else if (sayfa === 'promptlar') promptlarCiz(icerikEl, baglam);
     else if (sayfa === 'kaynaklar') kaynaklarCiz(icerikEl, baglam);
     else if (sayfa === 'rehber') rehberCiz(icerikEl, baglam);
     else if (sayfa === 'ilerleme') ilerlemeCiz(icerikEl, baglam);

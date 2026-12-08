@@ -1,5 +1,7 @@
 # Claude sesli konuşma prompt'u (görev 7 ve 8)
 
+> **Kullanım dışı (ADR-0015, 2026-12-08):** Bu şablonlar sitede ve paketlerde kullanılmaz; yalnız arşiv olarak durur.
+
 > Durum: **taslak** · ADR-0011 madde 1, `04-uretim.md` §3.1–3.2.
 > Her hafta pakette doldurulmuş hali olur. iOS Claude uygulamasında **yeni sohbet** aç, yapıştır, sonra sesli moda geç.
 

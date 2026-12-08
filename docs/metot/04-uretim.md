@@ -1,5 +1,7 @@
 # 04 — Üretim: yazma, konuşma ve geri bildirim
 
+> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0006 (İ2, İ6, İ7, İ8, İ10, İ12), ADR-0007 (Claude/Gemini iş bölümü), ADR-0008 (odak hata düğmesi), ADR-0011 (bu dosyanın kararları).
 > Görevlerin günü ve süresi: `01-oturum-ve-hafta.md` §3. Haftanın yapısı, bağlacı, yazı türü ve senaryosu: `02-mufredat.md` §3. Prompt'lar: `promptlar/gemini.md`, `promptlar/claude-konusma.md`.

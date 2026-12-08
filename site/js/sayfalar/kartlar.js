@@ -7,7 +7,6 @@ import {
   son7GunIstatistik,
   clozeCoz,
   clozeHedef,
-  geminiCsvCoz,
   ornekKartlar,
   HATA_KATALOGU,
   hataDefteriCoz,
@@ -384,10 +383,10 @@ export function kartlarCiz(kok, baglam, param = null) {
       bos.className = 'kart hero';
       bos.innerHTML = `
         <h2 class="sayfa-baslik">Kelime kartların henüz boş</h2>
-        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını yerleşik SRS motoruyla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da Gemini Prompt 3 çıktısını yapıştırabilirsin.</p>
+        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını yerleşik SRS motoruyla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da kendi kartını ekleyebilirsin.</p>
         <div class="satir-btn" style="margin-top:14px">
           <button type="button" class="btn birincil" id="ornek-yukle">Örnek 5 kartı yükle ve dene</button>
-          <button type="button" class="btn" id="ekle-git">Kart ekle / içe aktar</button>
+          <button type="button" class="btn" id="ekle-git">Kart ekle</button>
         </div>
       `;
       bos.querySelector('#ornek-yukle').addEventListener('click', () => {
@@ -557,7 +556,7 @@ export function kartlarCiz(kok, baglam, param = null) {
       <div class="kart-baslik">
         <div>
           <h2>📓 Kişisel Hata Defteri &amp; Odak Hata (İ10)</h2>
-          <p class="alt-yazi">Yazma Stüdyosu (Prompt 1b) veya Konuşma Stüdyosu (Prompt 2b) sonunda Gemini’nin ürettiği <code>kod | yanlış | doğru</code> satırlarını buraya yapıştır. Sistem en sık yaptığın <strong>Odak Hatayı</strong> belirler ve hatalarını doğru biçimi soran SRS kartlarına dönüştürür.</p>
+          <p class="alt-yazi">Yazma ya da konuşma düzeltme turunda bulduğun her hatayı aşağıdaki formla kaydet: <strong>hata türü</strong>, <strong>yanlış cümlen</strong> ve <strong>doğrusu</strong>. Sistem en sık yaptığın <strong>Odak Hatayı</strong> belirler ve hatalarını doğru biçimi soran SRS kartlarına dönüştürür.</p>
         </div>
         ${
           ozet.odak
@@ -584,8 +583,8 @@ export function kartlarCiz(kok, baglam, param = null) {
         <div class="alan">
           <label for="hd-kaynak">Hatanın kaynağı</label>
           <select id="hd-kaynak">
-            <option value="yazi"${hataKaynak === 'yazi' ? ' selected' : ''}>✍️ Yazma Stüdyosu (Prompt 1b)</option>
-            <option value="konusma"${hataKaynak === 'konusma' ? ' selected' : ''}>🎙️ Konuşma Stüdyosu (Prompt 2b)</option>
+            <option value="yazi"${hataKaynak === 'yazi' ? ' selected' : ''}>✍️ Yazma</option>
+            <option value="konusma"${hataKaynak === 'konusma' ? ' selected' : ''}>🎙️ Konuşma</option>
           </select>
         </div>
         <div class="alan">
@@ -600,11 +599,23 @@ export function kartlarCiz(kok, baglam, param = null) {
       </div>
 
       <div class="alan">
-        <label for="hd-girdi">HATA DEFTERİ satırları (<code>kod | yanlış cümlem | doğru cümle</code>)</label>
-        <textarea id="hd-girdi" rows="4" placeholder="EDAT | It depends to the weather. | It depends on the weather.&#10;ART | I bought new laptop yesterday. | I bought a new laptop yesterday.&#10;ZAMAN | I am agree with your point. | I agree with your point."></textarea>
+        <label for="hd-kod">Hata türü</label>
+        <select id="hd-kod">
+          ${Object.entries(HATA_KATALOGU).map(([k, ad]) => `<option value="${k}">${k} · ${kacir(ad)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="kayit-izgara" style="margin-top:10px">
+        <div class="alan">
+          <label for="hd-yanlis">Yanlış cümlen</label>
+          <input type="text" id="hd-yanlis" placeholder="It depends to the weather.">
+        </div>
+        <div class="alan">
+          <label for="hd-dogru">Doğrusu</label>
+          <input type="text" id="hd-dogru" placeholder="It depends on the weather.">
+        </div>
       </div>
       <div class="satir-btn" style="margin-top:12px">
-        <button type="button" class="btn birincil" id="hd-ekle-btn">📥 Hata Defterine Kaydet${hataOtoKart ? ' & Kart Üret' : ''}</button>
+        <button type="button" class="btn birincil" id="hd-ekle-btn">📥 Hatayı kaydet${hataOtoKart ? ' & Kart Üret' : ''}</button>
       </div>
     `;
 
@@ -620,12 +631,15 @@ export function kartlarCiz(kok, baglam, param = null) {
       panoyaKopyala(`${ozet.odak.kod} — ${ozet.odak.ad}`, 'Odak hata panoya kopyalandı');
     });
     ust.querySelector('#hd-ekle-btn').addEventListener('click', () => {
-      const ham = ust.querySelector('#hd-girdi').value;
-      const { kayitlar: yeniKayitlar, hatalar } = hataDefteriCoz(ham, hataKaynak, bugunTarih);
-      if (!yeniKayitlar.length) {
-        bildir(hatalar[0] || 'Geçerli "kod | yanlış | doğru" satırı bulunamadı.');
+      const kod = ust.querySelector('#hd-kod').value;
+      const yanlis = ust.querySelector('#hd-yanlis').value.replace(/\|/g, '/').trim();
+      const dogru = ust.querySelector('#hd-dogru').value.replace(/\|/g, '/').trim();
+      if (!yanlis || !dogru) {
+        bildir('Yanlış cümleni ve doğrusunu yaz.');
         return;
       }
+      const { kayitlar: yeniKayitlar } = hataDefteriCoz(`${kod} | ${yanlis} | ${dogru}`, hataKaynak, bugunTarih);
+      if (!yeniKayitlar.length) return;
       let kartSay = 0;
       durumDegistir((d) => {
         if (!Array.isArray(d.hataDefteri)) d.hataDefteri = [];
@@ -657,7 +671,7 @@ export function kartlarCiz(kok, baglam, param = null) {
       </div>
       ${
         !kayitlar.length
-          ? `<div class="bos-durum">Henüz hata satırı eklenmedi. Yazma veya Konuşma düzeltmenden gelen <code>kod | yanlış | doğru</code> satırlarını yukarıdan ekleyebilirsin.</div>`
+          ? `<div class="bos-durum">Henüz hata kaydı yok. Yazma ya da konuşma düzeltmende bulduğun hataları yukarıdaki formla ekle.</div>`
           : `<div class="sutun-yigin" style="gap:10px">
               ${kayitlar
                 .slice(0, 40)
@@ -709,38 +723,7 @@ export function kartlarCiz(kok, baglam, param = null) {
   }
 
   function ekleSekmesi(kv) {
-    // 1. Gemini Prompt 3 toplu yapıştır
-    const toplu = document.createElement('section');
-    toplu.className = 'kart';
-    toplu.innerHTML = `
-      <h2>Gemini Prompt 3 çıktısını içe aktar</h2>
-      <p class="alt-yazi">Pazar kapanışında Gemini’nin ürettiği noktalı virgüllü (<code>;</code>) satırları buraya yapıştır, tek tıkla destene eklensin.</p>
-      <div class="alan">
-        <label for="csv-girdi">Kart satırları</label>
-        <textarea id="csv-girdi" placeholder="as soon as;kalıp;-er -mez;I'll call you {{c1::as soon as}} I arrive.;Varır varmaz seni ararım.;..."></textarea>
-      </div>
-      <div class="satir-btn" style="margin-top:12px">
-        <button type="button" class="btn birincil" id="csv-ekle">Desteye aktar</button>
-        <a href="#promptlar" class="btn">Prompt 3’ü aç</a>
-      </div>
-    `;
-    toplu.querySelector('#csv-ekle').addEventListener('click', () => {
-      const metin = toplu.querySelector('#csv-girdi').value;
-      const { kartlar, hatalar } = geminiCsvCoz(metin);
-      if (!kartlar.length) {
-        bildir(hatalar[0] || 'Geçerli kart satırı bulunamadı');
-        return;
-      }
-      durumDegistir((d) => {
-        d.kartlar.liste.push(...kartlar);
-      }, false);
-      toplu.querySelector('#csv-girdi').value = '';
-      bildir(`${kartlar.length} kart eklendi${hatalar.length ? ` (${hatalar.length} satır atlandı)` : ''}`);
-      ciz();
-    });
-    govde.appendChild(toplu);
-
-    // 2. NGSL taramasından otomatik aktar
+    // 1. NGSL taramasından otomatik aktar
     const bilm = durum.tarama?.bilmediklerim || {};
     const hNolar = Object.keys(bilm).filter((k) => bilm[k]).map(Number);
     const ngslKart = document.createElement('section');
@@ -776,7 +759,7 @@ export function kartlarCiz(kok, baglam, param = null) {
     });
     govde.appendChild(ngslKart);
 
-    // 3. Elle tek kart ekle + günlük yeni kart limiti
+    // 2. Elle tek kart ekle + günlük yeni kart limiti
     const tek = document.createElement('section');
     tek.className = 'kart';
     tek.innerHTML = `

@@ -1,5 +1,7 @@
 # 01 — Hafta: her gün taban ve haftalık görev listesi
 
+> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0005 (telafi ilkeleri), ADR-0006 (kol payları), ADR-0007 (haftalık paket), ADR-0008 (karma model), ADR-0009 (her gün dokunuş, görev listesi). İlkeler: İ1, İ2, İ3, İ8, İ9, İ11, İ12.
 

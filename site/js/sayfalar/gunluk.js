@@ -1,7 +1,7 @@
 // Günlük Konuşma & Gerçek Hayat Senaryoları modülü (#gunluk ve #gunluk/<id>).
 // Restoran, kafe, havaalanı, otel, alışveriş, doktor, ulaşım + sosyal konuşma becerileri:
 // anlık "Ne diyeceğim?" kalıp araması, sesli diyalog (TTS), Rol Yapma Modu (kendi satırlarını gizle),
-// tek tıkla SRS kart ekleme, AI sesli rol yapma prompt'u ve mini durum quizi.
+// tek tıkla SRS kart ekleme, ve mini durum quizi.
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
@@ -95,22 +95,6 @@ function kalipKartaEkle(kalip, seviye, durumDegistir, bildir) {
     );
   }, false);
   bildir(`"${kalip.en}" → Kelime Kartları (#kartlar) destene eklendi`);
-}
-
-function aiRolPromptOlustur(senaryo) {
-  const kaliplar = (senaryo.kaliplar || []).slice(0, 6).map((k) => `- ${k.en}`).join('\n');
-  return [
-    `Let's do a realistic spoken English roleplay at CEFR ${senaryo.seviye} level.`,
-    `Scenario: ${senaryo.enBaslik} (${senaryo.baslik}).`,
-    `You play the other person (e.g., server, barista, staff, or conversation partner), and I will play myself.`,
-    `Rules:`,
-    `1. Keep each reply short and natural (1–3 sentences), then wait for my response.`,
-    `2. Stay in character until the conversation naturally ends (about 8–10 turns).`,
-    `3. Gently give me opportunities to use phrases like:`,
-    kaliplar,
-    `4. Do NOT interrupt to correct minor errors during the roleplay. At the end, give me brief feedback in Turkish: 3 things I did well and 3 more natural ways to say what I tried to express.`,
-    `Start the scene now with your opening line!`,
-  ].join('\n');
 }
 
 const HIZLI_ARAMALAR = ['hesap', 'kahve', 'bagaj', 'rezervasyon', 'özür', 'doktor', 'adres', 'tanışma', 'indirim', 'şikayet'];
@@ -402,7 +386,7 @@ export function gunlukCiz(kok, baglam, seciliId) {
 }
 
 function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
-  const { durum, durumDegistir, bildir, panoyaKopyala } = baglam;
+  const { durum, durumDegistir, bildir } = baglam;
   const bugunTarih = baglam.bugunTarih();
   const ttsVar = ttsDestekli();
 
@@ -436,11 +420,7 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
       ${onceki ? `<a class="btn ince" href="#gunluk/${onceki.id}">← Önceki</a>` : ''}
       ${sonraki ? `<a class="btn ince" href="#gunluk/${sonraki.id}">Sonraki →</a>` : ''}
     </div>
-    <button type="button" class="btn birincil ince" id="ai-rol-btn">🤖 AI Sesli Rol Yapma Prompt'u Kopyala</button>
   `;
-  ustBar.querySelector('#ai-rol-btn').addEventListener('click', () => {
-    panoyaKopyala(aiRolPromptOlustur(senaryo), 'AI rol yapma promptu kopyalandı! Claude veya Gemini sesli moda yapıştır.');
-  });
   kok.appendChild(ustBar);
 
   const baslikKart = document.createElement('section');

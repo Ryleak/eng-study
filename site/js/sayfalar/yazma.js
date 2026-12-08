@@ -1,7 +1,7 @@
 // Yazma Stüdyosu modülü (#yazma):
 // - Haftalık plan (12 rehberli görev) + A1–C1 ek konu bankası + akıllı sistem önerisi
 // - Canlı kelime sayacı, hedef bağlaç dedektörü, zamanlayıcı, paragraf iskeleti ve gizli model metin
-// - 2 turlu yeniden yazma akışı (İ7: İlk taslak -> Gemini ipucu -> Yeniden yazım -> 1b kontrol)
+// - 2 turlu yeniden yazma akışı (İ7: İlk taslak -> öz-kontrol -> yeniden yazım -> hata defteri)
 // - 5 dk Serbest Yazma (Akıcılık) sprint modu ve kişisel yazı arşivi
 
 import { kacir } from '../lib/md.js';
@@ -49,41 +49,6 @@ function bildirimSesiCal() {
   } catch { /* ses desteklenmiyorsa sessiz geç */ }
 }
 
-function geminiTur1Promptu(konu, metin, hataKodlari) {
-  return `Sen İngilizce öğretmenisin. Öğrencin yetişkin, ana dili Türkçe, hedef seviye ${konu.seviye}.
-Konu: ${konu.baslik} (${konu.trBaslik})
-Hedef yapı: ${konu.hedefYapi}
-Hedef bağlaçlar: ${(konu.baglaclar || []).join(', ')}
-Hata kodları (yalnız bunları kullan):
-${hataKodlari}
-
-Aşağıdaki metni değerlendir. Kurallar:
-1. Metni baştan yazma. Düzeltilmiş tam metin verme. DOĞRU BİÇİMİ BU TURDA VERME.
-2. En sık ya da en önemli EN FAZLA 3 hata türü seç. Diğer hataları görmezden gel.
-3. Öncelik: önce hedef yapı, sonra anlamı bozan hatalar, sonra diğerleri.
-4. Her hata türü için şunu yaz:
-   - Kod ve Türkçe tür adı
-   - Metnimden 1–2 yanlış cümle (olduğu gibi)
-   - Türkçe bir ipucu: nereye bakmam gerektiğini söyle, cevabı söyleme
-5. Sonunda bir iyi yanımı söyle (tek cümle).
-6. Sonra şunu yaz: "Metnini baştan yeniden yaz ve buraya yapıştır."
-
-Metnim:
-${metin.trim()}`;
-}
-
-function geminiTur2Promptu(yeniMetin) {
-  return `Metni yeniden yazdım. Yalnız az önceki 3 hata türüne bak. Yeni hata türü ekleme.
-Her tür için:
-- "düzeldi" ya da
-- "hâlâ var" + yanlış cümle → doğrusu + bir cümlelik Türkçe açıklama (Türkçe ile karşılaştırarak).
-En sona tam olarak şu biçimde bir blok koy. İlk metnimdeki her yanlış cümle için bir satır; "doğru" sütununa doğru biçimi yaz:
-HATA DEFTERİ
-kod | yanlış | doğru
-
-${yeniMetin.trim()}`;
-}
-
 let aktifSayac = null;
 function sayaciDurdur() {
   if (aktifSayac) {
@@ -98,7 +63,7 @@ if (typeof window !== 'undefined') {
 
 export function yazmaCiz(kok, baglam, seciliId) {
   sayaciDurdur();
-  const { yazmaVeri, konularVeri, promptlarVeri, plan, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
+  const { yazmaVeri, konularVeri, plan, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
   const haftalik = yazmaVeri?.haftalik || [];
   const ekKonular = yazmaVeri?.ekKonular || [];
   const tumKonular = [...haftalik, ...ekKonular];
@@ -231,7 +196,6 @@ export function yazmaCiz(kok, baglam, seciliId) {
         <div class="satir-btn" style="margin-top:12px">
           <a href="#yazma/${kacir(onerilen.id)}" class="btn birincil">✍️ Bu Konuyu Yaz →</a>
           <button type="button" class="btn" id="baska-oneri-btn">🎲 Başka Konu Öner</button>
-          <a href="https://writeandimprove.com" target="_blank" rel="noopener noreferrer" class="btn ince">Write &amp; Improve ↗</a>
         </div>
       `;
       oneriKart.querySelector('#baska-oneri-btn').addEventListener('click', () => {
@@ -558,7 +522,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
         <div class="kart-baslik">
           <div>
             <h2 style="margin:0">🔗 Bağlaç &amp; Essay Kalıp Bankası</h2>
-            <p class="alt-yazi" style="margin:4px 0 0">İhtiyacın olan geçişi bul, tek tıkla kopyala ve yazına yapıştır.</p>
+            <p class="alt-yazi" style="margin:4px 0 0">İhtiyacın olan geçişi bul, tek tıkla kopyala ve yazına ekle.</p>
           </div>
         </div>
         <div class="alan" style="margin:10px 0">
@@ -942,13 +906,11 @@ export function yazmaCiz(kok, baglam, seciliId) {
 }
 
 function editorCiz(kok, baglam, konu) {
-  const { promptlarVeri, durum, durumDegistir, panoyaKopyala, bildir } = baglam;
+  const { durum, durumDegistir, bildir } = baglam;
   const mevcut = durum.yazma?.taslaklar?.[konu.id] || { ilkTur: '', ikinciTur: '', tarih: null };
   let aktifTur = 1; // 1 = İlk taslak, 2 = Yeniden yazım
   let kalanSn = 20 * 60;
   let calisiyor = false;
-
-  const hataKodlari = promptlarVeri?.hataKodlari || 'ART | S3 | DO | SIRA | ILGI | PP | ZAMAN | EDAT | OZNE | COGUL | BAG | KELIME | DIGER';
 
   const ust = document.createElement('div');
   ust.className = 'gramer-ust-nav';
@@ -956,7 +918,6 @@ function editorCiz(kok, baglam, konu) {
     <a href="#yazma" class="btn ince">← Tüm yazma konuları</a>
     <div class="satir-btn">
       ${konu.hafta ? `<a href="#hafta/${konu.hafta}" class="btn ince">Hafta ${String(konu.hafta).padStart(2, '0')}’ye git</a>` : ''}
-      <a href="https://writeandimprove.com" target="_blank" rel="noopener noreferrer" class="btn ince">Write &amp; Improve ↗</a>
     </div>
   `;
   kok.appendChild(ust);
@@ -1031,25 +992,22 @@ function editorCiz(kok, baglam, konu) {
         </div>
 
         <div class="alan" style="margin-top:10px">
-          <textarea id="ed-metin" rows="12" placeholder="${aktifTur === 1 ? 'İngilizce paragrafını buraya yaz (sözlük serbest, çeviri aracı kullanma)…' : 'Gemini ipuçlarını okuduktan sonra metnini kendi cümlelerinle baştan yeniden yaz…'}">${kacir(aktifMetin)}</textarea>
+          <textarea id="ed-metin" rows="12" placeholder="${aktifTur === 1 ? 'İngilizce paragrafını buraya yaz (sözlük serbest, çeviri aracı kullanma)…' : 'Öz-kontrolde bulduğun hatalara dikkat ederek metnini kendi cümlelerinle baştan yeniden yaz…'}">${kacir(aktifMetin)}</textarea>
         </div>
 
         <div class="satir-btn" style="margin-top:14px">
           ${aktifTur === 1 ? `
-            <button type="button" class="btn birincil" id="ed-gemini-1">🤖 Gemini Kontrol Prompt’unu Kopyala (1. Tur)</button>
-            <button type="button" class="btn" id="ed-tur2-gec">2. Tura Geç (Yeniden Yaz) →</button>
+            <button type="button" class="btn birincil" id="ed-tur2-gec">2. Tura Geç (Yeniden Yaz) →</button>
           ` : `
-            <button type="button" class="btn birincil" id="ed-gemini-2">🤖 Gemini 2. Tur Kontrol Prompt’unu Kopyala</button>
-            <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterine İşle →</a>
+            <a class="btn birincil" href="#kartlar/hatalar">📓 Hata Defterine İşle →</a>
           `}
-          <button type="button" class="btn ince" id="ed-wi">Write &amp; Improve için Kopyala</button>
         </div>
 
         <div class="uyari mavi" style="margin-top:14px">
           <strong>Nasıl çalışır? (Bilimsel 2 Tur Kuralı):</strong>
           ${aktifTur === 1
-            ? '1) Yazını bitir → 2) <em>Gemini Kontrol Prompt’unu Kopyala</em>’ya basıp Gemini’de yeni sohbete yapıştır → 3) Gemini sana doğrudan cevabı değil, en fazla 3 hata ipucu verir → 4) <strong>2. Tur</strong> sekmesine geçip metni kendin düzelt.'
-            : 'İpuçlarına göre metnini baştan yazıp <em>Gemini 2. Tur Kontrol Prompt’unu Kopyala</em>’ya bas ve aynı Gemini sohbetine yapıştır. Böylece hataların kalıcı olarak düzelir.'}
+            ? '1) Yazını bitir → 2) <strong>Öz-kontrol listesini</strong> madde madde uygula, en fazla 3 hata türü işaretle → 3) <strong>2. Tur</strong>’a geçip metnin tamamını kendin baştan yaz.'
+            : 'İşaretlediğin hatalara dikkat ederek metni baştan yaz. Bitince her hatayı <strong>Hata defteri</strong>ne kod, yanlış ve doğru cümle olarak kaydet; hatalar karta dönüşür.'}
         </div>
       </section>
     `;
@@ -1093,13 +1051,13 @@ function editorCiz(kok, baglam, konu) {
       ` : ''}
 
       <section class="kart">
-        <details class="gramer-detay" style="margin-top:0">
-          <summary>✅ Göndermeden Önce 6 Nokta Kontrolü</summary>
+        <details class="gramer-detay" style="margin-top:0" open>
+          <summary>✅ Öz-kontrol listesi (6 nokta)</summary>
           <ul class="gramer-trick-liste" style="margin-top:10px">
             <li><strong>Birlik (Unity):</strong> Her paragraf tek bir ana fikri anlatıyor mu?</li>
             <li><strong>Destek (PEEL):</strong> İddiaların yanında somut örnek veya açıklama var mı?</li>
             <li><strong>Akıcılık:</strong> Hedef bağlaçlar doğal biçimde kullanıldı mı?</li>
-            <li><strong>Noktalama:</strong> İki tam cümleyi sadece virgülle yapıştırmadım (comma splice) mı?</li>
+            <li><strong>Noktalama:</strong> İki tam cümleyi yalnız virgülle bağlamadım (comma splice) mı?</li>
             <li><strong>Türkçe Tuzaklar:</strong> <code>although + but</code>, <code>according to me</code>, <code>informations/advices</code> yok mu?</li>
             <li><strong>Kelime Çeşitliliği:</strong> <code>very good / big / bad</code> yerine daha net fiil ve sıfatlar seçtim mi?</li>
           </ul>
@@ -1141,24 +1099,6 @@ function editorCiz(kok, baglam, konu) {
     sol.querySelector('#ed-tur2-gec')?.addEventListener('click', () => {
       aktifTur = 2;
       ciz();
-    });
-
-    sol.querySelector('#ed-gemini-1')?.addEventListener('click', () => {
-      const val = ta.value.trim();
-      if (kelimeSay(val) < 10) return bildir('Önce en az birkaç cümle yaz.');
-      panoyaKopyala(geminiTur1Promptu(konu, val, hataKodlari), 'Prompt 1 + yazın kopyalandı! Gemini’de yeni sohbete yapıştır.');
-    });
-
-    sol.querySelector('#ed-gemini-2')?.addEventListener('click', () => {
-      const val = ta.value.trim();
-      if (kelimeSay(val) < 10) return bildir('Önce 2. tur metnini yaz.');
-      panoyaKopyala(geminiTur2Promptu(val), 'Prompt 1b + yeni metnin kopyalandı! Aynı Gemini sohbetine yapıştır.');
-    });
-
-    sol.querySelector('#ed-wi')?.addEventListener('click', () => {
-      const val = ta.value.trim();
-      if (!val) return bildir('Kopyalanacak metin yok.');
-      panoyaKopyala(val, 'Metnin kopyalandı — Write & Improve’a yapıştırabilirsin.');
     });
 
     sol.querySelector('#ed-sure-btn')?.addEventListener('click', () => {

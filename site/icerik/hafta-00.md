@@ -20,9 +20,9 @@
 
 ## Cuma · Çekirdek anlatı: yazı ve konuşma (35 dk)
 - **Kural:** Sözlük, çeviri, yapay zekâ ve yazım düzeltme kapalı. Tek deneme; ilk hali neyse o.
-1. Claude'a `hafta 0 ölçüm konusu` yaz, verdiği konuyu kutuya yapıştır.
-2. **Yazı (25 dk):** 120–150 kelime İngilizce yaz. Süre bitince dur, düzeltme yapma.
-3. **Konuşma (3 dk):** 1 dk hazırlan (yalnız tek kelimelik notlar), iPhone Sesli Notlar'da **2 dk** konuş. Dökümü olduğu gibi yapıştır. Ses kaydı telefonunda kalır.
+1. Görevi aç, **Konuyu göster** düğmesine bas. Konu o an çekilir; önceden bakma.
+2. **Yazı (25 dk):** Görevdeki **Yazı** kutusuna 120–150 kelime İngilizce yaz. Kelime sayısı kutunun altında görünür. Süre bitince dur, düzeltme yapma.
+3. **Konuşma (3 dk):** 1 dk hazırlan (yalnız tek kelimelik notlar). **Konuşma dökümü** kutusunda **🎙️ Mikrofon**'a bas ve aynı konuyu **2 dk** konuş; söylediklerin kutuya yazılır. Düzeltme yapma. Ses kaydı tutulmaz.
 4. **Can-do öz değerlendirmesi (2 dk):** CD1–CD4 için 1–4 arası puan ver.
 
 ## Cumartesi · Kelime kartlarını hazırla (10 dk)
@@ -33,9 +33,9 @@ Harici bir uygulama (Anki vb.) kurmana gerek yok; aralıklı tekrar (**SRS**) mo
 2. Günlük yeni kart limitinin **5** olduğunu kontrol et (1. hafta için önerilen hız).
 3. Başlamak için **Örnek 5 kartı yükle ve dene** düğmesine bas ya da **NGSL kelime taramasında** bilmediğin kelimelerden ilk kartlarını ekle.
 4. Kısa bir deneme tekrarı yap: Türkçe ipucunu okuyup İngilizce boşluğu zihninde tamamla, cevabı aç ve **Again** (tekrar gelsin) ya da **Good** (yarın gelsin) seç.
-5. İlk haftalık kart setin Pazar günü 1. hafta paketiyle birlikte hazır gelir; **Kart ekle / içe aktar** sekmesinden tek tıkla içeri alabilirsin.
+5. Yeni kartları **Kart ekle** sekmesinden eklersin: NGSL taramasında bilemediklerin tek tıkla karta dönüşür.
 
 ## Pazar · Kapanış (30 dk)
-1. **Hafta** sekmesinden **Kapanış raporunu kopyala** düğmesine bas.
-2. Claude/Antigravity oturumunu aç, `hafta 0 kapanış` yazıp raporu yapıştır.
-3. 1. haftanın paketi siteye eklenip yayımlanır; Pazartesi 1. haftadan başlarsın.
+1. **Haftalar** sayfasında **Pazar Kapanışı** sekmesini aç, formu doldur.
+2. **Kapanış raporunu göster**'e bas; biten görevleri, eksikleri ve kelime taramanı bu sayfada gör.
+3. En az eşik kadar görev bittiyse Pazartesi 1. haftadan başlarsın; eksik kalanlar telafi kuralına göre sonraki günlere yayılır.

@@ -131,92 +131,6 @@ export function taramaUret() {
   };
 }
 
-/** docs/metot/promptlar/{gemini,claude-konusma}.md -> site/veri/promptlar.json */
-export function promptlarUret() {
-  const gemini = oku('docs/metot/promptlar/gemini.md').replace(/\r\n?/g, '\n');
-  const claude = oku('docs/metot/promptlar/claude-konusma.md').replace(/\r\n?/g, '\n');
-
-  const kodBlok = (metin, baslikDesen) => {
-    const b = bolum(metin, baslikDesen);
-    const m = /```[^\n]*\n([\s\S]*?)```/.exec(b);
-    return m ? m[1].trim() : '';
-  };
-
-  const hataKodlari = kodBlok(gemini, /^Hata kodları/);
-  const list = [
-    {
-      id: 'p1',
-      arac: 'Gemini',
-      baslik: 'Prompt 1 — Yazı geri bildirimi (Salı, görev 4)',
-      neZaman: 'Salı · Görev 4',
-      aciklama: 'Yeni sohbet aç, yapıştır, altına yazını ekle. Önce ipucu al, metni kendin yeniden yaz.',
-      metin: kodBlok(gemini, /^Prompt 1:/).replace('[HATA KODLARI]', hataKodlari),
-    },
-    {
-      id: 'p1b',
-      arac: 'Gemini',
-      baslik: 'Prompt 1b — Yeniden yazdıktan sonra (aynı sohbette)',
-      neZaman: 'Salı · Görev 4 (2. tur)',
-      aciklama: 'Yeniden yazdığın metni aynı sohbete yapıştır. Sonda HATA DEFTERİ bloğunu al.',
-      metin: kodBlok(gemini, /^Prompt 1b:/),
-    },
-    {
-      id: 'p2',
-      arac: 'Gemini',
-      baslik: 'Prompt 2 — Konuşma metni düzeltme (Perşembe, görev 7)',
-      neZaman: 'Perşembe · Görev 7',
-      aciklama: 'Claude sesli konuşma dökümünü yapıştır. İşaretli 3 cümleyi kendin düzelt.',
-      metin: kodBlok(gemini, /^Prompt 2:/).replace('[HATA KODLARI]', hataKodlari),
-    },
-    {
-      id: 'p2b',
-      arac: 'Gemini',
-      baslik: 'Prompt 2b — Düzelttikten sonra (aynı sohbette)',
-      neZaman: 'Perşembe · Görev 7 (2. tur)',
-      aciklama: 'Düzelttiğin 3 cümleyi yapıştır. Sonda HATA DEFTERİ bloğunu al.',
-      metin: kodBlok(gemini, /^Prompt 2b:/),
-    },
-    {
-      id: 'claude-konusma',
-      arac: 'Claude (iOS sesli)',
-      baslik: 'Claude sesli konuşma senaryosu (Perşembe, görev 7)',
-      neZaman: 'Perşembe · Görev 7',
-      aciklama: 'iOS Claude uygulamasında yeni sohbet aç, yapıştır, sesli moda geç. Bitirmek için: "Let\'s finish".',
-      metin: kodBlok(claude, /^Şablon/),
-    },
-    {
-      id: 'claude-tekrar',
-      arac: 'Claude (iOS sesli)',
-      baslik: 'Konuşma tekrar turu satırı (Cumartesi, görev 8)',
-      neZaman: 'Cumartesi · Görev 8',
-      aciklama: 'Yukarıdaki şablonda [TEKRAR TURU] yerine bu satırı koy.',
-      metin: kodBlok(claude, /^Tekrar turu/),
-    },
-    {
-      id: 'p3',
-      arac: 'Gemini',
-      baslik: 'Prompt 3 — Kelime kartı (SRS) bağlam cümleleri (Pazar kapanış)',
-      neZaman: 'Pazar · Paket hazırlığı',
-      aciklama: 'Claude\'un verdiği öğe listesini yapıştır, çıktıyı geri ver.',
-      metin: kodBlok(gemini, /^Prompt 3:/),
-    },
-    {
-      id: 'p5',
-      arac: 'Gemini',
-      baslik: 'Prompt 5 — Ölçüm puanlaması (0., 6., 12. hafta)',
-      neZaman: 'Ölçüm haftaları',
-      aciklama: 'Claude\'un puanını göstermeden, ayrı sohbette metni ilk haliyle puanlat.',
-      metin: kodBlok(gemini, /^Prompt 5:/).replace('[HATA KODLARI]', hataKodlari),
-    },
-  ];
-
-  return {
-    _not: 'Bu dosya scripts/plan-uret.mjs ile docs/metot/promptlar/ dosyalarından üretilir.',
-    hataKodlari,
-    promptlar: list,
-  };
-}
-
 /** veri/NGSL_12_stats.csv + veri/ngsl-tr-tarama.tsv + veri/c1-c2-havuz.tsv -> site/veri/havuz.json */
 export function havuzUret() {
   const csv = oku('veri/NGSL_12_stats.csv').replace(/\r\n?/g, '\n').trim().split('\n').slice(1);
@@ -258,7 +172,6 @@ export function havuzUret() {
 const CIKTILAR = [
   [join(KOK, 'site/veri/haftalar.json'), uret],
   [join(KOK, 'site/veri/tarama.json'), taramaUret],
-  [join(KOK, 'site/veri/promptlar.json'), promptlarUret],
   [join(KOK, 'site/veri/havuz.json'), havuzUret],
 ];
 
