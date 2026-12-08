@@ -602,7 +602,7 @@ function modulHubOlustur(ist) {
           <strong>📘 Gramer modülü</strong>
           <span class="hap">${ist.bitenGramer} / ${ist.toplamGramer}</span>
         </div>
-        <div class="mh-alt">${ist.gramerOrt ? `Ortalama test başarısı: %${ist.gramerOrt}` : 'A1–C1 arası 48 konu, Türkçe mantık anlatımı ve testler.'}</div>
+        <div class="mh-alt">${ist.gramerOrt ? `Ortalama test başarısı: %${ist.gramerOrt}` : 'A1–C1 arası 59 konu, Türkçe mantık anlatımı ve testler.'}</div>
         <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${gramerYuzde}%"></div></div>
       </a>
       <a class="modul-hub-kart" href="#tarama">
