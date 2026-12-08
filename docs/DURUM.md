@@ -2,10 +2,15 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-12-07
+**Son güncelleme:** 2026-12-08
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-12-08 (Faz 2, arayüz sadeleştirme 1. adım — yan menü):
+  - Site sayfa sayfa gezildi; karmaşıklığın ana kaynağı modüllerin üç yerde tekrar listelenmesi (yan menü, Dashboard "Çalışma Alanları", Daha sayfası) ve her modül sayfasının üstteki sayaç + filtre katmanları olarak saptandı.
+  - Kullanıcı kararı: yan menüde modüller açılır kapanır gruplarda kalsın (plan dışı serbest çalışma tek tık). Plan (Dashboard, Haftalar, Yol haritası) üstte; **Serbest çalış**: Konuş (Stüdyo, Günlük, İş, Rastgele konu), Yaz (Yazma, Promptlar), Oku & dinle (Okuma, Dizi/video), Kelime & gramer (Kartlar, Phrasal, Gramer, Tarama); altta İlerleme ve ayarlar. Açık gruplar `ayar.menuGruplari` alanında (Gist + yedek). `sw.js` `eng-study-v43`.
+  - Sırada (onay bekliyor): Dashboard'daki tekrar eden "Çalışma Alanları" bölümü, modül sayfalarında sayaçların tek satıra inmesi ve filtrelerin "Filtrele" arkasına alınması, telefonda Phrasal dokunma alanları, 3 adımlı kurulum sihirbazı.
 
 - 2026-12-07 (Faz 2, Metot Tam Uyum Paketi — İ10 Hata Defteri, ADR-0013 Birikme Koruması, Rapor & Gist Güvencesi):
   - **GitHub Gist Bulut Eşitlemesi kalıcı kural olarak korundu ve güçlendirildi (`CLAUDE.md §7`, `ADR-0014`, `app.js`, `depo.js`):** `bulut.js` hiç değiştirilmeden korundu; `app.js`'e sekme kapanırken/arka plana giderken (`visibilitychange` / `pagehide`) bekleyen Gist kaydını anında gönderme ve buluttan çekişte önbellek sıfırlama eklendi. Yeni eklenen `konusma` ve `hataDefteri` dahil tüm 16 durum alanının Gist gidiş-dönüş testi (`mantik.test.mjs`) eklendi.
