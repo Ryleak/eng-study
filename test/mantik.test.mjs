@@ -391,7 +391,7 @@ test('haritalar: aktifHaritaCoz b1-c1 (sıfırdan gramer vs seviye), ilkokul-6ay
   });
   assert.equal(b1Sifir.plan.pilot.sonHafta, 12);
   assert.equal(b1Sifir.gramerSifirdanAktif, true);
-  assert.equal(b1Sifir.haftaRehberi[1].gramerIds.length, 5);
+  assert.equal(b1Sifir.haftaRehberi[1].gramerIds.length, 7);
   assert.equal(b1Sifir.haftaRehberi[1].gramerIds[0].id, 'to-be-zamirler');
 
   // 2. B1 -> C1 Sıfırdan Gramer KAPALI (seviyemden başlat)

@@ -138,8 +138,8 @@ test('okuma.json: A1–C1 her seviyede en az 2 parça ve tüm soru/cevap anahtar
 // ---- Gramer Modülü (A1–C1) ----
 const gramer = JSON.parse(oku('site/veri/gramer.json'));
 
-test('gramer.json: A1–C1 tüm seviyeler dolu, 48 konu, trickler/detaylar/tablolar ve tüm soru/cevap anahtarları doğrulanmış', () => {
-  assert.ok(gramer.konular.length >= 48, 'en az 48 gramer konusu olmalı');
+test('gramer.json: A1–C1 tüm seviyeler dolu, 59 konu, trickler/detaylar/tablolar ve tüm soru/cevap anahtarları doğrulanmış', () => {
+  assert.ok(gramer.konular.length >= 59, 'en az 59 gramer konusu olmalı');
   for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
     assert.ok(gramer.konular.filter((k) => k.seviye === s).length >= 6, `${s} gramer konuları eksik`);
   }
@@ -400,7 +400,7 @@ test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler ge�
 });
 
 // ---- Çoklu Yol Haritası Kataloğu (9 Program) ----
-test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 48/48 tam gramer kapsamı', () => {
+test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 59/59 tam gramer kapsamı', () => {
   const hv = JSON.parse(oku('site/veri/haritalar.json'));
   const gramerIdler = new Set(gramer.konular.map((k) => k.id));
   assert.equal(hv.haritalar.length, 10);
@@ -433,10 +433,10 @@ test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrul
     }
   }
 
-  // B1->C1 sıfırdan gramer modu 48/48 konuyu eksiksiz kapsamalı
+  // B1->C1 sıfırdan gramer modu bütün konuları eksiksiz kapsamalı
   const b1c1 = hv.haritalar.find((h) => h.id === 'b1-c1');
   const kapsanan = new Set(b1c1.haftalar.flatMap((hf) => (hf.gramerIdsSifirdan || []).map((g) => g.id)));
-  assert.equal(kapsanan.size, 48, `B1->C1 sıfırdan gramer 48/48 olmalı, bulunan: ${kapsanan.size}`);
+  assert.equal(kapsanan.size, gramer.konular.length, `B1->C1 sıfırdan gramer tüm konuları kapsamalı, bulunan: ${kapsanan.size}`);
 
   // İ1 Dört Kol dengesi: tüm özel görev şablonlarında D kolu payı %30 tavanını aşmamalı
   for (const [sablonId, sab] of Object.entries(hv.sablonlar)) {

@@ -1611,7 +1611,7 @@
       "kategori": "yetiskin",
       "kategoriAd": "Yetişkin Seviye",
       "onerilen": true,
-      "rozet": "⭐ Boost · 48/48 Sıfırdan Gramer",
+      "rozet": "⭐ Boost · 59/59 Sıfırdan Gramer",
       "seviyeAraligi": "B1 → C1",
       "hedefSeviye": "C1",
       "sureEtiket": "3 Ay · 12 Hafta",
@@ -1625,10 +1625,10 @@
         6,
         12
       ],
-      "ozet": "Konuşma ve okuma pratiği B1 düzeyinde olup grameri sıfırdan (A1→C1 tüm 48 konu) kapatarak 3 ayda konuşma, yazma ve kelime hazinesini C1’e fırlatmak isteyenler için hızlandırılmış boost programı.",
+      "ozet": "Konuşma ve okuma pratiği B1 düzeyinde olup grameri sıfırdan (A1→C1 tüm 59 konu) kapatarak 3 ayda konuşma, yazma ve kelime hazinesini C1’e fırlatmak isteyenler için hızlandırılmış boost programı.",
       "hedefKitle": "Pratiği olup gramer temeli zayıf olan, yoğun tempoyla 3 ayda her şeyi bitirmek isteyen B1 öğrenciler.",
       "oneCikanlar": [
-        "48/48 gramer sıfırdan C1’e eksiksiz",
+        "59/59 gramer sıfırdan C1’e eksiksiz",
         "Konuşma Stüdyosu (Shadowing, Refleks, 4/3/2), Yazma ve B2–C1 kelime odağı",
         "Beceri görevleri B1’den başlar (vakit kaybı yok)"
       ],
@@ -1693,7 +1693,7 @@
         },
         {
           "id": "ay3",
-          "ad": "3. Ay — C1 Ustalığı, Retorik & 48/48 Final",
+          "ad": "3. Ay — C1 Ustalığı, Retorik & 59/59 Final",
           "etiket": "Hafta 09 – 12",
           "haftalar": [
             9,
@@ -1701,7 +1701,7 @@
             11,
             12
           ],
-          "ozet": "C1 okuma parçaları, akademik essay, profesyonel müzakere ve C1 imza yapılarıyla (Inversion, Clefts, Participles, Subjunctive) 48/48 grameri tamamlayıp final ölçümüne girersin.",
+          "ozet": "C1 okuma parçaları, akademik essay, profesyonel müzakere ve C1 imza yapılarıyla (Inversion, Clefts, Participles, Subjunctive) 59/59 grameri tamamlayıp final ölçümüne girersin.",
           "hedef": "4 C1 Can-do hedefini tamamlayıp 0. haftaya göre net sıçramayı belgelemek."
         }
       ],
@@ -1715,7 +1715,7 @@
           ],
           "candoMetin": "CD1, CD3",
           "yapi": "Present Perfect Continuous & Past Perfect (süreç derinliği)",
-          "yapiSifirdan": "A1 Temel Onarım (5 konu): To Be, Present Simple/Continuous, Articles (a/an/the), Edatlar (in/on/at)",
+          "yapiSifirdan": "A1 Temel Onarım (7 konu): To Be, Present Simple/Continuous, Articles (a/an/the), Edatlar (in/on/at) + Çoğul İsimler & Have got + Soru Kelimeleri & Kelime Sırası",
           "baglama": "and, but, whereas, in fact, actually",
           "aktarim": "Konuşmada a/an/the düşürme, in/on/at karışıklığı ve 3. tekil -s atlama",
           "yazi": "150–170 kelime: Mevcut profilin, günlük sistemin ve 3 aylık C1 hedefin (artikel/edat denetimiyle)",
@@ -1761,6 +1761,16 @@
               "id": "edatlar-yer-zaman",
               "ad": "Yer ve Zaman Edatları (in / on / at)",
               "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
+              "seviye": "A1"
             }
           ],
           "amac": "Konuşma ve okuma pratiğin zaten B1 düzeyinde; bu hafta temel A1 gramerindeki \"küçük ama hemen fark edilen\" fosilleşmiş hataları (a/an/the, in/on/at, do/does) temizlerken konuşma, yazma ve kelime üretimine tam gaz başlıyorsun.",
@@ -1779,7 +1789,7 @@
           ],
           "candoMetin": "CD1",
           "yapi": "Used to / Be used to / Get used to & Gerund/Infinitive Temel",
-          "yapiSifirdan": "A1 Kapanış + A2 Geçmiş (5 konu): Quantifiers, There is/Question Tags, Demonstratives, Past Simple, Past Continuous",
+          "yapiSifirdan": "A1 Kapanış + A2 Geçmiş (6 konu): Quantifiers, There is/Question Tags, Demonstratives, Past Simple, Past Continuous + Nesne Zamirleri & Like/Would like",
           "baglama": "while, as soon as, meanwhile, eventually",
           "aktarim": "Past Simple vs Past Continuous seçimi, question tag ve sayılabilen/sayılamayan (much/many/less/fewer)",
           "yazi": "160–180 kelime: Hayatında/işinde bir dönüm noktası veya zorlu bir problem çözme hikâyesi",
@@ -1825,6 +1835,11 @@
               "id": "past-continuous",
               "ad": "Past Continuous & When / While",
               "seviye": "A2"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
+              "seviye": "A1"
             }
           ],
           "amac": "Geçmiş zaman hikâye anlatımını akıcı hale getiriyor, Quantifiers ve Question Tags gibi konuşmaya doğallık katan yapıları oturtuyor ve Phrasal Verbs ile kelime dağarcığını genişletiyorsun.",
@@ -1844,7 +1859,7 @@
           ],
           "candoMetin": "CD2, CD4",
           "yapi": "Gerund vs Infinitive Anlam Farkı & Conditionals 0-1-2",
-          "yapiSifirdan": "A2 Tamamlama (6 konu): Future Forms, Comparatives, Temel Modals, Present Perfect, Possessives/Reflexives, Sıfat-Zarf (-ed/-ing)",
+          "yapiSifirdan": "A2 Tamamlama (8 konu): Future Forms, Comparatives, Temel Modals, Present Perfect, Possessives/Reflexives, Sıfat-Zarf (-ed/-ing) + Temel Bağlaçlar & Amaç + Temel Phrasal Verbs",
           "baglama": "compared to, unlike, as a result, therefore",
           "aktarim": "Present Perfect vs Past Simple, bored/boring ve will/going to/Present Continuous ayrımı",
           "yazi": "180 kelime: İki teknoloji, şehir veya çalışma modelini gerekçeli karşılaştırma",
@@ -1894,6 +1909,16 @@
             {
               "id": "sifati-zarfi-ed-ing",
               "ad": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
               "seviye": "A2"
             }
           ],
@@ -2048,7 +2073,7 @@
             "CD4"
           ],
           "candoMetin": "CD1, CD2, CD3, CD4",
-          "yapi": "Reported Speech & Modals of Deduction (B2 giriş)",
+          "yapi": "Reported Speech & Modals of Deduction (B2 giriş) + Aktarma Fiilleri",
           "yapiSifirdan": "B1 Kapanış (4 konu) + ARA ÖLÇÜM: Forms of OTHER, Too/Enough & So/Such, Dolaylı Sorular, Determiners",
           "baglama": "Hafta 1–5 tüm bağlaç sentezi",
           "aktarim": "Dolaylı sorularda düz cümle sırası (\"Could you tell me where it is?\"), another/other/the other",
@@ -2070,6 +2095,11 @@
             {
               "id": "modals-of-deduction",
               "ad": "Tahmin & Geçmiş Kipleri (must have, might have, can’t have, should have)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -2095,7 +2125,7 @@
               "seviye": "B1"
             }
           ],
-          "amac": "Yolun yarısındasın! B1 gramerinin tamamı (28/48 konu) bitti. Bu hafta yardımsız ara ölçümle B2 düzeyine ulaştığını belgeliyor, kalan 6 haftada B2→C1 sıçramasına odaklanıyoruz.",
+          "amac": "Yolun yarısındasın! B1 gramerinin tamamı (33/59 konu) bitti. Bu hafta yardımsız ara ölçümle B2 düzeyine ulaştığını belgeliyor, kalan 6 haftada B2→C1 sıçramasına odaklanıyoruz.",
           "kazanim": "Yardımsız olarak B2 düzeyinde argüman yazabilir, dolaylı/kibar soruları hatasız kullanabilir ve 0. haftaya göre net sıçramanı görebilirsin.",
           "ipucu": "Ölçüm görevlerinde sözlük ve AI kapat. Hata defterinde en sık kalan 3 hata türünü 2. yarının odak hedefi yap.",
           "dizi": {
@@ -2112,7 +2142,7 @@
           ],
           "candoMetin": "CD1, CD3",
           "yapi": "Third & Mixed Conditionals, Wish / If only & Causatives",
-          "yapiSifirdan": "B2 Aktarım & Çıkarım (4 konu): Reported Speech, Modals of Deduction (must/might/should have), Past Perfect Continuous, Zaman Bağlaçları Uyumu",
+          "yapiSifirdan": "B2 Aktarım & Çıkarım (5 konu): Reported Speech, Modals of Deduction (must/might/should have), Past Perfect Continuous, Zaman Bağlaçları Uyumu + Aktarma Fiilleri",
           "baglama": "apparently, presumably, by contrast, once",
           "aktarim": "should have done (pişmanlık) vs must have done (güçlü çıkarım) ve zaman bağlacı sonrası gelecek kullanmama",
           "yazi": "220 kelime: Bir olayı/toplantıyı veya haberi aktarırken eleştirel çıkarım ve değerlendirme yapma",
@@ -2157,6 +2187,11 @@
             {
               "id": "zaman-baglaclari-uyumu",
               "ad": "Zaman Bağlaçları & Zaman Uyumu (Adverb Clauses of Time)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -2248,8 +2283,8 @@
             "CD3"
           ],
           "candoMetin": "CD2, CD3",
-          "yapi": "Relative Clause Reduction, İleri Gerund/Infinitive & Dependent Prepositions",
-          "yapiSifirdan": "B2 Akademik Bağlama & Cümlecik (3 konu): Gelişmiş Bağlaçlar (Although/Despite/Whereas), Eşli Bağlaçlar (not only...but also), Noun Clauses",
+          "yapi": "Relative Clause Reduction, İleri Gerund/Infinitive & Dependent Prepositions + İleri Passive (It is said that)",
+          "yapiSifirdan": "B2 Akademik Bağlama & Cümlecik (4 konu): Gelişmiş Bağlaçlar (Although/Despite/Whereas), Eşli Bağlaçlar (not only...but also), Noun Clauses + İleri Passive (It is said that)",
           "baglama": "despite the fact that, albeit, nevertheless, not only... but also",
           "aktarim": "Despite + isim/V-ing vs Although + tam cümle; Noun Clause içinde soru devriği yapmama",
           "yazi": "250 kelime: Çift taraflı tartışma essay’i (tez + güçlü karşı tez + çürütme + sentez)",
@@ -2273,6 +2308,11 @@
               "id": "dependent-prepositions-phrasals",
               "ad": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı",
               "seviye": "B2"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
+              "seviye": "B2"
             }
           ],
           "gramerIdsSifirdan": [
@@ -2289,6 +2329,11 @@
             {
               "id": "noun-clauses",
               "ad": "Noun Clauses (İsim Cümlecikleri: that, whether, what, -ever)",
+              "seviye": "B2"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
               "seviye": "B2"
             }
           ],
@@ -2308,7 +2353,7 @@
             "CD4"
           ],
           "candoMetin": "CD3, CD4",
-          "yapi": "Participle Clauses & Future Continuous / Future Perfect",
+          "yapi": "Participle Clauses & Future Continuous / Future Perfect + Hedging",
           "yapiSifirdan": "B2 İleri Kısaltma & Edat (3 konu): Relative Clause Reduction, Gerund & Infinitive İleri (to+V-ing, duyu fiilleri), Dependent Prepositions & Phrasal Verbs",
           "baglama": "with regard to, in light of, coupled with, thereby",
           "aktarim": "look forward to + V-ing, object to + V-ing ve öznesi eşleşmeyen kısaltma (dangling modifier) hatası",
@@ -2327,6 +2372,11 @@
             {
               "id": "future-perfect-continuous",
               "ad": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
+              "seviye": "C1"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
               "seviye": "C1"
             }
           ],
@@ -2347,7 +2397,7 @@
               "seviye": "B2"
             }
           ],
-          "amac": "B2’nin tamamını (42/48 konu) kapatıp C1 üslubunun en büyük sırrı olan \"az kelimeyle çok anlam\" (kısaltmalar + doğru edat eşdizimleri) kasını geliştiriyorsun.",
+          "amac": "B2’nin tamamını (49/59 konu) kapatıp C1 üslubunun en büyük sırrı olan \"az kelimeyle çok anlam\" (kısaltmalar + doğru edat eşdizimleri) kasını geliştiriyorsun.",
           "kazanim": "Uzun, hantal cümleleri profesyonelce sıkıştırabilir; kalıp edat ve phrasal verb’leri doğal akışta kullanabilirsin.",
           "ipucu": "İş İngilizcesi sekmesindeki Ton Dönüştürücü’den 5 kalıp alıp bu haftaki raporunda ve konuşmanda kullan.",
           "dizi": {
@@ -2364,8 +2414,8 @@
             "CD4"
           ],
           "candoMetin": "CD1, CD2, CD4",
-          "yapi": "Inversion & Cleft Sentences (Retorik vurgu)",
-          "yapiSifirdan": "C1 Ustalık I (4 konu): Participle Clauses, Inversion (Never have I...), Cleft Sentences (What matters is...), Future Continuous & Future Perfect",
+          "yapi": "Inversion & Cleft Sentences (Retorik vurgu) + Emphatic do & Fronting",
+          "yapiSifirdan": "C1 Ustalık I (6 konu): Participle Clauses, Inversion (Never have I...), Cleft Sentences (What matters is...), Future Continuous & Future Perfect + Ellipsis & Substitution + Emphatic do & Fronting",
           "baglama": "not only did..., rarely have..., what stands out is..., by the time",
           "aktarim": "Inversion’da yardımcı fiilin özne önüne gelmesi ve Participle Clause özne uyumu",
           "yazi": "280 kelime: İkna edici C1 makalesi (en az 1 inversion, 1 cleft sentence ve 1 participle clause ile)",
@@ -2383,6 +2433,11 @@
             {
               "id": "cleft-sentences",
               "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            },
+            {
+              "id": "emphasis-fronting",
+              "ad": "Vurgu: Emphatic do & Fronting (Öne Alma)",
               "seviye": "C1"
             }
           ],
@@ -2406,6 +2461,16 @@
               "id": "future-perfect-continuous",
               "ad": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
               "seviye": "C1"
+            },
+            {
+              "id": "ellipsis-substitution",
+              "ad": "Ellipsis & Substitution (so, do so, one, to)",
+              "seviye": "C1"
+            },
+            {
+              "id": "emphasis-fronting",
+              "ad": "Vurgu: Emphatic do & Fronting (Öne Alma)",
+              "seviye": "C1"
             }
           ],
           "amac": "C1’in imza yapılarını öğrenip doğrudan aktif üretime döküyorsun! \"What really matters is...\", \"Not only did this approach save time, but...\" gibi yapılar yazını ve konuşmanı üst lige taşır.",
@@ -2418,7 +2483,7 @@
         },
         {
           "no": 12,
-          "kisaBaslik": "48/48 Gramer Kapanışı & C1 Final Değerlendirmesi",
+          "kisaBaslik": "59/59 Gramer Kapanışı & C1 Final Değerlendirmesi",
           "cando": [
             "CD1",
             "CD2",
@@ -2426,8 +2491,8 @@
             "CD4"
           ],
           "candoMetin": "CD1, CD2, CD3, CD4",
-          "yapi": "Subjunctive & It’s high time + Zarf Cümleciği Kısaltması & So/Neither",
-          "yapiSifirdan": "C1 Ustalık II (2 konu) + FİNAL (48/48 Tamamlandı!): Subjunctive & It’s high time, Zarf Cümleciği Kısaltması & So/Neither",
+          "yapi": "Subjunctive & It’s high time + Zarf Cümleciği Kısaltması & So/Neither + Ellipsis & Substitution + İleri Zıtlık Yapıları",
+          "yapiSifirdan": "C1 Ustalık II (4 konu) + FİNAL (59/59 Tamamlandı!): Subjunctive & It’s high time, Zarf Cümleciği Kısaltması & So/Neither + Hedging + İleri Zıtlık Yapıları",
           "baglama": "Tüm C1 söylem işaretçileri ve bağlama sentezi",
           "aktarim": "suggest that he BE (yalın fiil), It’s high time we LEFT (past biçim) ve kişisel hata defteri kapanışı",
           "yazi": "FİNAL ÖLÇÜMÜ (yardımsız): 300 kelime C1 görüş/analiz essay’i + 150 kelime profesyonel metin",
@@ -2449,6 +2514,16 @@
               "id": "adverbial-reduction-so-neither",
               "ad": "Zarf Cümleciği Kısaltması & So do I / Neither do I",
               "seviye": "C1"
+            },
+            {
+              "id": "ellipsis-substitution",
+              "ad": "Ellipsis & Substitution (so, do so, one, to)",
+              "seviye": "C1"
+            },
+            {
+              "id": "ileri-odunleme-concession",
+              "ad": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
+              "seviye": "C1"
             }
           ],
           "gramerIdsSifirdan": [
@@ -2461,9 +2536,19 @@
               "id": "adverbial-reduction-so-neither",
               "ad": "Zarf Cümleciği Kısaltması & So do I / Neither do I",
               "seviye": "C1"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
+              "seviye": "C1"
+            },
+            {
+              "id": "ileri-odunleme-concession",
+              "ad": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
+              "seviye": "C1"
             }
           ],
-          "amac": "Büyük final! Sitedeki 48 gramer konusunun tamamını sıfırdan C1’e bitirdin. Şimdi yardımsız final ölçümüyle 0. haftadaki ilk yazını ve ses kaydını bugünkü C1 üretiminle yan yana koyup farkı görüyorsun.",
+          "amac": "Büyük final! Sitedeki 59 gramer konusunun tamamını sıfırdan C1’e bitirdin. Şimdi yardımsız final ölçümüyle 0. haftadaki ilk yazını ve ses kaydını bugünkü C1 üretiminle yan yana koyup farkı görüyorsun.",
           "kazanim": "4 C1 Can-do hedefini belgeleyip B2→C2 Ustalık veya İş İngilizcesi aşamasına hazır hale geleceksin.",
           "ipucu": "0. haftada kaydettiğin ilk metni ve ses dökümünü açıp 12. haftayla karşılaştır — 3 aylık emeğin en somut kanıtı orada!",
           "dizi": {
@@ -2496,7 +2581,7 @@
       "kategori": "yetiskin",
       "kategoriAd": "Yetişkin Seviye",
       "onerilen": false,
-      "rozet": "12 Ay · Haftada 1 gramer konusu",
+      "rozet": "12 Ay · Haftada 1–2 gramer konusu",
       "seviyeAraligi": "B1 → C1",
       "hedefSeviye": "C1",
       "sureEtiket": "12 Ay · 48 Hafta",
@@ -2512,10 +2597,10 @@
         36,
         48
       ],
-      "ozet": "B1’den C1 hedefine 12 ayda, acele etmeden: haftada 1 gramer konusu (A1’den C1’e 48 konu) ve dört beceri birlikte.",
+      "ozet": "B1’den C1 hedefine 12 ayda, acele etmeden: haftada 1–2 gramer konusu (A1’den C1’e 59 konu) ve dört beceri birlikte.",
       "hedefKitle": "C1’i hedefleyen ve bunu bir yıla yaymak isteyen B1 öğrenciler.",
       "oneCikanlar": [
-        "48 hafta, haftada 1 gramer konusu (A1 → C1)",
+        "48 hafta, haftada 1–2 gramer konusu (A1 → C1)",
         "3, 6, 9 ve 12. ayda ölçüm",
         "Beceri görevleri A2–B1’den başlayıp C1’e çıkar"
       ],
@@ -2657,11 +2742,16 @@
             "gorev5": "S01E13",
             "gorev11": "S01E14"
           },
-          "yapi": "To Be (am / is / are) & Kişi Zamirleri",
+          "yapi": "To Be (am / is / are) & Kişi Zamirleri + Çoğul İsimler & Have got",
           "gramerIds": [
             {
               "id": "to-be-zamirler",
               "ad": "To Be (am / is / are) & Kişi Zamirleri",
+              "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
               "seviye": "A1"
             }
           ],
@@ -2720,11 +2810,16 @@
             "gorev5": "S01E17",
             "gorev11": "S01E18"
           },
-          "yapi": "Present Continuous (Şimdiki Zaman)",
+          "yapi": "Present Continuous (Şimdiki Zaman) + Soru Kelimeleri & Kelime Sırası",
           "gramerIds": [
             {
               "id": "present-continuous",
               "ad": "Present Continuous (Şimdiki Zaman)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
               "seviye": "A1"
             }
           ],
@@ -2783,11 +2878,16 @@
             "gorev5": "S01E21",
             "gorev11": "S01E22"
           },
-          "yapi": "Quantifiers (some, any, much, many, a lot of, a few, a little)",
+          "yapi": "Quantifiers (some, any, much, many, a lot of, a few, a little) + Nesne Zamirleri & Like/Would like",
           "gramerIds": [
             {
               "id": "sayilabilen-quantifiers",
               "ad": "Quantifiers (some, any, much, many, a lot of, a few, a little)",
+              "seviye": "A1"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
               "seviye": "A1"
             }
           ],
@@ -3068,11 +3168,16 @@
             "gorev5": "S01E03",
             "gorev11": "S01E04"
           },
-          "yapi": "Present Perfect (have/has + V3) & Past Simple Farkı",
+          "yapi": "Present Perfect (have/has + V3) & Past Simple Farkı + Temel Bağlaçlar & Amaç",
           "gramerIds": [
             {
               "id": "present-perfect",
               "ad": "Present Perfect (have/has + V3) & Past Simple Farkı",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
               "seviye": "A2"
             }
           ],
@@ -3100,11 +3205,16 @@
             "gorev5": "S01E05",
             "gorev11": "S01E06"
           },
-          "yapi": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites",
+          "yapi": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites + Temel Phrasal Verbs",
           "gramerIds": [
             {
               "id": "zamirler-possessives-reflexives",
               "ad": "Zamirler: Possessives (my/mine/’s), Reflexives (myself) & Indefinites",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
               "seviye": "A2"
             }
           ],
@@ -3547,11 +3657,16 @@
             "gorev5": "S01E19",
             "gorev11": "S01E20"
           },
-          "yapi": "Reported Speech (Dolaylı Anlatım)",
+          "yapi": "Reported Speech (Dolaylı Anlatım) + Aktarma Fiilleri",
           "gramerIds": [
             {
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -3677,11 +3792,16 @@
             "gorev5": "S01E05",
             "gorev11": "S01E06"
           },
-          "yapi": "Causatives (have / get something done — Ettirgen Çatı)",
+          "yapi": "Causatives (have / get something done — Ettirgen Çatı) + İleri Passive (It is said that)",
           "gramerIds": [
             {
               "id": "causatives",
               "ad": "Causatives (have / get something done — Ettirgen Çatı)",
+              "seviye": "B2"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
               "seviye": "B2"
             }
           ],
@@ -3866,12 +3986,17 @@
             "gorev5": "S01E13",
             "gorev11": "S01E14"
           },
-          "yapi": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri",
+          "yapi": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri + Emphatic do & Fronting",
           "gramerIds": [
             {
               "id": "gerund-infinitive-ileri",
               "ad": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri",
               "seviye": "B2"
+            },
+            {
+              "id": "emphasis-fronting",
+              "ad": "Vurgu: Emphatic do & Fronting (Öne Alma)",
+              "seviye": "C1"
             }
           ],
           "amac": "Gerund & Infinitive İleri: Passive, \"to + V-ing\" Tuzakları & Duyu Fiilleri konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
@@ -3929,12 +4054,17 @@
             "gorev5": "S01E19",
             "gorev11": "S01E20"
           },
-          "yapi": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also)",
+          "yapi": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also) + Hedging",
           "gramerIds": [
             {
               "id": "paired-conjunctions",
               "ad": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also)",
               "seviye": "B2"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
+              "seviye": "C1"
             }
           ],
           "amac": "Eşli Bağlaçlar (both...and, either...or, neither...nor, not only...but also) konusunu bu haftanın okuma, yazma ve konuşma işleriyle birlikte oturtursun.",
@@ -4026,11 +4156,16 @@
             "gorev5": "S01E25",
             "gorev11": "S01E26"
           },
-          "yapi": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
+          "yapi": "Inversion (Devrik Vurgu: Never have I..., Not only did...) + İleri Zıtlık Yapıları",
           "gramerIds": [
             {
               "id": "inversion",
               "ad": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
+              "seviye": "C1"
+            },
+            {
+              "id": "ileri-odunleme-concession",
+              "ad": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
               "seviye": "C1"
             }
           ],
@@ -4057,11 +4192,16 @@
             "gorev5": "S01E27",
             "gorev11": "S01E28"
           },
-          "yapi": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+          "yapi": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is) + Ellipsis & Substitution",
           "gramerIds": [
             {
               "id": "cleft-sentences",
               "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            },
+            {
+              "id": "ellipsis-substitution",
+              "ad": "Ellipsis & Substitution (so, do so, one, to)",
               "seviye": "C1"
             }
           ],
@@ -4305,7 +4445,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "To Be (am/is/are) & Kişi Zamirleri",
+          "yapi": "To Be (am/is/are) & Kişi Zamirleri + Çoğul İsimler & Have got",
           "baglama": "and, or",
           "aktarim": "am/is/are atlama (\"I student\" hatası)",
           "yazi": "60 kelime: Kendini ve aileni tanıtma",
@@ -4318,6 +4458,11 @@
             {
               "id": "to-be-zamirler",
               "ad": "To Be (am / is / are) & Kişi Zamirleri",
+              "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
               "seviye": "A1"
             }
           ],
@@ -4336,7 +4481,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "Present Simple (olumlu, olumsuz, soru)",
+          "yapi": "Present Simple (olumlu, olumsuz, soru) + Soru Kelimeleri & Kelime Sırası",
           "baglama": "and, but, every day",
           "aktarim": "do/does atlama ve he/she/it -s eki",
           "yazi": "75 kelime: Tipik bir günüm",
@@ -4349,6 +4494,11 @@
             {
               "id": "present-simple",
               "ad": "Present Simple (Geniş Zaman)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
               "seviye": "A1"
             }
           ],
@@ -4439,7 +4589,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "There is/are, Emirler, Question Tags & Demonstratives",
+          "yapi": "There is/are, Emirler, Question Tags & Demonstratives + Nesne Zamirleri & Like/Would like",
           "baglama": "first, next, near",
           "aktarim": "There is vs It is karışıklığı",
           "yazi": "95 kelime: Yaşadığım mahalle ve yol tarifi",
@@ -4457,6 +4607,11 @@
             {
               "id": "demonstratives-one-ones",
               "ad": "İşaret Sıfatları (this, that, these, those) & one / ones",
+              "seviye": "A1"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
               "seviye": "A1"
             }
           ],
@@ -4578,7 +4733,7 @@
             "CD3"
           ],
           "candoMetin": "CD4, CD3",
-          "yapi": "Gelecek Zamanlar: will vs going to vs Present Continuous",
+          "yapi": "Gelecek Zamanlar: will vs going to vs Present Continuous + Temel Bağlaçlar & Amaç",
           "baglama": "because, so, this weekend",
           "aktarim": "her gelecek cümlede will kullanma",
           "yazi": "120 kelime: Hafta sonu davet e-postası",
@@ -4591,6 +4746,11 @@
             {
               "id": "future-forms",
               "ad": "Gelecek Zamanlar: will vs going to vs Present Continuous",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
               "seviye": "A2"
             }
           ],
@@ -4646,7 +4806,7 @@
             "CD3"
           ],
           "candoMetin": "CD1, CD3",
-          "yapi": "Present Perfect (have/has + V3) & Past Simple Farkı",
+          "yapi": "Present Perfect (have/has + V3) & Past Simple Farkı + Temel Phrasal Verbs",
           "baglama": "ever, never, already, yet",
           "aktarim": "belirli geçmiş zamanda Present Perfect kullanma",
           "yazi": "130 kelime: Arkadaşa son haberler e-postası",
@@ -4659,6 +4819,11 @@
             {
               "id": "present-perfect",
               "ad": "Present Perfect (have/has + V3) & Past Simple Farkı",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
               "seviye": "A2"
             }
           ],
@@ -4911,7 +5076,7 @@
             "CD3"
           ],
           "candoMetin": "CD2, CD3",
-          "yapi": "Reported Speech (Dolaylı Anlatım) — B2 Giriş",
+          "yapi": "Reported Speech (Dolaylı Anlatım) — B2 Giriş + Aktarma Fiilleri",
           "baglama": "although, however, on the other hand",
           "aktarim": "zaman kaydırma ve say/tell farkı",
           "yazi": "190 kelime: Bir röportajı veya görüşmeyi aktarma",
@@ -4927,6 +5092,11 @@
             {
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -5019,7 +5189,7 @@
             "CD3"
           ],
           "candoMetin": "CD2, CD3",
-          "yapi": "Causatives (have/get done) & Gelişmiş Karşılaştırma (The more...)",
+          "yapi": "Causatives (have/get done) & Gelişmiş Karşılaştırma (The more...) + İleri Passive (It is said that)",
           "baglama": "whereas, while, the more... the more...",
           "aktarim": "have something done vs have someone do",
           "yazi": "215 kelime: Modern hizmetler ve tüketim alışkanlıkları",
@@ -5037,6 +5207,11 @@
             {
               "id": "gelismis-karsilastirma",
               "ad": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar)",
+              "seviye": "B2"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
               "seviye": "B2"
             }
           ],
@@ -5578,7 +5753,7 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "Inversion (Never have I..., Little did they know..., Only by...)",
+          "yapi": "Inversion (Never have I..., Little did they know..., Only by...) + Emphatic do & Fronting",
           "baglama": "seldom, rarely, under no circumstances, only then",
           "aktarim": "yardımcı fiil + özne sırası ve doğal dozaj",
           "yazi": "300 kelime: İkna edici köşe yazısı / manifesto",
@@ -5591,6 +5766,11 @@
             {
               "id": "inversion",
               "ad": "Inversion (Devrik Vurgu: Never have I..., Not only did...)",
+              "seviye": "C1"
+            },
+            {
+              "id": "emphasis-fronting",
+              "ad": "Vurgu: Emphatic do & Fronting (Öne Alma)",
               "seviye": "C1"
             }
           ],
@@ -5649,7 +5829,7 @@
             "CD4"
           ],
           "candoMetin": "CD1, CD2, CD3, CD4",
-          "yapi": "Subjunctive (suggest that he BE) & It’s high time we LEFT",
+          "yapi": "Subjunctive (suggest that he BE) & It’s high time we LEFT + İleri Passive (It is said that)",
           "baglama": "it is imperative that, be that as it may",
           "aktarim": "subjunctive yalın fiil ve resmi/diplomatik ton",
           "yazi": "ARA ÖLÇÜM (yardımsız): 300 kelime C1 akademik/eleştirel essay",
@@ -5666,6 +5846,11 @@
               "id": "subjunctive-high-time",
               "ad": "Subjunctive (suggest that he BE) & It’s high time we LEFT",
               "seviye": "C1"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
+              "seviye": "B2"
             }
           ],
           "amac": "B2 akıcılığını C1–C2 düzeyinde retorik, nüans ve üslup ustalığına taşıyorsun. Bu haftanın odağı: Subjunctive (suggest that he BE) & It’s high time we LEFT.",
@@ -5683,7 +5868,7 @@
             "CD3"
           ],
           "candoMetin": "CD3",
-          "yapi": "Zarf Cümleciği Kısaltması, So/Neither & Gelişmiş Karşılaştırma",
+          "yapi": "Zarf Cümleciği Kısaltması, So/Neither & Gelişmiş Karşılaştırma + Ellipsis & Substitution",
           "baglama": "as does, nor is it, far from being",
           "aktarim": "paralel yapı ve gereksiz tekrarı atma (ellipsis)",
           "yazi": "320 kelime: İki farklı makalenin karşılaştırmalı sentezi",
@@ -5702,6 +5887,11 @@
               "id": "gelismis-karsilastirma",
               "ad": "Gelişmiş Karşılaştırma (The more..., the more... & Katlar)",
               "seviye": "B2"
+            },
+            {
+              "id": "ellipsis-substitution",
+              "ad": "Ellipsis & Substitution (so, do so, one, to)",
+              "seviye": "C1"
             }
           ],
           "amac": "B2 akıcılığını C1–C2 düzeyinde retorik, nüans ve üslup ustalığına taşıyorsun. Bu haftanın odağı: Zarf Cümleciği Kısaltması, So/Neither & Gelişmiş Karşılaştırma.",
@@ -5720,7 +5910,7 @@
             "CD3"
           ],
           "candoMetin": "CD2, CD3",
-          "yapi": "Modals of Deduction + Reported Speech (akademik hedging ve atıf)",
+          "yapi": "Modals of Deduction + Reported Speech (akademik hedging ve atıf) + Hedging + Aktarma Fiilleri",
           "baglama": "it could be argued that, to some extent, ostensibly",
           "aktarim": "kesin/agresif ifadeleri bilimsel ölçülülüğe çekme",
           "yazi": "330 kelime: Kanıta dayalı eleştirel değerlendirme (review)",
@@ -5738,6 +5928,16 @@
             {
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
+              "seviye": "C1"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -5832,7 +6032,7 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "Gelişmiş Bağlaçlar + Inversion + Cleft Sentences (tam retorik)",
+          "yapi": "Gelişmiş Bağlaçlar + Inversion + Cleft Sentences (tam retorik) + İleri Zıtlık Yapıları",
           "baglama": "granted that, seductive though it may seem, conversely",
           "aktarim": "paragraf içi tutarlılık (cohesion) ve akış",
           "yazi": "350 kelime: Karmaşık etik/toplumsal ikilemde pozisyon makalesi",
@@ -5855,6 +6055,11 @@
             {
               "id": "cleft-sentences",
               "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            },
+            {
+              "id": "ileri-odunleme-concession",
+              "ad": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
               "seviye": "C1"
             }
           ],
@@ -6488,8 +6693,8 @@
             "CD3"
           ],
           "candoMetin": "CD2, CD3",
-          "yapi": "Gelişmiş Bağlaçlar (Although/Despite) & Wish / Would rather",
-          "yapiSifirdan": "B2 Giriş: Gelişmiş Bağlaçlar & Reported Speech",
+          "yapi": "Gelişmiş Bağlaçlar (Although/Despite) & Wish / Would rather + Hedging",
+          "yapiSifirdan": "B2 Giriş: Gelişmiş Bağlaçlar & Reported Speech + Aktarma Fiilleri",
           "baglama": "while I see your point, I’m afraid, ideally",
           "aktarim": "Türkçeden çevrilen sert itirazları yumuşatma (softening)",
           "yazi": "210 kelime: Nazik ret / kapsam değişikliği bildirimi e-postası",
@@ -6508,6 +6713,11 @@
               "id": "wish-if-only",
               "ad": "Wish / If only & Would rather",
               "seviye": "B2"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
+              "seviye": "C1"
             }
           ],
           "gramerIdsSifirdan": [
@@ -6519,6 +6729,11 @@
             {
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -6538,7 +6753,7 @@
             "CD4"
           ],
           "candoMetin": "CD2, CD4",
-          "yapi": "Eşli Bağlaçlar (not only... but also) & Cleft Sentences",
+          "yapi": "Eşli Bağlaçlar (not only... but also) & Cleft Sentences + Emphatic do & Fronting",
           "yapiSifirdan": "B2 Onarımı: Eşli Bağlaçlar, Noun Clauses, Causatives",
           "baglama": "what sets this apart is, turning now to, in short",
           "aktarim": "slayt geçişleri ve dinleyiciyi canlı tutan vurgu",
@@ -6560,6 +6775,11 @@
             {
               "id": "cleft-sentences",
               "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            },
+            {
+              "id": "emphasis-fronting",
+              "ad": "Vurgu: Emphatic do & Fronting (Öne Alma)",
               "seviye": "C1"
             }
           ],
@@ -6644,7 +6864,7 @@
             "CD3"
           ],
           "candoMetin": "CD3",
-          "yapi": "Reported Speech, Causatives & Relative Reduction",
+          "yapi": "Reported Speech, Causatives & Relative Reduction + Aktarma Fiilleri",
           "yapiSifirdan": "B2 Kapanış: Relative Reduction, Dependent Prepositions",
           "baglama": "with immediate effect, we take full responsibility, going forward",
           "aktarim": "suçlayıcı dil yerine çözüm odaklı edilgen/ettirgen dil",
@@ -6668,6 +6888,11 @@
             {
               "id": "relative-reduction",
               "ad": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -6699,8 +6924,8 @@
             "CD4"
           ],
           "candoMetin": "CD2, CD4",
-          "yapi": "Participle Clauses, Inversion & Future Perfect",
-          "yapiSifirdan": "C1 Giriş: Participle Clauses, Inversion, Cleft Sentences",
+          "yapi": "Participle Clauses, Inversion & Future Perfect + İleri Passive (It is said that)",
+          "yapiSifirdan": "C1 Giriş: Participle Clauses, Inversion, Cleft Sentences + Hedging",
           "baglama": "having evaluated, not only will this, by Q4 we will have",
           "aktarim": "uzun cümleleri yönetici özetine sıkıştırma",
           "yazi": "260 kelime: Yıllık strateji önerisi (Executive Proposal)",
@@ -6724,6 +6949,11 @@
               "id": "future-perfect-continuous",
               "ad": "Future Continuous & Future Perfect (will be V-ing / will have V3)",
               "seviye": "C1"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
+              "seviye": "B2"
             }
           ],
           "gramerIdsSifirdan": [
@@ -6740,6 +6970,11 @@
             {
               "id": "cleft-sentences",
               "ad": "Cleft Sentences (Vurgu Cümleleri: It is... that / What... is)",
+              "seviye": "C1"
+            },
+            {
+              "id": "hedging-temkinli-dil",
+              "ad": "Hedging: Temkinli Anlatım (tend to, seem, may well)",
               "seviye": "C1"
             }
           ],
@@ -6908,8 +7143,8 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "Present Simple/Continuous & Question Tags (sohbeti canlı tutma)",
-          "yapiSifirdan": "A1 Hızlı Konuşma Onarımı: To Be, Present Simple, Articles, Edatlar",
+          "yapi": "Present Simple/Continuous & Question Tags (sohbeti canlı tutma) + Soru Kelimeleri & Kelime Sırası",
+          "yapiSifirdan": "A1 Hızlı Konuşma Onarımı: To Be, Present Simple, Articles, Edatlar + Soru Kelimeleri & Kelime Sırası + Nesne Zamirleri & Like/Would like",
           "baglama": "you know what I mean, basically, to be honest",
           "aktarim": "Türkçeden çevirirken uzun sessizlik (düşünme kalıbı kullan)",
           "yazi": "Kısa sesli günlük özeti (5 cümle)",
@@ -6927,6 +7162,11 @@
             {
               "id": "there-is-imperatives-tags",
               "ad": "There is / There are, Emirler & Question Tags (Değil mi?)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
               "seviye": "A1"
             }
           ],
@@ -6949,6 +7189,16 @@
             {
               "id": "edatlar-yer-zaman",
               "ad": "Yer ve Zaman Edatları (in / on / at)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
+              "seviye": "A1"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
               "seviye": "A1"
             }
           ],
@@ -7139,7 +7389,7 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "Conditionals 0-1-2 & Gelişmiş Bağlaçlar (However/Although)",
+          "yapi": "Conditionals 0-1-2 & Gelişmiş Bağlaçlar (However/Although) + İleri Zıtlık Yapıları",
           "yapiSifirdan": "B1/B2 Onarımı: Gerund/Infinitive, Gelişmiş Bağlaçlar",
           "baglama": "I see where you’re coming from, on the flip side",
           "aktarim": "tekdüze \"I think\" tekrarından kurtulma",
@@ -7159,6 +7409,11 @@
               "id": "baglaclar-linkers",
               "ad": "Bağlaçlar (Although, Despite, However, Unless, Whereas)",
               "seviye": "B2"
+            },
+            {
+              "id": "ileri-odunleme-concession",
+              "ad": "İleri Zıtlık: However + sıfat, Much as, Try as... might",
+              "seviye": "C1"
             }
           ],
           "gramerIdsSifirdan": [
@@ -7189,8 +7444,8 @@
             "CD2"
           ],
           "candoMetin": "CD1, CD2",
-          "yapi": "Dependent Prepositions & Phrasal Verbs + Reported Speech",
-          "yapiSifirdan": "B2 Onarımı: Reported Speech & Phrasal Verbs",
+          "yapi": "Dependent Prepositions & Phrasal Verbs + Reported Speech + Aktarma Fiilleri",
+          "yapiSifirdan": "B2 Onarımı: Reported Speech & Phrasal Verbs + Aktarma Fiilleri",
           "baglama": "figure out, end up, come across, make sense",
           "aktarim": "kitabi fiiller yerine konuşma dilinin phrasal verb’leri",
           "yazi": "Günlük 6 phrasal verb ile mini diyalog",
@@ -7209,6 +7464,11 @@
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
               "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
+              "seviye": "B2"
             }
           ],
           "gramerIdsSifirdan": [
@@ -7220,6 +7480,11 @@
             {
               "id": "dependent-prepositions-phrasals",
               "ad": "Kalıp Edatlar (Dependent Prepositions) & Phrasal Verbs Mantığı",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -7341,7 +7606,7 @@
         {
           "ay": "Sonraki Adım",
           "baslik": "Orta Seviye Boost (B1 → C1 · 3 Ay)",
-          "yapilar": "Tüm 48 gramer konusu + C1 yazma/okuma derinliği",
+          "yapilar": "Tüm 59 gramer konusu + C1 yazma/okuma derinliği",
           "baglama": "Akademik ve doğal bağlaçlar",
           "hedef": "Kazanılan konuşma akıcılığını tam C1 seviyesine taşımak."
         }
@@ -7617,7 +7882,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "This is a pencil / These are books",
+          "yapi": "This is a pencil / These are books + Çoğul İsimler & Have got",
           "baglama": "and",
           "aktarim": "this / these (tekil / çoğul)",
           "yazi": "Okul çantamda ne var? çiz-yaz",
@@ -7630,6 +7895,11 @@
             {
               "id": "demonstratives-one-ones",
               "ad": "İşaret Sıfatları (this, that, these, those) & one / ones",
+              "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
               "seviye": "A1"
             }
           ],
@@ -7684,7 +7954,7 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "I like apples / I don’t like... (Present Simple giriş)",
+          "yapi": "I like apples / I don’t like... (Present Simple giriş) + Nesne Zamirleri & Like/Would like",
           "baglama": "and, but",
           "aktarim": "I like / I don’t like kalıbı",
           "yazi": "Sevdiğim ve sevmediğim 4 yemek",
@@ -7697,6 +7967,11 @@
             {
               "id": "present-simple",
               "ad": "Present Simple (Geniş Zaman)",
+              "seviye": "A1"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
               "seviye": "A1"
             }
           ],
@@ -8073,7 +8348,7 @@
             "CD3"
           ],
           "candoMetin": "CD3",
-          "yapi": "Do you like...? / Does he play...? / Where is...?",
+          "yapi": "Do you like...? / Does he play...? / Where is...? + Soru Kelimeleri & Kelime Sırası",
           "baglama": "and, or",
           "aktarim": "Do you / Does he soru başlangıcı",
           "yazi": "Arkadaşıma 5 meraklı soru yazma",
@@ -8089,6 +8364,11 @@
             {
               "id": "present-simple",
               "ad": "Present Simple (Geniş Zaman)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
               "seviye": "A1"
             }
           ],
@@ -8456,7 +8736,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "To Be & Present Simple (sıklık zarfları)",
+          "yapi": "To Be & Present Simple (sıklık zarfları) + Soru Kelimeleri & Kelime Sırası",
           "baglama": "and, but, always, usually",
           "aktarim": "do/does ve he/she/it -s eki",
           "yazi": "70 kelime: Okul günüm ve favori derslerim",
@@ -8474,6 +8754,11 @@
             {
               "id": "present-simple",
               "ad": "Present Simple (Geniş Zaman)",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
               "seviye": "A1"
             }
           ],
@@ -8523,7 +8808,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "Articles (a/an/the) & Yer/Zaman Edatları (in/on/at)",
+          "yapi": "Articles (a/an/the) & Yer/Zaman Edatları (in/on/at) + Çoğul İsimler & Have got",
           "baglama": "at, on, in",
           "aktarim": "at night / on Monday / in July",
           "yazi": "80 kelime: Odam ve yaşadığım şehir",
@@ -8541,6 +8826,11 @@
             {
               "id": "edatlar-yer-zaman",
               "ad": "Yer ve Zaman Edatları (in / on / at)",
+              "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
               "seviye": "A1"
             }
           ],
@@ -8667,7 +8957,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "Past Simple (düzenli ve düzensiz fiiller)",
+          "yapi": "Past Simple (düzenli ve düzensiz fiiller) + Nesne Zamirleri & Like/Would like",
           "baglama": "first, then, after that, finally",
           "aktarim": "did + yalın fiil (\"Did you go?\")",
           "yazi": "100 kelime: Geçen tatilde ne yaptım?",
@@ -8681,6 +8971,11 @@
               "id": "past-simple",
               "ad": "Past Simple (Geçmiş Zaman)",
               "seviye": "A2"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
+              "seviye": "A1"
             }
           ],
           "amac": "Okul İngilizcesini gerçek hayata taşıyoruz! Bu hafta Past Simple (düzenli ve düzensiz fiiller) konusunu kısa okuma, video, yazma ve konuşmayla kalıcı hale getiriyorsun.",
@@ -8729,7 +9024,7 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+          "yapi": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring) + Temel Bağlaçlar & Amaç",
           "baglama": "because, so, really",
           "aktarim": "I was excited vs The movie was exciting",
           "yazi": "110 kelime: En sevdiğim film veya oyun incelemesi",
@@ -8742,6 +9037,11 @@
             {
               "id": "sifati-zarfi-ed-ing",
               "ad": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
               "seviye": "A2"
             }
           ],
@@ -8959,7 +9259,7 @@
             "CD1"
           ],
           "candoMetin": "CD1",
-          "yapi": "Used to / Be used to / Get used to",
+          "yapi": "Used to / Be used to / Get used to + Temel Phrasal Verbs",
           "baglama": "in the past, nowadays, but now",
           "aktarim": "used to + V1 (geçmiş alışkanlık)",
           "yazi": "135 kelime: İlkokuldan ortaokula neler değişti?",
@@ -8973,6 +9273,11 @@
               "id": "used-to-would",
               "ad": "Used to / Be used to / Get used to",
               "seviye": "B1"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
+              "seviye": "A2"
             }
           ],
           "amac": "Okul İngilizcesini gerçek hayata taşıyoruz! Bu hafta Used to / Be used to / Get used to konusunu kısa okuma, video, yazma ve konuşmayla kalıcı hale getiriyorsun.",
@@ -9398,7 +9703,7 @@
           ],
           "candoMetin": "CD1",
           "yapi": "Present Simple/Continuous & Articles",
-          "yapiSifirdan": "A1 Hızlı Temel: To Be, Present Simple/Cont, Articles, Edatlar",
+          "yapiSifirdan": "A1 Hızlı Temel: To Be, Present Simple/Cont, Articles, Edatlar + Çoğul İsimler & Have got + Soru Kelimeleri & Kelime Sırası",
           "baglama": "and, but, whereas",
           "aktarim": "a/an/the, in/on/at ve 3. tekil -s",
           "yazi": "120 kelime: Akademik/kişisel ilgi alanlarım ve hedeflerim",
@@ -9449,6 +9754,16 @@
               "id": "edatlar-yer-zaman",
               "ad": "Yer ve Zaman Edatları (in / on / at)",
               "seviye": "A1"
+            },
+            {
+              "id": "cogul-isimler-have-got",
+              "ad": "Çoğul İsimler & Have got / Has got",
+              "seviye": "A1"
+            },
+            {
+              "id": "soru-kelimeleri-kelime-sirasi",
+              "ad": "Soru Kelimeleri & Temel Kelime Sırası",
+              "seviye": "A1"
             }
           ],
           "amac": "Lise çağında hem okul/üniversite sınav temellerini hem de gerçek hayatta akıcı İngilizceyi birlikte kuruyoruz. Haftanın odağı: Temel zaman onarımı & kendini akademik tanıtma.",
@@ -9467,7 +9782,7 @@
           ],
           "candoMetin": "CD1",
           "yapi": "Past Simple & Past Continuous (When/While)",
-          "yapiSifirdan": "A1/A2 Onarım: Quantifiers, Question Tags, Past Simple, Past Continuous",
+          "yapiSifirdan": "A1/A2 Onarım: Quantifiers, Question Tags, Past Simple, Past Continuous + Nesne Zamirleri & Like/Would like",
           "baglama": "when, while, eventually",
           "aktarim": "düzensiz fiiller ve arka plan/olay ayrımı",
           "yazi": "130 kelime: Bana çok şey öğreten bir deneyim",
@@ -9508,6 +9823,11 @@
               "id": "past-continuous",
               "ad": "Past Continuous & When / While",
               "seviye": "A2"
+            },
+            {
+              "id": "nesne-zamirleri-like-would-like",
+              "ad": "Nesne Zamirleri & Like / Would like",
+              "seviye": "A1"
             }
           ],
           "amac": "Lise çağında hem okul/üniversite sınav temellerini hem de gerçek hayatta akıcı İngilizceyi birlikte kuruyoruz. Haftanın odağı: Geçmiş anlatım & zaman örgüsü.",
@@ -9525,8 +9845,8 @@
             "CD4"
           ],
           "candoMetin": "CD4",
-          "yapi": "Present Perfect vs Past Simple & Future Forms",
-          "yapiSifirdan": "A2 Onarım: Present Perfect, Future Forms, Demonstratives",
+          "yapi": "Present Perfect vs Past Simple & Future Forms + Temel Phrasal Verbs",
+          "yapiSifirdan": "A2 Onarım: Present Perfect, Future Forms, Demonstratives + Temel Phrasal Verbs",
           "baglama": "since, for, in order to",
           "aktarim": "will/going to ve Present Perfect zaman farkı",
           "yazi": "140 kelime: Üniversite ve gelecek 5 yıl hedeflerim",
@@ -9545,6 +9865,11 @@
               "id": "future-forms",
               "ad": "Gelecek Zamanlar: will vs going to vs Present Continuous",
               "seviye": "A2"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
+              "seviye": "A2"
             }
           ],
           "gramerIdsSifirdan": [
@@ -9562,6 +9887,11 @@
               "id": "demonstratives-one-ones",
               "ad": "İşaret Sıfatları (this, that, these, those) & one / ones",
               "seviye": "A1"
+            },
+            {
+              "id": "temel-phrasal-verbs",
+              "ad": "Temel Phrasal Verbs (get up, turn on, look for)",
+              "seviye": "A2"
             }
           ],
           "amac": "Lise çağında hem okul/üniversite sınav temellerini hem de gerçek hayatta akıcı İngilizceyi birlikte kuruyoruz. Haftanın odağı: Deneyimler, gelecek planları & kariyer vizyonu.",
@@ -9579,8 +9909,8 @@
             "CD2"
           ],
           "candoMetin": "CD2",
-          "yapi": "Comparatives/Superlatives, Temel Modals & Sıfat-Zarf",
-          "yapiSifirdan": "A2 Kapanış: Comparatives, Temel Modals, Possessives, Sıfat-Zarf",
+          "yapi": "Comparatives/Superlatives, Temel Modals & Sıfat-Zarf + Temel Bağlaçlar & Amaç",
+          "yapiSifirdan": "A2 Kapanış: Comparatives, Temel Modals, Possessives, Sıfat-Zarf + Temel Bağlaçlar & Amaç",
           "baglama": "compared to, in my view, for instance",
           "aktarim": "bored/boring, mustn’t vs don’t have to",
           "yazi": "150 kelime: Online eğitim mi yüz yüze eğitim mi? (karşılaştırma)",
@@ -9604,6 +9934,11 @@
               "id": "sifati-zarfi-ed-ing",
               "ad": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
               "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
+              "seviye": "A2"
             }
           ],
           "gramerIdsSifirdan": [
@@ -9625,6 +9960,11 @@
             {
               "id": "sifati-zarfi-ed-ing",
               "ad": "Sıfat vs Zarf & -ed / -ing Sıfatlar (bored vs boring)",
+              "seviye": "A2"
+            },
+            {
+              "id": "temel-baglaclar-amac",
+              "ad": "Temel Bağlaçlar & Amaç (and, but, so, because, to)",
               "seviye": "A2"
             }
           ],
@@ -9933,7 +10273,7 @@
             "CD3"
           ],
           "candoMetin": "CD1, CD3",
-          "yapi": "Reported Speech (Dolaylı Anlatım)",
+          "yapi": "Reported Speech (Dolaylı Anlatım) + Aktarma Fiilleri",
           "baglama": "according to, stated that, claimed that",
           "aktarim": "aktarım fiilleri (explain, warn, suggest)",
           "yazi": "195 kelime: Bir konuşma/makalenin objektif özeti",
@@ -9946,6 +10286,11 @@
             {
               "id": "reported-speech",
               "ad": "Reported Speech (Dolaylı Anlatım)",
+              "seviye": "B2"
+            },
+            {
+              "id": "reporting-verbs",
+              "ad": "Aktarma Fiilleri (suggest, deny, warn, accuse)",
               "seviye": "B2"
             }
           ],
@@ -10176,7 +10521,7 @@
             "CD3"
           ],
           "candoMetin": "CD3",
-          "yapi": "Relative Clause Reduction (V-ing / V3)",
+          "yapi": "Relative Clause Reduction (V-ing / V3) + İleri Passive (It is said that)",
           "baglama": "which leads to, resulting in, based on",
           "aktarim": "aktif kısaltma (V-ing) vs pasif kısaltma (V3)",
           "yazi": "235 kelime: Bir araştırma konusunun yoğun özeti",
@@ -10189,6 +10534,11 @@
             {
               "id": "relative-reduction",
               "ad": "Relative Clause Reduction (Sıfat Cümleciği Kısaltması)",
+              "seviye": "B2"
+            },
+            {
+              "id": "passive-ileri-raporlama",
+              "ad": "İleri Passive: It is said that... / He is said to...",
               "seviye": "B2"
             }
           ],

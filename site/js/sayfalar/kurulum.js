@@ -24,7 +24,7 @@ export const HEDEF_SECENEKLERI = [
   { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1–A2 · 6 ayda bağımsız B2', harita: 'a1-b2' },
   { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
   { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
-  { id: 'b1-yil', ad: 'Orta seviyedeyim, bir yılda C1 hedefliyorum', alt: 'B1 · 48 hafta, haftada 1 gramer konusu', harita: 'b1-c1-12ay' },
+  { id: 'b1-yil', ad: 'Orta seviyedeyim, bir yılda C1 hedefliyorum', alt: 'B1 · 48 hafta, haftada 1–2 gramer konusu', harita: 'b1-c1-12ay' },
   { id: 'b2', ad: 'İleri seviyedeyim, ustalaşmak istiyorum', alt: 'B2+ · retorik, üslup, C1–C2', harita: 'b2-c2' },
   { id: 'is', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
   { id: 'konusma', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
@@ -214,7 +214,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
                 <span class="harita-secim-isaret" aria-hidden="true">${gramerSifirdan ? '✓' : ''}</span>
                 <div class="gramer-mod-metin">
                   <div class="gramer-mod-baslik">Sıfırdan başlat (A1 → ${kacir(seciliMeta.hedefSeviye)})</div>
-                  <div class="kucuk-yazi">Pratiğin var ama gramer temelin eksikse idealdir. Beceri görevleri seviyenden başlarken gramer A1’den eksiksiz taranır${seciliMeta.id === 'b1-c1' ? ' (48/48 konu)' : ''}.</div>
+                  <div class="kucuk-yazi">Pratiğin var ama gramer temelin eksikse idealdir. Beceri görevleri seviyenden başlarken gramer A1’den eksiksiz taranır${seciliMeta.id === 'b1-c1' ? ' (59/59 konu)' : ''}.</div>
                 </div>
               </button>
               <button type="button" role="radio" aria-checked="${!gramerSifirdan}" class="gramer-mod-secenek${!gramerSifirdan ? ' aktif' : ''}" data-gramer-mod="seviye">
