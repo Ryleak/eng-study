@@ -7,6 +7,24 @@ export const BULUT_ANAHTAR = 'eng-study-bulut-v1';
 const DOSYA_ADI = 'eng-study-sync.json';
 const API = 'https://api.github.com/gists';
 
+// GitHub API, 1 MB'ı aşan Gist dosyasının içeriğini kırpar (truncated: true); tamamı raw_url'den okunur.
+// raw_url de 10 MB'ta keser; bu yüzden 10 MB üstü hiç yazılmaz, 800 KB üstünde kullanıcı uyarılır.
+export const BOYUT_UYARI_BAYT = 800 * 1024;
+export const BOYUT_SINIR_BAYT = 10 * 1024 * 1024;
+
+export function baytBoyutu(metin) {
+  return new TextEncoder().encode(String(metin)).length;
+}
+
+function icerikHazirla(durum) {
+  const icerik = JSON.stringify(durum);
+  const bayt = baytBoyutu(icerik);
+  if (bayt > BOYUT_SINIR_BAYT) {
+    throw new Error(`Veri ${Math.round(bayt / 1024)} KB; Gist sınırını (10 MB) aşıyor. Önce JSON yedeği al.`);
+  }
+  return { icerik, bayt };
+}
+
 export function bulutAyarYukle(storage = globalThis.localStorage) {
   if (!storage) return { token: '', gistId: '' };
   try {
@@ -50,7 +68,7 @@ export async function gistOlustur(token, durum, fetchFn = globalThis.fetch) {
       description: 'eng-study kişisel çalışma senkronizasyonu (gizli)',
       public: false,
       files: {
-        [DOSYA_ADI]: { content: JSON.stringify(durum, null, 2) },
+        [DOSYA_ADI]: { content: icerikHazirla(durum).icerik },
       },
     }),
   });
@@ -68,16 +86,35 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
   if (!r.ok) throw new Error(`Gist okunamadı (HTTP ${r.status}).`);
   const data = await r.json();
   const dosya = data.files?.[DOSYA_ADI];
-  if (!dosya || !dosya.content) throw new Error(`${DOSYA_ADI} dosyası Gist içinde bulunamadı.`);
-  const parsed = JSON.parse(dosya.content);
-  return { veri: gocEt(parsed), sonGuncelleme: parsed.sonGuncelleme || data.updated_at || null };
+  if (!dosya) throw new Error(`${DOSYA_ADI} dosyası Gist içinde bulunamadı.`);
+  let icerik = dosya.content;
+  if (dosya.truncated) {
+    // Büyük dosya: API kırptı, tamamını ham adresten al. Ek başlık yok (CORS ön isteği tetiklenmesin).
+    if (!dosya.raw_url) throw new Error('Gist dosyası kırpılmış ve ham adresi yok.');
+    const ham = await fetchFn(dosya.raw_url, { method: 'GET' });
+    if (!ham.ok) throw new Error(`Gist dosyasının tamamı okunamadı (HTTP ${ham.status}).`);
+    icerik = await ham.text();
+  }
+  if (!icerik) throw new Error(`${DOSYA_ADI} dosyası boş.`);
+  let parsed;
+  try {
+    parsed = JSON.parse(icerik);
+  } catch {
+    throw new Error('Gist verisi okunamadı (JSON bozuk ya da eksik). Yerel veri korunuyor.');
+  }
+  return {
+    veri: gocEt(parsed),
+    sonGuncelleme: parsed.sonGuncelleme || data.updated_at || null,
+    bayt: baytBoyutu(icerik),
+  };
 }
 
-/** Mevcut gizli Gist'e güncel veriyi yazar (409 çakışmasında otomatik yeniden dener). */
+/** Mevcut gizli Gist'e güncel veriyi yazar (409 çakışmasında otomatik yeniden dener). Yazılan bayt sayısını döndürür. */
 export async function gistGonder(token, gistId, durum, fetchFn = globalThis.fetch) {
+  const { icerik, bayt } = icerikHazirla(durum);
   const govde = JSON.stringify({
     files: {
-      [DOSYA_ADI]: { content: JSON.stringify(durum, null, 2) },
+      [DOSYA_ADI]: { content: icerik },
     },
   });
   for (let deneme = 0; deneme < 3; deneme++) {
@@ -86,14 +123,14 @@ export async function gistGonder(token, gistId, durum, fetchFn = globalThis.fetc
       headers: basliklar(token),
       body: govde,
     });
-    if (r.ok) return true;
+    if (r.ok) return { bayt };
     if (r.status === 409 && deneme < 2) {
       await new Promise((res) => setTimeout(res, 900 * (deneme + 1)));
       continue;
     }
     throw new Error(`Gist güncellenemedi (HTTP ${r.status}).`);
   }
-  return false;
+  throw new Error('Gist güncellenemedi.');
 }
 
 /** İki durumdan hangisinin daha yeni olduğuna karar verir ('bulut' | 'yerel' | 'ayni'). */

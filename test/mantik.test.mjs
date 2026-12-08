@@ -33,7 +33,7 @@ import {
 import { aktifHaritaCoz, haritaSecimiGerekliMi, etkinHaritaId } from '../site/js/lib/haritalar.js';
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
-import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil, gistGonder, gistCek } from '../site/js/lib/bulut.js';
+import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil, gistGonder, gistCek, BOYUT_SINIR_BAYT } from '../site/js/lib/bulut.js';
 import { haftaDiziBilgisi, aktifDiziBul } from '../site/js/lib/dizi.js';
 import { dictoglossKarsilastir } from '../site/js/sayfalar/okuma.js';
 import {
@@ -349,6 +349,62 @@ test('bulut (GitHub Gist): tüm modüller (konusma, hataDefteri, haritaIlerleme,
   await gistGonder('tok', 'g1', d, sahteFetch);
   const cekilen = await gistCek('tok', 'g1', sahteFetch);
   assert.deepEqual(cekilen.veri, d);
+});
+
+test('bulut: 1 MB üstünde kırpılan Gist dosyası raw_url üzerinden tam okunur', async () => {
+  const d = bosDurum();
+  d.sonGuncelleme = '2026-12-09T10:00:00Z';
+  d.hataDefteri.push({ id: 'hd-x', kod: 'EDAT', yanlis: 'x'.repeat(2000), dogru: 'y', kaynak: 'yazma', tarih: '2026-12-09' });
+  const tam = JSON.stringify(d);
+  const istekler = [];
+  const sahteFetch = async (url, opt = {}) => {
+    istekler.push({ url, opt });
+    if (url === 'https://gist.example/raw/eng-study-sync.json') {
+      return { ok: true, status: 200, text: async () => tam };
+    }
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({
+        updated_at: '2026-12-09T10:00:00Z',
+        files: {
+          'eng-study-sync.json': {
+            truncated: true,
+            content: tam.slice(0, 500),
+            raw_url: 'https://gist.example/raw/eng-study-sync.json',
+          },
+        },
+      }),
+    };
+  };
+  const cekilen = await gistCek('tok', 'g1', sahteFetch);
+  assert.deepEqual(cekilen.veri, d);
+  assert.equal(cekilen.bayt, Buffer.byteLength(tam));
+  assert.equal(istekler.length, 2);
+  // Ham adrese token gitmez
+  assert.equal(istekler[1].opt.headers, undefined);
+});
+
+test('bulut: bozuk Gist JSON anlaşılır hata verir, sınır üstü veri hiç gönderilmez', async () => {
+  const bozuk = async () => ({
+    ok: true,
+    status: 200,
+    json: async () => ({ files: { 'eng-study-sync.json': { content: '{"sonGuncelleme":' } } }),
+  });
+  await assert.rejects(() => gistCek('tok', 'g1', bozuk), /JSON bozuk/);
+
+  let cagrildi = false;
+  const sayac = async () => {
+    cagrildi = true;
+    return { ok: true, status: 200 };
+  };
+  const d = bosDurum();
+  d.hataDefteri.push({ id: 'buyuk', yanlis: 'a'.repeat(BOYUT_SINIR_BAYT + 1) });
+  await assert.rejects(() => gistGonder('tok', 'g1', d, sayac), /10 MB/);
+  assert.equal(cagrildi, false);
+
+  const kucuk = await gistGonder('tok', 'g1', bosDurum(), sayac);
+  assert.ok(kucuk.bayt > 0);
 });
 
 // ---- Dictogloss (Dinle-Yaz) & Dizi Seçimi ----
