@@ -3,7 +3,7 @@
 import { bugun, konum } from './lib/takvim.js';
 import { durumYukle, durumKaydet, haftaKaydiGaranti } from './lib/depo.js';
 import { aktifHaritaCoz, etkinHaritaId, haritaSecimiGerekliMi } from './lib/haritalar.js';
-import { bulutAyarYukle, gistCek, gistGonder, hangisiYeni } from './lib/bulut.js';
+import { bulutAyarYukle, gistCek, gistGonder, hangisiYeni, BOYUT_UYARI_BAYT } from './lib/bulut.js';
 import { bugunCiz } from './sayfalar/bugun.js';
 import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
@@ -143,6 +143,22 @@ async function baslat() {
     bulutDurumEl.className = `hap${sinif ? ' ' + sinif : ''}`;
   }
 
+  let boyutUyarildi = false;
+
+  // Eşitleme başarılı; veri 800 KB'ı geçtiyse rozeti uyarıya çevir ve oturumda bir kez bildir.
+  function bulutTamam(bayt) {
+    if (bayt > BOYUT_UYARI_BAYT) {
+      const kb = Math.round(bayt / 1024);
+      bulutRozet(`☁ Eşitlendi · ${kb} KB`, 'warn');
+      if (!boyutUyarildi) {
+        boyutUyarildi = true;
+        bildir(`Bulut verisi büyüdü (${kb} KB). Ayarlar ve Yedek sayfasından yedek indirmeni öneririm.`);
+      }
+      return;
+    }
+    bulutRozet('☁ Eşitlendi', 'ok');
+  }
+
   async function guvenliGonder(token, gistId) {
     if (bulutMesgul) {
       tekrarGonder = true;
@@ -150,8 +166,8 @@ async function baslat() {
     }
     bulutMesgul = true;
     try {
-      await gistGonder(token, gistId, durum);
-      bulutRozet('☁ Eşitlendi', 'ok');
+      const { bayt } = await gistGonder(token, gistId, durum);
+      bulutTamam(bayt);
     } catch {
       bulutRozet('☁ Hata', 'err');
     } finally {
@@ -182,11 +198,11 @@ async function baslat() {
         durumKaydet(durum);
         temaUygula(durum.ayar.tema);
         rotaCiz();
-        bulutRozet('☁ Eşitlendi', 'ok');
+        bulutTamam(bulut.bayt);
         if (!sessiz) bildir('Buluttan güncel veriler çekildi');
       } else {
-        await gistGonder(token, gistId, durum);
-        bulutRozet('☁ Eşitlendi', 'ok');
+        const { bayt } = await gistGonder(token, gistId, durum);
+        bulutTamam(bayt);
         if (!sessiz) bildir('Bulutla eşitlendi');
       }
     } catch (err) {
