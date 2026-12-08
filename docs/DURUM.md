@@ -7,6 +7,8 @@
 
 ## Son yapılanlar
 
+- 2026-12-08 (Faz 2, Bugün = yalnız bugün): Bugün sayfasının en üstüne gün şeridi geldi; bugün seçili açılır ve altında yalnız o günün görevleri (bugünse önceki günlerden kalanlar "Pzt’den kaldı" etiketiyle) durur. Başka güne tıklanınca o günün görevleri açılır, "Bugüne dön" geri getirir; seçim görev işaretlenince korunur. Program başlamadan Hafta 0 şeridinde bugünün haftagünü seçilir (önceden 6 görevin hepsi alt alta geliyordu). Alttaki "7 günlük akış" kartı kaldırıldı. `sw.js` `eng-study-v54`.
+
 - 2026-12-08 (Faz 2, site içi çalışma kararı — ADR-0015):
   - Kullanıcı kararı: her görev sitenin içinde biter. Yapay zekâ ürün adı ve bağlantısı, "oradan kopyala, buraya yapıştır" akışı ve başka yerden bilgi isteyen belirsiz adım kaldırıldı. Karar ADR-0015'e, CLAUDE.md değişmez 9'a ve belleğe yazıldı; `test/icerik.test.mjs` bunu her push'ta denetler.
   - Hafta 0 çekirdek anlatı: konu sitede **Konuyu göster** düğmesiyle o an çekilir (`plan.json` `hafta0.olcumKonulari`, 12 anlatı konusu). Görev kutularında kelime sayacı; konuşma kutularında mikrofonla dikte (`site/js/lib/mikrofon.js`, ses kaydı tutulmaz).
