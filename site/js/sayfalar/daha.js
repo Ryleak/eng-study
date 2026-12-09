@@ -5,7 +5,7 @@
 import { katla, girisEkrani, geriSerit } from '../lib/ekran.js';
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { odakHataHesapla } from '../lib/srs.js';
-import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, gistOlustur } from '../lib/bulut.js';
+import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, bulutTabanKaydet, bulutTabanSil, gistOlustur } from '../lib/bulut.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
 import { tumDiziler, aktifDiziBul, haftaDiziBilgisi } from '../lib/dizi.js';
@@ -23,7 +23,7 @@ export function dahaCiz(kok) {
     ['#konusma', '🎙️ Konuşma Stüdyosu (4 Modül)', 'Gölgeleme (Shadowing) (4 adım & A/B ses kıyası), Refleks & Sözlü Çeviri sprinti, Türkçeye özel 10 Telaffuz grubu ve 4/3/2 Akıcılık analizi.'],
     ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', 'Restoran, kafe, havaalanı, otel, alışveriş, doktor, tanışma ve sosyal senaryolar — anlık kalıp arama ve sesli rol yapma.'],
     ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
-    ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'En sık kullanılan 60 phrasal verb, 24 eşdizim/deyim, Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
+    ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'A1–C2 arası seviyeli phrasal verb, eşdizim ve deyimler; Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
     ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma turu.'],
     ['#konu', '🎲 Rastgele Konu & Doğaçlama', 'Rastgele konu çek, 30 sn düşün; ister 1-2-2 / 4-3-2 zamanlayıcıyla konuş ister 5 dk hızlı paragraf yaz.'],
     ['#okuma', '📖 Okuma Parçaları (A1–C1)', '160 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
@@ -1115,9 +1115,12 @@ export function ayarlarCiz(kok, baglam) {
       return;
     }
     try {
+      // Önceki bağlantının tabanı yeni Gist için geçersiz: ilk eşitleme iki taraflı birleşimle yapılır.
+      bulutTabanSil();
       if (!gistId) {
         bildir('Gizli eşitleme alanı oluşturuluyor…');
         gistId = await gistOlustur(token, baglam.durum);
+        bulutTabanKaydet(baglam.durum);
       }
       bulutAyarKaydet({ token, gistId });
       await bulutEsitle(false);

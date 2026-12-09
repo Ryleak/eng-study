@@ -1,9 +1,18 @@
 // Ana uygulama kabuğu: veri yükleme, yönlendirme, durum yönetimi, tema ve kopyalama.
 
 import { bugun, konum } from './lib/takvim.js';
-import { durumYukle, durumKaydet, haftaKaydiGaranti } from './lib/depo.js';
+import { durumYukle, durumKaydet, haftaKaydiGaranti, gocEt } from './lib/depo.js';
 import { aktifHaritaCoz, etkinHaritaId, haritaSecimiGerekliMi } from './lib/haritalar.js';
-import { bulutAyarYukle, gistCek, gistGonder, hangisiYeni, BOYUT_UYARI_BAYT } from './lib/bulut.js';
+import {
+  bulutAyarYukle,
+  bulutTabanYukle,
+  bulutTabanKaydet,
+  gistCek,
+  gistGonder,
+  hangisiYeni,
+  BOYUT_UYARI_BAYT,
+} from './lib/bulut.js';
+import { durumBirlestir, esitMi } from './lib/birlestir.js';
 import { bugunCiz } from './sayfalar/bugun.js';
 import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
@@ -159,51 +168,48 @@ async function baslat() {
     bulutRozet('☁ Eşitlendi', 'ok');
   }
 
-  async function guvenliGonder(token, gistId) {
-    if (bulutMesgul) {
-      tekrarGonder = true;
-      return;
-    }
-    bulutMesgul = true;
-    try {
-      const { bayt } = await gistGonder(token, gistId, durum);
-      bulutTamam(bayt);
-    } catch {
-      bulutRozet('☁ Hata', 'err');
-    } finally {
-      bulutMesgul = false;
-      if (tekrarGonder) {
-        tekrarGonder = false;
-        guvenliGonder(token, gistId);
-      }
-    }
+  function duzenlemeSurerMi() {
+    const el = document.activeElement;
+    if (!el) return false;
+    return el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName);
   }
 
-  async function bulutEsitle(sessiz = false) {
+  // Bulutu çek, son ortak tabana göre üç yönlü birleştir, gerekirse yereli güncelle ve bulutu yaz.
+  // Hiçbir yol buluta körlemesine yazmaz: iki cihazdaki değişiklikler birbirini silmez.
+  async function esitle(sessiz = true) {
     const { token, gistId } = bulutAyarYukle();
     if (!token || !gistId) {
       bulutRozet('');
       return;
     }
-    if (bulutMesgul) return;
+    if (bulutMesgul) {
+      tekrarGonder = true;
+      return;
+    }
     bulutMesgul = true;
-    bulutRozet('☁ Eşitleniyor…', 'mavi');
+    if (!sessiz) bulutRozet('☁ Eşitleniyor…', 'mavi');
     try {
       const bulut = await gistCek(token, gistId);
-      const karar = hangisiYeni(durum.sonGuncelleme, bulut.sonGuncelleme);
-      if (karar === 'bulut') {
-        durum = bulut.veri;
-        durum.sonGuncelleme = bulut.sonGuncelleme;
+      // Bekleme sırasında yapılan yerel değişiklikler kaybolmasın: birleştirme güncel `durum` ile, eşzamanlı yapılır.
+      const yerelYeni = hangisiYeni(durum.sonGuncelleme, bulut.sonGuncelleme) !== 'bulut';
+      const birlesik = gocEt(durumBirlestir(bulutTabanYukle(), durum, bulut.veri, yerelYeni));
+      const yerelDegisti = !esitMi(birlesik, durum);
+      const bulutDegisti = !esitMi(birlesik, bulut.veri);
+      if (yerelDegisti) {
+        for (const k of Object.keys(durum)) delete durum[k];
+        Object.assign(durum, birlesik);
         _cozulmusCache = null;
         durumKaydet(durum);
         temaUygula(durum.ayar.tema);
-        rotaCiz();
-        bulutTamam(bulut.bayt);
-        if (!sessiz) bildir('Buluttan güncel veriler çekildi');
-      } else {
-        const { bayt } = await gistGonder(token, gistId, durum);
-        bulutTamam(bayt);
-        if (!sessiz) bildir('Bulutla eşitlendi');
+        if (!duzenlemeSurerMi()) rotaCiz();
+      }
+      const taban = JSON.parse(JSON.stringify(birlesik));
+      let bayt = bulut.bayt;
+      if (bulutDegisti) ({ bayt } = await gistGonder(token, gistId, taban));
+      bulutTabanKaydet(taban);
+      bulutTamam(bayt);
+      if (!sessiz) {
+        bildir(yerelDegisti ? 'Diğer cihazdaki değişiklikler birleştirildi' : 'Bulutla eşitlendi');
       }
     } catch (err) {
       bulutRozet('☁ Hata', 'err');
@@ -212,10 +218,12 @@ async function baslat() {
       bulutMesgul = false;
       if (tekrarGonder) {
         tekrarGonder = false;
-        guvenliGonder(token, gistId);
+        esitle(true);
       }
     }
   }
+
+  const bulutEsitle = (sessiz = false) => esitle(sessiz);
 
   let bulutBekleyen = false;
 
@@ -227,7 +235,7 @@ async function baslat() {
     clearTimeout(bulutZamanlayici);
     bulutZamanlayici = setTimeout(() => {
       bulutBekleyen = false;
-      guvenliGonder(token, gistId);
+      esitle(true);
     }, 1800);
   }
 
@@ -238,7 +246,7 @@ async function baslat() {
     if (!token || !gistId) return;
     clearTimeout(bulutZamanlayici);
     bulutBekleyen = false;
-    guvenliGonder(token, gistId);
+    esitle(true);
   }
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') bulutHemenGonder();
