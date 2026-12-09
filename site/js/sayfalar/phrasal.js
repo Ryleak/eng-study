@@ -8,6 +8,7 @@ import { filtreKutusu } from '../lib/filtreKutu.js';
 import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
+import { haftaSeti } from '../lib/phrasalHafta.js';
 
 const ttsDestekli = () =>
   typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
@@ -76,13 +77,91 @@ const DUZENSIZ_FIIL = {
   settle: ['settle', 'settles', 'settled', 'settling'],
   move: ['move', 'moves', 'moved', 'moving'],
   use: ['use', 'uses', 'used', 'using'],
+  wake: ['wake', 'wakes', 'woke', 'woken', 'waking'],
+  sit: ['sit', 'sits', 'sat', 'sitting'],
+  stand: ['stand', 'stands', 'stood', 'standing'],
+  write: ['write', 'writes', 'wrote', 'written', 'writing'],
+  throw: ['throw', 'throws', 'threw', 'thrown', 'throwing'],
+  fall: ['fall', 'falls', 'fell', 'fallen', 'falling'],
+  wear: ['wear', 'wears', 'wore', 'worn', 'wearing'],
+  draw: ['draw', 'draws', 'drew', 'drawn', 'drawing'],
+  see: ['see', 'sees', 'saw', 'seen', 'seeing'],
+  bear: ['bear', 'bears', 'bore', 'borne', 'bearing'],
+  lay: ['lay', 'lays', 'laid', 'laying'],
+  lie: ['lie', 'lies', 'lay', 'lain', 'lying'],
+  leave: ['leave', 'leaves', 'left', 'leaving'],
+  sell: ['sell', 'sells', 'sold', 'selling'],
+  pay: ['pay', 'pays', 'paid', 'paying'],
+  think: ['think', 'thinks', 'thought', 'thinking'],
+  read: ['read', 'reads', 'reading'],
+  feel: ['feel', 'feels', 'felt', 'feeling'],
+  win: ['win', 'wins', 'won', 'winning'],
+  show: ['show', 'shows', 'showed', 'shown', 'showing'],
+  fill: ['fill', 'fills', 'filled', 'filling'],
+  grow: ['grow', 'grows', 'grew', 'grown', 'growing'],
+  eat: ['eat', 'eats', 'ate', 'eaten', 'eating'],
+  fit: ['fit', 'fits', 'fitted', 'fitting'],
+  hit: ['hit', 'hits', 'hitting'],
+  let: ['let', 'lets', 'letting'],
+  lead: ['lead', 'leads', 'led', 'leading'],
+  build: ['build', 'builds', 'built', 'building'],
+  spend: ['spend', 'spends', 'spent', 'spending'],
+  send: ['send', 'sends', 'sent', 'sending'],
+  tell: ['tell', 'tells', 'told', 'telling'],
+  begin: ['begin', 'begins', 'began', 'begun', 'beginning'],
+  beat: ['beat', 'beats', 'beaten', 'beating'],
+  drive: ['drive', 'drives', 'drove', 'driven', 'driving'],
+  buy: ['buy', 'buys', 'bought', 'buying'],
+  say: ['say', 'says', 'said', 'saying'],
+  do: ['do', 'does', 'did', 'done', 'doing'],
+  have: ['have', 'has', 'had', 'having'],
+  mean: ['mean', 'means', 'meant', 'meaning'],
+  stick: ['stick', 'sticks', 'stuck', 'sticking'],
+  swing: ['swing', 'swings', 'swung', 'swinging'],
+  rise: ['rise', 'rises', 'rose', 'risen', 'rising'],
+  shut: ['shut', 'shuts', 'shutting'],
+  sweep: ['sweep', 'sweeps', 'swept', 'sweeping'],
+  wind: ['wind', 'winds', 'wound', 'winding'],
+  strike: ['strike', 'strikes', 'struck', 'striking'],
+  string: ['string', 'strings', 'strung', 'stringing'],
+  wring: ['wring', 'wrings', 'wrung', 'wringing'],
+  withdraw: ['withdraw', 'withdraws', 'withdrew', 'withdrawn', 'withdrawing'],
+  undergo: ['undergo', 'undergoes', 'underwent', 'undergone', 'undergoing'],
+  bog: ['bog', 'bogs', 'bogged', 'bogging'],
+  lap: ['lap', 'laps', 'lapped', 'lapping'],
+  tot: ['tot', 'tots', 'totted', 'totting'],
+  step: ['step', 'steps', 'stepped', 'stepping'],
+  plug: ['plug', 'plugs', 'plugged', 'plugging'],
+  trim: ['trim', 'trims', 'trimmed', 'trimming'],
+  pin: ['pin', 'pins', 'pinned', 'pinning'],
+  whip: ['whip', 'whips', 'whipped', 'whipping'],
+  drum: ['drum', 'drums', 'drummed', 'drumming'],
+  hang: ['hang', 'hangs', 'hung', 'hanging'],
+  swan: ['swan', 'swans', 'swanned', 'swanning'],
+  tap: ['tap', 'taps', 'tapped', 'tapping'],
+  cram: ['cram', 'crams', 'crammed', 'cramming'],
+  weasel: ['weasel', 'weasels', 'weaselled', 'weaseled', 'weaselling'],
+  level: ['level', 'levels', 'levelled', 'leveled', 'levelling'],
+  log: ['log', 'logs', 'logged', 'logging'],
+  crop: ['crop', 'crops', 'cropped', 'cropping'],
+  stem: ['stem', 'stems', 'stemmed', 'stemming'],
+  fob: ['fob', 'fobs', 'fobbed', 'fobbing'],
+  rub: ['rub', 'rubs', 'rubbed', 'rubbing'],
+  shrug: ['shrug', 'shrugs', 'shrugged', 'shrugging'],
+  snap: ['snap', 'snaps', 'snapped', 'snapping'],
+  spur: ['spur', 'spurs', 'spurred', 'spurring'],
+  trot: ['trot', 'trots', 'trotted', 'trotting'],
+  dwell: ['dwell', 'dwells', 'dwelt', 'dwelled', 'dwelling'],
+  ride: ['ride', 'rides', 'rode', 'ridden', 'riding'],
+  toe: ['toe', 'toes', 'toed', 'toeing'],
 };
 
 function fiilFormlari(fiil) {
   const f = fiil.toLowerCase();
   if (DUZENSIZ_FIIL[f]) return DUZENSIZ_FIIL[f];
   const sonE = f.endsWith('e') ? f.slice(0, -1) : f;
-  return [f, `${f}s`, `${f}es`, `${f}ed`, `${sonE}ed`, `${f}ing`, `${sonE}ing`];
+  const sonY = f.endsWith('y') ? f.slice(0, -1) : f;
+  return [f, `${f}s`, `${f}es`, `${f}ed`, `${sonE}ed`, `${sonY}ied`, `${sonY}ies`, `${f}ing`, `${sonE}ing`];
 }
 
 function regexKacir(s) {
@@ -147,7 +226,8 @@ export function phrasalCiz(kok, baglam, param) {
   const pvListe = phrasalVeri?.phrasalVerbs || [];
   const kalipListe = phrasalVeri?.kaliplar || [];
 
-  if (!['fiiller', 'kaliplar', 'quiz'].includes(param)) {
+  const haftaNo = /^hafta-\d+$/.test(param || '') ? Number(param.slice(6)) : null;
+  if (!['fiiller', 'kaliplar', 'quiz'].includes(param) && haftaNo === null) {
     const ogrenilen = Object.keys(durum.phrasal?.ogrenilen || {}).length;
     const rekor = durum.phrasal?.quizSayi ? `Rekor %${durum.phrasal.enIyiSkor || 0}` : '';
     girisEkrani(kok, {
@@ -161,7 +241,14 @@ export function phrasalCiz(kok, baglam, param) {
     });
     return;
   }
-  const sekme = param === 'fiiller' ? 'phrasal' : param;
+  const sekme = param === 'fiiller' || haftaNo !== null ? 'phrasal' : param;
+  let haftaSiniri = null;
+  let haftaSeviye = '';
+  if (haftaNo !== null) {
+    const set = haftaSeti(phrasalVeri, baglam.harita, baglam.haftalarVeri, baglam.haftaRehberi, haftaNo);
+    haftaSiniri = { pv: new Set(set.pv.map((p) => p.id)), kl: new Set(set.kl.map((k) => k.id)) };
+    haftaSeviye = set.seviye;
+  }
 
   // Phrasal filtreleri
   let pvAra = '';
@@ -198,7 +285,13 @@ export function phrasalCiz(kok, baglam, param) {
 
   const icerikKap = document.createElement('div');
 
-  geriSerit(kok, '#phrasal', 'Phrasal verbs');
+  geriSerit(kok, haftaSiniri ? '#bugun' : '#phrasal', haftaSiniri ? 'Bugün' : 'Phrasal verbs');
+  if (haftaSiniri) {
+    const b = document.createElement('section');
+    b.className = 'kart';
+    b.innerHTML = `<h1 class="sayfa-baslik">Hafta ${haftaNo}: bu haftanın kalıpları</h1><p class="alt-yazi"><strong>${kacir(haftaSeviye)}</strong> seviyesinden ${haftaSiniri.pv.size} phrasal verb ve ${haftaSiniri.kl.size} eşdizim/deyim. Her birini yüksek sesle oku, kendi cümleni kur, işine yarayanları <strong>+ Kart</strong> ile desteye ekle. Tamamını görmek için <a href="#phrasal">Phrasal verbs modülü</a>.</p>`;
+    kok.appendChild(b);
+  }
   kok.appendChild(icerikKap);
 
   function ogrenilenMi(id) {
@@ -251,7 +344,10 @@ export function phrasalCiz(kok, baglam, param) {
 
   function icerigiCiz() {
     icerikKap.innerHTML = '';
-    if (sekme === 'phrasal') phrasalSekmeCiz();
+    if (haftaSiniri) {
+      phrasalSekmeCiz();
+      kalipSekmeCiz();
+    } else if (sekme === 'phrasal') phrasalSekmeCiz();
     else if (sekme === 'kaliplar') kalipSekmeCiz();
     else quizSekmeCiz();
   }
@@ -268,7 +364,7 @@ export function phrasalCiz(kok, baglam, param) {
     icerikKap.appendChild(sayfaKap);
 
     function filtreCiz() {
-      const seviyeler = ['hepsi', 'A2', 'B1', 'B2'];
+      const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
       filtreKart.innerHTML = `
         <div class="kart-baslik">
           <div>
@@ -360,6 +456,7 @@ export function phrasalCiz(kok, baglam, param) {
       const ttsVar = ttsDestekli();
 
       const suzulen = pvListe.filter((p) => {
+        if (haftaSiniri && !haftaSiniri.pv.has(p.id)) return false;
         if (pvKok !== 'hepsi' && p.kok !== pvKok) return false;
         if (pvSeviye !== 'hepsi' && p.seviye !== pvSeviye) return false;
         if (pvTema !== 'hepsi' && p.tema !== pvTema) return false;
@@ -483,7 +580,7 @@ export function phrasalCiz(kok, baglam, param) {
     icerikKap.appendChild(sayfaKap);
 
     function filtreCiz() {
-      const seviyeler = ['hepsi', 'A2', 'B1', 'B2'];
+      const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
       filtreKart.innerHTML = `
         <div class="kart-baslik">
           <div>
@@ -552,6 +649,7 @@ export function phrasalCiz(kok, baglam, param) {
       const ttsVar = ttsDestekli();
 
       const suzulen = kalipListe.filter((k) => {
+        if (haftaSiniri && !haftaSiniri.kl.has(k.id)) return false;
         if (klTur !== 'hepsi' && k.tur !== klTur) return false;
         if (klSeviye !== 'hepsi' && k.seviye !== klSeviye) return false;
         if (klSadeceOgrenmedim && ogrenilenMi(k.id)) return false;
@@ -649,8 +747,9 @@ export function phrasalCiz(kok, baglam, param) {
   // ==================== 3. HIZLI PRATİK QUİZİ SEKMESİ ====================
   function yeniQuizUret() {
     let adaylar = pvListe;
-    if (quizHavuz === 'A2') adaylar = pvListe.filter((p) => p.seviye === 'A2');
+    if (quizHavuz === 'A1A2') adaylar = pvListe.filter((p) => p.seviye === 'A1' || p.seviye === 'A2');
     else if (quizHavuz === 'B1B2') adaylar = pvListe.filter((p) => p.seviye === 'B1' || p.seviye === 'B2');
+    else if (quizHavuz === 'C1C2') adaylar = pvListe.filter((p) => p.seviye === 'C1' || p.seviye === 'C2');
     else if (quizHavuz === 'ogrenmedim') {
       const kalan = pvListe.filter((p) => !ogrenilenMi(p.id));
       adaylar = kalan.length >= 4 ? kalan : pvListe;
@@ -706,8 +805,9 @@ export function phrasalCiz(kok, baglam, param) {
         <div class="hafta-secici">
           ${[
             ['hepsi', 'Karışık (Tümü)'],
-            ['A2', 'A2 Temel'],
-            ['B1B2', 'B1–B2 Orta/İleri'],
+            ['A1A2', 'A1–A2 Temel'],
+            ['B1B2', 'B1–B2 Orta'],
+            ['C1C2', 'C1–C2 İleri'],
             ['ogrenmedim', 'Öğrenmediklerimden'],
           ]
             .map(

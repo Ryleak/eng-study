@@ -29,6 +29,16 @@ export function tarihGoster(tarih) {
 
 /** Görev için tıklanabilir dış bağlantı / kısayol üretir (sıfır arama kuralı). */
 export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
+  const baglar = gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi, harita);
+  if (!haftaBilgi?.no) return baglar;
+  const hafta = { ad: '⚡ Bu haftanın kalıpları', url: `#phrasal/hafta-${haftaBilgi.no}`, dis: false };
+  const i = baglar.findIndex((b) => b.url === '#phrasal');
+  if (i >= 0) baglar.splice(i, 0, hafta);
+  else if (g.arac === 'kartlar' || g.id === 8) baglar.push(hafta);
+  return baglar;
+}
+
+function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
   const baglar = [];
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
@@ -455,7 +465,7 @@ function genelIstatistik(baglam, tarih) {
   const bitenKonusmaShadow = Object.values(durum.konusma?.shadowing || {}).filter((x) => x && x.tamam).length;
   const konusmaRefleksSay = (durum.konusma?.refleks?.soruSayi || 0) + (durum.konusma?.refleks?.ceviriToplam || 0);
   const konusmaSonWpm = durum.konusma?.akicilik?.[0]?.sonWpm || 0;
-  const toplamPhrasal = (baglam.phrasalVeri?.phrasalVerbs?.length || 60) + (baglam.phrasalVeri?.kaliplar?.length || 24);
+  const toplamPhrasal = (baglam.phrasalVeri?.phrasalVerbs?.length || 0) + (baglam.phrasalVeri?.kaliplar?.length || 0);
   const ogrenilenPhrasal = Object.keys(durum.phrasal?.ogrenilen || {}).length;
   const phrasalRekor = durum.phrasal?.enIyiSkor || 0;
 
@@ -562,7 +572,7 @@ function modulHubOlustur(ist) {
           <strong>⚡ Phrasal Verbs &amp; Kalıplar</strong>
           <span class="hap ${ist.ogrenilenPhrasal > 0 ? 'ok' : ''}">${ist.ogrenilenPhrasal} / ${ist.toplamPhrasal}</span>
         </div>
-        <div class="mh-alt">${ist.phrasalRekor ? `Quiz rekoru: %${ist.phrasalRekor} · ` : ''}En sık 60 phrasal verb, eşdizimler, Türkçe tuzak uyarıları ve 10 soruluk pratik quizi.</div>
+        <div class="mh-alt">${ist.phrasalRekor ? `Quiz rekoru: %${ist.phrasalRekor} · ` : ''}A1’den C2’ye ${ist.toplamPhrasal} phrasal verb, eşdizim ve deyim; Türkçe tuzak uyarıları ve 10 soruluk pratik quizi.</div>
         <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${phrasalYuzde}%"></div></div>
       </a>
       <a class="modul-hub-kart" href="#yazma">

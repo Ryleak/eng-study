@@ -181,7 +181,7 @@ export function haftaCiz(kok, baglam, param) {
           <div class="satir-btn" style="margin-top:8px">
             <a class="btn ince" href="#okuma">📖 Okuma (${kacir(rehber?.okumaSeviye || 'B1')})</a>
             <a class="btn ince" href="#kartlar">🃏 Kartlar</a>
-            ${!harita.cocukModu ? '<a class="btn ince" href="#phrasal">⚡ Phrasal</a>' : ''}
+            <a class="btn ince" href="#phrasal/hafta-${haftaBilgi.no}">⚡ Haftanın kalıpları</a>
           </div>
         </div>
       </div>
