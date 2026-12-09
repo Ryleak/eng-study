@@ -1,5 +1,5 @@
-// Baştan Sona İngilizce Gramer Modülü (A1–C1):
-// 30 konu, yalın Türkçe anlatım, formül kartları, vurgulu örnekler,
+// Baştan Sona İngilizce Gramer Modülü (A1–C2):
+// Yalın Türkçe anlatım, formül kartları, vurgulu örnekler,
 // sık yapılan hatalar (Yanlış/Doğru), konu testleri (çoktan seçmeli + boşluk doldurma)
 // ve seviye bazlı Karışık Test modu.
 
@@ -55,7 +55,7 @@ export function gramerCiz(kok, baglam, seciliId) {
     }
   }
 
-  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri' };
+  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri', C2: 'Ustalık' };
   if (seciliId !== 'hepsi' && !SEVIYELER[seciliId]) {
     const bitti = (k) => durum.gramer?.[k.id]?.okundu || durum.gramer?.[k.id]?.toplam > 0;
     const sayi = (l) => `${l.filter(bitti).length} / ${l.length} konu`;
@@ -92,11 +92,11 @@ export function gramerCiz(kok, baglam, seciliId) {
   kok.appendChild(sayfaKap);
 
   function ciz() {
-    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
+    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h1 class="sayfa-baslik">Gramer · ${seviye === 'hepsi' ? 'A1–C1' : seviye}</h1>
+          <h1 class="sayfa-baslik">Gramer · ${seviye === 'hepsi' ? 'A1–C2' : seviye}</h1>
           <p class="alt-yazi">Baştan sona bütün İngilizce gramer konuları — boğmayan yalın anlatım, vurgulu örnekler, sık yapılan hatalar ve konu testleriyle. İstediğin konuyu seç veya sırayla ilerle.</p>
         </div>
       </div>
@@ -539,7 +539,7 @@ function karmaTestCiz(kok, baglam, konular) {
   }
 
   function ciz() {
-    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
+    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     ayarKart.innerHTML = `
       <div class="kart-baslik">
         <div>

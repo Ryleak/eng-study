@@ -135,12 +135,12 @@ test('okuma.json: A1–C1 her seviyede en az 2 parça ve tüm soru/cevap anahtar
   }
 });
 
-// ---- Gramer Modülü (A1–C1) ----
+// ---- Gramer Modülü (A1–C2) ----
 const gramer = JSON.parse(oku('site/veri/gramer.json'));
 
-test('gramer.json: A1–C1 tüm seviyeler dolu, 59 konu, trickler/detaylar/tablolar ve tüm soru/cevap anahtarları doğrulanmış', () => {
-  assert.ok(gramer.konular.length >= 59, 'en az 59 gramer konusu olmalı');
-  for (const s of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+test('gramer.json: A1–C2 tüm seviyeler dolu, 82 konu, trickler/detaylar/tablolar ve tüm soru/cevap anahtarları doğrulanmış', () => {
+  assert.ok(gramer.konular.length >= 82, 'en az 82 gramer konusu olmalı');
+  for (const s of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
     assert.ok(gramer.konular.filter((k) => k.seviye === s).length >= 6, `${s} gramer konuları eksik`);
   }
   const tablolu = gramer.konular.filter((k) => k.tablo && k.tablo.sutunlar.length >= 2 && k.tablo.satirlar.length >= 3);
@@ -400,7 +400,7 @@ test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler ge�
 });
 
 // ---- Çoklu Yol Haritası Kataloğu (9 Program) ----
-test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve B1->C1 59/59 tam gramer kapsamı', () => {
+test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve tam gramer kapsamı (B1->C1 A1–C1, B2->C2 C2)', () => {
   const hv = JSON.parse(oku('site/veri/haritalar.json'));
   const gramerIdler = new Set(gramer.konular.map((k) => k.id));
   assert.equal(hv.haritalar.length, 10);
@@ -433,10 +433,14 @@ test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrul
     }
   }
 
-  // B1->C1 sıfırdan gramer modu bütün konuları eksiksiz kapsamalı
-  const b1c1 = hv.haritalar.find((h) => h.id === 'b1-c1');
-  const kapsanan = new Set(b1c1.haftalar.flatMap((hf) => (hf.gramerIdsSifirdan || []).map((g) => g.id)));
-  assert.equal(kapsanan.size, gramer.konular.length, `B1->C1 sıfırdan gramer tüm konuları kapsamalı, bulunan: ${kapsanan.size}`);
+  // B1->C1 sıfırdan gramer modu bütün A1–C1 konularını, B2->C2 bütün C2 konularını kapsamalı
+  const kapsam = (id, alan) => new Set(hv.haritalar.find((h) => h.id === id).haftalar.flatMap((hf) => (hf[alan] || []).map((g) => g.id)));
+  const b1c1 = kapsam('b1-c1', 'gramerIdsSifirdan');
+  const b2c2 = kapsam('b2-c2', 'gramerIds');
+  for (const k of gramer.konular) {
+    const kume = k.seviye === 'C2' ? b2c2 : b1c1;
+    assert.ok(kume.has(k.id), `${k.seviye} konusu yol haritasında yok: ${k.id}`);
+  }
 
   // İ1 Dört Kol dengesi: tüm özel görev şablonlarında D kolu payı %30 tavanını aşmamalı
   for (const [sablonId, sab] of Object.entries(hv.sablonlar)) {
