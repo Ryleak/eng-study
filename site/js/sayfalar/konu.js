@@ -8,6 +8,7 @@
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { girisEkrani, geriSerit } from '../lib/ekran.js';
+import { konusmaHaftaKarti } from './konusma.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -82,6 +83,7 @@ export function konuCiz(kok, baglam, param) {
         { href: '#konu/yaz', ikon: '✍️', ad: 'Hızlı paragraf yaz', alt: 'Kısa süreli yazı, sonra kendi kendini kontrol et' },
       ],
     });
+    konusmaHaftaKarti(kok, baglam);
     return;
   }
 
@@ -124,7 +126,9 @@ export function konuCiz(kok, baglam, param) {
     return secHavuz[Math.floor(Math.random() * secHavuz.length)];
   }
 
-  let aktifKonu = rastgeleSec();
+  // #konu/konus/<id>: haftalık setten gelen bağlantı o konuyu açar
+  const istenenId = typeof location !== 'undefined' ? location.hash.split('/')[2] : null;
+  let aktifKonu = konular.find((k) => k.id === istenenId) || rastgeleSec();
 
   const filtreKart = document.createElement('section');
   filtreKart.className = 'kart';
@@ -169,7 +173,7 @@ export function konuCiz(kok, baglam, param) {
     const kd = garantiKonuDurum();
     const gecmis = kd.gecmis || [];
 
-    const seviyeler = ['hepsi', 'A2', 'B1', 'B2', 'C1'];
+    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>

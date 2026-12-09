@@ -323,6 +323,7 @@ function haftaBolumu(kok, baglam, no, etiket) {
   `;
   const iz = document.createElement('div');
   iz.className = 'yol-izgara';
+  iz.style.marginTop = '14px';
   for (const p of set.parcalar) iz.appendChild(parcaKarti(p, durum.okuma?.[p.id]));
   bolum.appendChild(iz);
   kok.appendChild(bolum);

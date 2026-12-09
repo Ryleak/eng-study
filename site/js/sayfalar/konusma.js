@@ -11,6 +11,9 @@ import { filtreKutusu } from '../lib/filtreKutu.js';
 import { girisEkrani, geriSerit } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
+import { konum } from '../lib/takvim.js';
+import { haftaKonusmaSeti } from '../lib/konusmaHafta.js';
+import { haftaDinlemeSeti } from '../lib/dinlemeHafta.js';
 import {
   kelimeSay,
   wpmHesapla,
@@ -470,8 +473,67 @@ function tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri) {
   return [...studyo, ...gunluk, ...isListe];
 }
 
+/** Haftanın konuşma seti kartı (konuşma stüdyosu ve rastgele konu girişinde ortak). */
+export function konusmaHaftaKarti(kok, baglam, haftaNo = null, etiket = 'h2') {
+  const { konularVeri, konusmaVeri, harita, haftalarVeri, haftaRehberi, durum } = baglam;
+  let no = haftaNo;
+  if (!no) {
+    const k = konum(baglam.plan, baglam.bugunTarih(), durum.ayar);
+    no = k.durum === 'bitti' ? baglam.plan.pilot.sonHafta : Math.max(1, k.planHaftasi);
+  }
+  const set = haftaKonusmaSeti(konularVeri, konusmaVeri, harita, haftalarVeri, haftaRehberi, no);
+  const kd = durum.konusma || {};
+  const dinleme = haftaDinlemeSeti(konusmaVeri, harita, haftalarVeri, haftaRehberi, no);
+  const ogeler = [
+    ...dinleme.kayitlar.map((x) => ({
+      href: `#konusma/shadowing/${x.id}`, tur: 'Dinle ve tekrar et', seviye: x.seviye, baslik: x.baslik, alt: x.trBaslik,
+      bitti: !!kd.shadowing?.[x.id]?.tamam,
+    })),
+    ...set.konular.map((x) => ({
+      href: `#konu/konus/${x.id}`, tur: 'Doğaçlama konu', seviye: x.seviye, baslik: x.baslik, alt: x.tr,
+      bitti: (durum.konular?.gecmis || []).some((g) => g.konuId === x.id),
+    })),
+    ...set.akicilik.map((x) => ({
+      href: `#konusma/akicilik/${x.id}`, tur: '4/3/2 konusu', seviye: x.seviye, baslik: x.baslik, alt: x.trBaslik,
+      bitti: (kd.akicilik || []).some((a) => a.konu === x.trBaslik || a.konu === x.baslik),
+    })),
+    ...set.telaffuz.map((x) => ({
+      href: `#konusma/telaffuz/${x.id}`, tur: 'Telaffuz', seviye: x.seviye, baslik: x.baslik,
+      alt: x.ciftler.slice(0, 2).map((c) => `${c.a} / ${c.b}`).join(' · '),
+      bitti: !!kd.telaffuz?.[x.id],
+    })),
+  ];
+  if (!ogeler.length) return;
+  const bolum = document.createElement('section');
+  bolum.className = 'kart';
+  bolum.innerHTML = `
+    <${etiket} class="sayfa-baslik">Hafta ${no}: bu haftanın konuşma ve dinleme seti</${etiket}>
+    <p class="alt-yazi"><strong>${kacir(set.seviye)}</strong> seviyesine göre ${ogeler.length} çalışma seçildi; ${ogeler.filter((o) => o.bitti).length} tanesini yaptın. Önce kayıtları dinleyip tekrar et ve telaffuz çiftlerini çalış, sonra konulardan birini sesli anlat, en son 4/3/2 ile hızlan.</p>
+    <div class="yol-izgara" style="margin-top:14px">
+      ${ogeler
+        .map(
+          (o) => `
+        <a class="yol-kart${o.bitti ? ' simdi' : ''}" href="${kacir(o.href)}">
+          <div class="yol-ust">
+            <span class="yol-no">${kacir(o.seviye)}</span>
+            <span class="kucuk-yazi">${kacir(o.tur)}</span>
+          </div>
+          <div class="yol-baslik">${o.bitti ? '✅ ' : ''}${kacir(o.baslik)}</div>
+          <div class="yol-alt">${kacir(o.alt)}</div>
+        </a>`
+        )
+        .join('')}
+    </div>`;
+  kok.appendChild(bolum);
+}
+
 export function konusmaCiz(kok, baglam, param, altParam = null) {
   tumArkaPlaniDurdur(false);
+  if (/^hafta-\d+$/.test(param || '')) {
+    geriSerit(kok, '#konusma', 'Konuşma stüdyosu');
+    konusmaHaftaKarti(kok, baglam, Number(param.slice(6)), 'h1');
+    return;
+  }
   const { konusmaVeri, gunlukVeri, isVeri, durum, durumDegistir, bildir, panoyaKopyala } = baglam;
   const kd = garantiKonusmaDurum(durum);
   const birlesikShadowing = tumShadowingParcalari(konusmaVeri, gunlukVeri, isVeri);
@@ -491,6 +553,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
         return { href: `#konusma/${s.id}`, ikon, ad: ad.join(' '), alt: s.kisa, rozet: rozetler[s.id] };
       }),
     });
+    konusmaHaftaKarti(kok, baglam);
     return;
   }
   const aktifSekme = param;
@@ -566,7 +629,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     let golgeMetin = '';
     let golgeSonuc = null;
 
-    const seviyeler = ['hepsi', 'A2', 'B1', 'B2', 'C1'];
+    const seviyeler = ['hepsi', ...['A1', 'A2', 'A2+', 'B1', 'B2', 'C1', 'C2'].filter((s) => parcalar.some((p) => p.seviye === s))];
 
     const seciciKart = document.createElement('section');
     seciciKart.className = 'kart';
@@ -1264,7 +1327,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
       const ttsVar = ttsDestekli();
       const sttVar = !!SpeechRecCtor();
       const recVar = kayitDestekli();
-      const seviyeler = ['hepsi', 'A2', 'B1', 'B2', 'C1'];
+      const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
       const aktifListe = altMod === 'soru' ? sorular : ceviriler;
       const kategoriler = ['hepsi', ...new Set(aktifListe.map((x) => x.kategori))];
       if (kategori !== 'hepsi' && !kategoriler.includes(kategori)) kategori = 'hepsi';
@@ -1796,7 +1859,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
   // =========================================================================
   function telaffuzSekmesiCiz(hedef) {
     const gruplar = konusmaVeri?.telaffuz?.minimalCiftler || [];
-    let seciliGrupId = gruplar[0]?.id || '';
+    let seciliGrupId = (gruplar.find((x) => x.id === altParam) || gruplar[0])?.id || '';
     let kulakSoru = null; // { ciftIdx, hedefTaraf: 'a'|'b', secim: null|'a'|'b' }
     let aktifCumleMic = -1;
     const cumleSonuclari = {}; // { [idx]: { soylenen, sonuc } }
@@ -2141,7 +2204,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     let altMod = '432'; // '432' | 'analiz'
 
     // 4/3/2 durumu
-    let konuId = konular432[0]?.id || 'ozel';
+    let konuId = (konular432.find((x) => x.id === altParam) || konular432[0])?.id || 'ozel';
     let ozelKonu = '';
     let tempo = 'standart'; // 'standart' (240/180/120) | 'hizli' (60/45/30)
     let aktifTurIdx = 0; // 0, 1, 2
