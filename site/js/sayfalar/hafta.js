@@ -160,6 +160,7 @@ export function haftaCiz(kok, baglam, param) {
             </div>
           ` : `<div class="ho-alt">${haftaBilgi.olcum ? 'Ölçüm haftası: kendi doğal üretimini test edersin.' : 'Günlük/İş konuşma senaryoları ve sesli modla yüksek sesle pratik yap.'}</div>`}
           <div class="satir-btn" style="margin-top:8px">
+            ${haftaBilgi.no > 0 && !harita.cocukModu ? `<a class="btn ince" href="#konusma/hafta-${haftaBilgi.no}">🗓️ Haftanın konuşma seti</a>` : ''}
             <a class="btn ince" href="#konusma/shadowing">🎧 Gölgeleme (Shadowing)</a>
             <a class="btn ince" href="#konusma/refleks">⚡ Refleks</a>
             <a class="btn ince" href="#konusma/akicilik">⏱️ 4/3/2 &amp; Analiz</a>

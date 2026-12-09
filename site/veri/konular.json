@@ -1,5 +1,5 @@
 {
-  "_not": "Rastgele Konu & Doğaçlama (Konuşma + Hızlı Yazma) modülü için 48 özgün konu kartı (A2–C1, ADR-0003). Table Topics / IELTS Cue Card / LearnHip tarzı yapılandırılmış ipuçları.",
+  "_not": "Rastgele Konu & Doğaçlama (Konuşma + Hızlı Yazma) modülü için 114 özgün konu kartı (A1–C2, ADR-0003). Table Topics / IELTS Cue Card / LearnHip tarzı yapılandırılmış ipuçları.",
   "konular": [
     {
       "id": "k01-sabah-rutini",
@@ -432,6 +432,600 @@
       "tr": "Yapay zekâ yazma ve kodlamada güçlendikçe hangi insani özellikler DAHA değerli hale gelecek?",
       "altSorular": ["Think about judgment, taste, trust, and accountability.", "Why does human responsibility still matter?", "How are you personally preparing for this shift?"],
       "kaliplar": ["When execution becomes cheap, judgment becomes priceless...", "People still want accountability and genuine empathy...", "Knowing which problem is actually worth solving...", "In that sense, clear communication and taste..."]
+    },
+    {
+      "id": "k49-ailem",
+      "seviye": "A1",
+      "kategori": "Günlük Hayat",
+      "baslik": "Introduce your family in one minute.",
+      "tr": "Aileni bir dakikada tanıt.",
+      "altSorular": ["How many people are in your family?", "What are their names and jobs?", "Who are you most like?"],
+      "kaliplar": ["There are ... people in my family", "My mother is a...", "He has... / She has...", "I am like my..."]
+    },
+    {
+      "id": "k50-evim",
+      "seviye": "A1",
+      "kategori": "Günlük Hayat",
+      "baslik": "Describe your home, room by room.",
+      "tr": "Evini oda oda anlat.",
+      "altSorular": ["How many rooms are there?", "What is in your favourite room?", "What can you see from the window?"],
+      "kaliplar": ["There is a... / There are...", "My favourite room is...", "next to / between / behind", "From the window, I can see..."]
+    },
+    {
+      "id": "k51-hafta-sonu",
+      "seviye": "A1",
+      "kategori": "Günlük Hayat",
+      "baslik": "What do you usually do at the weekend?",
+      "tr": "Hafta sonu genelde ne yaparsın?",
+      "altSorular": ["What time do you get up on Saturday?", "Who do you see?", "What do you never do at the weekend?"],
+      "kaliplar": ["On Saturdays, I usually...", "In the afternoon, I...", "I sometimes... but I never...", "I like Sundays because..."]
+    },
+    {
+      "id": "k52-sevdigim-yemek",
+      "seviye": "A1",
+      "kategori": "Günlük Hayat",
+      "baslik": "What food do you like, and what food don't you like?",
+      "tr": "Hangi yemekleri seversin, hangilerini sevmezsin?",
+      "altSorular": ["What do you eat for breakfast?", "What can you cook?", "What food do you hate?"],
+      "kaliplar": ["I really like...", "I don't like... very much", "For breakfast, I have...", "I can make..."]
+    },
+    {
+      "id": "k53-arkadasim",
+      "seviye": "A1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Describe your best friend.",
+      "tr": "En yakın arkadaşını anlat.",
+      "altSorular": ["What does your friend look like?", "What is your friend like?", "What do you do together?"],
+      "kaliplar": ["My best friend is called...", "He is tall and... / She has long hair", "He is very funny", "We often... together"]
+    },
+    {
+      "id": "k54-bugun-hava",
+      "seviye": "A1",
+      "kategori": "Doğa & Bilim",
+      "baslik": "What is the weather like today, and what weather do you like?",
+      "tr": "Bugün hava nasıl ve nasıl havayı seversin?",
+      "altSorular": ["Is it hot or cold now?", "What are you wearing today?", "What do you do when it rains?"],
+      "kaliplar": ["Today it is...", "I'm wearing...", "When it rains, I...", "I love sunny days because..."]
+    },
+    {
+      "id": "k55-okul-is-gunum",
+      "seviye": "A1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Tell me about a normal day at your work or school.",
+      "tr": "İşinde ya da okulunda sıradan bir gününü anlat.",
+      "altSorular": ["What time do you start and finish?", "How do you get there?", "What do you like about it?"],
+      "kaliplar": ["I start at... and finish at...", "I go there by bus / by car / on foot", "I work with...", "The best part is..."]
+    },
+    {
+      "id": "k56-mahallem",
+      "seviye": "A1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Talk about your neighbourhood.",
+      "tr": "Mahallenden bahset.",
+      "altSorular": ["What shops are there near your home?", "Is it quiet or noisy?", "Where do you like to walk?"],
+      "kaliplar": ["There is a small shop near...", "It is quiet, but...", "You can... there", "My street is..."]
+    },
+    {
+      "id": "k57-telefonum",
+      "seviye": "A1",
+      "kategori": "Teknoloji",
+      "baslik": "What do you do on your phone every day?",
+      "tr": "Telefonunda her gün ne yaparsın?",
+      "altSorular": ["Who do you call or message?", "What do you watch or listen to?", "Where is your phone at night?"],
+      "kaliplar": ["I use my phone to...", "Every morning, I check...", "I often talk to...", "At night, my phone is..."]
+    },
+    {
+      "id": "k58-dogum-gunum",
+      "seviye": "A1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "When is your birthday, and what do you do on that day?",
+      "tr": "Doğum günün ne zaman ve o gün ne yaparsın?",
+      "altSorular": ["What month is it in?", "Who comes to see you?", "What is a good present for you?"],
+      "kaliplar": ["My birthday is in...", "I usually have dinner with...", "A good present for me is...", "I don't like big parties"]
+    },
+    {
+      "id": "k59-hayvanlar",
+      "seviye": "A1",
+      "kategori": "Doğa & Bilim",
+      "baslik": "Cats or dogs? Talk about animals you like.",
+      "tr": "Kedi mi köpek mi? Sevdiğin hayvanları anlat.",
+      "altSorular": ["Do you have a pet?", "What can this animal do?", "What animal are you afraid of?"],
+      "kaliplar": ["I prefer... because...", "Dogs can... but cats can't...", "I have a... / I don't have a pet", "I'm afraid of..."]
+    },
+    {
+      "id": "k60-alisveris",
+      "seviye": "A1",
+      "kategori": "Günlük Hayat",
+      "baslik": "Where do you go shopping, and what do you buy?",
+      "tr": "Nerede alışveriş yaparsın ve ne alırsın?",
+      "altSorular": ["How often do you go?", "What do you buy every week?", "What was the last thing you bought?"],
+      "kaliplar": ["I go to the market...", "I need some... / I don't need any...", "How much is...?", "The last thing I bought was..."]
+    },
+    {
+      "id": "k61-hayal-tatil",
+      "seviye": "A1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Where do you want to go on holiday?",
+      "tr": "Tatilde nereye gitmek istersin?",
+      "altSorular": ["What country or city is it?", "What do you want to see there?", "Who do you want to go with?"],
+      "kaliplar": ["I want to go to...", "I'd like to see...", "I want to go with...", "It is famous for..."]
+    },
+    {
+      "id": "k62-super-kahraman",
+      "seviye": "A1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "You are a superhero for one day. What can you do?",
+      "tr": "Bir günlüğüne süper kahramansın. Ne yapabilirsin?",
+      "altSorular": ["What is your name?", "What can you do, and what can't you do?", "Who do you help?"],
+      "kaliplar": ["My superhero name is...", "I can... but I can't...", "I help people who...", "My clothes are..."]
+    },
+    {
+      "id": "k63-ilk-gun",
+      "seviye": "A2",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Talk about your first day at a new school or job.",
+      "tr": "Yeni bir okul ya da işteki ilk gününü anlat.",
+      "altSorular": ["How did you feel that morning?", "Who was the first person you met?", "What happened at lunch?"],
+      "kaliplar": ["I was really nervous because...", "The first person I met was...", "At first..., but then...", "By the end of the day..."]
+    },
+    {
+      "id": "k64-kayip-esya",
+      "seviye": "A2",
+      "kategori": "Anı & Hikâye",
+      "baslik": "Tell the story of something you lost.",
+      "tr": "Kaybettiğin bir şeyin hikâyesini anlat.",
+      "altSorular": ["What was it, and where did you last see it?", "What did you do to find it?", "Did you ever get it back?"],
+      "kaliplar": ["I was looking for... when...", "I checked everywhere, but...", "In the end, ...", "Luckily, / Unfortunately, ..."]
+    },
+    {
+      "id": "k65-komsuluk",
+      "seviye": "A2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "What makes someone a good neighbour?",
+      "tr": "Birini iyi komşu yapan nedir?",
+      "altSorular": ["Do you know your neighbours?", "When did a neighbour last help you?", "What should a neighbour never do?"],
+      "kaliplar": ["A good neighbour is someone who...", "For example, last year...", "You shouldn't...", "In my building, ..."]
+    },
+    {
+      "id": "k66-saglikli-hafta",
+      "seviye": "A2",
+      "kategori": "Sağlık & Yaşam",
+      "baslik": "Plan a healthy week for a friend who is always tired.",
+      "tr": "Hep yorgun olan bir arkadaşın için sağlıklı bir hafta planla.",
+      "altSorular": ["What should your friend eat?", "How much should your friend sleep?", "What should your friend stop doing?"],
+      "kaliplar": ["First of all, you should...", "Try to... at least twice a week", "It's better to... than to...", "You don't have to..."]
+    },
+    {
+      "id": "k67-toplu-tasima",
+      "seviye": "A2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Compare two ways of travelling in your city.",
+      "tr": "Şehrinde iki ulaşım yolunu karşılaştır.",
+      "altSorular": ["Which one is cheaper?", "Which one is more comfortable?", "Which do you use, and why?"],
+      "kaliplar": ["The bus is cheaper than...", "It takes about... minutes", "The worst thing about... is...", "That's why I usually..."]
+    },
+    {
+      "id": "k68-yeni-yil",
+      "seviye": "A2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Describe a holiday or celebration in your country.",
+      "tr": "Ülkendeki bir bayramı ya da kutlamayı anlat.",
+      "altSorular": ["What do people eat and wear?", "What did you do as a child on that day?", "What is different now?"],
+      "kaliplar": ["People usually...", "When I was a child, we used to...", "It's a time when families...", "These days, ..."]
+    },
+    {
+      "id": "k69-online-alisveris",
+      "seviye": "A2",
+      "kategori": "Teknoloji",
+      "baslik": "Do you prefer shopping online or in shops?",
+      "tr": "Alışverişi internetten mi mağazadan mı yapmayı tercih edersin?",
+      "altSorular": ["What do you never buy online?", "Have you ever bought something terrible online?", "What is good about real shops?"],
+      "kaliplar": ["It's easier to... online", "The problem is that...", "Once, I ordered... but...", "I'd rather... because I can..."]
+    },
+    {
+      "id": "k70-ikilem-sabah-gece",
+      "seviye": "A2",
+      "kategori": "İkilemler",
+      "baslik": "Would you rather start work at 5 a.m. or finish at midnight?",
+      "tr": "İşe sabah 5'te başlamayı mı gece yarısı bitirmeyi mi tercih ederdin?",
+      "altSorular": ["When do you have the most energy?", "What would you miss?", "How would your family feel?"],
+      "kaliplar": ["I'd rather... than...", "I have more energy...", "The bad thing is...", "If I finished at midnight, I..."]
+    },
+    {
+      "id": "k71-iyi-kotu-tavsiye",
+      "seviye": "B1",
+      "kategori": "Anı & Hikâye",
+      "baslik": "What is the best or worst advice you have ever received?",
+      "tr": "Aldığın en iyi ya da en kötü tavsiye neydi?",
+      "altSorular": ["Who gave it to you, and when?", "Did you follow it?", "Would you give the same advice to someone else?"],
+      "kaliplar": ["Someone once told me to...", "At the time, I thought...", "Looking back, I realise...", "If someone asked me today, I'd say..."]
+    },
+    {
+      "id": "k72-ikinci-el",
+      "seviye": "B1",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Would you buy second-hand clothes, furniture or electronics?",
+      "tr": "İkinci el giysi, mobilya ya da elektronik alır mıydın?",
+      "altSorular": ["What would you never buy used?", "Why are used goods more popular now?", "Have you ever sold something?"],
+      "kaliplar": ["I have no problem with...", "It depends on the condition", "It's better for the environment, since...", "I'd be worried that..."]
+    },
+    {
+      "id": "k73-misafirperverlik",
+      "seviye": "B1",
+      "kategori": "İkilemler",
+      "baslik": "A friend wants to stay in your small flat for a month. What do you say?",
+      "tr": "Bir arkadaşın küçük evinde bir ay kalmak istiyor. Ne dersin?",
+      "altSorular": ["What rules would you set?", "What could go wrong?", "How would you say no politely?"],
+      "kaliplar": ["If it were only for a week, I'd...", "I'd make it clear that...", "The trouble is that...", "I'd love to help, but..."]
+    },
+    {
+      "id": "k74-para-cocuk",
+      "seviye": "B1",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Should children get money for doing housework?",
+      "tr": "Çocuklara ev işi için para verilmeli mi?",
+      "altSorular": ["Did you have chores when you were young?", "What does money teach a child?", "What could be a better reward?"],
+      "kaliplar": ["In my opinion, children should...", "On the one hand..., on the other hand...", "It teaches them to...", "Instead of money, parents could..."]
+    },
+    {
+      "id": "k75-su-tasarrufu",
+      "seviye": "B1",
+      "kategori": "Doğa & Bilim",
+      "baslik": "How could your city save more water and energy?",
+      "tr": "Şehrin nasıl daha çok su ve enerji tasarrufu yapabilir?",
+      "altSorular": ["Where is the most water or energy wasted?", "What can one person do?", "What should the local government change?"],
+      "kaliplar": ["One of the biggest problems is...", "If everyone..., we could...", "The council should be doing more to...", "A simple first step would be..."]
+    },
+    {
+      "id": "k76-zor-konusma",
+      "seviye": "B1",
+      "kategori": "İş & Kariyer",
+      "baslik": "How would you ask your boss for a raise?",
+      "tr": "Patronundan nasıl zam isterdin?",
+      "altSorular": ["When is the best moment to ask?", "What would you say first?", "What if the answer is no?"],
+      "kaliplar": ["I'd start by saying...", "Over the past year, I've...", "Would it be possible to...?", "If they refused, I would..."]
+    },
+    {
+      "id": "k77-yanlis-anlama",
+      "seviye": "B1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "Tell a funny story about a misunderstanding, real or invented.",
+      "tr": "Gerçek ya da uydurma komik bir yanlış anlama hikâyesi anlat.",
+      "altSorular": ["Where were you, and who was there?", "What did each person think?", "How did you find out the truth?"],
+      "kaliplar": ["I was sure that..., but actually...", "It turned out that...", "Everyone started laughing when...", "Ever since then, ..."]
+    },
+    {
+      "id": "k78-ekransiz-gun",
+      "seviye": "B1",
+      "kategori": "Teknoloji",
+      "baslik": "Could you live without a screen for a week?",
+      "tr": "Bir hafta ekransız yaşayabilir miydin?",
+      "altSorular": ["What would be the hardest moment of the day?", "What would you do instead?", "Who would be annoyed with you?"],
+      "kaliplar": ["The first day would be...", "I'd probably spend more time...", "What I'd miss most is...", "I could manage without... but not without..."]
+    },
+    {
+      "id": "k79-dort-gun-hafta",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Would people really get more done if they worked fewer hours?",
+      "tr": "İnsanlar daha az saat çalışsa gerçekten daha çok iş çıkarır mı?",
+      "altSorular": ["Which jobs could not work this way?", "What would people do with the extra time?", "Who would pay for it?"],
+      "kaliplar": ["There's a case to be made for...", "That may be true of office jobs, but...", "What tends to happen is...", "Provided that..."]
+    },
+    {
+      "id": "k80-kira-ev",
+      "seviye": "B2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Is owning a home still a realistic dream for young people?",
+      "tr": "Ev sahibi olmak gençler için hâlâ gerçekçi bir hayal mi?",
+      "altSorular": ["What has changed in one generation?", "Is renting really wasted money?", "What could governments do?"],
+      "kaliplar": ["Compared with their parents, ...", "House prices have risen far faster than...", "Contrary to what people think, renting...", "Unless something changes, ..."]
+    },
+    {
+      "id": "k81-gida-israfi",
+      "seviye": "B2",
+      "kategori": "Doğa & Bilim",
+      "baslik": "Why do we throw away so much food, and who is to blame?",
+      "tr": "Neden bu kadar çok yiyecek atıyoruz ve sorumlusu kim?",
+      "altSorular": ["Is it shops, restaurants or households?", "Do 'best before' dates help or harm?", "What would change your own habits?"],
+      "kaliplar": ["A large share of... ends up...", "Supermarkets are partly to blame for...", "What people fail to realise is...", "One measure that might work is..."]
+    },
+    {
+      "id": "k82-ebeveyn-ekran",
+      "seviye": "B2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Should parents post photos of their children online?",
+      "tr": "Ebeveynler çocuklarının fotoğraflarını internette paylaşmalı mı?",
+      "altSorular": ["Can a small child agree to it?", "What could happen years later?", "Where would you draw the line?"],
+      "kaliplar": ["I can see why parents..., but...", "Once something is online, ...", "I'd draw the line at...", "Children have a right to..."]
+    },
+    {
+      "id": "k83-gonulluluk",
+      "seviye": "B2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Should every young person do a year of community service?",
+      "tr": "Her genç bir yıl toplum hizmeti yapmalı mı?",
+      "altSorular": ["What would they learn?", "Is it still 'volunteering' if it is compulsory?", "Who would really benefit?"],
+      "kaliplar": ["It would give young people a chance to...", "The moment you make it compulsory, ...", "A better alternative might be...", "Having said that, ..."]
+    },
+    {
+      "id": "k84-anadil-isi",
+      "seviye": "B2",
+      "kategori": "İş & Kariyer",
+      "baslik": "Is it fair that good English opens so many doors at work?",
+      "tr": "İyi İngilizcenin iş hayatında bu kadar kapı açması adil mi?",
+      "altSorular": ["Who has an advantage from birth?", "Have you seen talent ignored because of language?", "What could companies do differently?"],
+      "kaliplar": ["It puts people at a disadvantage if...", "Fluency is often mistaken for...", "Like it or not, ...", "Employers could at least..."]
+    },
+    {
+      "id": "k85-nostalji",
+      "seviye": "B2",
+      "kategori": "Etik & Soyut",
+      "baslik": "Were things really better in the past, or do we just remember them that way?",
+      "tr": "Geçmişte her şey gerçekten daha mı iyiydi, yoksa öyle mi hatırlıyoruz?",
+      "altSorular": ["What do you personally miss?", "What do we forget about those years?", "Why is nostalgia so useful for selling things?"],
+      "kaliplar": ["We tend to remember... and forget...", "There's no denying that..., but...", "If you look at the facts, ...", "What we really miss is not..., but..."]
+    },
+    {
+      "id": "k86-mimari-sehir",
+      "seviye": "B2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Should old buildings be protected even when people need new homes?",
+      "tr": "İnsanların yeni eve ihtiyacı varken eski binalar korunmalı mı?",
+      "altSorular": ["What makes a building worth saving?", "Who should pay for it?", "Can old and new exist side by side?"],
+      "kaliplar": ["Once it's gone, it's gone", "A city without... loses its...", "You can't preserve everything", "A sensible compromise would be to..."]
+    },
+    {
+      "id": "k87-ikilem-durustluk",
+      "seviye": "B2",
+      "kategori": "İkilemler",
+      "baslik": "Your friend's new business idea is terrible. Do you tell the truth?",
+      "tr": "Arkadaşının yeni iş fikri berbat. Gerçeği söyler misin?",
+      "altSorular": ["Does it matter how much money is at risk?", "How would you phrase it?", "What if your friend never asks your opinion?"],
+      "kaliplar": ["If I kept quiet, I'd feel...", "I'd put it as a question, such as...", "Better to hear it from a friend than...", "It all comes down to whether..."]
+    },
+    {
+      "id": "k88-uyaricilar",
+      "seviye": "B2",
+      "kategori": "Sağlık & Yaşam",
+      "baslik": "Why do so many people know what is healthy but not do it?",
+      "tr": "Neden birçok insan sağlıklı olanı bildiği hâlde yapmıyor?",
+      "altSorular": ["Is it willpower, money or time?", "How does your environment shape your choices?", "Would taxes on sugar help?"],
+      "kaliplar": ["Knowing is one thing; doing is another", "It's not so much a lack of... as...", "The healthy option is often...", "People are more likely to... if..."]
+    },
+    {
+      "id": "k89-liyakat",
+      "seviye": "C1",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Does hard work really decide who succeeds, or is luck the bigger factor?",
+      "tr": "Başarıyı gerçekten çok çalışmak mı belirler, yoksa şans daha mı büyük etken?",
+      "altSorular": ["What kinds of luck are invisible to those who have them?", "Why are successful people reluctant to mention luck?", "Would believing in luck make us lazier or kinder?"],
+      "kaliplar": ["It's tempting to attribute success to...", "What gets overlooked is...", "Hard work is necessary but hardly sufficient", "By the same token, ..."]
+    },
+    {
+      "id": "k90-af-kultur",
+      "seviye": "C1",
+      "kategori": "Etik & Soyut",
+      "baslik": "Should people be judged forever for something they said ten years ago?",
+      "tr": "İnsanlar on yıl önce söyledikleri bir şey için sonsuza dek yargılanmalı mı?",
+      "altSorular": ["What would count as a sincere apology?", "Does it matter how old or powerful the person was?", "Is forgetting the same as forgiving?"],
+      "kaliplar": ["Holding people to account is one thing; ...", "There has to be room for...", "Without some route back, ...", "That said, an apology that..."]
+    },
+    {
+      "id": "k91-veri-mahremiyet",
+      "seviye": "C1",
+      "kategori": "Teknoloji",
+      "baslik": "We trade privacy for convenience every day. Is it a fair deal?",
+      "tr": "Her gün mahremiyetimizi kolaylıkla takas ediyoruz. Bu adil bir anlaşma mı?",
+      "altSorular": ["Do people understand what they are agreeing to?", "Is 'I have nothing to hide' a good argument?", "Who should set the limits?"],
+      "kaliplar": ["We're effectively paying with...", "Consent is meaningless if...", "The burden shouldn't fall on...", "The trade-off only looks fair until..."]
+    },
+    {
+      "id": "k92-bilim-iletisim",
+      "seviye": "C1",
+      "kategori": "Doğa & Bilim",
+      "baslik": "Why is it so hard to change people's minds with facts?",
+      "tr": "İnsanların fikrini gerçeklerle değiştirmek neden bu kadar zor?",
+      "altSorular": ["How are beliefs tied to belonging?", "What has changed your own mind in the past?", "How should experts speak to sceptics?"],
+      "kaliplar": ["People rarely reason their way out of...", "Being corrected can feel like...", "Far from persuading anyone, ...", "You have to start from..."]
+    },
+    {
+      "id": "k93-isyeri-duygu",
+      "seviye": "C1",
+      "kategori": "İş & Kariyer",
+      "baslik": "Should workplaces encourage people to 'bring their whole selves' to work?",
+      "tr": "İş yerleri insanları işe \"bütün benlikleriyle\" gelmeye teşvik etmeli mi?",
+      "altSorular": ["Who pays a price for being open?", "What is lost when work becomes a family?", "Where do you draw your own line?"],
+      "kaliplar": ["It sounds appealing on paper, yet...", "There's a fine line between... and...", "Not everyone can afford to...", "I'd settle for a workplace where..."]
+    },
+    {
+      "id": "k94-turistik-otantiklik",
+      "seviye": "C1",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Is there such a thing as an 'authentic' travel experience?",
+      "tr": "\"Otantik\" bir seyahat deneyimi diye bir şey var mı?",
+      "altSorular": ["Who decides what is authentic?", "Does being watched change a tradition?", "Can an airport be authentic?"],
+      "kaliplar": ["The very idea of... assumes that...", "The moment visitors arrive, ...", "What travellers are really after is...", "Perhaps a more honest word would be..."]
+    },
+    {
+      "id": "k95-sessizlik",
+      "seviye": "C1",
+      "kategori": "Etik & Soyut",
+      "baslik": "Silence means different things in different cultures. What does it mean in yours?",
+      "tr": "Sessizlik farklı kültürlerde farklı anlama gelir. Seninkinde ne anlama geliyor?",
+      "altSorular": ["When is silence rude, and when is it respectful?", "How does it affect conversations with foreigners?", "Do you find it comfortable?"],
+      "kaliplar": ["It can be read as... or as...", "Where I come from, ...", "Left unexplained, a pause might...", "I've learnt to..."]
+    },
+    {
+      "id": "k96-uzman-amator",
+      "seviye": "C1",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Has the internet weakened respect for expertise?",
+      "tr": "İnternet uzmanlığa duyulan saygıyı azalttı mı?",
+      "altSorular": ["When are experts rightly questioned?", "What separates research from searching?", "Whom do you trust on health or money, and why?"],
+      "kaliplar": ["Access to information isn't the same as...", "To be fair, experts have sometimes...", "What's been eroded is not..., but...", "A healthy dose of scepticism..."]
+    },
+    {
+      "id": "k97-estetik-islev",
+      "seviye": "C1",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "Argue that an everyday object is a masterpiece of design.",
+      "tr": "Sıradan bir eşyanın bir tasarım şaheseri olduğunu savun.",
+      "altSorular": ["What problem does it solve so quietly?", "What would life be like without it?", "Could it be improved at all?"],
+      "kaliplar": ["Consider, for a moment, ...", "Its genius lies in...", "It does one thing, and does it...", "Try imagining a world in which..."]
+    },
+    {
+      "id": "k98-iklim-sucluluk",
+      "seviye": "C1",
+      "kategori": "Doğa & Bilim",
+      "baslik": "Does focusing on personal choices distract us from bigger climate solutions?",
+      "tr": "Kişisel tercihlere odaklanmak bizi daha büyük iklim çözümlerinden uzaklaştırıyor mu?",
+      "altSorular": ["Who benefits when individuals feel guilty?", "Can small actions lead to political change?", "What would have the biggest effect?"],
+      "kaliplar": ["It lets... off the hook", "The two aren't mutually exclusive", "However well-meaning, ...", "Real change is more likely to come from..."]
+    },
+    {
+      "id": "k99-cocuk-ozgurluk",
+      "seviye": "C1",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Are children today overprotected?",
+      "tr": "Bugünün çocukları aşırı mı korunuyor?",
+      "altSorular": ["What were you allowed to do at ten?", "Have the risks really grown, or just our awareness of them?", "What skills come only from unsupervised time?"],
+      "kaliplar": ["By today's standards, my childhood...", "In trying to remove every risk, we...", "Resilience can't be taught so much as...", "I wouldn't go so far as to say..."]
+    },
+    {
+      "id": "k100-yaslanmak",
+      "seviye": "C1",
+      "kategori": "Sağlık & Yaşam",
+      "baslik": "How does the society you live in treat growing old?",
+      "tr": "Yaşadığın toplum yaşlanmaya nasıl yaklaşıyor?",
+      "altSorular": ["When does a person become 'old'?", "What do older people have that we fail to use?", "How would you like to be treated at eighty?"],
+      "kaliplar": ["There's a tendency to equate age with...", "We pay lip service to..., while...", "Rather than seeing it as a decline, ...", "What strikes me is how..."]
+    },
+    {
+      "id": "k101-dil-dusunce",
+      "seviye": "C2",
+      "kategori": "Etik & Soyut",
+      "baslik": "Are there thoughts you can have only in your mother tongue?",
+      "tr": "Yalnızca ana dilinde düşünebileceğin düşünceler var mı?",
+      "altSorular": ["Which word of yours refuses to be translated?", "Are you a slightly different person in English?", "Does a missing word mean a missing idea?"],
+      "kaliplar": ["Something is invariably lost when...", "I'd stop short of claiming that...", "The word carries overtones of...", "It's less that... than that..."]
+    },
+    {
+      "id": "k102-ozgur-irade",
+      "seviye": "C2",
+      "kategori": "Etik & Soyut",
+      "baslik": "If our choices are shaped by genes and upbringing, can we deserve praise or blame?",
+      "tr": "Seçimlerimizi genler ve yetiştirilme biçimi belirliyorsa övgüyü ya da suçlamayı hak edebilir miyiz?",
+      "altSorular": ["Would you punish someone who could not have acted otherwise?", "Could society function without blame?", "Does it feel different when it is your own achievement?"],
+      "kaliplar": ["Taken to its logical conclusion, ...", "Be that as it may, ...", "One need not accept... in order to...", "It's hard to see how... could survive"]
+    },
+    {
+      "id": "k103-sanatci-eser",
+      "seviye": "C2",
+      "kategori": "Etik & Soyut",
+      "baslik": "Can we love the work of an artist whose behaviour we despise?",
+      "tr": "Davranışlarından nefret ettiğimiz bir sanatçının eserini sevebilir miyiz?",
+      "altSorular": ["Does it matter whether the artist is alive and earning?", "Does knowledge change what we hear or see?", "Where would a consistent rule lead?"],
+      "kaliplar": ["It would be disingenuous to pretend that...", "The work takes on a life of its own", "Were we to apply that standard consistently, ...", "I find myself torn between..."]
+    },
+    {
+      "id": "k104-hafiza-anit",
+      "seviye": "C2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "What should a country do with monuments to people it no longer admires?",
+      "tr": "Bir ülke artık takdir etmediği kişilerin anıtlarını ne yapmalı?",
+      "altSorular": ["Is removal a way of forgetting?", "What could be added instead of taken away?", "Who has the right to decide?"],
+      "kaliplar": ["A statue is less a record of... than...", "To tear it down is not to...", "Far from erasing history, ...", "There is something to be said for..."]
+    },
+    {
+      "id": "k105-olcum-tuzak",
+      "seviye": "C2",
+      "kategori": "İş & Kariyer",
+      "baslik": "'What gets measured gets managed.' When does measuring do more harm than good?",
+      "tr": "\"Ölçülen yönetilir.\" Ölçmek ne zaman yarardan çok zarar getirir?",
+      "altSorular": ["Can you recall a target that backfired?", "What matters in your work that no number captures?", "What should replace the numbers?"],
+      "kaliplar": ["The minute a measure becomes a target, ...", "People will game any system that...", "What resists measurement is often...", "This isn't to say that..."]
+    },
+    {
+      "id": "k106-ironi",
+      "seviye": "C2",
+      "kategori": "Yaratıcı & Sürpriz",
+      "baslik": "Give a mock-serious speech in praise of doing nothing.",
+      "tr": "Hiçbir şey yapmamayı öven, ciddi görünümlü alaycı bir konuşma yap.",
+      "altSorular": ["Who are the enemies of idleness?", "What great things were never done, thankfully?", "How will you end on a high note?"],
+      "kaliplar": ["Ladies and gentlemen, I stand before you...", "History has not been kind to...", "Let it never be said that...", "And so I urge you: ..."]
+    },
+    {
+      "id": "k107-gelecek-nesil",
+      "seviye": "C2",
+      "kategori": "Etik & Soyut",
+      "baslik": "What, if anything, do we owe to people who will be born in two hundred years?",
+      "tr": "İki yüz yıl sonra doğacak insanlara karşı bir borcumuz var mı, varsa ne?",
+      "altSorular": ["Can you have duties to people who do not exist?", "How much should we give up today?", "How would we even know what they want?"],
+      "kaliplar": ["The unborn have no vote, and so...", "We'd be hard pressed to justify...", "Whatever else they may want, ...", "At the very least, we ought not to..."]
+    },
+    {
+      "id": "k108-tarafsizlik",
+      "seviye": "C2",
+      "kategori": "Görüş & Tartışma",
+      "baslik": "Is neutrality ever possible, or is refusing to take sides a side in itself?",
+      "tr": "Tarafsızlık mümkün mü, yoksa taraf tutmamak da bir taraf mıdır?",
+      "altSorular": ["Should teachers or companies stay neutral?", "When has silence done damage?", "Is constant commitment exhausting or dangerous?"],
+      "kaliplar": ["Neutrality, so the argument goes, ...", "To abstain is, in effect, to...", "I'm wary of the claim that...", "There are issues on which one can legitimately..."]
+    },
+    {
+      "id": "k109-yeterli",
+      "seviye": "C2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "How would we know when an economy has grown enough?",
+      "tr": "Bir ekonominin yeterince büyüdüğünü nereden bilirdik?",
+      "altSorular": ["What does growth leave out?", "Who cannot afford to stop growing?", "What would 'enough' look like for you personally?"],
+      "kaliplar": ["Growth has become an end in itself, rather than...", "It's all very well for the rich to...", "The question presupposes that...", "Barring some dramatic shift, ..."]
+    },
+    {
+      "id": "k110-mizah-siniri",
+      "seviye": "C2",
+      "kategori": "Toplum & Kültür",
+      "baslik": "Is anything off limits in comedy?",
+      "tr": "Komedide dokunulmaz bir konu var mı?",
+      "altSorular": ["Does it matter who tells the joke?", "Can a joke be cruel and still be funny?", "Why do we laugh when we are uncomfortable?"],
+      "kaliplar": ["Comedy thrives on...", "Punching up is one thing, ...", "It's not the subject so much as...", "Where it falls flat is when..."]
+    },
+    {
+      "id": "k111-tercume-gucu",
+      "seviye": "C2",
+      "kategori": "Seyahat & Kültür",
+      "baslik": "Explain a joke, proverb or custom from your culture that never survives translation.",
+      "tr": "Kültüründen, çeviride hep kaybolan bir fıkra, atasözü ya da âdeti açıkla.",
+      "altSorular": ["What background does the listener need?", "What is the closest equivalent elsewhere?", "What does it reveal about your culture?"],
+      "kaliplar": ["Literally, it means..., but...", "To grasp why it's funny, you'd have to...", "The nearest equivalent would be...", "It speaks volumes about..."]
+    },
+    {
+      "id": "k112-teknoloji-kacinilmaz",
+      "seviye": "C2",
+      "kategori": "Teknoloji",
+      "baslik": "'You can't stop progress.' Is technological change truly inevitable?",
+      "tr": "\"İlerlemeyi durduramazsın.\" Teknolojik değişim gerçekten kaçınılmaz mı?",
+      "altSorular": ["Which inventions has society refused or limited?", "Who gains from calling it inevitable?", "What would you slow down if you could?"],
+      "kaliplar": ["The language of inevitability serves...", "History is littered with...", "It's one thing to say it can be done, and quite another...", "Nothing about... was preordained"]
+    },
+    {
+      "id": "k113-mutluluk-hedef",
+      "seviye": "C2",
+      "kategori": "Etik & Soyut",
+      "baslik": "Would you plug into a machine that gave you a perfectly happy but unreal life?",
+      "tr": "Sana kusursuz mutlu ama gerçek olmayan bir hayat veren bir makineye bağlanır mıydın?",
+      "altSorular": ["What would you be giving up, if you never knew?", "Is suffering valuable in itself?", "How unreal is ordinary life already?"],
+      "kaliplar": ["On the face of it, ...", "What gives me pause is...", "Supposing I never found out, ...", "It rather depends on what we mean by..."]
+    },
+    {
+      "id": "k114-sorumlu-tuketim",
+      "seviye": "C2",
+      "kategori": "İkilemler",
+      "baslik": "A medicine can save your life but was developed through unethical experiments. Do you take it?",
+      "tr": "Bir ilaç hayatını kurtarabilir ama etik dışı deneylerle geliştirilmiş. Alır mısın?",
+      "altSorular": ["Does using it honour or exploit the victims?", "Would your answer change if it were for your child?", "What should the public be told?"],
+      "kaliplar": ["Refusing would do nothing to...", "To benefit from a wrong is not necessarily to...", "I'd be lying if I said...", "However defensible the choice, it leaves..."]
     }
   ]
 }
