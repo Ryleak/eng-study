@@ -11,6 +11,7 @@
 
 - 2026-12-09: Gramer modülü 48 → 59 konu (A1 +3, A2 +2, B2 +2, C1 +4; önbellek v67). Yeni konular yol haritalarının haftalarına dağıtıldı (a2-b1 hariç, haftalarında gramer bağlantısı yok; önbellek v68).
 
+- 2026-12-09 (Faz 2): Gramer 59 → 82 konu (A1 +2, A2 +3, B1 +3, B2 +4, C1 +3, C2 +8; C2 ilk kez), 433 soru; yol haritalarının haftalarına dağıtıldı. `sw.js` `eng-study-v73`.
 - 2026-12-09 (Faz 2): Günlük konuşma 31 → 67 senaryo (A1 +6, A2 +4, A2+ +3, B1 +7, B2 +7, C1 +5, C2 +4); yeni kategoriler: Alışveriş & Para, Banka & Resmî İşler, Teknoloji & Destek, Sağlık & Acil, Ev & Komşuluk. Filtreler veriden çıkar, A1 seviye kartı otomatik göründü; haftalara dağıtım yok (modül serbest çalışma). `dogrula.mjs` 74/74, `sw.js` `eng-study-v72`.
 - 2026-12-09 (Faz 2): Günlük konuşmaya B2 (5), C1 (3) ve C2 (3) senaryosu eklendi (uçuş iptali, komşu, mülakat, gündem tartışması, ev kiralama; maaş müzakeresi, yapıcı eleştiri, sunum soru-cevap; ironi, kriz açıklaması, soyut tartışma). Toplam 31 senaryo; seviye kartları veriden otomatik çıkar. `dogrula.mjs` 66/66. `sw.js` `eng-study-v66`. Main'e alındı.
 

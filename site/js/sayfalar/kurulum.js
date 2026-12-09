@@ -214,7 +214,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
                 <span class="harita-secim-isaret" aria-hidden="true">${gramerSifirdan ? '✓' : ''}</span>
                 <div class="gramer-mod-metin">
                   <div class="gramer-mod-baslik">Sıfırdan başlat (A1 → ${kacir(seciliMeta.hedefSeviye)})</div>
-                  <div class="kucuk-yazi">Pratiğin var ama gramer temelin eksikse idealdir. Beceri görevleri seviyenden başlarken gramer A1’den eksiksiz taranır${seciliMeta.id === 'b1-c1' ? ' (59/59 konu)' : ''}.</div>
+                  <div class="kucuk-yazi">Pratiğin var ama gramer temelin eksikse idealdir. Beceri görevleri seviyenden başlarken gramer A1’den eksiksiz taranır${seciliMeta.id === 'b1-c1' ? ' (74/74 konu)' : ''}.</div>
                 </div>
               </button>
               <button type="button" role="radio" aria-checked="${!gramerSifirdan}" class="gramer-mod-secenek${!gramerSifirdan ? ' aktif' : ''}" data-gramer-mod="seviye">

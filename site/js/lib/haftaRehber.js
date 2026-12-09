@@ -78,6 +78,7 @@ export const HAFTA_REHBERI = {
     ipucu: 'Olumsuz ve soru cümlelerinde "did" geldikten sonra fiil tekrar yalın haline döner ("Did you went?" değil, "Did you go?").',
     gramerIds: [
       { id: 'past-simple', ad: 'Past Simple (Geçmiş Zaman)' },
+      { id: 'hareket-edatlari', ad: 'Hareket Edatları (to, into, across, through, past)' },
     ],
     okumaSeviye: 'A2',
   },
@@ -110,6 +111,8 @@ export const HAFTA_REHBERI = {
     ipucu: 'Her gelecek cümlesine "will" deme eğilimini kır. Önceden kafanda olan planlarda "I’m going to...", takvimde netleşmiş buluşmalarda "I’m meeting..." kalıbını seç.',
     gramerIds: [
       { id: 'future-forms', ad: 'Gelecek Zamanlar (will / going to / Present Cont.)' },
+      { id: 'sure-edatlari-by-until', ad: 'Süre Edatları (for, during, by, until, ago, in)' },
+      { id: 'olasilik-may-might-probably', ad: 'Olasılık: may, might, probably, maybe' },
     ],
     okumaSeviye: 'A2',
   },
@@ -133,6 +136,7 @@ export const HAFTA_REHBERI = {
     ipucu: 'Türkçede niteleme ismin önüne gelir ("dün gördüğüm adam"), İngilizcede ise arkasına ("the man who I saw yesterday"). Cümleyi önce ana isimle başlatmaya alış.',
     gramerIds: [
       { id: 'relative-clauses', ad: 'Relative Clauses (who, which, that, where)' },
+      { id: 'bilesik-sifatlar-sifat-sirasi', ad: 'Bileşik Sıfatlar & Sıfat Sırası (a five-year-old boy)' },
     ],
     okumaSeviye: 'B1',
   },
@@ -144,6 +148,7 @@ export const HAFTA_REHBERI = {
     gramerIds: [
       { id: 'comparatives-superlatives', ad: 'Karşılaştırma & Üstünlük' },
       { id: 'temel-modals', ad: 'Temel Kipler (should, have to, must)' },
+      { id: 'as-like-gibi', ad: 'As vs Like (gibi / olarak) & look like, as if' },
     ],
     okumaSeviye: 'B1',
   },
@@ -165,6 +170,7 @@ export const HAFTA_REHBERI = {
     ipucu: 'Uzun süren arka plan eylemine was/were + -ing ("While I was walking..."), aniden araya giren kısa olaya Past Simple ("...my phone rang") kullan.',
     gramerIds: [
       { id: 'past-continuous', ad: 'Past Continuous & When / While' },
+      { id: 'could-was-able-to-allowed', ad: 'Geçmiş Beceri & İzin (could, was able to, managed to, was allowed to)' },
     ],
     okumaSeviye: 'B1',
   },
