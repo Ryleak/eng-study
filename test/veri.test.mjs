@@ -316,7 +316,7 @@ test('gizlilik: site ve paketlerde e-posta adresi yok', () => {
 // ---- Günlük Konuşma & Phrasal Verbs veri bütünlüğü ----
 test('gunluk.json: gerçek hayat senaryoları geçerli ve eksiksiz', () => {
   const gunluk = JSON.parse(oku('site/veri/gunluk.json'));
-  assert.ok(Array.isArray(gunluk.senaryolar) && gunluk.senaryolar.length >= 16);
+  assert.ok(Array.isArray(gunluk.senaryolar) && gunluk.senaryolar.length >= 60);
   const idler = new Set();
   for (const s of gunluk.senaryolar) {
     assert.ok(s.id && /^[a-z0-9-]+$/.test(s.id), `geçersiz senaryo id: ${s.id}`);

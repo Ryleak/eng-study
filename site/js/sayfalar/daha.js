@@ -21,7 +21,7 @@ export function dahaCiz(kok) {
 
   const calisma = [
     ['#konusma', '🎙️ Konuşma Stüdyosu (4 Modül)', 'Gölgeleme (Shadowing) (4 adım & A/B ses kıyası), Refleks & Sözlü Çeviri sprinti, Türkçeye özel 10 Telaffuz grubu ve 4/3/2 Akıcılık analizi.'],
-    ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', 'Restoran, kafe, havaalanı, otel, alışveriş, doktor, tanışma ve sosyal senaryolar — anlık kalıp arama ve sesli rol yapma.'],
+    ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', '67 senaryo, A1–C2: alışveriş, sağlık, banka ve resmî işler, teknik destek, ev ve komşuluk, iş yeri, seyahat ve sosyal durumlar — anlık kalıp arama ve sesli rol yapma.'],
     ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
     ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'A1–C2 arası seviyeli phrasal verb, eşdizim ve deyimler; Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
     ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma turu.'],
