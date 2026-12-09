@@ -1,5 +1,5 @@
 {
-  "_not": "Ulter Yazma Stüdyosu veri havuzu (%100 özgün içerik, ADR-0003). 12 haftalık pilot görevi + 20 ek konu (6 tam Essay/IELTS deseni dahil), 6 yazma sanatı rehberi, bağlaç/kalıp bankası ve 16 cümle yükseltme dönüşümü.",
+  "_not": "Ulter Yazma Stüdyosu veri havuzu (%100 özgün içerik, ADR-0003). 12 haftalık pilot görevi + 63 ek konu (A1–C2; 6 tam Essay/IELTS deseni dahil), 6 yazma sanatı rehberi, bağlaç/kalıp bankası ve 44 cümle yükseltme dönüşümü.",
   "haftalik": [
     {
       "id": "h01-rutin",
@@ -667,6 +667,1352 @@
         "Ultimately, neither path is universally superior; the right fit depends on ..."
       ],
       "kaliplar": ["wear many hats", "job security", "structured mentorship", "risk tolerance"]
+    },
+    {
+      "id": "ek-a1-tatil-kartpostal",
+      "seviye": "A1",
+      "tur": "Kısa Mesaj · Kartpostal",
+      "baslik": "A Postcard from a Holiday",
+      "trBaslik": "Tatilden Bir Kartpostal",
+      "aciklama": "Bir arkadaşına tatil yerinden kısa bir kartpostal yaz: nerede olduğunu, havayı, kaldığın yeri ve bugün ne yaptığını anlat.",
+      "kelimeMin": 40,
+      "kelimeMax": 70,
+      "hedefYapi": "Present simple + present continuous (I am sitting ...) + there is / there are",
+      "baglaclar": ["and", "but", "so"],
+      "iskelet": [
+        "1. Selam: Dear ... / Hi ...,",
+        "2. Neredesin ve hava nasıl?",
+        "3. Nerede kalıyorsun, orada neler var?",
+        "4. Şu an ne yapıyorsun / bugün ne yaptın?",
+        "5. Kapanış: See you soon! + adın"
+      ],
+      "baslangiclar": [
+        "Hi ...! I am on holiday in ...",
+        "The weather is ... and ...",
+        "Our hotel is small but ...",
+        "Right now, I am sitting ...",
+        "See you next week! Love, ..."
+      ],
+      "kaliplar": ["by the sea", "very sunny", "a small hotel", "right now", "see you soon"],
+      "tuzaklar": [
+        "Türkçedeki \"Ben tatildeyim\" → \"I am on holiday\" (in holiday değil).",
+        "\"Hava güzel\" → \"The weather is nice\" (The air is nice değil; air = soluduğumuz hava).",
+        "Şu an yaptığın iş için present continuous: \"I am sitting\", \"I sit now\" değil."
+      ],
+      "model": "Hi Deniz!\n\nI am on holiday in a small town by the sea. The weather is very sunny and warm, but the evenings are cool. Our hotel is small, and there is a garden with orange trees. Right now, I am sitting on the balcony and I am drinking tea. This morning we swam in the sea, so I am a bit tired now. See you next week!\n\nLove,\nSelin"
+    },
+    {
+      "id": "ek-a1-ailem",
+      "seviye": "A1",
+      "tur": "Tanıtım",
+      "baslik": "My Family",
+      "trBaslik": "Ailem",
+      "aciklama": "Aileni tanıt: kaç kişisiniz, kimler var, ne iş yapıyorlar, birlikte ne yaparsınız.",
+      "kelimeMin": 50,
+      "kelimeMax": 80,
+      "hedefYapi": "have got / has got + present simple (3. tekil -s)",
+      "baglaclar": ["and", "but", "also"],
+      "iskelet": [
+        "1. Ailen kaç kişi?",
+        "2. Her bir kişi: adı / yaşı / işi.",
+        "3. Ailecek birlikte ne yaparsınız?",
+        "4. Ailende kime en çok benziyorsun?"
+      ],
+      "baslangiclar": [
+        "There are ... people in my family.",
+        "My mother is a ... She works in ...",
+        "My brother has got ...",
+        "On Sundays, we usually ...",
+        "I look like my ..."
+      ],
+      "kaliplar": ["older brother", "younger sister", "works as a", "at the weekend", "look like"],
+      "tuzaklar": [
+        "3. tekil şahısta -s unutulur: \"My father work\" değil, \"My father works\".",
+        "\"Annem öğretmen\" → \"My mother is a teacher\" (a/an zorunlu).",
+        "Türkçede \"o\" hem he hem she: erkek için he, kadın için she seç."
+      ],
+      "model": "There are four people in my family. My mother is a nurse, and she works in a big hospital. My father is a driver. He gets up very early every day. I have got one younger brother. He is twelve, and he loves football. On Sundays, we usually have a long breakfast together, and then we visit my grandmother. I look like my father, but I have got my mother's eyes."
+    },
+    {
+      "id": "ek-a1-fotograf",
+      "seviye": "A1",
+      "tur": "Betimleme",
+      "baslik": "Describe a Photo You Like",
+      "trBaslik": "Sevdiğin Bir Fotoğrafı Anlat",
+      "aciklama": "Telefonundaki sevdiğin bir fotoğrafı düşün ve onu görmeyen birine anlat: kimler var, nerede, ne yapıyorlar.",
+      "kelimeMin": 50,
+      "kelimeMax": 80,
+      "hedefYapi": "There is / there are + present continuous + yer edatları (in, on, next to, behind)",
+      "baglaclar": ["and", "but", "because"],
+      "iskelet": [
+        "1. Fotoğraf nerede çekildi?",
+        "2. Fotoğrafta kimler ve neler var?",
+        "3. İnsanlar ne yapıyor? (present continuous)",
+        "4. Bu fotoğrafı neden seviyorsun?"
+      ],
+      "baslangiclar": [
+        "In this photo, I am at ...",
+        "There are ... people in the picture.",
+        "On the left, my friend is ...",
+        "Behind us, there is ...",
+        "I like this photo because ..."
+      ],
+      "kaliplar": ["on the left", "on the right", "in the middle", "next to", "in the background"],
+      "tuzaklar": [
+        "\"Fotoğrafta\" → \"in the photo\" (on the photo değil).",
+        "Fotoğraftaki anlık durum için -ing: \"She is smiling\", \"She smiles\" değil.",
+        "\"There are a lot of trees\" — çoğulda \"there is\" değil \"there are\"."
+      ],
+      "model": "In this photo, I am at a picnic with my friends. We are in a park near a lake. There are five people in the picture. In the middle, my friend Ali is cutting a big watermelon. On the left, two girls are laughing. I am next to Ali, and I am holding a cup of tea. In the background, there are tall trees and a small boat. I like this photo because everyone is happy in it."
+    },
+    {
+      "id": "ek-a1-davet",
+      "seviye": "A1",
+      "tur": "Kısa Mesaj · Davet",
+      "baslik": "An Invitation to My Birthday Dinner",
+      "trBaslik": "Doğum Günü Yemeğime Davet",
+      "aciklama": "Arkadaşlarına doğum günü yemeği için kısa bir davet mesajı yaz: gün, saat, yer, ne yiyeceğiniz ve ne getirmeleri gerektiği.",
+      "kelimeMin": 40,
+      "kelimeMax": 70,
+      "hedefYapi": "Zaman edatları (on Saturday, at 7 pm, in May) + emir kipi (Please bring ...) + Can you ...?",
+      "baglaclar": ["and", "but", "so"],
+      "iskelet": [
+        "1. Selam ve davetin sebebi.",
+        "2. Gün, saat ve yer (on / at / in).",
+        "3. Ne yiyip ne yapacaksınız?",
+        "4. Bir rica (getirmeleri gereken şey) ve cevap isteği."
+      ],
+      "baslangiclar": [
+        "Hi everyone! It is my birthday on ...",
+        "Can you come to dinner at ... on ...?",
+        "We can eat ... and ...",
+        "Please bring ...",
+        "Let me know by ..."
+      ],
+      "kaliplar": ["on Saturday", "at seven o'clock", "my place", "let me know", "can't wait"],
+      "tuzaklar": [
+        "Günlerde \"on\", saatte \"at\", ay ve yılda \"in\": \"on Friday at 8 pm\", \"in March\".",
+        "\"Bana haber ver\" → \"Let me know\" (Give me news değil).",
+        "\"Evime gel\" → \"Come to my place / my house\" (Come my home değil)."
+      ],
+      "model": "Hi everyone!\n\nIt is my birthday on Saturday, so I want to have a small dinner. Can you come to my place at seven o'clock? My address is in the group chat. We can eat pizza and a big chocolate cake, and then we can play some board games. Please bring a drink, but no presents! Let me know by Thursday. I can't wait to see you all!\n\nMert"
+    },
+    {
+      "id": "ek-a1-mahalle",
+      "seviye": "A1",
+      "tur": "Betimleme",
+      "baslik": "My Neighbourhood",
+      "trBaslik": "Mahallem",
+      "aciklama": "Yaşadığın mahalleyi anlat: neler var, neler yok, en sevdiğin yer ve mahallende sevmediğin bir şey.",
+      "kelimeMin": 50,
+      "kelimeMax": 90,
+      "hedefYapi": "There is / there isn't / there are some / there aren't any",
+      "baglaclar": ["and", "but", "because"],
+      "iskelet": [
+        "1. Nerede yaşıyorsun? Mahallen büyük mü, sakin mi?",
+        "2. Mahallede neler var? (dükkân, park, okul…)",
+        "3. Neler yok?",
+        "4. En sevdiğin yer ve nedeni."
+      ],
+      "baslangiclar": [
+        "I live in a ... neighbourhood in ...",
+        "There is a ... near my house.",
+        "There are some ... but there aren't any ...",
+        "My favourite place is ... because ..."
+      ],
+      "kaliplar": ["quiet street", "near my house", "a few shops", "on the corner", "every morning"],
+      "tuzaklar": [
+        "Olumsuz ve soru cümlesinde \"some\" yerine \"any\": \"There aren't any cinemas\".",
+        "\"Evime yakın\" → \"near my house\" (near to my house da olur ama \"close my house\" yanlış).",
+        "\"Çok\" sayılabilen için \"many / a lot of\", sayılamayan için \"much / a lot of\"."
+      ],
+      "model": "I live in a quiet neighbourhood in the east of the city. There is a small bakery on the corner, and I buy fresh bread there every morning. There are some cafés and a few shops near my house, but there aren't any cinemas. There is also a park with old trees. My favourite place is the park because I can walk there after work and listen to the birds. The only problem is parking; there isn't enough space for cars."
+    },
+    {
+      "id": "ek-a1-not-ev-arkadasi",
+      "seviye": "A1",
+      "tur": "Kısa Not",
+      "baslik": "A Note for Your Flatmate",
+      "trBaslik": "Ev Arkadaşına Not",
+      "aciklama": "Ev arkadaşına buzdolabına asacağın kısa bir not yaz: nereye gittiğini, ne zaman döneceğini ve ondan iki küçük ricanı yaz.",
+      "kelimeMin": 30,
+      "kelimeMax": 60,
+      "hedefYapi": "Emir kipi (Please ..., Don't ...) + be going to (gelecek planı)",
+      "baglaclar": ["and", "but", "because"],
+      "iskelet": [
+        "1. Selam ve nerede olduğun.",
+        "2. Ne zaman döneceğin.",
+        "3. İki rica (Please … / Can you …?).",
+        "4. Teşekkür + adın."
+      ],
+      "baslangiclar": [
+        "Hi ...,",
+        "I am going to ... this afternoon.",
+        "I am going to be back at ...",
+        "Please ... / Can you ...?",
+        "Thanks! ..."
+      ],
+      "kaliplar": ["be back", "water the plants", "take out the rubbish", "in the fridge", "thanks a lot"],
+      "tuzaklar": [
+        "\"Dönerim\" → \"I will be back / I am going to be back\" (I return gibi present simple değil).",
+        "\"Çöpü at\" → \"take out the rubbish / trash\" (throw the garbage değil).",
+        "Rica ederken \"Please\" + fiil yalın hâli: \"Please close the window\"."
+      ],
+      "model": "Hi Ece,\n\nI am going to visit my aunt this afternoon, and I am going to be back at about nine. There is some soup in the fridge for you. Please water the plants on the balcony, because it is very hot today. Can you also take out the rubbish? The truck comes early tomorrow. Thanks a lot!\n\nZeynep"
+    },
+    {
+      "id": "ek-a1-en-iyi-arkadas",
+      "seviye": "A1",
+      "tur": "Betimleme · Kişi",
+      "baslik": "My Best Friend",
+      "trBaslik": "En Yakın Arkadaşım",
+      "aciklama": "En yakın arkadaşını anlat: görünüşü, kişiliği, nasıl tanıştığınız ve birlikte ne yaptığınız.",
+      "kelimeMin": 50,
+      "kelimeMax": 80,
+      "hedefYapi": "be + sıfat, have got (görünüş) + present simple + was/were (tanışma anı)",
+      "baglaclar": ["and", "but", "because"],
+      "iskelet": [
+        "1. Adı ve onu ne zamandır tanıyorsun?",
+        "2. Görünüşü (boy, saç, göz).",
+        "3. Kişiliği (2–3 sıfat ve örnek).",
+        "4. Birlikte ne yaparsınız?"
+      ],
+      "baslangiclar": [
+        "My best friend is ...",
+        "We met at ... when we were ...",
+        "She is tall and she has got ...",
+        "He is very ... For example, ...",
+        "We often ... together."
+      ],
+      "kaliplar": ["short dark hair", "very funny", "kind and patient", "we met at", "spend time together"],
+      "tuzaklar": [
+        "\"Uzun saçlı\" → \"She has got long hair\" (She has long hairs değil; hair sayılamaz).",
+        "Bir arkadaştan söz ederken tanışma anı geçmiş zamandır: \"We met ten years ago\" (We meet ten years ago değil).",
+        "Sıfat ismin önüne gelir: \"a kind person\", \"a person kind\" değil."
+      ],
+      "model": "My best friend is Burak. We met at primary school when we were seven. He is tall and thin, and he has got short dark hair and big brown eyes. Burak is very funny, and he always makes me laugh. He is also kind and patient. For example, he helped me with maths for two years! Now we live in different cities, but we talk on the phone every week. In summer, we often go camping together."
+    },
+    {
+      "id": "ek-a2-hafta-sonu-eposta",
+      "seviye": "A2",
+      "tur": "Gayriresmî E-posta",
+      "baslik": "An Email to a Friend About Your Weekend",
+      "trBaslik": "Arkadaşına Hafta Sonunu Anlatan E-posta",
+      "aciklama": "Uzun süredir görmediğin bir arkadaşına geçen hafta sonunu anlatan samimi bir e-posta yaz ve onun haberlerini sor.",
+      "kelimeMin": 80,
+      "kelimeMax": 120,
+      "hedefYapi": "Past simple (düzenli/düzensiz fiiller) + gayriresmî e-posta açılış/kapanış kalıpları",
+      "baglaclar": ["and", "but", "so", "then", "after that"],
+      "iskelet": [
+        "1. Selam + \"Nasılsın? Uzun zaman oldu.\"",
+        "2. Cumartesi ne yaptın? (past simple)",
+        "3. Pazar ne yaptın? En güzel / en kötü an.",
+        "4. Onun haberlerini sor + kapanış."
+      ],
+      "baslangiclar": [
+        "Hi ..., how are you? Sorry for not writing for so long.",
+        "Last weekend was really ...",
+        "On Saturday morning, I ...",
+        "After that, we ...",
+        "Write back soon and tell me ..."
+      ],
+      "kaliplar": ["it's been ages", "had a great time", "went for a walk", "it was a bit", "write back soon"],
+      "tuzaklar": [
+        "Geçmişte \"-dı\" ile biten her şey için past simple: \"I go to the cinema yesterday\" değil, \"I went ...\".",
+        "Olumsuz past: \"I didn't went\" değil, \"I didn't go\" (did varsa fiil yalın).",
+        "\"Çok eğlendik\" → \"We had a lot of fun / a great time\" (We enjoyed değil; enjoy nesne ister: enjoyed ourselves)."
+      ],
+      "model": "Hi Aylin,\n\nHow are you? Sorry for not writing for so long; it's been ages!\n\nLast weekend was really nice. On Saturday morning, my cousin visited me, and we went to the new market by the river. We bought some cheese and fresh fruit, and then we had breakfast in a small café. In the afternoon, it started to rain, so we stayed at home and watched an old film. On Sunday, I cleaned the flat and cooked a big dinner for my parents. It was a bit tiring, but they loved my lentil soup.\n\nWhat about you? How is your new job? Write back soon and tell me everything!\n\nHugs,\nNazlı"
+    },
+    {
+      "id": "ek-a2-sikayet-kargo",
+      "seviye": "A2",
+      "tur": "Yarı Resmî E-posta · Şikâyet",
+      "baslik": "A Short Complaint About a Late Delivery",
+      "trBaslik": "Geciken Sipariş İçin Kısa Şikâyet E-postası",
+      "aciklama": "İnternetten sipariş ettiğin ürün geç ve hasarlı geldi. Mağazaya kibar ama net bir şikâyet e-postası yaz ve ne istediğini belirt.",
+      "kelimeMin": 80,
+      "kelimeMax": 120,
+      "hedefYapi": "Past simple + would like to (kibar istek) + could you ...?",
+      "baglaclar": ["but", "because", "so", "when"],
+      "iskelet": [
+        "1. Selam ve yazma nedenin (sipariş numarası, tarih).",
+        "2. Sorun 1: gecikme (ne zaman gelmesi gerekiyordu, ne zaman geldi).",
+        "3. Sorun 2: hasar (ne gördün?).",
+        "4. İsteğin (iade / değişim) ve kibar kapanış."
+      ],
+      "baslangiclar": [
+        "Dear Customer Service,",
+        "I am writing about my order (number ...).",
+        "It was supposed to arrive on ..., but it came on ...",
+        "When I opened the box, I saw that ...",
+        "Could you please ...? I look forward to your reply."
+      ],
+      "kaliplar": ["order number", "arrived late", "was broken", "a refund", "a replacement"],
+      "tuzaklar": [
+        "\"Siparişim hakkında yazıyorum\" → \"I am writing about my order\" (I write for my order değil).",
+        "\"Para iadesi istiyorum\" → \"I would like a refund\" (\"I want my money\" çok sert).",
+        "Yarı resmî e-postada \"Hi\" yerine \"Dear ...\" ve kapanışta \"Best regards\" / \"Kind regards\"."
+      ],
+      "model": "Dear Customer Service,\n\nI am writing about my order number 48213, which I placed on 3 March. The website said it would arrive in three days, but it came after ten days. This was a problem because I needed the lamp for my new office.\n\nAlso, when I opened the box, I saw that the glass part of the lamp was broken. I took some photos, and I can send them to you.\n\nCould you please send me a replacement as soon as possible? If this is not possible, I would like a full refund. I look forward to your reply.\n\nKind regards,\nO. Kaya"
+    },
+    {
+      "id": "ek-a2-ilk-gun",
+      "seviye": "A2",
+      "tur": "Anı · Anlatı",
+      "baslik": "My First Day at a New Job or School",
+      "trBaslik": "Yeni İşte ya da Okulda İlk Günüm",
+      "aciklama": "Yeni bir iş, okul ya da kursta ilk gününü anlat: nasıl hissettin, ne oldu, gün nasıl bitti.",
+      "kelimeMin": 90,
+      "kelimeMax": 130,
+      "hedefYapi": "Past simple + past continuous (I was waiting when ...) + -ed sıfatlar (nervous, surprised)",
+      "baglaclar": ["when", "while", "but", "so", "in the end"],
+      "iskelet": [
+        "1. Ne zaman, nerede başladın? Sabah nasıl hissediyordun?",
+        "2. Oraya vardığında ne oldu? (ilk izlenim)",
+        "3. Günün ortasındaki önemli an (bir sorun ya da sürpriz).",
+        "4. Gün nasıl bitti, şimdi o günü nasıl hatırlıyorsun?"
+      ],
+      "baslangiclar": [
+        "I will never forget my first day at ...",
+        "I was very nervous because ...",
+        "While I was waiting at the door, ...",
+        "At lunchtime, something funny happened: ...",
+        "In the end, ..."
+      ],
+      "kaliplar": ["felt nervous", "introduced myself", "showed me around", "made a mistake", "in the end"],
+      "tuzaklar": [
+        "\"Heyecanlıydım\" (kaygı anlamında) → \"I was nervous\"; \"excited\" olumlu heyecandır.",
+        "-ed / -ing: \"I was bored\" (ben sıkıldım), \"It was boring\" (o sıkıcıydı).",
+        "Uzun süren arka plan eylemi past continuous, araya giren olay past simple: \"I was waiting when she called\"."
+      ],
+      "model": "I will never forget my first day at the language school. I was very nervous because I did not know anyone. While I was waiting at the door, a woman with a big smile came and introduced herself. She was my teacher, and she showed me around the building.\n\nIn the first lesson, we had to talk about our hobbies. My hands were shaking, but the other students were friendly, so I relaxed. At lunchtime, something funny happened: I sat at the teachers' table by mistake! Everyone laughed, and I laughed too.\n\nIn the end, it was a great day. Now, when I remember it, I feel proud of myself."
+    },
+    {
+      "id": "ek-a2-tesekkur-eposta",
+      "seviye": "A2",
+      "tur": "Gayriresmî E-posta · Teşekkür",
+      "baslik": "A Thank-You Email to a Host",
+      "trBaslik": "Misafir Olduğun Kişiye Teşekkür E-postası",
+      "aciklama": "Birkaç gün evinde kaldığın bir arkadaşına ya da aileye teşekkür e-postası yaz: neler için minnettarsın, en çok neyi sevdin, onları nasıl davet ediyorsun.",
+      "kelimeMin": 70,
+      "kelimeMax": 110,
+      "hedefYapi": "Thank you for + -ing + past simple + will (söz/teklif)",
+      "baglaclar": ["and", "especially", "because", "so"],
+      "iskelet": [
+        "1. Teşekkür cümlesi (Thank you for having me).",
+        "2. En sevdiğin iki an.",
+        "3. Küçük bir haber (eve nasıl döndün?).",
+        "4. Davet ve kapanış."
+      ],
+      "baslangiclar": [
+        "Thank you so much for having me last week.",
+        "I really enjoyed ..., especially ...",
+        "The best moment was when ...",
+        "I got home safely, but ...",
+        "Next time, you must come and stay with me."
+      ],
+      "kaliplar": ["thank you for having me", "made me feel at home", "especially", "got home safely", "next time"],
+      "tuzaklar": [
+        "\"... için teşekkürler\" → \"Thank you for + isim / -ing\": \"Thank you for helping me\" (for help me değil).",
+        "\"Kendimi evimde hissettim\" → \"You made me feel at home\".",
+        "\"Eve vardım\" → \"I got home\" (I arrived to home değil; home önünde to yok)."
+      ],
+      "model": "Dear Hande and Emre,\n\nThank you so much for having me last week. You made me feel at home from the first minute. I really enjoyed our walks in the old town, especially the evening by the castle. The best moment was when Emre tried to cook fish and the kitchen filled with smoke!\n\nI got home safely, but the train was two hours late, so I finished the book you gave me. It was great.\n\nNext time, you must come and stay with me. I will show you the best breakfast place in my city.\n\nWith love,\nDefne"
+    },
+    {
+      "id": "ek-a2-iki-sehir",
+      "seviye": "A2",
+      "tur": "Karşılaştırma",
+      "baslik": "Two Places I Know Well",
+      "trBaslik": "İyi Bildiğim İki Yer",
+      "aciklama": "İyi tanıdığın iki şehri ya da semti karşılaştır: büyüklük, fiyatlar, ulaşım, insanlar. Sonunda hangisinde yaşamayı tercih ettiğini söyle.",
+      "kelimeMin": 90,
+      "kelimeMax": 130,
+      "hedefYapi": "Karşılaştırma sıfatları (bigger, more expensive, less crowded) + as ... as / not as ... as + superlative",
+      "baglaclar": ["but", "while", "also", "on the other hand"],
+      "iskelet": [
+        "1. İki yeri tanıt (nerede, ne kadar büyük?).",
+        "2. Fark 1: fiyatlar ve ulaşım.",
+        "3. Fark 2: insanlar ve yaşam temposu.",
+        "4. Tercihin ve nedeni."
+      ],
+      "baslangiclar": [
+        "I know two places very well: ... and ...",
+        "... is bigger and busier than ...",
+        "Life in ... is not as expensive as in ...",
+        "On the other hand, ...",
+        "If I could choose, I would live in ... because ..."
+      ],
+      "kaliplar": ["bigger than", "not as busy as", "the most", "public transport", "slower pace of life"],
+      "tuzaklar": [
+        "\"Daha büyük\" → \"bigger\" (more big değil); iki heceliler ve uzunlar \"more expensive\".",
+        "Karşılaştırmada \"than\": \"cheaper than Ankara\" (cheaper from / cheaper according to değil).",
+        "\"Benim memleketim\" → \"my hometown\" (my country town değil)."
+      ],
+      "model": "I know two places very well: Istanbul, where I work, and my hometown, a small city on the Black Sea coast. Istanbul is much bigger and busier than my hometown. Rents are also higher, and you often spend two hours a day in traffic. Public transport is better in Istanbul, though; there are metro lines everywhere.\n\nMy hometown is not as exciting as Istanbul, but people there have more time for each other. Neighbours stop and chat in the street, and life has a slower pace. On the other hand, there are fewer jobs and not many cinemas or concerts.\n\nIf I could choose, I would live in my hometown and work online, because I need green hills more than shopping centres."
+    },
+    {
+      "id": "ek-a2-urun-yorum",
+      "seviye": "A2",
+      "tur": "İnceleme · Ürün",
+      "baslik": "A Short Online Review of Something You Bought",
+      "trBaslik": "Satın Aldığın Bir Ürün İçin Kısa Çevrim İçi Yorum",
+      "aciklama": "Son aldığın bir ürün (kulaklık, ayakkabı, uygulama vb.) için bir alışveriş sitesine kısa ve dengeli bir yorum yaz: artıları, eksileri, puanın.",
+      "kelimeMin": 70,
+      "kelimeMax": 110,
+      "hedefYapi": "Present perfect (I have used it for ...) + too / enough + recommend + -ing / someone",
+      "baglaclar": ["but", "also", "however", "overall"],
+      "iskelet": [
+        "1. Ürün ne ve ne kadar süredir kullanıyorsun?",
+        "2. Beğendiğin iki şey.",
+        "3. Beğenmediğin bir şey.",
+        "4. Genel puan ve kime önerirsin?"
+      ],
+      "baslangiclar": [
+        "I have used these ... for ... weeks.",
+        "The best thing about them is ...",
+        "They are also ...",
+        "However, ... is a bit too ...",
+        "Overall, I give them ... stars. I would recommend them to ..."
+      ],
+      "kaliplar": ["value for money", "easy to use", "a bit too", "not ... enough", "I would recommend"],
+      "tuzaklar": [
+        "\"3 haftadır kullanıyorum\" → \"I have used it for three weeks\" (I use it since 3 weeks değil).",
+        "\"Tavsiye ederim\" → \"I recommend it\" ya da \"I would recommend it to students\" (recommend to buy değil; \"recommend buying\").",
+        "too + sıfat (aşırı, olumsuz): \"too heavy\"; sıfat + enough: \"light enough\"."
+      ],
+      "model": "I have used these wireless headphones for three weeks, mostly on the bus and at the gym. The best thing about them is the battery: I charge them only once a week. They are also light and comfortable, so I can wear them for hours. The sound is clear, and the app is easy to use.\n\nHowever, the case is a bit too big for my pocket, and the microphone is not good enough for phone calls in the street.\n\nOverall, I give them four stars out of five. They are good value for money, and I would recommend them to students and people who travel a lot."
+    },
+    {
+      "id": "ek-a2-tarif-surec",
+      "seviye": "A2",
+      "tur": "Süreç · Talimat",
+      "baslik": "How to Make Your Favourite Drink or Snack",
+      "trBaslik": "Sevdiğin Bir İçeceği ya da Atıştırmalığı Nasıl Yaparsın?",
+      "aciklama": "Sevdiğin bir içecek ya da atıştırmalığın (çay, menemen, ayran…) yapılışını adım adım, sıralama sözcükleriyle anlat.",
+      "kelimeMin": 70,
+      "kelimeMax": 130,
+      "hedefYapi": "Emir kipi + sıralama zarfları (first, next, after that, finally) + until / for (süre)",
+      "baglaclar": ["first", "next", "after that", "while", "finally"],
+      "iskelet": [
+        "1. Neyi anlatıyorsun ve neden seviyorsun?",
+        "2. Malzemeler (You need ...).",
+        "3. Adımlar: first → next → after that.",
+        "4. Son adım ve servis önerisi."
+      ],
+      "baslangiclar": [
+        "My favourite ... is ... and it is very easy to make.",
+        "You need ...",
+        "First, ...",
+        "Next, ... for about ... minutes.",
+        "Finally, ... Enjoy!"
+      ],
+      "kaliplar": ["boil the water", "for about five minutes", "until it is", "add a pinch of", "serve it with"],
+      "tuzaklar": [
+        "Tarifte \"sen\" öznesi yazılmaz, emir kipi yeterlidir: \"Add the salt\" (You add the salt gerekmez).",
+        "\"Kaynayana kadar\" → \"until it boils\" (until it will boil değil).",
+        "\"Bir tutam tuz\" → \"a pinch of salt\"; \"bir çay kaşığı\" → \"a teaspoon of\"."
+      ],
+      "model": "My favourite drink is Turkish tea, and it is very easy to make if you have a double teapot. You need water, black tea leaves, and some patience.\n\nFirst, fill the big bottom pot with water and put it on the stove. Next, put two or three teaspoons of tea into the small top pot. When the water boils, pour a little of it onto the tea leaves. After that, fill the bottom pot again and put the small pot back on top. Let it brew on low heat for about fifteen minutes. Finally, pour some tea into a glass and add hot water until it is the colour you like. Serve it with a sugar cube and good company!"
+    },
+    {
+      "id": "ek-b1-sikayet-kurs",
+      "seviye": "B1",
+      "tur": "Resmî E-posta · Şikâyet",
+      "baslik": "A Complaint About a Language Course",
+      "trBaslik": "Dil Kursu Hakkında Şikâyet",
+      "aciklama": "Yazıldığın kurs ilanda anlatılandan farklı çıktı: sınıf kalabalık, öğretmen sürekli değişiyor. Müdüre resmî bir şikâyet e-postası yaz ve çözüm iste.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Past simple + edilgen yapı (was told, was cancelled) + although + would like",
+      "baglaclar": ["although", "however", "as a result", "in addition"],
+      "iskelet": [
+        "1. Yazma nedeni: hangi kurs, ne zaman başladı?",
+        "2. İlk sorun: ilanda ne yazıyordu, gerçek ne?",
+        "3. İkinci sorun ve sende yarattığı sonuç.",
+        "4. Somut talep ve nazik kapanış."
+      ],
+      "baslangiclar": [
+        "I am writing to complain about ...",
+        "According to your website, ... However, ...",
+        "In addition, ...",
+        "As a result, I have not been able to ...",
+        "I would like you to ..."
+      ],
+      "kaliplar": ["I am writing to complain about", "I was told that", "to make matters worse", "a partial refund", "I look forward to hearing from you"],
+      "tuzaklar": [
+        "\"Bana söylendi\" edilgendir: \"I was told that ...\" (\"It said to me\" değil).",
+        "\"complain\" fiili \"about\" ister: \"complain about the class\" (\"complain from\" değil).",
+        "\"look forward to\" sonrasında -ing gelir: \"I look forward to hearing from you\" (\"to hear\" değil)."
+      ],
+      "model": "Dear Ms Grant,\n\nI am writing to complain about the evening English course that I started on 4 September.\n\nAccording to your website, there are never more than ten students in a class. However, there are nineteen people in my group, and some of us have to sit at the back without a desk. As a result, I have hardly spoken during the lessons.\n\nIn addition, we have had four different teachers in five weeks. Although all of them were friendly, nobody knew what we had already studied, so we did the same unit twice. Last Tuesday the lesson was cancelled, and I was told about it only when I arrived.\n\nI would like you to move me to a smaller group with a permanent teacher. If this is not possible, I would like a partial refund.\n\nI look forward to hearing from you.\n\nYours sincerely,\nLeyla Aksoy"
+    },
+    {
+      "id": "ek-b1-yabanci-iyilik",
+      "seviye": "B1",
+      "tur": "Anlatı · Hikâye",
+      "baslik": "The Kindness of a Stranger",
+      "trBaslik": "Bir Yabancının İyiliği",
+      "aciklama": "Hiç tanımadığın birinin sana (ya da tanıdığın birine) yardım ettiği bir olayı hikâye gibi anlat.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Past simple + past continuous + past perfect (had left, had forgotten)",
+      "baglaclar": ["while", "as soon as", "suddenly", "luckily"],
+      "iskelet": [
+        "1. Sahne: neredeydin, ne yapıyordun?",
+        "2. Sorun: ne ters gitti, öncesinde ne olmuştu?",
+        "3. Yardım: kim geldi, ne yaptı?",
+        "4. Son: ne öğrendin, ne hissettin?"
+      ],
+      "baslangiclar": [
+        "It happened one ... evening while I was ...",
+        "Suddenly, I realised that I had ...",
+        "Luckily, a ... came over and ...",
+        "As soon as ..., ...",
+        "I never saw ... again, but ..."
+      ],
+      "kaliplar": ["I realised that", "came over", "offered to help", "to my surprise", "ever since"],
+      "tuzaklar": [
+        "Geçmişten de önce olan olay past perfect ister: \"I realised I had left my bag\" (\"I left\" sırayı belirsiz bırakır).",
+        "\"suggest\" ve \"offer\" farklıdır: yardım teklif eden \"offered to help\" (\"suggested me help\" değil).",
+        "Türkçedeki \"-mış\" anlatısına kapılıp present tense'e geçme; hikâye boyunca geçmiş zamanda kal."
+      ],
+      "model": "It happened one cold evening while I was travelling home from university. I was reading on the bus, and I almost missed my stop, so I jumped off in a hurry. As soon as the bus drove away, I realised that I had left my bag on the seat. My keys, my phone and my purse were all inside.\n\nI was standing there, close to tears, when a taxi stopped. The driver, an old man with a thick grey beard, had seen everything. \"Get in,\" he said. \"We can catch it.\" We followed the bus through six sets of red lights. Luckily, it stopped outside the station, and my bag was still there.\n\nTo my surprise, the man refused to take any money. He only said, \"Do the same for someone else one day.\" I never saw him again, but I have tried to follow his advice ever since."
+    },
+    {
+      "id": "ek-b1-forma-gorus",
+      "seviye": "B1",
+      "tur": "Görüş Yazısı",
+      "baslik": "Should Children Wear School Uniforms?",
+      "trBaslik": "Okullarda Forma Zorunlu Olmalı mı?",
+      "aciklama": "Okul forması hakkında görüşünü iki nedenle savun ve karşı görüşten de bir cümleyle söz et.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Görüş kalıpları + should + first conditional (If ..., will ...)",
+      "baglaclar": ["in my opinion", "first of all", "also", "on the other hand", "for these reasons"],
+      "iskelet": [
+        "1. Konu ve görüşün (tek cümle).",
+        "2. Birinci neden + örnek.",
+        "3. İkinci neden + örnek.",
+        "4. Karşı görüş ve cevabın; sonuç."
+      ],
+      "baslangiclar": [
+        "In my opinion, children should ...",
+        "First of all, ...",
+        "Also, if pupils ..., they will ...",
+        "On the other hand, some people say that ...",
+        "For these reasons, I believe ..."
+      ],
+      "kaliplar": ["in my opinion", "save time", "feel equal", "express themselves", "a good compromise"],
+      "tuzaklar": [
+        "\"Bana göre\" → \"In my opinion\" (\"According to me\" değil).",
+        "\"If\" cümleciğinde will olmaz: \"If they wear uniforms, they will save time\" (\"If they will wear\" değil).",
+        "\"should\" yalın fiil alır: \"should wear\" (\"should to wear\" değil)."
+      ],
+      "model": "In many countries, pupils wear a uniform every day, while in others they choose their own clothes. In my opinion, children should wear a simple uniform, at least until they are fourteen.\n\nFirst of all, a uniform makes mornings easier. My sister has two sons, and they used to argue about clothes every day. Now they are ready in five minutes. Also, if all pupils wear the same thing, nobody will feel bad about having cheap shoes or an old jacket. Children can be cruel about these details.\n\nOn the other hand, some people say that uniforms stop young people from expressing themselves. I understand this, but pupils can show their personality through art, sport and the way they speak.\n\nFor these reasons, I believe a comfortable and cheap uniform is a good idea. Letting children choose their clothes one day a week would be a good compromise."
+    },
+    {
+      "id": "ek-b1-yemekhane-rapor",
+      "seviye": "B1",
+      "tur": "Rapor",
+      "baslik": "A Short Report on the Staff Canteen",
+      "trBaslik": "İş Yeri Yemekhanesi Üzerine Kısa Rapor",
+      "aciklama": "Yöneticin yemekhane hakkında çalışanların görüşünü öğrenmeni istedi. 30 kişiye sorduğunu varsay; sonuçları ve önerini başlıklı kısa bir raporla yaz.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Oran ifadeleri (most of, half of, a third of) + dolaylı anlatım (said that) + suggest -ing",
+      "baglaclar": ["firstly", "however", "also", "therefore"],
+      "iskelet": [
+        "1. Introduction: raporun amacı ve bilgiyi nasıl topladın?",
+        "2. Positive points: en çok beğenilenler.",
+        "3. Problems: en çok şikâyet edilenler.",
+        "4. Recommendations: iki öneri."
+      ],
+      "baslangiclar": [
+        "The aim of this report is to ...",
+        "I spoke to ... members of staff.",
+        "Most of them said that ...",
+        "However, about a third of ...",
+        "I suggest ...-ing ..."
+      ],
+      "kaliplar": ["the aim of this report", "most of the staff", "a third of", "reasonable prices", "I would recommend"],
+      "tuzaklar": [
+        "\"suggest to do\" yanlıştır: \"I suggest opening earlier\" ya da \"I suggest that we open earlier\".",
+        "\"staff\" topluluk adıdır, çoğul -s almaz: \"members of staff\" (\"staffs\" değil).",
+        "\"İnsanların çoğu\" → \"most people\" ya da \"most of the people\" (\"most of people\" değil)."
+      ],
+      "model": "Introduction\nThe aim of this report is to describe what staff think about the canteen. I spoke to thirty people from five departments.\n\nPositive points\nMost of the staff are happy with the prices. Twenty-four people said that a full meal was cheaper than in the cafés nearby. They also like the cooks, who are always polite.\n\nProblems\nHowever, there are two common complaints. Firstly, the queue is very long between 12.30 and 1 o'clock, and about a third of the staff said that they often waited for fifteen minutes. Secondly, there is usually only one vegetarian dish, and it is not always fresh.\n\nRecommendations\nI suggest opening the canteen half an hour earlier, so that departments can eat at different times. I would also recommend offering two vegetarian meals a day. Both changes are cheap, and they would make lunch more pleasant for everyone."
+    },
+    {
+      "id": "ek-b1-kitap-inceleme",
+      "seviye": "B1",
+      "tur": "İnceleme",
+      "baslik": "A Review of a Book I Could Not Put Down",
+      "trBaslik": "Elimden Bırakamadığım Bir Kitap",
+      "aciklama": "Okuduğun bir kitabı (gerçek ya da hayalî) tanıt: konusu, en iyi yanı, zayıf yanı, kime öneriyorsun. Sonunu söyleme.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Konu özetinde present simple + ilgi cümlecikleri (who, which, where) + -ing / -ed sıfatlar",
+      "baglaclar": ["because", "although", "when", "however"],
+      "iskelet": [
+        "1. Kitabın adı, türü, seni neden çekti?",
+        "2. Konu: kim, nerede, sorun ne? (present simple)",
+        "3. En iyi yanı ve zayıf yanı.",
+        "4. Öneri: kim sever?"
+      ],
+      "baslangiclar": [
+        "... is a ... novel about a ... who ...",
+        "The story takes place in ...",
+        "What I liked most was ...",
+        "However, I found ... a bit ...",
+        "I would recommend it to anyone who ..."
+      ],
+      "kaliplar": ["takes place in", "the main character", "a page-turner", "a surprising ending", "anyone who enjoys"],
+      "tuzaklar": [
+        "Konu özetlenirken present simple kullanılır: \"She finds a letter\" (Türkçedeki \"buluyor\").",
+        "İnsan için \"who\", nesne için \"which\": \"a woman who\", \"a letter which\".",
+        "\"Kitap sürükleyiciydi\" → \"The book was gripping\"; \"I was gripped\" sende uyanan duygudur."
+      ],
+      "model": "\"The Lighthouse Letters\" is a mystery novel about a young teacher who moves to a tiny island. I picked it up because of its cover, and I finished it in two days.\n\nThe story takes place in a village where everyone knows everyone. When the main character, Nora, rents the old lighthouse, she finds a box of letters which were never sent. Somebody in the village does not want her to read them. Although she is afraid, she decides to find the writer.\n\nWhat I liked most was the atmosphere. The descriptions of the sea are so clear that you can almost hear it. However, I found the first fifty pages a bit slow, and there are too many characters with similar names.\n\nIt is a real page-turner with a surprising ending. I would recommend it to anyone who enjoys mysteries without too much violence."
+    },
+    {
+      "id": "ek-b1-gonullu-basvuru",
+      "seviye": "B1",
+      "tur": "Başvuru Mektubu",
+      "baslik": "Applying to Be a Festival Volunteer",
+      "trBaslik": "Festival Gönüllülüğüne Başvuru",
+      "aciklama": "Şehrindeki uluslararası film festivali gönüllü arıyor. Deneyimini, becerilerini ve neden uygun olduğunu anlatan bir başvuru yaz.",
+      "kelimeMin": 120,
+      "kelimeMax": 170,
+      "hedefYapi": "Present perfect (I have worked / I have been learning) + be good at -ing",
+      "baglaclar": ["because", "also", "for example", "although"],
+      "iskelet": [
+        "1. Neye başvuruyorsun, ilanı nerede gördün?",
+        "2. Deneyimin: bir somut örnek.",
+        "3. Becerilerin ve bu işi neden istiyorsun?",
+        "4. Ne zaman uygunsun, kapanış."
+      ],
+      "baslangiclar": [
+        "I would like to apply for ...",
+        "I saw your advertisement on ...",
+        "For the last ... years, I have ...",
+        "I am good at ...-ing ...",
+        "I am available from ... to ..."
+      ],
+      "kaliplar": ["I would like to apply for", "I have experience of", "I am good at", "work under pressure", "I am available"],
+      "tuzaklar": [
+        "\"apply\" ne içinse \"for\", hangi kuruma ise \"to\": \"apply for a job\", \"apply to a company\".",
+        "Hâlâ süren deneyim present perfect ister: \"I have worked here for two years\" (\"I work here since two years\" değil).",
+        "\"good at\" ister, \"good in\" değil: \"I am good at organising\"."
+      ],
+      "model": "Dear Festival Team,\n\nI would like to apply for a volunteer position at this year's film festival. I saw your advertisement on the city library website.\n\nI am a second-year tourism student, and for the last two years I have worked at a hotel reception at weekends. I have learned to stay calm when several guests need help at the same time. For example, last summer our computers stopped working, and I checked in forty people with a pen and paper.\n\nI am good at explaining things clearly, and I speak Turkish, English and some German. Although I have never worked at a festival, I have been to yours four times because I love short films. I would also like to meet people from other countries.\n\nI am available every day from 10 to 20 October.\n\nThank you for considering my application.\n\nYours faithfully,\nTuna Erdem"
+    },
+    {
+      "id": "ek-b1-ozet-yuruyus",
+      "seviye": "B1",
+      "tur": "Özet",
+      "baslik": "Summarise a Short Article: Walking Meetings",
+      "trBaslik": "Kısa Bir Metni Özetle: Yürüyüş Toplantıları",
+      "aciklama": "Kaynak metni oku ve kendi sözcüklerinle, görüş eklemeden, yaklaşık üçte birine indirerek özetle.",
+      "kelimeMin": 45,
+      "kelimeMax": 70,
+      "hedefYapi": "Aktarma fiilleri (explains, points out, adds) present simple + eş anlamlı sözcüklerle yeniden ifade",
+      "baglaclar": ["because", "however", "also", "although"],
+      "iskelet": [
+        "1. Metnin ana fikri (tek cümle).",
+        "2. İki yarar, kendi sözcüklerinle.",
+        "3. Sınırlılık ve metnin sonucu."
+      ],
+      "baslangiclar": [
+        "The article explains why ...",
+        "According to the writer, ...",
+        "It also points out that ...",
+        "However, ..."
+      ],
+      "kaliplar": ["the article explains", "the writer points out", "according to the writer", "is not suitable for"],
+      "tuzaklar": [
+        "\"explain\" doğrudan kişi almaz: \"explains to us that\" (\"explains us\" değil).",
+        "Özette \"I think\" yazılmaz; görüş yazara aittir.",
+        "\"mention about\" yanlıştır: \"mentions the cost\" yeterlidir."
+      ],
+      "kaynak": "Some small companies have stopped using meeting rooms. Instead, two or three colleagues talk while they walk around a park. Managers say that people who walk side by side feel more relaxed than people who sit face to face across a table, so they discuss difficult subjects more easily. The meetings are also shorter: nobody opens a laptop, and most talks end when the group returns to the office door. Of course, the idea does not work for everybody. It is difficult to take notes, bad weather can ruin the plan, and some workers cannot walk for long. Large groups are also a problem because people at the back cannot hear. For these reasons, most companies keep walking meetings for short, informal conversations and use a normal room for important decisions.",
+      "model": "The article explains why some firms hold meetings outdoors on foot. According to the writer, staff feel calmer when they walk together, and they also finish sooner because there are no computers. However, the method is not suitable for rainy days, big groups or people with limited mobility. Companies therefore use it mainly for quick, casual talks."
+    },
+    {
+      "id": "ek-b2-resmi-sikayet-tren",
+      "seviye": "B2",
+      "tur": "Resmî Mektup · Şikâyet",
+      "baslik": "A Formal Complaint to a Train Company",
+      "trBaslik": "Demiryolu Şirketine Resmî Şikâyet",
+      "aciklama": "İlk şikâyetin şablon bir yanıtla geçiştirildi. Şirkete, olayı kronolojik anlatan ve net tazminat isteyen ikinci bir resmî mektup yaz.",
+      "kelimeMin": 170,
+      "kelimeMax": 230,
+      "hedefYapi": "Past perfect + edilgen yapı + resmî istek (I would be grateful if you could ...)",
+      "baglaclar": ["despite", "furthermore", "consequently", "should you"],
+      "iskelet": [
+        "1. Önceki yazışmaya gönderme ve yazma nedeni.",
+        "2. Olaylar zaman sırasıyla, tarih ve sayıyla.",
+        "3. Sonuçlar: sana neye mal oldu? Yanıt neden yetersizdi?",
+        "4. Talep, süre ve bir sonraki adım."
+      ],
+      "baslangiclar": [
+        "I am writing further to my email of ...",
+        "Despite having ..., I was ...",
+        "Furthermore, the reply I received ...",
+        "I would therefore be grateful if you could ...",
+        "Should you fail to respond within ..., I will ..."
+      ],
+      "kaliplar": ["further to my email of", "I was left with no choice but to", "fall short of", "compensate me for", "within fourteen days"],
+      "tuzaklar": [
+        "\"despite\" isim ya da -ing alır: \"despite having a ticket\" (\"despite I had\" değil).",
+        "\"inform\" doğrudan kişi alır: \"nobody informed me\" (\"informed to me\" değil).",
+        "Resmîlik kızgınlığı büyüterek değil, somut veri vererek kurulur; ünlem işareti kullanma."
+      ],
+      "model": "Dear Sir or Madam,\n\nI am writing further to my email of 12 May concerning the 07.40 service to Bristol on 6 May. The reply I received thanked me for my \"feedback\" but did not address a single point I had raised.\n\nDespite having reserved a seat three weeks in advance, I found that the carriage had been removed from the train. Passengers were told to stand, and no staff were available to help. The train then stopped for ninety minutes outside Reading. By the time we arrived, I had missed a job interview for which I had been preparing for a month. Furthermore, no announcement was made at any point, and nobody informed us of the cause.\n\nConsequently, I do not consider the five-pound voucher you offered to be adequate. It falls well short of the standards set out in your own passenger charter, which promises a full refund for delays of over an hour.\n\nI would therefore be grateful if you could refund the full fare of £64 within fourteen days. Should you fail to respond, I will refer the matter to the independent rail ombudsman.\n\nYours faithfully,\nA. Demir"
+    },
+    {
+      "id": "ek-b2-uzaktan-calisma-rapor",
+      "seviye": "B2",
+      "tur": "Rapor · Öneri",
+      "baslik": "Report: Results of a Remote Working Trial",
+      "trBaslik": "Rapor: Uzaktan Çalışma Denemesinin Sonuçları",
+      "aciklama": "Şirketin üç ay boyunca haftada üç gün uzaktan çalışmayı denedi. Sonuçları (uydurma ama tutarlı verilerle) değerlendir ve yönetime öneride bulun.",
+      "kelimeMin": 170,
+      "kelimeMax": 230,
+      "hedefYapi": "Edilgen rapor dili (was introduced, were surveyed) + sayısal karşılaştırma + recommend that",
+      "baglaclar": ["whereas", "however", "as a result", "in particular"],
+      "iskelet": [
+        "1. Purpose: ne denendi, veri nasıl toplandı?",
+        "2. Findings: olumlu sonuçlar (sayıyla).",
+        "3. Findings: sorunlar (sayıyla).",
+        "4. Recommendations: maddeli ve uygulanabilir."
+      ],
+      "baslangiclar": [
+        "This report evaluates ...",
+        "A total of ... employees were surveyed.",
+        "The number of ... rose by ..., whereas ...",
+        "However, concerns were raised about ...",
+        "It is recommended that ..."
+      ],
+      "kaliplar": ["the findings suggest", "rose by", "concerns were raised about", "on the basis of these findings", "it is recommended that"],
+      "tuzaklar": [
+        "Artış miktarı \"by\", ulaşılan değer \"to\" alır: \"rose by 10% to 80%\".",
+        "\"recommend that\" sonrasında yalın fiil: \"that the company keep\" (keeps/to keep değil).",
+        "Raporda \"I think\" yerine \"The findings suggest\" yaz."
+      ],
+      "model": "Purpose\nThis report evaluates the three-month trial in which staff were allowed to work from home three days a week. A total of 84 employees were surveyed, and six managers were interviewed.\n\nBenefits\nThe findings suggest that the trial was largely successful. Average travel time fell by six hours a week, and 71 per cent of respondents said they could concentrate better at home. Sick leave also dropped, from 2.1 days per person to 1.4.\n\nProblems\nHowever, the benefits were not shared equally. Experienced staff adapted quickly, whereas new employees often felt isolated. In particular, those hired during the trial reported that simple questions took hours to resolve. Concerns were also raised about meetings, which increased in number by a quarter as a result of weaker informal contact.\n\nRecommendations\nOn the basis of these findings, it is recommended that:\n- the scheme be made permanent;\n- every team choose one fixed day on which all members attend the office;\n- new staff work on site for their first two months.\n\nThese steps would preserve the gains while dealing with the main weaknesses."
+    },
+    {
+      "id": "ek-b2-dergi-turizm",
+      "seviye": "B2",
+      "tur": "Dergi Yazısı · Görüş",
+      "baslik": "Article: Is Your Holiday Ruining Someone's Home?",
+      "trBaslik": "Dergi Yazısı: Tatilin Birinin Evini mi Bozuyor?",
+      "aciklama": "Bir gezi dergisi için aşırı turizm üzerine, okuru içine çeken, kişisel ve ikna edici bir yazı yaz.",
+      "kelimeMin": 170,
+      "kelimeMax": 230,
+      "hedefYapi": "Retorik soru + doğrudan hitap (you) + second conditional + cleft cümle (What ... is ...)",
+      "baglaclar": ["of course", "yet", "instead", "after all"],
+      "iskelet": [
+        "1. Kanca: kısa bir sahne ya da soru.",
+        "2. Sorun: yerel halk ne yaşıyor?",
+        "3. Karşı ses: turizm para getirir; ama…",
+        "4. Okura çağrı: yapılabilecek küçük şeyler; akılda kalan son cümle."
+      ],
+      "baslangiclar": [
+        "Picture this: ...",
+        "Have you ever wondered what ...?",
+        "Of course, ... Yet ...",
+        "What ... need is not ... but ...",
+        "So next time you ..., ..."
+      ],
+      "kaliplar": ["picture this", "priced out of", "off the beaten track", "a drop in the ocean", "so next time you"],
+      "tuzaklar": [
+        "Dergi yazısı deneme değildir: \"In conclusion\" yerine akılda kalan bir son cümle kur.",
+        "\"travel\" genelde fiildir; tek bir gezi \"a trip\"tir (\"a travel\" değil).",
+        "\"economic\" ekonomiyle ilgili, \"economical\" tutumlu demektir."
+      ],
+      "model": "Picture this: you open your front door at seven in the morning and find six strangers photographing your laundry. For people in some of the world's prettiest towns, that is simply Tuesday.\n\nHave you ever wondered what happens to a street once it goes viral? First the bakery becomes a souvenir shop. Then the flats become holiday rentals, and the people who used to live in them are priced out of their own neighbourhood. By the time you arrive, the \"real life\" you came to see has moved to the suburbs.\n\nOf course, tourism pays the bills. Waiters, guides and taxi drivers depend on us, and nobody is asking you to stay at home. Yet a visitor who sleeps on a cruise ship and spends three hours on shore leaves little behind except litter.\n\nWhat these places need is not fewer guests but better ones. If we stayed longer, travelled in spring and ate where the menu had no photographs, our money would reach local pockets instead.\n\nSo next time you raise your camera, look at what you are pointing it at. After all, it might be somebody's breakfast."
+    },
+    {
+      "id": "ek-b2-restoran-elestiri",
+      "seviye": "B2",
+      "tur": "İnceleme",
+      "baslik": "A Restaurant Review with Bite",
+      "trBaslik": "Dişe Dokunur Bir Restoran Eleştirisi",
+      "aciklama": "Beklentiyle gerçeğin uyuşmadığı bir restoranı, nesnel ama renkli bir dille eleştir.",
+      "kelimeMin": 160,
+      "kelimeMax": 220,
+      "hedefYapi": "Derecelendirme zarfları (utterly, rather, barely) + indirgenmiş ilgi cümleciği (served with ..., overlooking ...)",
+      "baglaclar": ["while", "unfortunately", "that said", "nevertheless"],
+      "iskelet": [
+        "1. Beklenti: neden gittin, ilk izlenim?",
+        "2. Yemekler: bir iyi, bir kötü örnek; duyulara hitap et.",
+        "3. Servis ve fiyat.",
+        "4. Dengeli karar."
+      ],
+      "baslangiclar": [
+        "Tucked away behind ..., ... promises ...",
+        "While the ... was ..., the ... was ...",
+        "Unfortunately, ...",
+        "That said, ...",
+        "Go for the ..., but ..."
+      ],
+      "kaliplar": ["tucked away", "live up to expectations", "cooked to perfection", "leave a lot to be desired", "worth the trip"],
+      "tuzaklar": [
+        "\"very delicious\" zayıf kalır; uç sıfatlar \"absolutely\" alır: \"absolutely delicious\".",
+        "\"worth\" sonrasında -ing: \"worth trying\" (\"worth to try\" değil).",
+        "\"cook\" aşçı, \"cooker\" ocaktır; \"The cooker was talented\" deme."
+      ],
+      "model": "Tucked away behind the fish market, Salt House promises \"honest food from the sea\". With its blue shutters and candlelit terrace overlooking the harbour, it certainly looks the part. Sadly, looks are not everything.\n\nThings began well. The grilled octopus, served with smoked aubergine, was cooked to perfection: crisp at the edges and tender inside. While the starter was a triumph, however, the main course left a lot to be desired. My sea bass was dry, barely warm and hidden under a rather sad pile of lettuce. When I mentioned this, the waiter nodded, smiled and disappeared for twenty-five minutes.\n\nUnfortunately, the bill did not disappear with him. At forty pounds a head without wine, you expect someone to remember your name, or at least your order.\n\nThat said, the home-made fig ice cream was absolutely delicious, and the view at sunset is hard to beat. Salt House has talent in its kitchen; it simply does not live up to its prices yet. Go for a starter, stay for dessert, and have dinner somewhere else in between."
+    },
+    {
+      "id": "ek-b2-burs-basvuru",
+      "seviye": "B2",
+      "tur": "Başvuru Mektubu",
+      "baslik": "A Scholarship Application Letter",
+      "trBaslik": "Burs Başvuru Mektubu",
+      "aciklama": "Yurt dışında üç aylık bir eğitim bursuna başvur: hedefini, kanıtlı bir başarını ve dönünce ne yapacağını anlat.",
+      "kelimeMin": 170,
+      "kelimeMax": 230,
+      "hedefYapi": "Güçlü geçmiş zaman fiilleri (led, designed, reduced) + present perfect + having + V3",
+      "baglaclar": ["having", "as a result", "not only", "upon"],
+      "iskelet": [
+        "1. Hangi bursa, hangi amaçla?",
+        "2. Kanıt: ne yaptın, ölçülebilir sonuç ne?",
+        "3. Neden bu program? (somut ayrıntı)",
+        "4. Dönünce katkın; kapanış."
+      ],
+      "baslangiclar": [
+        "I am writing to apply for ...",
+        "Having spent ... years ...-ing, I ...",
+        "As a result, ...",
+        "What attracts me to your programme is ...",
+        "Upon my return, I intend to ..."
+      ],
+      "kaliplar": ["I am writing to apply for", "first-hand experience", "what attracts me to", "put into practice", "upon my return"],
+      "tuzaklar": [
+        "\"I am a hardworking person\" kanıt değildir; sayı ya da sonuç ver.",
+        "\"experience\" deneyim anlamında sayılamaz: \"I have experience in\" (\"experiences\" yaşanmış olaylar demektir).",
+        "\"make a research\" yanlıştır: \"do / carry out research\"."
+      ],
+      "model": "Dear Members of the Committee,\n\nI am writing to apply for the three-month scholarship in water management. Having spent four years working as an engineer in a farming region, I have seen at first hand what happens when wells run dry.\n\nIn 2023, I led a small project to repair the irrigation channels of two villages. With a limited budget, we not only trained local farmers to check for leaks but also designed a simple timetable for sharing water. As a result, consumption fell by 18 per cent in a single summer, and arguments between neighbours became far less common. The experience taught me that technical solutions fail unless people trust them.\n\nWhat attracts me to your programme is its focus on community decision-making. I have studied the work your centre has carried out with small farms, and I would welcome the chance to learn how agreement is reached in larger areas.\n\nUpon my return, I intend to put this knowledge into practice by training ten local volunteers each year.\n\nThank you for considering my application. I have enclosed two references.\n\nYours faithfully,\nEce Tuncel"
+    },
+    {
+      "id": "ek-b2-ozet-tepki",
+      "seviye": "B2",
+      "tur": "Özet & Tepki",
+      "baslik": "Summary and Response: The Case for Boredom",
+      "trBaslik": "Özet ve Tepki: Can Sıkıntısının Savunusu",
+      "aciklama": "Kaynak metni önce tarafsızca özetle (bir paragraf), sonra yazara ne ölçüde katıldığını gerekçelendir (bir paragraf).",
+      "kelimeMin": 130,
+      "kelimeMax": 190,
+      "hedefYapi": "Aktarma fiilleri (argues, claims, acknowledges) + kısmi katılım (while I agree that ...)",
+      "baglaclar": ["while", "moreover", "however", "in my view"],
+      "iskelet": [
+        "1. Özet: yazarın iddiası.",
+        "2. Özet: iki dayanağı ve kabul ettiği sınır.",
+        "3. Tepki: katıldığın nokta + kendi örneğin.",
+        "4. Tepki: katılmadığın nokta + neden."
+      ],
+      "baslangiclar": [
+        "The author argues that ...",
+        "She acknowledges that ..., but ...",
+        "While I agree that ..., I am less convinced that ...",
+        "In my own experience, ...",
+        "What the text overlooks is ..."
+      ],
+      "kaliplar": ["the author argues that", "acknowledges that", "I am less convinced that", "what the text overlooks", "to a certain extent"],
+      "tuzaklar": [
+        "Özet paragrafında \"I\" görünmez; görüşün ikinci paragrafa aittir.",
+        "\"discuss about\" yanlıştır: \"discusses the problem\".",
+        "\"katılıyorum\" → \"I agree\" (\"I am agree\" değil)."
+      ],
+      "kaynak": "We treat boredom as a fault to be repaired. A child sighs in the back seat and is handed a screen; an adult waits for a lift and reaches for a phone. Yet an empty quarter of an hour is not wasted time. When nothing outside demands our attention, the mind begins to wander, and wandering is how it links ideas that normally stay apart. Many people find that solutions arrive in the shower rather than at the desk. Boredom is also a kind of signal: it tells us that what we are doing has stopped mattering to us, and so it pushes us to change. A person who is never bored may never notice that a job or a hobby has gone stale. It would be foolish to praise every kind of boredom. Years of dull, repetitive work can crush people, and nobody should be told to enjoy it. But the short, harmless boredom of queues and train journeys deserves protection. Parents in particular might try doing nothing about it: the complaint usually ends in a game no adult would have invented.",
+      "model": "The author argues that brief boredom is valuable and that we are too quick to cure it with screens. She claims that an idle mind makes unexpected connections; moreover, boredom warns us when an activity has lost its meaning. She acknowledges that long-term monotony is harmful, but believes everyday boredom should be protected, especially in childhood.\n\nWhile I agree that empty moments help us think, I am less convinced that boredom always leads somewhere useful. In my own experience, my best ideas do come on long bus journeys. However, I had usually been working hard on the problem beforehand, so the bus was only the final step. What the text overlooks is that children without books, gardens or friends nearby may find nothing to invent a game with. In my view, boredom is fertile to a certain extent, but only when there is already something in the mind, or in the room, to work on."
+    },
+    {
+      "id": "ek-b2-donum-noktasi",
+      "seviye": "B2",
+      "tur": "Anı · Anlatı",
+      "baslik": "A Decision That Changed My Direction",
+      "trBaslik": "Yönümü Değiştiren Bir Karar",
+      "aciklama": "Hayatının yönünü değiştiren bir kararı, sahne ve duygu ayrıntılarıyla anlat; bugünden geriye bakarak değerlendir.",
+      "kelimeMin": 170,
+      "kelimeMax": 230,
+      "hedefYapi": "Past perfect + used to / would + third conditional (If I had ..., I would have ...)",
+      "baglaclar": ["by the time", "until", "eventually", "looking back"],
+      "iskelet": [
+        "1. Sahnenin ortasından başla: karar anı.",
+        "2. Geriye dön: o ana nasıl geldin?",
+        "3. Karar ve ilk sonuçları (zorluk dahil).",
+        "4. Bugünden bakış: başka türlü olsaydı?"
+      ],
+      "baslangiclar": [
+        "The letter had been lying on the table for ...",
+        "Until then, I had always ...",
+        "Eventually, I ...",
+        "Looking back, I realise that ...",
+        "If I had ..., I would never have ..."
+      ],
+      "kaliplar": ["in two minds", "a steady job", "take the plunge", "a blessing in disguise", "looking back"],
+      "tuzaklar": [
+        "Third conditional'da if tarafına would girmez: \"If I had stayed\" (\"If I would have stayed\" değil).",
+        "\"used to do\" (eskiden yapardım) ile \"be used to doing\" (alışkınım) karışmasın.",
+        "\"karar vermek\" → \"make a decision\" (\"give a decision\" değil)."
+      ],
+      "model": "The letter had been lying on the kitchen table for nine days. Every morning I moved it to make room for my coffee, and every evening I moved it back. It offered me a place on a carpentry course. I was thirty-one, and I had worked in a bank for eight years.\n\nUntil then, I had always done what was sensible. My father used to say that a steady job was a roof over your head, and I would nod and renew my contract. But I was in two minds. At weekends I repaired old chairs in the garage, and those were the only hours I never counted.\n\nEventually, I took the plunge. The first year was brutal. I earned a third of my old salary, cut my hand twice and lost touch with friends who met in restaurants I could no longer afford. By the time I sold my first table, I had nearly given up.\n\nLooking back, I realise that the fear was a blessing in disguise, because it made me careful. If I had stayed at the bank, I would have kept my savings. I would also still be counting the hours."
+    },
+    {
+      "id": "ek-c1-oneri-kutuphane",
+      "seviye": "C1",
+      "tur": "Öneri Yazısı (Proposal)",
+      "baslik": "Proposal: Keeping the Town Library Alive",
+      "trBaslik": "Öneri: Kasaba Kütüphanesini Yaşatmak",
+      "aciklama": "Belediye, kullanımı düşen kütüphaneyi kapatmayı düşünüyor. Meclise, maliyeti ve yararı gösteren ikna edici bir öneri yaz.",
+      "kelimeMin": 190,
+      "kelimeMax": 260,
+      "hedefYapi": "Devrik koşul (Were the council to ...) + isimleştirme (closure, decline) + edilgen",
+      "baglaclar": ["rather than", "moreover", "admittedly", "in so doing"],
+      "iskelet": [
+        "1. Amaç: ne öneriyorsun, neden şimdi?",
+        "2. Durum tespiti: düşüşün gerçek nedeni.",
+        "3. Öneri: iki somut adım + maliyet.",
+        "4. İtirazı karşıla; beklenen yararla kapat."
+      ],
+      "baslangiclar": [
+        "The purpose of this proposal is to ...",
+        "The decline in ... can be attributed to ...",
+        "Rather than ..., we propose ...",
+        "Admittedly, ...",
+        "Were the council to adopt ..., ..."
+      ],
+      "kaliplar": ["can be attributed to", "at little extra cost", "a viable alternative", "well within the budget", "stand to benefit"],
+      "tuzaklar": [
+        "\"propose to the council to open\" yerine \"propose that the council open\" ya da \"propose opening\".",
+        "İsimleştirme ölçülü olmalı: her fiili isme çevirirsen metin ağırlaşır; eylem bildiren yerde fiil kullan.",
+        "\"economise\" ile \"save\" farklıdır; \"bütçeden tasarruf\" → \"savings in the budget\"."
+      ],
+      "model": "Purpose\nThe purpose of this proposal is to present an alternative to the closure of Millbrook Library, which the council is due to discuss in June.\n\nThe current situation\nLoans have fallen by 40 per cent in six years. The decline can be attributed less to a lack of interest than to opening hours: the building closes at five, when most residents are still at work. On the two Saturdays it opened experimentally last autumn, visitor numbers tripled.\n\nWhat we propose\nRather than closing the library, we recommend two changes. First, opening hours should be moved from mornings to evenings and weekends, at little extra cost, since total staffing would remain the same. Secondly, the unused upper floor could be let to small businesses as shared office space. Local demand for such space is high, and even modest rents would cover the heating bill.\n\nPossible objections\nAdmittedly, the conversion would require an initial investment of around £15,000. This figure, however, is well within the amount the council has set aside for demolition alone.\n\nConclusion\nWere the council to adopt these measures, it would preserve the only free indoor public space in the town. In so doing, it would turn a loss-making building into one from which residents of every age stand to benefit."
+    },
+    {
+      "id": "ek-c1-belgesel-elestiri",
+      "seviye": "C1",
+      "tur": "Eleştiri",
+      "baslik": "A Critical Review of a Documentary",
+      "trBaslik": "Bir Belgeselin Eleştirel İncelemesi",
+      "aciklama": "İzlediğin (ya da hayalî) bir belgeseli yalnız anlatma; yöntemini, dürüstlüğünü ve etkisini değerlendir.",
+      "kelimeMin": 190,
+      "kelimeMax": 260,
+      "hedefYapi": "Değerlendirme dili + ilgi cümlecikleri (whose, in which) + ortaç yapıları (Filmed over ..., Drawing on ...)",
+      "baglaclar": ["for all its", "yet", "to its credit", "nonetheless"],
+      "iskelet": [
+        "1. Film ve tezin: genel yargın tek cümlede.",
+        "2. Ne başarıyor? (belirli bir sahne)",
+        "3. Nerede aksıyor? (neyi dışarıda bırakıyor?)",
+        "4. Son yargı: neden yine de izlenmeli ya da izlenmemeli?"
+      ],
+      "baslangiclar": [
+        "Filmed over ..., ... sets out to ...",
+        "To its credit, the film ...",
+        "Nowhere is this clearer than in ...",
+        "For all its ..., it ...",
+        "What lingers, nonetheless, is ..."
+      ],
+      "kaliplar": ["sets out to", "to its credit", "at the expense of", "glosses over", "thought-provoking"],
+      "tuzaklar": [
+        "\"critic\" eleştirmen, \"criticism / critique\" eleştiri, \"critical\" eleştirel demektir; karıştırma.",
+        "\"eleştirmek\" her zaman olumsuz değildir: dengeli inceleme için \"evaluate / assess\".",
+        "Konuyu uzun uzun anlatma: özet metnin dörtte birini geçmesin."
+      ],
+      "model": "Filmed over four winters in a Norwegian fishing village, \"The Last Nets\" sets out to record a way of life before it vanishes. It largely succeeds, although not always in the manner its director seems to intend.\n\nTo its credit, the film resists the temptation to explain. There is no narrator and almost no music; we simply watch people work. Nowhere is this patience more rewarding than in a nine-minute scene in which an elderly woman mends a net while her grandson, whose phone glows in the dark behind her, waits to say that he is moving to Oslo. Neither looks up. It is the most eloquent argument about change I have seen on screen this year.\n\nFor all its beauty, however, the film glosses over an awkward question. The villagers blame foreign trawlers for their empty nets, yet scientists have long pointed out that local boats also overfished these waters for decades. A single caption would have sufficed. Its absence suggests that the director has grown too fond of her subjects to contradict them, and that loyalty comes at the expense of accuracy.\n\nWhat lingers, nonetheless, is the grandson's face. The film may not tell us the whole truth about the sea, but it is unusually honest about leaving home."
+    },
+    {
+      "id": "ek-c1-akademik-tanim",
+      "seviye": "C1",
+      "tur": "Akademik Paragraf · Tanım",
+      "baslik": "Academic Paragraph: Defining a Contested Term",
+      "trBaslik": "Akademik Paragraf: Tartışmalı Bir Kavramı Tanımlamak",
+      "aciklama": "\"Success\", \"privacy\", \"fairness\" gibi anlamı tartışmalı bir kavram seç; yaygın tanımın neden yetersiz olduğunu gösterip kendi tanımını kur.",
+      "kelimeMin": 150,
+      "kelimeMax": 210,
+      "hedefYapi": "Hedging (tends to, may, arguably) + isim tümceciği (the assumption that ...) + işaret sözcüğü + isim (this distinction)",
+      "baglaclar": ["whereas", "by contrast", "thus", "in other words"],
+      "iskelet": [
+        "1. Konu cümlesi: kavram ve yaygın tanım.",
+        "2. Sorun: tanımın açıklayamadığı durum.",
+        "3. Ayrım: iki yakın kavramı karşılaştır.",
+        "4. Kendi tanımın ve bunun önemi."
+      ],
+      "baslangiclar": [
+        "The term \"...\" is commonly taken to mean ...",
+        "This definition, however, fails to account for ...",
+        "By contrast, ...",
+        "A more useful definition might therefore be ...",
+        "This distinction matters because ..."
+      ],
+      "kaliplar": ["is commonly taken to mean", "fails to account for", "a distinction should be drawn between", "for the purposes of", "this distinction matters"],
+      "tuzaklar": [
+        "\"This\" tek başına belirsiz kalır; ardına isim koy: \"This distinction\", \"This assumption\".",
+        "Sözlük tanımıyla başlama (\"The dictionary says ...\"); akademik yazıda zayıf açılıştır.",
+        "\"account for\" burada \"açıklamak\" demektir; edatı düşürme."
+      ],
+      "model": "The term \"privacy\" is commonly taken to mean secrecy: a private fact is one that nobody else knows. This definition, however, fails to account for ordinary behaviour. A patient describes her symptoms to a doctor, a colleague and a sister without feeling that her privacy has been lost; yet she may feel violated if the same information reaches her employer. The number of people who know is evidently not what troubles her. A distinction should therefore be drawn between concealment and control. Concealment concerns whether information is shared at all, whereas control concerns whether it stays within the setting for which it was intended. By contrast with the secrecy view, the second approach explains why being watched in a crowded street rarely disturbs us, while being followed through several streets does. Privacy might thus be defined as a person's ability to influence where information about them travels; in other words, it is a matter of direction rather than quantity. This distinction matters because laws that merely ask whether data were already \"public\" tend to overlook the harm caused when scattered facts are gathered in one place."
+    },
+    {
+      "id": "ek-c1-editore-mektup",
+      "seviye": "C1",
+      "tur": "Editöre Mektup · Görüş",
+      "baslik": "A Letter to the Editor: Homework Reconsidered",
+      "trBaslik": "Editöre Mektup: Ödevi Yeniden Düşünmek",
+      "aciklama": "Bir gazetede \"İlkokulda ödev tamamen yasaklanmalı\" diyen bir yazı çıktı. Katıldığın ve itiraz ettiğin yönleri ayırarak editöre yaz.",
+      "kelimeMin": 170,
+      "kelimeMax": 240,
+      "hedefYapi": "Ödünleme + çürütme (granted, ... but) + vurgu (It is ... that, What ... is)",
+      "baglaclar": ["granted", "but", "indeed", "instead"],
+      "iskelet": [
+        "1. Hangi yazıya yanıt veriyorsun, duruşun ne?",
+        "2. Hakkını ver: yazarın haklı olduğu nokta.",
+        "3. Asıl itirazın: gözden kaçan şey + örnek.",
+        "4. Daha iyi bir öneri; kısa ve çarpıcı kapanış."
+      ],
+      "baslangiclar": [
+        "I read with interest ...",
+        "Granted, ...",
+        "What the article ignores, however, is ...",
+        "It is not ... that ..., but ...",
+        "Instead of ..., let us ..."
+      ],
+      "kaliplar": ["I read with interest", "throw the baby out with the bathwater", "hard to dispute", "misses the point", "level the playing field"],
+      "tuzaklar": [
+        "\"homework\" sayılamaz: \"a piece of homework\", \"too much homework\" (\"homeworks\" değil).",
+        "\"claim\" iddia etmektir, \"hak istemek\" her zaman claim değildir.",
+        "Yazara değil savına saldır: \"The article overlooks\" yaz, \"The writer knows nothing\" yazma."
+      ],
+      "model": "Sir,\n\nI read with interest your article calling for homework to be abolished in primary schools (\"Give Them Back Their Evenings\", 3 March). As both a teacher and a mother of two, I found myself nodding at every paragraph until the last.\n\nGranted, much of what we send home is pointless. Few eight-year-olds have ever been improved by colouring in a map, and the evidence that such tasks raise results is thin. That a child who has sat still for six hours needs to run about is hard to dispute.\n\nWhat the article ignores, however, is who gains when homework disappears. In comfortable homes it is quietly replaced by piano lessons, bedtime stories and a parent with time to talk. In others it is replaced by nothing at all. Indeed, it is often the weekly reading book that brings the only new story into the house. To ban everything because most of it is bad would be to throw the baby out with the bathwater.\n\nInstead of abolishing homework, let us strip it down to ten minutes of reading for pleasure, with a book chosen by the child. No worksheets, no marks, no tears.\n\nIt is not evenings that children need back, but good ones.\n\nYours faithfully,\nR. Aydın"
+    },
+    {
+      "id": "ek-c1-karsilastirma-ogrenme",
+      "seviye": "C1",
+      "tur": "Karşılaştırmalı Deneme",
+      "baslik": "Two Ways of Learning a Craft: Apprentice or Student?",
+      "trBaslik": "Bir Zanaatı Öğrenmenin İki Yolu: Çırak mı, Öğrenci mi?",
+      "aciklama": "Usta yanında yetişmek ile okulda öğrenmeyi nokta nokta karşılaştır; yalnız farkları sıralama, bir sonuca bağla.",
+      "kelimeMin": 180,
+      "kelimeMax": 250,
+      "hedefYapi": "Paralel yapı + the more ..., the more ... + whereas / just as ... so too",
+      "baglaclar": ["whereas", "likewise", "conversely", "ultimately"],
+      "iskelet": [
+        "1. Giriş: ortak amaç + tezin.",
+        "2. Ölçüt 1: bilgi nasıl aktarılır?",
+        "3. Ölçüt 2: hata nasıl karşılanır?",
+        "4. Sonuç: hangi koşulda hangisi?"
+      ],
+      "baslangiclar": [
+        "Both ... and ... aim to ...",
+        "The apprentice learns by ..., whereas the student ...",
+        "Conversely, ...",
+        "The more ..., the more ...",
+        "Ultimately, the choice depends less on ... than on ..."
+      ],
+      "kaliplar": ["by trial and error", "tacit knowledge", "a sound grasp of", "at one's own pace", "depends less on ... than on"],
+      "tuzaklar": [
+        "Paralellik: \"learns by watching, trying and failing\" (\"by watching, to try and failure\" değil).",
+        "\"On the contrary\" bir önceki sözü yalanlar; iki şeyi karşılaştırırken \"by contrast / in contrast\" kullan.",
+        "\"The more you practise, the better you get\": iki tarafta da \"the\" zorunludur."
+      ],
+      "model": "Both the apprentice and the student want to make a good chair. One spends three years in a workshop, the other in a classroom; and although each may end up with the same chair, they will understand it differently.\n\nThe first contrast lies in how knowledge travels. The apprentice learns by watching, copying and being corrected, often without a word. Much of what she acquires is tacit knowledge: she can feel that the wood is about to split but would struggle to say how. Whereas the apprentice feels, the student can explain which forces are at work and predict how a new material will behave. The former knows what works here; the latter knows why it might work elsewhere.\n\nThe second concerns error. In a workshop, mistakes cost money, so beginners sweep floors for months before they touch oak. Schools, conversely, can afford failure and even reward it. The more freely learners experiment, the more likely they are to discover something; likewise, the more they depend on simulated tasks, the less prepared they are for an impatient customer.\n\nUltimately, the choice depends less on the craft than on how fast it is changing. Where methods are stable, a master is the best textbook. Where they are not, a textbook may outlive the master."
+    },
+    {
+      "id": "ek-c1-sentez-iki-kaynak",
+      "seviye": "C1",
+      "tur": "Sentez · Özet",
+      "baslik": "Synthesis: Two Views on Open-Plan Offices",
+      "trBaslik": "Sentez: Açık Ofis Üzerine İki Görüş",
+      "aciklama": "İki kaynak metni tek paragrafta birleştir: nerede uzlaşıyor, nerede ayrılıyorlar? Kaynakları sırayla özetleme, aralarında ilişki kur.",
+      "kelimeMin": 100,
+      "kelimeMax": 150,
+      "hedefYapi": "Sentez fiilleri (concur, diverge, attribute, counter) + whereas / both ... and",
+      "baglaclar": ["both", "whereas", "while", "taken together"],
+      "iskelet": [
+        "1. Ortak zemin: iki yazarın birleştiği nokta.",
+        "2. Ayrışma: aynı olguyu nasıl farklı yorumluyorlar?",
+        "3. Sentez: birlikte okununca ne çıkıyor?"
+      ],
+      "baslangiclar": [
+        "Both writers concede that ...",
+        "They diverge, however, over ...",
+        "Whereas Text A attributes ... to ..., Text B ...",
+        "Taken together, the texts suggest that ..."
+      ],
+      "kaliplar": ["both writers concede", "they diverge over", "attributes this to", "taken together", "the real issue is"],
+      "tuzaklar": [
+        "\"Text A says ... Text B says ...\" sentez değildir; cümlenin öznesi fikir olsun.",
+        "\"attribute\" kalıbı: \"attribute X to Y\" (sonuç X, neden Y).",
+        "\"while\" ve \"whereas\" yan cümle kurar; tek başına cümle olamaz."
+      ],
+      "kaynak": "TEXT A\nThe open-plan office was sold to us as a machine for conversation. Remove the walls, we were told, and ideas will flow. What flowed instead was noise. In the firms I have visited, staff wear headphones the size of soup bowls and send messages to people three metres away, because talking aloud would disturb forty others. The design itself is at fault: no one can think deeply in a corridor. The sooner we bring back doors, the better.\n\nTEXT B\nNobody who has worked in an open-plan office would call it quiet, and I will not pretend that concentration comes easily there. But the walls are not the culprit. I have seen large shared rooms that worked beautifully, because the teams had agreed on rules: silent mornings, calls taken outside, a red lamp on the desk of anyone who must not be interrupted. Where such habits exist, people do talk more, and juniors learn simply by overhearing. Companies spend a fortune on furniture and nothing at all on manners, and then blame the furniture.",
+      "model": "Both writers concede that open-plan offices are noisy and make sustained concentration difficult. They diverge, however, over where responsibility lies. Whereas the first attributes the failure to the design itself, arguing that the absence of walls drives staff into headphones and silent messaging, the second counters that architecture matters less than shared rules, without which any space would be disruptive. Their evidence is less contradictory than it appears: while the former describes offices in which no agreement exists, the latter describes those in which one does, and only there do the promised benefits, such as informal learning, emerge. Taken together, the texts suggest that the real issue is unmanaged openness: a company unwilling to regulate behaviour would be wise to keep its doors."
+    },
+    {
+      "id": "ek-c1-kidemli-basvuru",
+      "seviye": "C1",
+      "tur": "Başvuru Mektubu · İleri",
+      "baslik": "Cover Letter for a Senior Position",
+      "trBaslik": "Kıdemli Pozisyon İçin Ön Yazı",
+      "aciklama": "Deneyimli olduğun alanda bir ekip yöneticiliğine başvur. Öz geçmişini tekrarlama; kurumun sorununu nasıl çözeceğini göster.",
+      "kelimeMin": 180,
+      "kelimeMax": 250,
+      "hedefYapi": "Ölçülü özgüven dili + ortaç yapıları + devrik yapı (Not only did ..., Only then ...)",
+      "baglaclar": ["having", "not only", "equally", "in short"],
+      "iskelet": [
+        "1. Kanca: kurumun karşılaştığı zorluk ve senin bağın.",
+        "2. Kanıt: benzer bir sorunu nasıl çözdün? (sonuçla)",
+        "3. Yönetim tarzın: kısa bir örnek.",
+        "4. Görüşme daveti."
+      ],
+      "baslangiclar": [
+        "Your recent announcement that ... caught my attention because ...",
+        "Having ..., I ...",
+        "Not only did we ..., but ...",
+        "Equally important, ...",
+        "I would welcome the opportunity to ..."
+      ],
+      "kaliplar": ["caught my attention", "track record", "under my leadership", "hit the ground running", "I would welcome the opportunity"],
+      "tuzaklar": [
+        "Öne alınan \"Not only\" devrik yapı ister: \"Not only did we reduce ...\" (\"Not only we reduced\" değil).",
+        "\"sorumluydum\" → \"I was responsible for leading\" (\"responsible to lead\" değil).",
+        "Üstünlük sıfatı yığma: \"the best\", \"perfect\" yerine sonucu göster."
+      ],
+      "model": "Dear Ms Okafor,\n\nYour recent announcement that Northline will open five clinics in two years caught my attention, because I have seen what such growth can do to a nursing team. I would like to be considered for the post of Head of Clinical Training.\n\nHaving joined St Anne's when it was a single ward, I was asked in 2019 to design training for three new sites. Within a year we faced a familiar problem: each site had developed its own habits, and errors occurred whenever staff moved between them. I replaced our forty-page manual with twelve short simulations run by the nurses themselves. Not only did medication errors fall by a third, but staff turnover, which had been approaching 30 per cent, dropped by half.\n\nEqually important, I learned to listen before redesigning anything. My first act in any team is to work two night shifts alongside it; people tell you at 4 a.m. what they would never write in a survey.\n\nIn short, I can offer a track record of keeping standards steady while everything else is moving. I would welcome the opportunity to discuss which of your clinics worries you most.\n\nYours sincerely,\nDerya Polat"
+    },
+    {
+      "id": "ek-c2-ton-kotu-haber",
+      "seviye": "C2",
+      "tur": "Ton & Üslup",
+      "baslik": "Breaking Bad News: Same Message, Two Voices",
+      "trBaslik": "Kötü Haber Vermek: Aynı Mesaj, İki Ses",
+      "aciklama": "Bir projenin iptal edildiğini iki kez yaz: önce yönetim kuruluna soğukkanlı bir not, sonra projeye bir yılını vermiş ekibe içten bir mesaj. Bilgi aynı, ton bambaşka olsun.",
+      "kelimeMin": 180,
+      "kelimeMax": 250,
+      "hedefYapi": "Üslup kaydırma: edilgen + isimleştirme (resmî) ↔ etken fiil + kısa cümle (içten)",
+      "baglaclar": ["given", "accordingly", "but", "and"],
+      "iskelet": [
+        "1. Kurul notu: karar, gerekçe, sonraki adım (duygusuz, 70–100 kelime).",
+        "2. Ekip mesajı: haberi ilk iki cümlede ver, saklama.",
+        "3. Ekip mesajı: emeği somut bir ayrıntıyla an.",
+        "4. Ekip mesajı: şimdi ne olacak, kapın açık mı?"
+      ],
+      "baslangiclar": [
+        "Following a review of ..., the decision has been taken to ...",
+        "Given the projected ..., ...",
+        "I wanted you to hear this from me first: ...",
+        "None of this reflects on ...",
+        "My door is open ..."
+      ],
+      "kaliplar": ["the decision has been taken to", "with immediate effect", "I won't dress this up", "hear it from me first", "for what it's worth"],
+      "tuzaklar": [
+        "Edilgen yapı sorumluluğu gizler (\"mistakes were made\"); kurul notunda işe yarar, ekibe yazınca soğuk ve kaçamak durur.",
+        "\"Maalesef\" her ikisinde \"unfortunately\" olmak zorunda değil: resmîde \"regrettably\", içtende \"I'm sorry\".",
+        "Kısaltmalar (won't, I'm) tonu belirler: kurul notunda hiç kullanma, ekip mesajında kullan."
+      ],
+      "model": "To the Board\n\nFollowing a review of third-quarter expenditure, the decision has been taken to discontinue Project Heron with effect from 1 November. Given the projected overspend of 34 per cent and the withdrawal of the principal client, continuation was not considered viable. Accordingly, remaining funds will be reallocated to the Harbour contract, and the eleven staff concerned will be redeployed. No redundancies are anticipated. A full account of the lessons learned will be submitted in January.\n\nTo the team\n\nHello all,\n\nI wanted you to hear this from me first, before the rumours start: Heron is being closed at the end of the month. I won't dress it up. We lost the client, and without them the numbers don't work.\n\nNone of this reflects on what you built. I keep thinking of the night in March when the server died and nine of you turned up, uninvited, with pizza. You can't put that in a spreadsheet, and I told the board so.\n\nNobody is losing their job. From Monday you'll be joining the Harbour team, and I'll talk to each of you this week about what you'd like to do there. But take today. Go for a walk, or be angry; my door is open either way.\n\nFor what it's worth, I'd work with every one of you again.\n\nInci"
+    },
+    {
+      "id": "ek-c2-kose-yazisi-verimlilik",
+      "seviye": "C2",
+      "tur": "Köşe Yazısı · İkna",
+      "baslik": "Opinion Column: Against Efficiency",
+      "trBaslik": "Köşe Yazısı: Verimliliğe Karşı",
+      "aciklama": "Herkesin iyi saydığı bir değere (verimlilik, hız, seçenek bolluğu…) karşı, en güçlü itirazı karşılayan bir köşe yazısı yaz.",
+      "kelimeMin": 200,
+      "kelimeMax": 280,
+      "hedefYapi": "Ödünleme–çürütme + paralel yapı + ironi + bilinçli kısa cümle",
+      "baglaclar": ["to be sure", "but", "nor", "then"],
+      "iskelet": [
+        "1. Beklenmedik bir sahneyle aç; teze sezdirerek var.",
+        "2. Savı kur: değer neyi görünmez kılıyor?",
+        "3. En güçlü itirazı en iyi hâliyle ver, sonra sınırını göster.",
+        "4. Açılış sahnesine dön; tek cümlelik vuruş."
+      ],
+      "baslangiclar": [
+        "My grandmother took ... to ...",
+        "We have come to speak of ... as though ...",
+        "To be sure, ...",
+        "Nor is this merely ...",
+        "Perhaps the question, then, is not ... but ..."
+      ],
+      "kaliplar": ["as though it were", "to be sure", "in the name of", "a means mistaken for an end", "beside the point"],
+      "tuzaklar": [
+        "Cümle başındaki \"Nor\" devrik yapı ister: \"Nor is this ...\" (\"Nor this is\" değil).",
+        "Karikatür bir itirazı yıkmak ikna etmez; karşı tarafın en güçlü hâlini yaz.",
+        "Vurgu için her cümleyi kısaltma; kısa cümle ancak uzunların arasında parlar."
+      ],
+      "model": "My grandmother took an entire morning to buy a fish. She would inspect the stalls, denounce the prices, ask after the fishmonger's knees, leave in disgust, and return. By noon she had one sea bream and the complete news of the district. Last week I bought the same fish in eleven seconds. It was brought to my door by a man whose name I did not learn.\n\nWe have come to speak of efficiency as though it were a virtue, like courage. It is nothing of the sort. It is a ratio: what you get over what you spend. And a ratio is only as wise as the person who decides what to count. My app counted the minutes and the money. It did not count the knees.\n\nTo be sure, slowness is easily romanticised by those who can afford it. A nurse at the end of a double shift does not want a morning at the market; she wants dinner, and whatever gives her back an hour deserves our gratitude. Nor would my grandmother, who washed sheets by hand for thirty years, have wept for the passing of the washtub.\n\nBut notice what she did with the hours the machine returned to her. She went to buy a fish.\n\nPerhaps the question, then, is not how much time we save, but what we are saving it from."
+    },
+    {
+      "id": "ek-c2-denemesel-esya",
+      "seviye": "C2",
+      "tur": "Kişisel Deneme",
+      "baslik": "Personal Essay: An Object That Outlived Its Use",
+      "trBaslik": "Kişisel Deneme: İşlevini Yitirmiş Bir Eşya",
+      "aciklama": "Artık işe yaramayan ama atamadığın bir eşyadan yola çıkıp daha büyük bir düşünceye (bellek, kayıp, zaman) var. Düşünceyi söyleme, nesneye taşıt.",
+      "kelimeMin": 190,
+      "kelimeMax": 270,
+      "hedefYapi": "Somuttan soyuta geçiş + eğretileme + zaman katmanları (would / had / present)",
+      "baglaclar": ["once", "as if", "though", "still"],
+      "iskelet": [
+        "1. Eşya: yalnız duyularla betimle.",
+        "2. Geçmiş: kime aitti, hangi alışkanlığın parçasıydı?",
+        "3. Dönüş: eşyanın anlamının değiştiği an.",
+        "4. Bugün: cevabı vermeden, bir imgeyle bitir."
+      ],
+      "baslangiclar": [
+        "In the drawer beneath ... lives ...",
+        "Once, it ...",
+        "He would ..., as if ...",
+        "It was only when ... that ...",
+        "I still ..., though ..."
+      ],
+      "kaliplar": ["as if by agreement", "out of habit", "it was only when", "neither ... nor", "for no reason I can name"],
+      "tuzaklar": [
+        "\"nostalgic\", \"sad\", \"meaningful\" gibi duygu etiketleri yerine eylem ve ayrıntı yaz.",
+        "Geçmiş alışkanlıkta \"would\" durum fiiliyle kullanılmaz: \"He used to have a beard\" (\"would have a beard\" değil).",
+        "Türkçedeki devrik şiirselliği birebir taşıma; İngilizcede etki çoğunlukla yalın söz diziminden gelir."
+      ],
+      "model": "In the drawer beneath the telephone, itself disconnected, lives my father's address book. Its spine has given way, and the pages have turned the colour of weak tea. If you open it at M, a pressed bus ticket slides out.\n\nOnce, it was the most consulted text in the house. He would lick his thumb, find the page without looking and dial with the end of a pencil, as if the numbers were too hot to touch. People who moved were crossed out and rewritten; some families travelled down an entire column. Those who quarrelled with him were crossed out twice.\n\nIt was only when I had to ring everyone, that January, that I learned to read it properly. There were tiny ticks beside certain names, and I assumed they marked the ones who owed him money. By the fifth call I understood. They were the people he had telephoned every New Year's Eve, all forty of them, while we complained that the food was getting cold. Several were waiting for the phone to ring. A woman in Izmir picked up before I heard it sound and said his name.\n\nMy own numbers live in a pocket, weightless and correct. I cannot recite a single one. The book is neither useful nor, I suppose, beautiful, though I still take it out each December, sharpen a pencil, and turn, for no reason I can name, to M."
+    },
+    {
+      "id": "ek-c2-arguman-elestirisi",
+      "seviye": "C2",
+      "tur": "Eleştirel Çözümleme",
+      "baslik": "Taking an Argument Apart",
+      "trBaslik": "Bir Savı Sökmek",
+      "aciklama": "Kaynak metindeki savın sonucuna değil akıl yürütmesine bak: gizli varsayımlarını, kanıt boşluklarını ve sözcük oyunlarını göster.",
+      "kelimeMin": 180,
+      "kelimeMax": 250,
+      "hedefYapi": "Çözümleme dili (rests on, conflates, begs the question) + ihtiyatlı yargı (may well be, it does not follow that)",
+      "baglaclar": ["even if", "nor", "it does not follow", "none of this"],
+      "iskelet": [
+        "1. Savı en adil hâliyle yeniden kur.",
+        "2. Birinci kusur: kanıt sonucu destekliyor mu? (neden–ilişki)",
+        "3. İkinci kusur: bir sözcüğün anlamı yolda değişiyor mu?",
+        "4. Yargı: sonuç yine de doğru olabilir mi?"
+      ],
+      "baslangiclar": [
+        "At its strongest, the argument runs as follows: ...",
+        "The argument rests on the assumption that ...",
+        "Even if ..., it does not follow that ...",
+        "The word \"...\" is made to do two jobs: ...",
+        "None of this shows that ..."
+      ],
+      "kaliplar": ["rests on the assumption that", "it does not follow that", "conflates ... with", "correlation is not causation", "the burden of proof"],
+      "tuzaklar": [
+        "\"beg the question\" \"soruyu akla getirmek\" değil, kanıtlanacak şeyi varsaymaktır; ilki için \"raise the question\".",
+        "Bir savı çürütmek, sonucun yanlış olduğunu göstermez; bu ayrımı yazıda belirt.",
+        "\"conflate X with Y\" iki ayrı şeyi bir saymaktır; \"confuse\" daha çok kişinin kafasının karışmasıdır."
+      ],
+      "kaynak": "Our city should make chess compulsory in every school. Consider the facts. Pupils who belong to chess clubs score, on average, twelve points higher in mathematics than those who do not. Chess plainly makes children cleverer. Some object that not every child enjoys the game. But education has never been about enjoyment; it is about discipline, and chess is the most disciplined of pastimes. Nor can anyone complain of the cost: a board is cheaper than a textbook. The truth is that every great strategic mind has understood the value of thinking ahead, and thinking ahead is precisely what chess is. To oppose this proposal is therefore to oppose thinking itself.",
+      "model": "At its strongest, the argument runs as follows: chess trains foresight, foresight improves mathematics, and since boards cost little, every school should teach the game. The proposal is not absurd. The reasoning offered for it, however, will not bear much weight.\n\nThe central evidence is a twelve-point gap between club members and their classmates. From this we are invited to conclude that chess \"plainly\" makes children cleverer. Yet clubs are voluntary, and it may well be that pupils who already like abstract puzzles are drawn to both chess and mathematics. Even if the game did help those who chose it, it does not follow that compulsion would help those who did not; an effect observed in volunteers may vanish among conscripts.\n\nThe author's handling of language is equally loose. Chess involves thinking ahead; by the final line, chess has become thinking, so that anyone with doubts about the timetable is cast as an enemy of thought. The same sleight of hand disposes of the objection about enjoyment, which is dismissed rather than answered. Nor is the cost confined to boards: teachers, and the lessons displaced, go unmentioned.\n\nNone of this shows that the proposal is wrong. A trial in a few randomly chosen schools might vindicate it. What the argument cannot do is spare us the trouble of finding out."
+    },
+    {
+      "id": "ek-c2-literatur-sentezi",
+      "seviye": "C2",
+      "tur": "Akademik Paragraf · Literatür",
+      "baslik": "Academic Writing: Positioning Yourself Among Sources",
+      "trBaslik": "Akademik Yazı: Kaynaklar Arasında Konumlanmak",
+      "aciklama": "Verilen üç (kurgusal) araştırma notunu tek literatür paragrafında birleştir: eğilimi, çelişkiyi ve senin dolduracağın boşluğu göster.",
+      "kelimeMin": 140,
+      "kelimeMax": 200,
+      "hedefYapi": "Kademeli hedging + aktarma fiili seçimi (demonstrate / suggest / contend) + present perfect ↔ past simple",
+      "baglaclar": ["whereas", "notwithstanding", "it remains", "to date"],
+      "iskelet": [
+        "1. Genel eğilim: alan neye inanıyor? (present perfect)",
+        "2. Destekleyen bulgu ve karşı bulgu (past simple).",
+        "3. Çelişkinin olası nedeni: yöntem farkı.",
+        "4. Boşluk ve senin çalışmanın yeri."
+      ],
+      "baslangiclar": [
+        "It has long been held that ...",
+        "Support for this view comes from ...",
+        "This picture was complicated by ...",
+        "The discrepancy may be attributable to ...",
+        "It remains unclear, however, whether ..."
+      ],
+      "kaliplar": ["it has long been held that", "lends support to", "this picture is complicated by", "attributable to", "the present study addresses"],
+      "tuzaklar": [
+        "Aktarma fiili tutumunu ele verir: \"prove\" neredeyse hiç kullanılmaz; \"show\" güçlü, \"suggest\" ihtiyatlı, \"claim\" mesafelidir.",
+        "Katmanlı hedging cümleyi boğar: \"may possibly suggest that it could\" yerine tek bir yumuşatıcı yeter.",
+        "\"researches\" isim olarak kullanılmaz: \"studies\" ya da \"research has shown\"."
+      ],
+      "kaynak": "NOTE 1 (kurgusal) — Harlan, 2014: 60 adults, laboratory. Those who wrote notes by hand remembered more ideas after one hour than those who typed.\n\nNOTE 2 (kurgusal) — Osei & Lind, 2019: 412 university students, one full term. No difference in exam results between hand-writers and typists.\n\nNOTE 3 (kurgusal) — Varga, 2021: interviews with 25 students. Many typists copied lectures word for word; a few typed only short summaries and reported understanding more.",
+      "model": "It has long been held that writing by hand aids memory more than typing does. Support for this view comes from Harlan (2014), whose participants recalled more ideas from handwritten notes than from typed ones. Her findings were obtained after a single hour, however, and the picture was complicated by a larger study in which Osei and Lind (2019), following 412 students over a full term, found no difference in examination results. Whereas the former measured immediate recall, the latter allowed ample time for revision, and the discrepancy may be attributable to this contrast alone. A further possibility is suggested by Varga (2021), several of whose interviewees summarised rather than transcribed at the keyboard and reported a fuller understanding. Notwithstanding the small sample, her account implies that what matters is less the tool than the degree of processing it invites. It remains unclear, however, whether typists who are taught to summarise would match those who write by hand. To date no study appears to have separated the two factors, a gap the present study addresses."
+    },
+    {
+      "id": "ek-c2-veda-konusmasi",
+      "seviye": "C2",
+      "tur": "Konuşma Metni · Söylem",
+      "baslik": "A Farewell Speech for a Retiring Colleague",
+      "trBaslik": "Emekli Olan Bir Meslektaşa Veda Konuşması",
+      "aciklama": "Emekli olan bir meslektaş için, kulağa yazılmış bir veda konuşması yaz: mizah, tek bir anı ve içten bir teşekkür dengede dursun.",
+      "kelimeMin": 190,
+      "kelimeMax": 270,
+      "hedefYapi": "Üçleme ve yineleme (anaphora) + zamanlanmış espri + doğrudan hitap",
+      "baglaclar": ["when", "but", "because", "so"],
+      "iskelet": [
+        "1. Beklentiyi ters çeviren bir açılış.",
+        "2. Kişiyi anlatan tek anı (özellik sayma).",
+        "3. Ton dönüşü: şakadan içtenliğe geçiş cümlesi.",
+        "4. Doğrudan ona seslen; kadeh kaldır."
+      ],
+      "baslangiclar": [
+        "When I asked ... how long this speech should be, ...",
+        "Those of you who have worked with ... will know ...",
+        "But here is what you may not know.",
+        "So, ..., on behalf of ...",
+        "Please raise your glasses to ..."
+      ],
+      "kaliplar": ["those of you who", "on behalf of", "it would be remiss of me", "go the extra mile", "raise your glasses to"],
+      "tuzaklar": [
+        "Sıfat listesi (hardworking, kind, honest) kimseyi anlatmaz; tek bir sahne anlatır.",
+        "\"On behalf of\" biri adına, \"on the part of\" biri tarafından demektir.",
+        "Kulak için yaz: yan cümle zincirlerini böl, yinelemeyi kusur değil araç olarak kullan."
+      ],
+      "model": "When I asked Margaret how long this speech should be, she said, \"Shorter than the last one.\" She had not yet heard the last one. So, good evening.\n\nThose of you who have worked in Accounts will know three things about Margaret. She has never been late. She has never been wrong. And she has never, in thirty-one years, let either of those facts go unmentioned.\n\nBut here is what you may not know. In my first month I made an error, one with several zeros in it. I found it at six on a Friday, and I sat at my desk composing my resignation. Margaret came by with her coat on. She looked at the screen, she looked at me, and she took her coat off. We were there until midnight. She did not lecture me. She did not say it could happen to anyone. She said, \"Budge up,\" and on Monday, when the director asked who had caught the problem, she said, \"He did.\"\n\nI have been trying to be that person ever since, and I suspect I am not the only one in this room, because some of you are looking at your shoes.\n\nSo, Margaret, on behalf of everyone for whom you took your coat off: thank you. You may put it on now.\n\nPlease raise your glasses to Margaret."
+    },
+    {
+      "id": "ek-c2-iki-okur",
+      "seviye": "C2",
+      "tur": "Üslup Uyarlama",
+      "baslik": "One Discovery, Two Audiences",
+      "trBaslik": "Bir Keşif, İki Okur",
+      "aciklama": "Kaynaktaki bulguyu iki kez yaz: önce bilim dergisi özeti (abstract), sonra on iki yaşındaki okurlar için bir dergi köşesi. Hiçbirinde bulguyu abartma.",
+      "kelimeMin": 160,
+      "kelimeMax": 230,
+      "hedefYapi": "Üslup düzeyi (register): yoğun isim öbekleri ↔ benzetme, soru ve doğrudan hitap",
+      "baglaclar": ["whereas", "however", "so", "but"],
+      "iskelet": [
+        "1. Abstract: amaç, yöntem, bulgu, sınır (80–100 kelime).",
+        "2. Çocuk köşesi: merak uyandıran soru.",
+        "3. Çocuk köşesi: benzetmeyle yöntem ve bulgu.",
+        "4. Çocuk köşesi: \"henüz bilmediğimiz\" şey."
+      ],
+      "baslangiclar": [
+        "The present study examined whether ...",
+        "Results indicated that ...",
+        "Have you ever ...?",
+        "Imagine that ...",
+        "But here's the part nobody knows yet: ..."
+      ],
+      "kaliplar": ["the present study examined", "results indicated that", "caution is warranted", "imagine that", "here's the thing"],
+      "tuzaklar": [
+        "Sadeleştirmek çarpıtmak değildir: \"may be linked to\" çocuk dilinde \"seems to go with\" olur, \"causes\" olmaz.",
+        "İsim öbeği yığını (\"crow food location memory task performance\") akademik metinde bile üç isimden sonra edatla bölünmelidir.",
+        "\"Scientists proved\" yazma; \"found\" ya da \"noticed\" yeterli."
+      ],
+      "kaynak": "FINDING (kurgusal) — Twenty wild crows were given nuts by two people wearing different hats. The person in the red hat always took the nut back; the person in the blue hat never did. After five days the crows stopped approaching the red hat. Six weeks later, with no contact in between, 16 of the 20 crows still avoided the red hat, even on a new person. Nobody knows whether crows that did not see the trick would learn from the others.",
+      "model": "Abstract\n\nThe present study examined whether wild crows retain associations between visual cues and human behaviour. Twenty individuals were offered nuts by two experimenters distinguished by hat colour, one of whom consistently withdrew the reward. Results indicated that avoidance of this experimenter was established within five days. After six weeks without contact, 80 per cent of the birds continued to avoid the cue, even when it was worn by an unfamiliar person, which suggests that the hat rather than the individual had been learned. However, caution is warranted given the small sample, and social transmission was not assessed.\n\nNever Cheat a Crow\n\nHave you ever been tricked by someone and thought, \"I won't forget that\"? Well, neither will a crow.\n\nImagine that a person in a red hat holds out a nut, and just as you reach for it, snatches it away. Rude! Scientists played this trick on twenty crows. After five days, the birds had had enough. Six weeks later, most of them still wouldn't go near a red hat, even when somebody completely different was wearing it. So the crows seem to remember the hat, not the face.\n\nBut here's the part nobody knows yet: do they tell their friends?"
     }
   ],
   "rehber": [
@@ -817,11 +2163,101 @@
         { "en": "Ultimately, / All things considered,", "tr": "Nihayetinde / Her şey göz önüne alındığında", "not": "Doğal ve akıcı kapanış" },
         { "en": "Provided that ..., ... will ...", "tr": "... olması koşuluyla, ... olacaktır", "not": "Koşullu güçlü kapanış cümlesi" }
       ]
+    },
+    {
+      "kategori": "Sıralama & Zaman",
+      "ogeler": [
+        { "en": "First, / Then, / After that, / Finally,", "tr": "Önce / Sonra / Ondan sonra / Son olarak", "not": "A1–A2 · \"At last\" uzun süre beklenen şey içindir, sıralamada \"Finally\" kullan." },
+        { "en": "As soon as + [cümle], ...", "tr": "... olur olmaz", "not": "B1 · Gelecekten söz ederken bile \"will\" almaz: \"as soon as I arrive\"." },
+        { "en": "By the time + [cümle], ...", "tr": "... -diğinde (çoktan)", "not": "B1–B2 · Öteki cümle çoğunlukla perfect olur: \"had already left\"." },
+        { "en": "In the meantime, / Meanwhile,", "tr": "Bu arada", "not": "B2 · İki olay aynı sırada sürer." },
+        { "en": "Subsequently, / Thereafter,", "tr": "Sonrasında / Bundan böyle", "not": "C1 · Rapor ve resmî anlatı dili." }
+      ]
+    },
+    {
+      "kategori": "Koşul & Varsayım",
+      "ogeler": [
+        { "en": "Unless + [cümle], ...", "tr": "... -mezse / -medikçe", "not": "B1 · \"If ... not\" demektir; ikinci bir olumsuz ekleme." },
+        { "en": "As long as / On condition that + [cümle], ...", "tr": "... -dığı sürece / ... şartıyla", "not": "B2 · \"will\" almaz." },
+        { "en": "Otherwise, ...", "tr": "Aksi hâlde", "not": "B1 · Yeni cümle başlatır; önüne nokta ya da noktalı virgül." },
+        { "en": "Should you + [yalın fiil], please ...", "tr": "Eğer ... olursa, lütfen ...", "not": "B2–C1 · Resmî yazışmada devrik koşul: \"Should you need help, ...\"." },
+        { "en": "Were it not for + [isim], ...", "tr": "... olmasaydı", "not": "C2 · Devrik ve vurgulu." }
+      ]
+    },
+    {
+      "kategori": "Amaç",
+      "ogeler": [
+        { "en": "to / in order to + [fiil]", "tr": "... -mek için", "not": "A2–B1 · \"for to\" ya da \"for learn\" olmaz." },
+        { "en": "so that + [özne + can / could]", "tr": "... -sın diye", "not": "B1 · Özneler farklıysa bunu seç." },
+        { "en": "so as not to + [fiil]", "tr": "... -memek için", "not": "B2 · Olumsuz amaç; \"to not\" yerine." },
+        { "en": "with a view to + [V-ing]", "tr": "... amacıyla", "not": "C1 · \"to\" burada edattır, -ing alır." }
+      ]
+    },
+    {
+      "kategori": "Benzerlik & Karşılaştırma",
+      "ogeler": [
+        { "en": "Both X and Y ... / Neither X nor Y ...", "tr": "Hem X hem Y / Ne X ne Y", "not": "A2–B1 · \"Neither\" zaten olumsuzdur; fiili olumlu kur." },
+        { "en": "Similarly, / Likewise,", "tr": "Benzer biçimde", "not": "B2 · İki tam cümleyi bağlar, öncesinde nokta ister." },
+        { "en": "In contrast (to + [isim]), ...", "tr": "(...'in) tersine", "not": "B2 · \"On the contrary\" ise bir önceki sözü yalanlar." },
+        { "en": "Just as ..., so too ...", "tr": "Nasıl ... ise, ... de öyledir", "not": "C1 · Benzetme kuran paralel yapı; \"so too\" sonrasında devrik olabilir." },
+        { "en": "not so much X as Y", "tr": "X'ten çok Y", "not": "C2 · X'i yadsımadan Y'yi öne çıkarır." }
+      ]
+    },
+    {
+      "kategori": "Açıklama & Yeniden İfade",
+      "ogeler": [
+        { "en": "In other words, / That is, ...", "tr": "Başka bir deyişle / Yani", "not": "B1–B2 · Yeni bilgi ekleme, aynı fikri açıkla." },
+        { "en": "namely, ...", "tr": "yani, şöyle ki", "not": "B2 · Az önce sayısını verdiğin şeyi adlandırır: \"two problems, namely cost and time\"." },
+        { "en": "To put it simply / more bluntly, ...", "tr": "Basitçe / daha açık söylemek gerekirse", "not": "C1 · \"bluntly\" tonu sertleştirir." },
+        { "en": "or, more precisely, ...", "tr": "ya da daha doğrusu", "not": "C1–C2 · Kendi ifadeni inceltirsin." }
+      ]
+    },
+    {
+      "kategori": "Vurgu & Öne Çıkarma",
+      "ogeler": [
+        { "en": "Above all, / Most importantly,", "tr": "Her şeyden önce", "not": "B1 · Listenin en güçlü maddesine sakla." },
+        { "en": "What matters most is ...", "tr": "En önemlisi ...", "not": "B2 · Cleft cümle; fiil tekil kalır." },
+        { "en": "It is X that ..., not Y.", "tr": "... olan Y değil, X'tir.", "not": "B2–C1 · Yanlış bir kanıyı düzeltmek için." },
+        { "en": "Not only did X ..., but ...", "tr": "X yalnızca ... kalmadı, ayrıca ...", "not": "C1 · Başa gelince devrik yapı zorunlu." },
+        { "en": "Nowhere is this clearer than in ...", "tr": "Bu, hiçbir yerde ...'daki kadar belirgin değildir.", "not": "C1–C2 · Güçlü örneğe geçiş." }
+      ]
+    },
+    {
+      "kategori": "Resmî & Yarı Resmî E-posta",
+      "ogeler": [
+        { "en": "I am writing to + [fiil] ...", "tr": "... -mek için yazıyorum", "not": "B1 · enquire about, complain about, apply for ile kullan." },
+        { "en": "I would be grateful if you could ...", "tr": "... -ebilirseniz memnun olurum", "not": "B2 · \"if you can\" değil \"could\"." },
+        { "en": "With reference to / Further to your email of ...", "tr": "... tarihli e-postanıza istinaden", "not": "B2 · \"Further to\" önceki yazışmayı sürdürür." },
+        { "en": "Please find attached ...", "tr": "... ektedir", "not": "B1 · \"I send you in the attachment\" yerine." },
+        { "en": "I look forward to hearing from you.", "tr": "Yanıtınızı bekliyorum.", "not": "B1 · \"to\" sonrası -ing." },
+        { "en": "Yours sincerely, / Yours faithfully,", "tr": "Saygılarımla", "not": "B1–B2 · Adını yazdıysan \"sincerely\", \"Dear Sir or Madam\" ise \"faithfully\"." }
+      ]
+    },
+    {
+      "kategori": "Ödünleme & Ton (C1–C2)",
+      "ogeler": [
+        { "en": "Admittedly, ... / Granted, ...", "tr": "Kabul etmek gerekir ki", "not": "C1 · Ardından mutlaka \"but / however\" ile kendi savına dön." },
+        { "en": "To be sure, ... But ...", "tr": "Elbette ... Ama ...", "not": "C1–C2 · Köşe yazısı tonu." },
+        { "en": "Much as I ..., ...", "tr": "Her ne kadar çok ... -sam da", "not": "C2 · Nazik eleştiri açılışı." },
+        { "en": "For all its + [isim], ...", "tr": "Bütün ...'ına karşın", "not": "C1 · İncelemede dengeli yargı." },
+        { "en": "be that as it may, ...", "tr": "öyle de olsa", "not": "C2 · Tartışmayı kapatıp ana çizgiye döner." },
+        { "en": "It would be remiss of me not to ...", "tr": "... -mesem eksik olur", "not": "C2 · Konuşma ve teşekkür metinleri." }
+      ]
+    },
+    {
+      "kategori": "Kaynak Aktarma (Özet & Akademik)",
+      "ogeler": [
+        { "en": "The writer argues / points out that ...", "tr": "Yazar ... savunuyor / dikkat çekiyor", "not": "B1–B2 · Özetlerken present simple." },
+        { "en": "X attributes ... to ...", "tr": "X, ...'ı ...'a bağlıyor", "not": "C1 · Sonuç önce, neden \"to\" sonrasında." },
+        { "en": "This is consistent with / at odds with ...", "tr": "Bu, ... ile uyumlu / çelişkili", "not": "C1 · Kaynaklar arası ilişki kurar." },
+        { "en": "It remains unclear whether ...", "tr": "... olup olmadığı hâlâ belirsiz", "not": "C1–C2 · Boşluğu gösterir; \"if\" yerine \"whether\"." }
+      ]
     }
   ],
   "cumleGelistirme": [
     {
       "id": "cg-01",
+      "seviye": "B1",
       "beceri": "Gereksiz Kelime Temizleme",
       "zayif": "There are many people in the world today who think that remote work is very good.",
       "guclu": "Many people today view remote work as highly beneficial.",
@@ -830,6 +2266,7 @@
     },
     {
       "id": "cg-02",
+      "seviye": "B1",
       "beceri": "Hata Düzeltme (Comma Splice)",
       "zayif": "Public transport is cheaper, it also reduces air pollution in big cities.",
       "guclu": "Public transport is not only cheaper, but it also reduces urban air pollution.",
@@ -838,6 +2275,7 @@
     },
     {
       "id": "cg-03",
+      "seviye": "B1",
       "beceri": "Hata Düzeltme (Türkçe Tuzak)",
       "zayif": "Although learning a language takes time, but it opens many doors.",
       "guclu": "Although learning a language takes time, it opens numerous doors.",
@@ -846,6 +2284,7 @@
     },
     {
       "id": "cg-04",
+      "seviye": "B1",
       "beceri": "Akıcılık & Birleştirme",
       "zayif": "Technology is changing fast. Schools must update their programs. Students need modern skills.",
       "guclu": "Because technology is evolving rapidly, schools must update their curricula to equip students with modern skills.",
@@ -854,6 +2293,7 @@
     },
     {
       "id": "cg-05",
+      "seviye": "B1",
       "beceri": "Kelime Güçlendirme",
       "zayif": "Social media has a very big bad effect on young people's sleep.",
       "guclu": "Excessive social media use has a detrimental impact on adolescents' sleep quality.",
@@ -862,6 +2302,7 @@
     },
     {
       "id": "cg-06",
+      "seviye": "B2",
       "beceri": "Gereksiz Kelime Temizleme",
       "zayif": "The government needs to make an improvement to the healthcare system.",
       "guclu": "The government needs to improve the healthcare system.",
@@ -870,6 +2311,7 @@
     },
     {
       "id": "cg-07",
+      "seviye": "A2",
       "beceri": "Hata Düzeltme (Türkçe Tuzak)",
       "zayif": "According to me, cities need more parks and less traffic.",
       "guclu": "In my view, cities need more green spaces and less congestion.",
@@ -878,6 +2320,7 @@
     },
     {
       "id": "cg-08",
+      "seviye": "B1",
       "beceri": "Kelime Güçlendirme",
       "zayif": "Working out every day is good for your body and makes you feel less stressed.",
       "guclu": "Daily exercise boosts physical health while significantly alleviating stress.",
@@ -886,6 +2329,7 @@
     },
     {
       "id": "cg-09",
+      "seviye": "A2",
       "beceri": "Akıcılık & Birleştirme",
       "zayif": "He read the instructions carefully. Then he assembled the desk in twenty minutes.",
       "guclu": "Having read the instructions carefully, he assembled the desk in twenty minutes.",
@@ -894,6 +2338,7 @@
     },
     {
       "id": "cg-10",
+      "seviye": "B2",
       "beceri": "Yumuşatma (Hedging)",
       "zayif": "Everyone who uses smartphones gets addicted and stops reading books.",
       "guclu": "Heavy smartphone users often struggle to maintain deep reading habits.",
@@ -902,6 +2347,7 @@
     },
     {
       "id": "cg-11",
+      "seviye": "B1",
       "beceri": "Hata Düzeltme (Fragment)",
       "zayif": "Many startups fail in their first year. Because they run out of cash too quickly.",
       "guclu": "Many startups fail in their first year because they run out of cash too quickly.",
@@ -910,6 +2356,7 @@
     },
     {
       "id": "cg-12",
+      "seviye": "B1",
       "beceri": "Kelime Güçlendirme",
       "zayif": "There are a lot of things that cause climate change.",
       "guclu": "Several key factors accelerate climate change.",
@@ -918,6 +2365,7 @@
     },
     {
       "id": "cg-13",
+      "seviye": "B2",
       "beceri": "Akıcılık & Birleştirme",
       "zayif": "The new policy is expensive. However, it will save energy in the long term.",
       "guclu": "Despite its high upfront cost, the new policy will conserve energy in the long run.",
@@ -926,6 +2374,7 @@
     },
     {
       "id": "cg-14",
+      "seviye": "A2",
       "beceri": "Hata Düzeltme (Türkçe Tuzak)",
       "zayif": "She gave me many useful advices and informations before my interview.",
       "guclu": "She gave me plenty of useful advice and information before my interview.",
@@ -934,6 +2383,7 @@
     },
     {
       "id": "cg-15",
+      "seviye": "B2",
       "beceri": "Gereksiz Kelime Temizleme",
       "zayif": "In today's modern society in which we currently live, people are very busy.",
       "guclu": "In modern society, people lead increasingly hectic lives.",
@@ -942,37 +2392,318 @@
     },
     {
       "id": "cg-16",
+      "seviye": "C1",
       "beceri": "Akıcılık & Birleştirme",
       "zayif": "People rarely think about how much water is used to produce a pair of jeans.",
       "guclu": "Rarely do consumers consider how much water is required to produce a single pair of jeans.",
       "neden": "Olumsuz zarfla başa çekilen devrik yapı ('Rarely do...') giriş veya vurgu cümlelerine güçlü bir C1 etkisi katar.",
       "ipucu": "'Rarely' kelimesini cümle başına alıp devrik yapı kur."
+    },
+    {
+      "id": "cg-a1-1",
+      "seviye": "A1",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "Is very cold today.",
+      "guclu": "It is very cold today.",
+      "neden": "Türkçede özne düşebilir, İngilizcede düşmez. Hava, saat ve uzaklıkta özne \"it\" olur.",
+      "ipucu": "Cümlenin öznesi nerede?"
+    },
+    {
+      "id": "cg-a1-2",
+      "seviye": "A1",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "In my street there is many shops.",
+      "guclu": "There are many shops in my street.",
+      "neden": "Çoğul isimle \"there are\" kullanılır; \"var\" sözcüğü Türkçede değişmediği için atlanır.",
+      "ipucu": "\"shops\" tekil mi, çoğul mu?"
+    },
+    {
+      "id": "cg-a1-3",
+      "seviye": "A1",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "I have 25 years old.",
+      "guclu": "I am 25 years old.",
+      "neden": "İngilizcede yaş \"sahip olunan\" değil, \"olunan\" bir şeydir: be fiili ister.",
+      "ipucu": "\"have\" yerine hangi fiil?"
+    },
+    {
+      "id": "cg-a1-4",
+      "seviye": "A1",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "I like music. I like films. I like books.",
+      "guclu": "I like music, films and books.",
+      "neden": "Aynı özne ve fiili yinelemek yerine nesneleri sırala; son ikisini \"and\" bağlar.",
+      "ipucu": "Yinelenen \"I like\" bir kez yeter."
+    },
+    {
+      "id": "cg-a1-5",
+      "seviye": "A1",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "My teacher is good. She helps good. The lessons are good.",
+      "guclu": "My teacher is kind. She helps us a lot, and the lessons are fun.",
+      "neden": "\"good\" her şeye uyar ama hiçbir şey anlatmaz. Ayrıca fiili niteleyen sözcük \"good\" değil \"well / a lot\" olur.",
+      "ipucu": "Her \"good\" yerine ayrı bir sözcük bul."
+    },
+    {
+      "id": "cg-a2-1",
+      "seviye": "A2",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "I am working here since three years.",
+      "guclu": "I have worked here for three years.",
+      "neden": "Geçmişte başlayıp süren durum present perfect ister; süre \"for\", başlangıç noktası \"since\" alır.",
+      "ipucu": "\"-dır\" eki + süre = have + V3 + for."
+    },
+    {
+      "id": "cg-a2-2",
+      "seviye": "A2",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "I very like swimming.",
+      "guclu": "I really like swimming.",
+      "neden": "\"very\" fiili nitelemez. \"Çok seviyorum\" → \"really like\" ya da \"like ... very much\".",
+      "ipucu": "\"very\" yalnız sıfat ve zarfın önüne gelir."
+    },
+    {
+      "id": "cg-a2-3",
+      "seviye": "A2",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "I woke up late. I missed the bus. I was late for work.",
+      "guclu": "I woke up late and missed the bus, so I was late for work.",
+      "neden": "Olaylar arasındaki neden–sonuç bağını \"so\" kurar; kısa cümleler tek akışta birleşir.",
+      "ipucu": "Son cümle ilk ikisinin sonucu."
+    },
+    {
+      "id": "cg-a2-4",
+      "seviye": "A2",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "We went to a big city and saw a big church and a very big bridge.",
+      "guclu": "We went to a huge city and saw an old church and a long bridge.",
+      "neden": "Aynı sıfatı üç kez yazmak yerine her ismin asıl özelliğini söyle: eski kilise, uzun köprü.",
+      "ipucu": "Her ismin \"big\" dışında nesi dikkat çekiyor?"
+    },
+    {
+      "id": "cg-b1-1",
+      "seviye": "B1",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "She made me to wait for an hour.",
+      "guclu": "She made me wait for an hour.",
+      "neden": "\"make\" + kişi + yalın fiil. Türkçedeki \"-dirmek\" eki \"to\" getirmez.",
+      "ipucu": "\"make\" ve \"let\" sonrasında \"to\" yok."
+    },
+    {
+      "id": "cg-b1-2",
+      "seviye": "B1",
+      "beceri": "Gereksiz Kelime Temizleme",
+      "zayif": "The reason why I left my job is because I wanted to have more free time for myself.",
+      "guclu": "I left my job because I wanted more free time.",
+      "neden": "\"The reason why ... is because\" aynı anlamı üç kez söyler; \"because\" tek başına yeter.",
+      "ipucu": "\"reason\", \"why\" ve \"because\": biri yeter."
+    },
+    {
+      "id": "cg-b1-3",
+      "seviye": "B1",
+      "beceri": "Hata Düzeltme (Fragment)",
+      "zayif": "I decided to stay at home. Although the weather was beautiful.",
+      "guclu": "I decided to stay at home, although the weather was beautiful.",
+      "neden": "\"Although\" yan cümle kurar ve tek başına nokta ile biten bir cümle olamaz.",
+      "ipucu": "İkinci cümle tek başına ayakta durabiliyor mu?"
+    },
+    {
+      "id": "cg-b1-4",
+      "seviye": "B1",
+      "beceri": "Ton & Üslup",
+      "zayif": "Send me the documents today. I need them.",
+      "guclu": "Could you please send me the documents today? I need them for tomorrow's meeting.",
+      "neden": "Yarı resmî yazıda emir kipi kaba durur; soru kalıbı ve kısa bir gerekçe isteği yumuşatır.",
+      "ipucu": "\"Could you ...?\" + neden."
+    },
+    {
+      "id": "cg-b2-1",
+      "seviye": "B2",
+      "beceri": "Hata Düzeltme (Sarkan Ortaç)",
+      "zayif": "Walking down the street, the old houses looked beautiful.",
+      "guclu": "Walking down the street, I admired the beautiful old houses.",
+      "neden": "Baştaki -ing öbeğinin öznesi ana cümlenin öznesidir; ilk cümlede evler yürüyor.",
+      "ipucu": "Yürüyen kim? Onu özne yap."
+    },
+    {
+      "id": "cg-b2-2",
+      "seviye": "B2",
+      "beceri": "Paralel Yapı",
+      "zayif": "The job requires patience, being creative and that you speak German.",
+      "guclu": "The job requires patience, creativity and fluent German.",
+      "neden": "Listedeki ögeler aynı türden olmalı: üçü de isim.",
+      "ipucu": "Üç ögeyi de isim yap."
+    },
+    {
+      "id": "cg-b2-3",
+      "seviye": "B2",
+      "beceri": "Kelime Güçlendirme",
+      "zayif": "The government did a lot of things to make the problem smaller.",
+      "guclu": "The government introduced several measures to reduce the problem.",
+      "neden": "\"do things\" ve \"make smaller\" yerine tam karşılığı olan fiiller yaz: introduce measures, reduce.",
+      "ipucu": "\"did things\" ve \"make smaller\" için birer fiil bul."
+    },
+    {
+      "id": "cg-b2-4",
+      "seviye": "B2",
+      "beceri": "Yumuşatma (Hedging)",
+      "zayif": "Working from home makes people lonely.",
+      "guclu": "Working from home can make some people feel isolated.",
+      "neden": "Genelleme tek bir karşı örnekle çöker; \"can\" ve \"some\" iddiayı savunulabilir kılar.",
+      "ipucu": "Herkes için mi doğru?"
+    },
+    {
+      "id": "cg-b2-5",
+      "seviye": "B2",
+      "beceri": "Ton & Üslup",
+      "zayif": "Your product is rubbish and I want my money back now!",
+      "guclu": "I am disappointed with the quality of the product and would like a full refund.",
+      "neden": "Resmî şikâyette öfke değil, açık sorun ve net talep sonuç getirir.",
+      "ipucu": "Duyguyu \"disappointed\" ile, isteği \"would like\" ile yaz."
+    },
+    {
+      "id": "cg-c1-1",
+      "seviye": "C1",
+      "beceri": "İsimleştirme",
+      "zayif": "Prices rose suddenly, and this made many people protest.",
+      "guclu": "The sudden rise in prices sparked widespread protests.",
+      "neden": "Eylemler isme dönüşünce (\"rise\", \"protests\") neden ve sonuç tek fiille bağlanır.",
+      "ipucu": "\"rose\" → \"rise\"; \"protest\" → isim."
+    },
+    {
+      "id": "cg-c1-2",
+      "seviye": "C1",
+      "beceri": "Vurgu & Devrik Yapı",
+      "zayif": "I understood how ill he was only when I saw the letter.",
+      "guclu": "Only when I saw the letter did I understand how ill he was.",
+      "neden": "\"Only when\" öne alınınca ana cümle devrilir (did I understand); vurgu anın kendisine kayar.",
+      "ipucu": "Cümleye \"Only when\" ile başla."
+    },
+    {
+      "id": "cg-c1-3",
+      "seviye": "C1",
+      "beceri": "Yumuşatma (Hedging)",
+      "zayif": "This study proves that music improves memory.",
+      "guclu": "These findings suggest that music may improve certain kinds of memory.",
+      "neden": "Tek çalışma kanıtlamaz; \"suggest\", \"may\" ve kapsam daraltma akademik ihtiyatı kurar.",
+      "ipucu": "\"prove\" yerine daha ihtiyatlı bir fiil."
+    },
+    {
+      "id": "cg-c1-4",
+      "seviye": "C1",
+      "beceri": "Akıcılık & Birleştirme",
+      "zayif": "The report was late. It was incomplete. It contained errors. The board rejected it.",
+      "guclu": "Late, incomplete and riddled with errors, the report was rejected by the board.",
+      "neden": "Üç kusur öne alınan tek bir sıfat öbeğinde toplanır; ana fiil asıl olaya, reddedilmeye kalır.",
+      "ipucu": "Kusurları başa, olayı sona koy."
+    },
+    {
+      "id": "cg-c1-5",
+      "seviye": "C1",
+      "beceri": "Hata Düzeltme (Türkçe Tuzak)",
+      "zayif": "Scientists made many researches about this subject.",
+      "guclu": "Scientists have carried out extensive research on this subject.",
+      "neden": "\"research\" sayılamaz, \"carry out\" ile eşleşir ve konu için \"on / into\" alır. Bugüne etkisi süren iş present perfect ister.",
+      "ipucu": "\"research\" çoğul olur mu? Hangi fiille gider?"
+    },
+    {
+      "id": "cg-c2-1",
+      "seviye": "C2",
+      "beceri": "Ritim & Vurgu",
+      "zayif": "The village was quiet and empty, and it seemed forgotten, after the last family had left it.",
+      "guclu": "After the last family left, the village was quiet. Empty. Forgotten.",
+      "neden": "Yan cümle başa alınınca vurgu sona kalır; tek sözcüklük cümleler bilinçli bir yavaşlama yaratır. Bu araç yalnız seyrek kullanılırsa işler.",
+      "ipucu": "En ağır sözcük cümlenin neresinde durmalı?"
+    },
+    {
+      "id": "cg-c2-2",
+      "seviye": "C2",
+      "beceri": "Ton & Üslup",
+      "zayif": "I disagree. Your plan has no chance of working.",
+      "guclu": "I can see the appeal of the plan, though I wonder whether it would survive contact with our budget.",
+      "neden": "Diplomatik dil önce hak verir, sonra itirazı soruya çevirir; hafif eğretileme eleştiriyi yumuşatırken keskin tutar.",
+      "ipucu": "Önce hak ver, sonra \"I wonder whether ...\" de."
+    },
+    {
+      "id": "cg-c2-3",
+      "seviye": "C2",
+      "beceri": "Gereksiz Kelime Temizleme",
+      "zayif": "It is important to note that there is a possibility that the results could potentially be affected by the weather conditions.",
+      "guclu": "The weather may have affected the results.",
+      "neden": "Üst üste binen yumuşatıcılar (possibility, could, potentially) ihtiyat değil sis yaratır; bir \"may\" yeter.",
+      "ipucu": "Kaç yumuşatıcı var? Birini bırak."
+    },
+    {
+      "id": "cg-c2-4",
+      "seviye": "C2",
+      "beceri": "Eğretileme Temizliği",
+      "zayif": "We must grasp this window of opportunity before the tide turns and the ship has sailed.",
+      "guclu": "We must act now; the chance will not come again.",
+      "neden": "Pencere tutulmaz, gelgit gemiyi beklemez: karışan kalıp imgeler gülünçleşir. Yalın cümle daha güçlüdür.",
+      "ipucu": "Kaç ayrı imge birbirine girmiş?"
+    },
+    {
+      "id": "cg-c2-5",
+      "seviye": "C2",
+      "beceri": "Anlam İnceliği",
+      "zayif": "The committee refuted the claim, saying simply that it was untrue.",
+      "guclu": "The committee denied the claim, saying simply that it was untrue.",
+      "neden": "\"refute\" kanıtla çürütmek, \"deny\" yalnızca reddetmektir. Yakın anlamlıların arasındaki fark C2'de anlamı değiştirir.",
+      "ipucu": "Komite kanıt sundu mu?"
     }
   ],
   "cumleBirlestirme": [
-    { "id": "cb-h01-1", "hafta": 1, "hedef": "but", "cumleler": ["I usually drink coffee in the morning.", "I don't add any sugar."], "ornek": "I usually drink coffee in the morning, but I don't add any sugar.", "not": "Zıtlık bağlarken 'but' öncesine virgül koy." },
-    { "id": "cb-h01-2", "hafta": 1, "hedef": "and / or", "cumleler": ["After work, I go for a walk.", "Sometimes I cook dinner at home."], "ornek": "After work, I either go for a walk or cook dinner at home.", "not": "İki seçenek sunarken 'or' veya 'either ... or' kullan." },
-    { "id": "cb-h02-1", "hafta": 2, "hedef": "first / then", "cumleler": ["I finished my breakfast.", "I took the train to the city center."], "ornek": "First, I finished my breakfast, and then I took the train to the city center.", "not": "Geçmiş olayları sırayla anlatırken zaman akışını netleştir." },
-    { "id": "cb-h02-2", "hafta": 2, "hedef": "after that / finally", "cumleler": ["We visited the museum.", "We ate dinner near the harbor.", "We walked back to the hotel."], "ornek": "We visited the museum; after that, we ate dinner near the harbor, and finally we walked back to the hotel.", "not": "3 adımı art arda sıralarken 'after that' ve 'finally' akıcılık verir." },
-    { "id": "cb-h03-1", "hafta": 3, "hedef": "when", "cumleler": ["I arrived at the station.", "The rain suddenly started."], "ornek": "When I arrived at the station, the rain suddenly started.", "not": "'When' cümle başındaysa yan cümleden sonra virgül koy!" },
-    { "id": "cb-h03-2", "hafta": 3, "hedef": "before / after", "cumleler": ["She checked her passport.", "She left for the airport."], "ornek": "Before she left for the airport, she checked her passport.", "not": "Hangi eylemin önce olduğuna göre 'before' veya 'after' seç." },
-    { "id": "cb-h04-1", "hafta": 4, "hedef": "because", "cumleler": ["I have never tried sushi.", "I don't really like raw fish."], "ornek": "I have never tried sushi because I don't really like raw fish.", "not": "'Because' nedenini açıklar; ortadayken virgül gerekmez." },
-    { "id": "cb-h04-2", "hafta": 4, "hedef": "so", "cumleler": ["I visited Lisbon twice last year.", "I already know the metro lines well."], "ornek": "I visited Lisbon twice last year, so I already know the metro lines well.", "not": "'So' sonucu bağlar; öncesinde virgül kullanılır." },
-    { "id": "cb-h05-1", "hafta": 5, "hedef": "so", "cumleler": ["We are meeting the client at 9 a.m.", "I'm going to wake up early tomorrow."], "ornek": "We are meeting the client at 9 a.m., so I'm going to wake up early tomorrow.", "not": "Ayarlanmış plan + niyet birleşimi." },
-    { "id": "cb-h05-2", "hafta": 5, "hedef": "because", "cumleler": ["I'll bring an umbrella.", "The forecast says it will rain later."], "ornek": "I'll bring an umbrella because the forecast says it will rain later.", "not": "Anlık karar (will) + neden (because)." },
-    { "id": "cb-h06-1", "hafta": 6, "hedef": "when / so", "cumleler": ["I moved to this neighborhood two years ago.", "I didn't know anyone.", "I joined a local running club."], "ornek": "When I moved to this neighborhood two years ago, I didn't know anyone, so I joined a local running club.", "not": "Hafta 1–5 bağlaçlarıyla 3 cümleyi tek akıcı hikâyede birleştir." },
-    { "id": "cb-h06-2", "hafta": 6, "hedef": "but / because", "cumleler": ["I've wanted to learn guitar for years.", "I'm finally going to take lessons this month.", "I now have free evenings."], "ornek": "I've wanted to learn guitar for years, and I'm finally going to take lessons this month because I now have free evenings.", "not": "Present perfect + gelecek plan + neden birleşimi." },
-    { "id": "cb-h07-1", "hafta": 7, "hedef": "who", "cumleler": ["I work with a designer.", "She speaks four languages fluently."], "ornek": "I work with a designer who speaks four languages fluently.", "not": "İnsanlar için ilgi zamiri: 'who' (veya 'that')." },
-    { "id": "cb-h07-2", "hafta": 7, "hedef": "which / that", "cumleler": ["We found a quiet cafe.", "It has fast Wi-Fi and great espresso."], "ornek": "We found a quiet cafe that has fast Wi-Fi and great espresso.", "not": "Nesne/yer özellikleri için 'which' veya 'that' (yer içinde eylem varsa 'where')." },
-    { "id": "cb-h08-1", "hafta": 8, "hedef": "for example", "cumleler": ["Public transport is much more convenient than driving downtown.", "You don't have to waste twenty minutes looking for parking."], "ornek": "Public transport is much more convenient than driving downtown; for example, you don't have to waste twenty minutes looking for parking.", "not": "'For example' öncesinde nokta veya noktalı virgül, sonrasında virgül kullan." },
-    { "id": "cb-h08-2", "hafta": 8, "hedef": "in my opinion", "cumleler": ["Remote workers should take regular screen breaks.", "It keeps their focus much sharper."], "ornek": "In my opinion, remote workers should take regular screen breaks because it keeps their focus much sharper.", "not": "Görüş açılışı + 'should' + neden." },
-    { "id": "cb-h09-1", "hafta": 9, "hedef": "although", "cumleler": ["The hike is quite steep.", "If we start early, we will reach the top before noon."], "ornek": "Although the hike is quite steep, we will reach the top before noon if we start early.", "not": "Dikkat: 'Although' varsa aynı cümlede 'but' KULLANMA!" },
-    { "id": "cb-h09-2", "hafta": 9, "hedef": "however", "cumleler": ["Online shopping saves a lot of time.", "You cannot try clothes on before buying them."], "ornek": "Online shopping saves a lot of time. However, you cannot try clothes on before buying them.", "not": "'However' yeni cümle başında (veya ';' sonrası) virgülle gelir." },
-    { "id": "cb-h10-1", "hafta": 10, "hedef": "while", "cumleler": ["I was cooking pasta.", "My phone rang with an unexpected job offer."], "ornek": "While I was cooking pasta, my phone rang with an unexpected job offer.", "not": "'While' arka plandaki uzun eylemi (was/were + V-ing) bağlar." },
-    { "id": "cb-h10-2", "hafta": 10, "hedef": "as soon as", "cumleler": ["The plane landed.", "I turned off airplane mode and texted my family."], "ornek": "As soon as the plane landed, I turned off airplane mode and texted my family.", "not": "'As soon as' = hemen ardından (peş peşe iki Past Simple)." },
-    { "id": "cb-h11-1", "hafta": 11, "hedef": "so that", "cumleler": ["Could you send the agenda by Tuesday?", "Everyone can prepare their questions in advance."], "ornek": "Could you send the agenda by Tuesday so that everyone can prepare their questions in advance?", "not": "'So that' + özne + can/will (amaç bildirir)." },
-    { "id": "cb-h11-2", "hafta": 11, "hedef": "in order to", "cumleler": ["I'd like to book a quiet room.", "I want to focus on my presentation."], "ornek": "I'd like to book a quiet room in order to focus on my presentation.", "not": "'In order to' + yalın fiil (V1)." },
-    { "id": "cb-h12-1", "hafta": 12, "hedef": "although / so that", "cumleler": ["My schedule is busy.", "I plan to practice English for twenty minutes every morning.", "I want to reach B2 next year."], "ornek": "Although my schedule is busy, I plan to practice English for twenty minutes every morning so that I can reach B2 next year.", "not": "Zıtlık + hedef + amaç cümlesiyle final birleştirmesi!" },
-    { "id": "cb-h12-2", "hafta": 12, "hedef": "who / because", "cumleler": ["I hope to work with an international team.", "They value clear communication.", "It will help me grow professionally."], "ornek": "I hope to work with an international team that values clear communication because it will help me grow professionally.", "not": "İlgi cümlesi + neden bağlacıyla olgun B1+ cümle." }
+    { "id": "cb-h01-1", "hafta": 1, "seviye": "A2", "hedef": "but", "cumleler": ["I usually drink coffee in the morning.", "I don't add any sugar."], "ornek": "I usually drink coffee in the morning, but I don't add any sugar.", "not": "Zıtlık bağlarken 'but' öncesine virgül koy." },
+    { "id": "cb-h01-2", "hafta": 1, "seviye": "A2", "hedef": "and / or", "cumleler": ["After work, I go for a walk.", "Sometimes I cook dinner at home."], "ornek": "After work, I either go for a walk or cook dinner at home.", "not": "İki seçenek sunarken 'or' veya 'either ... or' kullan." },
+    { "id": "cb-h02-1", "hafta": 2, "seviye": "A2", "hedef": "first / then", "cumleler": ["I finished my breakfast.", "I took the train to the city center."], "ornek": "First, I finished my breakfast, and then I took the train to the city center.", "not": "Geçmiş olayları sırayla anlatırken zaman akışını netleştir." },
+    { "id": "cb-h02-2", "hafta": 2, "seviye": "A2", "hedef": "after that / finally", "cumleler": ["We visited the museum.", "We ate dinner near the harbor.", "We walked back to the hotel."], "ornek": "We visited the museum; after that, we ate dinner near the harbor, and finally we walked back to the hotel.", "not": "3 adımı art arda sıralarken 'after that' ve 'finally' akıcılık verir." },
+    { "id": "cb-h03-1", "hafta": 3, "seviye": "A2", "hedef": "when", "cumleler": ["I arrived at the station.", "The rain suddenly started."], "ornek": "When I arrived at the station, the rain suddenly started.", "not": "'When' cümle başındaysa yan cümleden sonra virgül koy!" },
+    { "id": "cb-h03-2", "hafta": 3, "seviye": "A2", "hedef": "before / after", "cumleler": ["She checked her passport.", "She left for the airport."], "ornek": "Before she left for the airport, she checked her passport.", "not": "Hangi eylemin önce olduğuna göre 'before' veya 'after' seç." },
+    { "id": "cb-h04-1", "hafta": 4, "seviye": "A2", "hedef": "because", "cumleler": ["I have never tried sushi.", "I don't really like raw fish."], "ornek": "I have never tried sushi because I don't really like raw fish.", "not": "'Because' nedenini açıklar; ortadayken virgül gerekmez." },
+    { "id": "cb-h04-2", "hafta": 4, "seviye": "A2", "hedef": "so", "cumleler": ["I visited Lisbon twice last year.", "I already know the metro lines well."], "ornek": "I visited Lisbon twice last year, so I already know the metro lines well.", "not": "'So' sonucu bağlar; öncesinde virgül kullanılır." },
+    { "id": "cb-h05-1", "hafta": 5, "seviye": "A2", "hedef": "so", "cumleler": ["We are meeting the client at 9 a.m.", "I'm going to wake up early tomorrow."], "ornek": "We are meeting the client at 9 a.m., so I'm going to wake up early tomorrow.", "not": "Ayarlanmış plan + niyet birleşimi." },
+    { "id": "cb-h05-2", "hafta": 5, "seviye": "A2", "hedef": "because", "cumleler": ["I'll bring an umbrella.", "The forecast says it will rain later."], "ornek": "I'll bring an umbrella because the forecast says it will rain later.", "not": "Anlık karar (will) + neden (because)." },
+    { "id": "cb-h06-1", "hafta": 6, "seviye": "A2", "hedef": "when / so", "cumleler": ["I moved to this neighborhood two years ago.", "I didn't know anyone.", "I joined a local running club."], "ornek": "When I moved to this neighborhood two years ago, I didn't know anyone, so I joined a local running club.", "not": "Hafta 1–5 bağlaçlarıyla 3 cümleyi tek akıcı hikâyede birleştir." },
+    { "id": "cb-h06-2", "hafta": 6, "seviye": "A2", "hedef": "but / because", "cumleler": ["I've wanted to learn guitar for years.", "I'm finally going to take lessons this month.", "I now have free evenings."], "ornek": "I've wanted to learn guitar for years, and I'm finally going to take lessons this month because I now have free evenings.", "not": "Present perfect + gelecek plan + neden birleşimi." },
+    { "id": "cb-h07-1", "hafta": 7, "seviye": "B1", "hedef": "who", "cumleler": ["I work with a designer.", "She speaks four languages fluently."], "ornek": "I work with a designer who speaks four languages fluently.", "not": "İnsanlar için ilgi zamiri: 'who' (veya 'that')." },
+    { "id": "cb-h07-2", "hafta": 7, "seviye": "B1", "hedef": "which / that", "cumleler": ["We found a quiet cafe.", "It has fast Wi-Fi and great espresso."], "ornek": "We found a quiet cafe that has fast Wi-Fi and great espresso.", "not": "Nesne/yer özellikleri için 'which' veya 'that' (yer içinde eylem varsa 'where')." },
+    { "id": "cb-h08-1", "hafta": 8, "seviye": "B1", "hedef": "for example", "cumleler": ["Public transport is much more convenient than driving downtown.", "You don't have to waste twenty minutes looking for parking."], "ornek": "Public transport is much more convenient than driving downtown; for example, you don't have to waste twenty minutes looking for parking.", "not": "'For example' öncesinde nokta veya noktalı virgül, sonrasında virgül kullan." },
+    { "id": "cb-h08-2", "hafta": 8, "seviye": "B1", "hedef": "in my opinion", "cumleler": ["Remote workers should take regular screen breaks.", "It keeps their focus much sharper."], "ornek": "In my opinion, remote workers should take regular screen breaks because it keeps their focus much sharper.", "not": "Görüş açılışı + 'should' + neden." },
+    { "id": "cb-h09-1", "hafta": 9, "seviye": "B1", "hedef": "although", "cumleler": ["The hike is quite steep.", "If we start early, we will reach the top before noon."], "ornek": "Although the hike is quite steep, we will reach the top before noon if we start early.", "not": "Dikkat: 'Although' varsa aynı cümlede 'but' KULLANMA!" },
+    { "id": "cb-h09-2", "hafta": 9, "seviye": "B1", "hedef": "however", "cumleler": ["Online shopping saves a lot of time.", "You cannot try clothes on before buying them."], "ornek": "Online shopping saves a lot of time. However, you cannot try clothes on before buying them.", "not": "'However' yeni cümle başında (veya ';' sonrası) virgülle gelir." },
+    { "id": "cb-h10-1", "hafta": 10, "seviye": "B1", "hedef": "while", "cumleler": ["I was cooking pasta.", "My phone rang with an unexpected job offer."], "ornek": "While I was cooking pasta, my phone rang with an unexpected job offer.", "not": "'While' arka plandaki uzun eylemi (was/were + V-ing) bağlar." },
+    { "id": "cb-h10-2", "hafta": 10, "seviye": "B1", "hedef": "as soon as", "cumleler": ["The plane landed.", "I turned off airplane mode and texted my family."], "ornek": "As soon as the plane landed, I turned off airplane mode and texted my family.", "not": "'As soon as' = hemen ardından (peş peşe iki Past Simple)." },
+    { "id": "cb-h11-1", "hafta": 11, "seviye": "B1", "hedef": "so that", "cumleler": ["Could you send the agenda by Tuesday?", "Everyone can prepare their questions in advance."], "ornek": "Could you send the agenda by Tuesday so that everyone can prepare their questions in advance?", "not": "'So that' + özne + can/will (amaç bildirir)." },
+    { "id": "cb-h11-2", "hafta": 11, "seviye": "B1", "hedef": "in order to", "cumleler": ["I'd like to book a quiet room.", "I want to focus on my presentation."], "ornek": "I'd like to book a quiet room in order to focus on my presentation.", "not": "'In order to' + yalın fiil (V1)." },
+    { "id": "cb-h12-1", "hafta": 12, "seviye": "B1", "hedef": "although / so that", "cumleler": ["My schedule is busy.", "I plan to practice English for twenty minutes every morning.", "I want to reach B2 next year."], "ornek": "Although my schedule is busy, I plan to practice English for twenty minutes every morning so that I can reach B2 next year.", "not": "Zıtlık + hedef + amaç cümlesiyle final birleştirmesi!" },
+    { "id": "cb-h12-2", "hafta": 12, "seviye": "B1", "hedef": "who / because", "cumleler": ["I hope to work with an international team.", "They value clear communication.", "It will help me grow professionally."], "ornek": "I hope to work with an international team that values clear communication because it will help me grow professionally.", "not": "İlgi cümlesi + neden bağlacıyla olgun B1+ cümle." },
+    { "id": "cb-a1-1", "seviye": "A1", "hedef": "and", "cumleler": ["My sister is tall.", "She has long hair."], "ornek": "My sister is tall and has long hair.", "not": "Özne aynıysa ikinci cümlede yazmana gerek yok." },
+    { "id": "cb-a1-2", "seviye": "A1", "hedef": "but", "cumleler": ["This bag is nice.", "It is too expensive."], "ornek": "This bag is nice, but it is too expensive.", "not": "Zıt iki bilgiyi \"but\" bağlar; önüne virgül gelir." },
+    { "id": "cb-a1-3", "seviye": "A1", "hedef": "because", "cumleler": ["I am tired.", "I get up at five every day."], "ornek": "I am tired because I get up at five every day.", "not": "\"because\" nedenin önüne gelir; Türkçedeki gibi sona konmaz." },
+    { "id": "cb-a1-4", "seviye": "A1", "hedef": "so", "cumleler": ["It is raining.", "We are at home."], "ornek": "It is raining, so we are at home.", "not": "\"so\" sonucun önüne gelir. Aynı cümlede \"because\" ile birlikte kullanma." },
+    { "id": "cb-a1-5", "seviye": "A1", "hedef": "or", "cumleler": ["Do you want tea?", "Do you want coffee?"], "ornek": "Do you want tea or coffee?", "not": "Soruda seçenek sunarken yardımcı fiili yineleme." },
+    { "id": "cb-a2-1", "seviye": "A2", "hedef": "when", "cumleler": ["I was cooking dinner.", "The lights went out."], "ornek": "I was cooking dinner when the lights went out.", "not": "Süren eylem past continuous, araya giren olay past simple." },
+    { "id": "cb-a2-2", "seviye": "A2", "hedef": "if", "cumleler": ["Maybe it will be sunny tomorrow.", "In that case, we will have a picnic."], "ornek": "If it is sunny tomorrow, we will have a picnic.", "not": "\"if\" tarafında will kullanılmaz: \"If it is\", \"If it will be\" değil." },
+    { "id": "cb-a2-3", "seviye": "A2", "hedef": "too", "cumleler": ["The soup is very hot.", "I can't eat it."], "ornek": "The soup is too hot to eat.", "not": "\"too + sıfat + to\": nesneyi (it) sonda yineleme." },
+    { "id": "cb-a2-4", "seviye": "A2", "hedef": "until", "cumleler": ["We waited at the station.", "The last train arrived."], "ornek": "We waited at the station until the last train arrived.", "not": "\"-e kadar\" süre bitimini \"until\" anlatır; \"by\" ise son tarihtir." },
+    { "id": "cb-b1-1", "seviye": "B1", "hedef": "where", "cumleler": ["This is the café.", "We first met here."], "ornek": "This is the café where we first met.", "not": "\"where\" zaten yeri anlatır; sona ayrıca \"here\" ekleme." },
+    { "id": "cb-b1-2", "seviye": "B1", "hedef": "unless", "cumleler": ["You must leave now.", "If you don't, you will miss your flight."], "ornek": "You will miss your flight unless you leave now.", "not": "\"unless\" = \"if ... not\". İçine ikinci bir olumsuz koyma." },
+    { "id": "cb-b1-3", "seviye": "B1", "hedef": "such / so", "cumleler": ["It was a good film.", "I watched it twice."], "ornek": "It was such a good film that I watched it twice.", "not": "\"such a + sıfat + isim\", \"so + sıfat\": \"so good that\"." },
+    { "id": "cb-b1-4", "seviye": "B1", "hedef": "whose", "cumleler": ["I have a neighbour.", "Her dog barks all night."], "ornek": "I have a neighbour whose dog barks all night.", "not": "\"whose\" iyelik sözcüğünün yerini alır: \"whose her dog\" olmaz." },
+    { "id": "cb-b2-1", "seviye": "B2", "hedef": "despite / in spite of", "cumleler": ["The team had very little time.", "They finished the project."], "ornek": "Despite having very little time, the team finished the project.", "not": "\"despite\" isim ya da -ing alır; tam cümle için \"although\" gerekir." },
+    { "id": "cb-b2-2", "seviye": "B2", "hedef": "having", "cumleler": ["She lost her passport twice.", "She now keeps it in a safe."], "ornek": "Having lost her passport twice, she now keeps it in a safe.", "not": "Önce olan eylem \"Having + V3\" olur; iki parçanın öznesi aynı olmalı." },
+    { "id": "cb-b2-3", "seviye": "B2", "hedef": "which", "cumleler": ["He resigned without warning.", "This surprised everyone."], "ornek": "He resigned without warning, which surprised everyone.", "not": "Bütün cümleye gönderme yapan \"which\" öncesinde virgül ister; \"that\" kullanılmaz." },
+    { "id": "cb-b2-4", "seviye": "B2", "hedef": "not only", "cumleler": ["The scheme cut costs.", "It also improved morale."], "ornek": "The scheme not only cut costs but also improved morale.", "not": "\"not only\" ve \"but also\" arkasına aynı türden yapı koy (fiil–fiil)." },
+    { "id": "cb-b2-5", "seviye": "B2", "hedef": "whereas / while", "cumleler": ["Northern cities are growing quickly.", "Southern towns are losing people."], "ornek": "Northern cities are growing quickly, whereas southern towns are losing people.", "not": "\"whereas\" iki olguyu yan yana koyar; beklentinin tersini anlatmak için \"although\" seç." },
+    { "id": "cb-c1-1", "seviye": "C1", "hedef": "had", "cumleler": ["We did not know about the risk.", "We signed the contract.", "Knowing would have stopped us."], "ornek": "Had we known about the risk, we would not have signed the contract.", "not": "Devrik third conditional: \"If\" düşer, \"had\" başa geçer." },
+    { "id": "cb-c1-2", "seviye": "C1", "hedef": "no sooner", "cumleler": ["The minister finished speaking.", "Immediately, the protests began."], "ornek": "No sooner had the minister finished speaking than the protests began.", "not": "\"No sooner\" devrik yapı ister ve \"than\" ile tamamlanır (\"when\" değil)." },
+    { "id": "cb-c1-3", "seviye": "C1", "hedef": "the fact that", "cumleler": ["Few people vote in local elections.", "This weakens the council's authority."], "ornek": "The fact that few people vote in local elections weakens the council's authority.", "not": "Koca bir cümleyi özne yapmanın yolu: \"The fact that ...\" + tekil fiil." },
+    { "id": "cb-c1-4", "seviye": "C1", "hedef": "given that / given", "cumleler": ["The evidence is limited.", "A firm conclusion would be premature."], "ornek": "Given that the evidence is limited, a firm conclusion would be premature.", "not": "\"Given that\" + cümle, \"Given\" + isim: \"Given the limited evidence\"." },
+    { "id": "cb-c1-5", "seviye": "C1", "hedef": "in which", "cumleler": ["The author describes a society.", "In this society, nobody owns land."], "ornek": "The author describes a society in which nobody owns land.", "not": "Resmî yazıda edat ilgi zamirinin önüne gelir: \"in which\", \"to whom\"." },
+    { "id": "cb-c2-1", "seviye": "C2", "hedef": "so much ... as", "cumleler": ["The novel is not really about war.", "It is about the silence after it."], "ornek": "The novel is not so much about war as about the silence after it.", "not": "\"not so much X as Y\": X'i tümüyle yadsımadan Y'yi öne çıkarır; iki yana aynı edatı koy." },
+    { "id": "cb-c2-2", "seviye": "C2", "hedef": "albeit", "cumleler": ["The reform was a success.", "It was a modest one."], "ornek": "The reform was a success, albeit a modest one.", "not": "\"albeit\" tam cümle almaz; sıfat, isim ya da zarf öbeği alır." },
+    { "id": "cb-c2-3", "seviye": "C2", "hedef": "lest", "cumleler": ["She spoke in a whisper.", "She was afraid that the children might wake."], "ornek": "She spoke in a whisper lest the children wake.", "not": "\"lest\" olumsuzluğu içinde taşır ve yalın fiil ister: \"lest they wake\"." },
+    { "id": "cb-c2-4", "seviye": "C2", "hedef": "were it not for", "cumleler": ["The volunteers keep the museum open.", "Without them, it would have closed years ago."], "ornek": "Were it not for the volunteers, the museum would have closed years ago.", "not": "Devrik koşul; ardına isim gelir, cümle değil." },
+    { "id": "cb-c2-5", "seviye": "C2", "hedef": "much as", "cumleler": ["I admire her prose a great deal.", "I find her conclusions unconvincing."], "ornek": "Much as I admire her prose, I find her conclusions unconvincing.", "not": "\"Much as\" = \"Although ... very much\"; nazik eleştiri için güçlü bir açılış." }
   ]
 }

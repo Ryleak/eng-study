@@ -9,6 +9,7 @@ import { filtreKutusu } from '../lib/filtreKutu.js';
 import { girisEkrani, geriSerit, katla } from '../lib/ekran.js';
 import { konum } from '../lib/takvim.js';
 import { sayfalamaOlustur } from '../lib/sayfalama.js';
+import { yazmaHaftaSeti } from '../lib/yazmaHafta.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -71,11 +72,15 @@ export function yazmaCiz(kok, baglam, seciliId) {
 
   let baslangicSekme = null;
   let baslangicCbHafta = 'hepsi';
+  let setHaftaNo = null; // #yazma/hafta-N: o haftanın ek seti
   if (seciliId) {
     if (seciliId === 'birlestirme' || /^birlestirme-(\d+)$/.test(seciliId)) {
       baslangicSekme = 'atolye';
       const m = /^birlestirme-(\d+)$/.exec(seciliId);
       if (m) baslangicCbHafta = Number(m[1]);
+    } else if (/^hafta-\d+$/.test(seciliId)) {
+      baslangicSekme = 'hafta';
+      setHaftaNo = Number(seciliId.slice(6));
     } else {
       if (['konular', 'atolye', 'rehber', 'serbest', 'arsiv'].includes(seciliId)) baslangicSekme = seciliId;
       const konu = tumKonular.find((k) => k.id === seciliId);
@@ -96,7 +101,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
     return durum.yazma;
   };
 
-  const altSekme = baslangicSekme; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv'
+  const altSekme = baslangicSekme; // 'konular' | 'rehber' | 'atolye' | 'serbest' | 'arsiv' | 'hafta'
   let kaynakFiltre = 'hepsi'; // 'hepsi' | 'haftalik' | 'essay' | 'ek'
   let seviyeFiltre = 'hepsi';
   let konuSayfa = 1;
@@ -131,6 +136,8 @@ export function yazmaCiz(kok, baglam, seciliId) {
   const k = konum(plan, baglam.bugunTarih(), durum.ayar);
   const aktifHaftaNo = k.durum === 'aktif' && k.planHaftasi >= 1 ? k.planHaftasi : 1;
 
+  const haftaninSeti = (no) => yazmaHaftaSeti(yazmaVeri, baglam.harita, baglam.haftalarVeri, baglam.haftaRehberi, no);
+
   function oneriKonuSec(rastgele = false) {
     const y = garantiYazma();
     const yapilmamis = tumKonular.filter((x) => {
@@ -157,11 +164,15 @@ export function yazmaCiz(kok, baglam, seciliId) {
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
+  const haftaKart = document.createElement('section');
+  haftaKart.className = 'kart';
+
   if (altSekme) {
     geriSerit(kok, '#yazma', 'Yazma stüdyosu');
     kok.appendChild(govde);
   } else {
     kok.appendChild(oneriKart);
+    kok.appendChild(haftaKart);
   }
 
   function ciz() {
@@ -193,6 +204,21 @@ export function yazmaCiz(kok, baglam, seciliId) {
     }
 
     if (!altSekme) {
+      const set = haftaninSeti(aktifHaftaNo);
+      haftaKart.hidden = !set.konular.length;
+      haftaKart.innerHTML = `
+        <div class="kart-baslik">
+          <div>
+            <h2 style="margin:0">Bu haftanın ek yazıları</h2>
+            <p class="alt-yazi" style="margin:4px 0 0">Hafta ${aktifHaftaNo} · <strong>${kacir(set.seviye)}</strong> seviyesi. İsteğe bağlı: haftalık görevin bittiyse birini seç.</p>
+          </div>
+        </div>
+        <div class="yol-izgara" style="margin-top:12px"></div>
+        <div class="satir-btn" style="margin-top:12px">
+          <a class="btn ince" href="#yazma/hafta-${aktifHaftaNo}">Haftanın cümle alıştırmaları (${set.birlestirme.length + set.gelistirme.length}) →</a>
+        </div>
+      `;
+      for (const konu of set.konular) haftaKart.querySelector('.yol-izgara').appendChild(konuKarti(konu, y));
       kok.querySelector('.giris')?.remove();
       girisEkrani(kok, {
         baslik: 'Ne yapmak istiyorsun?',
@@ -211,6 +237,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
     if (altSekme === 'konular') konularSekmesi(y);
     else if (altSekme === 'rehber') rehberSekmesi();
     else if (altSekme === 'atolye') atolyeSekmesi();
+    else if (altSekme === 'hafta') haftaSekmesi(y);
     else if (altSekme === 'serbest') serbestSekmesi(y);
     else arsivSekmesi(y);
 
@@ -219,10 +246,46 @@ export function yazmaCiz(kok, baglam, seciliId) {
     else if (altSekme === 'rehber') katla(govde, [...govde.children].slice(1));
   }
 
+  function konuKarti(konu, y) {
+    const kayit = y.taslaklar[konu.id];
+    const ks = kayit ? kelimeSay(kayit.ikinciTur || kayit.ilkTur) : 0;
+    const ikiTur = !!(kayit?.ikinciTur?.trim());
+    const a = document.createElement('a');
+    a.href = `#yazma/${konu.id}`;
+    a.className = `yol-kart${ikiTur ? ' simdi' : ''}`;
+    a.innerHTML = `
+      <div class="yol-ust">
+        <span class="yol-no">${konu.hafta ? `Hafta ${String(konu.hafta).padStart(2, '0')}` : kacir(konu.seviye)}</span>
+        <span class="kucuk-yazi">${kacir(konu.seviye)} · ${kacir(konu.tur)}</span>
+      </div>
+      <div class="yol-baslik">${ikiTur ? '✅ ' : ks > 0 ? '📝 ' : ''}${kacir(konu.trBaslik)}</div>
+      <p class="yol-aciklama">${kacir(konu.baslik)}</p>
+      <div class="gorev-meta" style="margin-top:auto;padding-top:8px">
+        <span class="hap">${konu.kelimeMin}–${konu.kelimeMax} kelime</span>
+        ${ikiTur ? `<span class="hap ok">2. Tur tamam · ${ks} k.</span>` : ks > 0 ? `<span class="hap mavi">Taslak · ${ks} k.</span>` : ''}
+      </div>
+    `;
+    return a;
+  }
+
+  function haftaSekmesi(y) {
+    const set = haftaninSeti(setHaftaNo);
+    const bas = document.createElement('section');
+    bas.className = 'kart';
+    bas.innerHTML = `
+      <h1 class="sayfa-baslik">Hafta ${setHaftaNo}: ek yazma seti</h1>
+      <p class="alt-yazi"><strong>${kacir(set.seviye)}</strong> seviyesinden ${set.konular.length} yazı konusu, ${set.birlestirme.length} cümle birleştirme ve ${set.gelistirme.length} cümle yükseltme. Önce cümleleri yap, sonra konulardan birini yaz.</p>
+      <div class="yol-izgara" style="margin-top:12px"></div>
+    `;
+    for (const konu of set.konular) bas.querySelector('.yol-izgara').appendChild(konuKarti(konu, y));
+    govde.appendChild(bas);
+    atolyeSekmesi(set);
+  }
+
   function konularSekmesi(y) {
     const filtreKart = document.createElement('section');
     filtreKart.className = 'kart';
-    const seviyeler = ['hepsi', 'A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1'];
+    const seviyeler = ['hepsi', 'A1', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'C1', 'C2'];
     const essaySayi = ekKonular.filter((k) => String(k.tur || '').startsWith('Essay')).length;
     filtreKart.innerHTML = filtreKutusu('yazma-konu', `
       <div class="alan"><label>Konu kaynağı</label>
@@ -265,25 +328,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
       iz.innerHTML = '<div class="kart" style="grid-column:1/-1"><div class="bos-durum">Bu filtreyle eşleşen yazma konusu yok.</div></div>';
     } else {
       for (const konu of goster) {
-        const kayit = y.taslaklar[konu.id];
-        const ks = kayit ? kelimeSay(kayit.ikinciTur || kayit.ilkTur) : 0;
-        const ikiTur = !!(kayit?.ikinciTur?.trim());
-        const a = document.createElement('a');
-        a.href = `#yazma/${konu.id}`;
-        a.className = `yol-kart${ikiTur ? ' simdi' : ''}`;
-        a.innerHTML = `
-          <div class="yol-ust">
-            <span class="yol-no">${konu.hafta ? `Hafta ${String(konu.hafta).padStart(2, '0')}` : kacir(konu.seviye)}</span>
-            <span class="kucuk-yazi">${kacir(konu.seviye)} · ${kacir(konu.tur)}</span>
-          </div>
-          <div class="yol-baslik">${ikiTur ? '✅ ' : ks > 0 ? '📝 ' : ''}${kacir(konu.trBaslik)}</div>
-          <p class="yol-aciklama">${kacir(konu.baslik)}</p>
-          <div class="gorev-meta" style="margin-top:auto;padding-top:8px">
-            <span class="hap">${konu.kelimeMin}–${konu.kelimeMax} kelime</span>
-            ${ikiTur ? `<span class="hap ok">2. Tur tamam · ${ks} k.</span>` : ks > 0 ? `<span class="hap mavi">Taslak · ${ks} k.</span>` : ''}
-          </div>
-        `;
-        iz.appendChild(a);
+        iz.appendChild(konuKarti(konu, y));
       }
     }
     govde.appendChild(iz);
@@ -388,10 +433,11 @@ export function yazmaCiz(kok, baglam, seciliId) {
     govde.appendChild(kontrolKart);
   }
 
-  function atolyeSekmesi() {
+  // set verilirse yalnız o haftanın alıştırmaları gösterilir (#yazma/hafta-N)
+  function atolyeSekmesi(set = null) {
     const baglacGruplari = yazmaVeri?.baglacBankasi || [];
-    const cumleler = yazmaVeri?.cumleGelistirme || [];
-    const birlestirmeListe = yazmaVeri?.cumleBirlestirme || [];
+    const cumleler = set ? set.gelistirme : yazmaVeri?.cumleGelistirme || [];
+    const birlestirmeListe = set ? set.birlestirme : yazmaVeri?.cumleBirlestirme || [];
 
     // 0. Etkileşimli Cümle Birleştirme (Görev 1 / İ6 — Hafta 1–12)
     const cbKart = document.createElement('section');
@@ -401,21 +447,24 @@ export function yazmaCiz(kok, baglam, seciliId) {
     const cbCiz = () => {
       const y = garantiYazma();
       const bitenSayi = birlestirmeListe.filter((x) => (y.birlestirme[x.id] || '').trim().length >= 8).length;
-      const suzulen = birlestirmeListe.filter((x) => cbHafta === 'hepsi' || x.hafta === cbHafta);
+      const suzulen = birlestirmeListe.filter((x) => cbHafta === 'hepsi' || x.hafta === cbHafta || (!x.hafta && x.seviye === cbHafta));
 
       cbKart.innerHTML = `
         <div class="kart-baslik">
           <div>
-            <h2 style="margin:0">🔗 Etkileşimli Cümle Birleştirme (Görev 1 · Hafta 1–12)</h2>
+            <h2 style="margin:0">🔗 Etkileşimli Cümle Birleştirme</h2>
             <p class="alt-yazi" style="margin:4px 0 0">Aşağıdaki kısa cümleleri hedef bağlaçla tek bir akıcı cümlede birleştir. Sistem hedef bağlacı ve yaygın Türkçe hatalarını (<code>although+but</code> gibi) anında kontrol eder.</p>
           </div>
           <span class="hap ${bitenSayi === birlestirmeListe.length ? 'ok' : 'mavi'}">${bitenSayi} / ${birlestirmeListe.length} tamam</span>
         </div>
 
-        <div class="hafta-secici" style="margin:12px 0">
+        <div class="hafta-secici" style="margin:12px 0${set ? ';display:none' : ''}">
           <button type="button" class="hafta-hap${cbHafta === 'hepsi' ? ' aktif' : ''}" data-cbh="hepsi" style="cursor:pointer">Tümü (${birlestirmeListe.length})</button>
           ${Array.from({ length: 12 }, (_, idx) => idx + 1)
             .map((h) => `<button type="button" class="hafta-hap${cbHafta === h ? ' aktif' : ''}" data-cbh="${h}" style="cursor:pointer">H${String(h).padStart(2, '0')}</button>`)
+            .join('')}
+          ${[...new Set(birlestirmeListe.filter((x) => !x.hafta).map((x) => x.seviye))]
+            .map((s) => `<button type="button" class="hafta-hap${cbHafta === s ? ' aktif' : ''}" data-cbh="${kacir(s)}" style="cursor:pointer">${kacir(s)}</button>`)
             .join('')}
         </div>
 
@@ -424,7 +473,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
 
       cbKart.querySelectorAll('[data-cbh]').forEach((b) => {
         b.addEventListener('click', () => {
-          cbHafta = b.dataset.cbh === 'hepsi' ? 'hepsi' : Number(b.dataset.cbh);
+          cbHafta = /^\d+$/.test(b.dataset.cbh) ? Number(b.dataset.cbh) : b.dataset.cbh;
           cbSayfa = 1;
           cbCiz();
         });
@@ -447,7 +496,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
         kutu.innerHTML = `
           <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
             <div class="satir-btn" style="gap:6px">
-              <span class="hap">Hafta ${String(item.hafta).padStart(2, '0')}</span>
+              <span class="hap">${item.hafta ? `Hafta ${String(item.hafta).padStart(2, '0')}` : kacir(item.seviye)}</span>
               <span class="hap mavi">Hedef: ${kacir(item.hedef)}</span>
               ${hedefVar && !ciftHata ? '<span class="hap ok">✓ Hedef bağlaç kullanıldı</span>' : ''}
               ${ciftHata ? '<span class="hap err">⚠️ Although + but birlikte olmaz!</span>' : ''}
@@ -501,7 +550,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
     const bgListeKap = document.createElement('div');
     bgListeKap.className = 'sutun-yigin';
     bgKart.appendChild(bgListeKap);
-    govde.appendChild(bgKart);
+    if (!set) govde.appendChild(bgKart);
 
     const bgCiz = () => {
       const q = bgAra.trim().toLowerCase();
@@ -580,7 +629,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
       };
       bgSonucCiz();
     };
-    bgCiz();
+    if (!set) bgCiz();
 
     // 2. Basit → Güçlü Cümle Yükseltme Atölyesi
     const cgKart = document.createElement('section');
@@ -595,7 +644,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
         <div class="kart-baslik">
           <div>
             <h2 style="margin:0">🚀 Basit → Güçlü Cümle Yükseltme Atölyesi (${cumleler.length})</h2>
-            <p class="alt-yazi" style="margin:4px 0 0">A2/B1 düzeyindeki zayıf veya hatalı cümleleri nasıl B2/C1 kalitesine taşıyacağını karşılaştırmalı gör ve pratik et.</p>
+            <p class="alt-yazi" style="margin:4px 0 0">A1’den C2’ye zayıf ya da hatalı cümlelerin güçlü hâlini karşılaştırmalı gör. Önce kendin düzelt, sonra nedenini oku.</p>
           </div>
           <button type="button" class="btn ince${cgTestModu ? ' aktif-secim' : ''}" id="cg-test-btn">
             ${cgTestModu ? '🎭 Kendini Test Et: AÇIK' : '🎭 Kendini Test Et (Güçlü cümleyi gizle)'}
@@ -636,7 +685,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
         oge.className = 'soru-kutu';
         oge.innerHTML = `
           <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
-            <span class="hap mavi">${kacir(c.beceri)}</span>
+            <div class="satir-btn" style="gap:6px"><span class="hap mavi">${kacir(c.beceri)}</span>${c.seviye ? `<span class="hap">${kacir(c.seviye)}</span>` : ''}</div>
             <button type="button" class="btn ince" data-cg-kopya="${kacir(c.guclu)}">📋 Güçlü hâlini kopyala</button>
           </div>
           <div class="ton-karsilastirma">
@@ -1002,6 +1051,13 @@ function editorCiz(kok, baglam, konu) {
 
     // Sağ sütun: İskelet, Başlangıçlar, Kalıplar ve Gizli Model Metin
     sag.innerHTML = `
+      ${konu.kaynak ? `
+        <section class="kart">
+          <h3>📄 Kaynak metin</h3>
+          <p class="okuma-metin-mini" style="white-space:pre-wrap;margin-top:10px">${kacir(konu.kaynak)}</p>
+        </section>
+      ` : ''}
+
       <section class="kart">
         <h3>🧭 Paragraf Planı (İskelet)</h3>
         <ol class="gorev-adimlar" style="margin-top:8px">
@@ -1026,6 +1082,15 @@ function editorCiz(kok, baglam, konu) {
               ${konu.kaliplar.map((kl) => `<button type="button" class="btn ince" data-ekle-metin="${kacir(kl)}">+ ${kacir(kl)}</button>`).join('')}
             </div>
           ` : ''}
+        </section>
+      ` : ''}
+
+      ${konu.tuzaklar?.length ? `
+        <section class="kart">
+          <h3>⚠️ Türkçe tuzakları</h3>
+          <ul class="gramer-trick-liste" style="margin-top:8px">
+            ${konu.tuzaklar.map((s) => `<li>${kacir(s).replace(/&quot;(.+?)&quot;/g, '<strong>“$1”</strong>')}</li>`).join('')}
+          </ul>
         </section>
       ` : ''}
 
