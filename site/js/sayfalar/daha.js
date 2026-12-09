@@ -26,7 +26,7 @@ export function dahaCiz(kok) {
     ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'A1–C2 arası seviyeli phrasal verb, eşdizim ve deyimler; Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
     ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma turu.'],
     ['#konu', '🎲 Rastgele Konu & Doğaçlama', 'Rastgele konu çek, 30 sn düşün; ister 1-2-2 / 4-3-2 zamanlayıcıyla konuş ister 5 dk hızlı paragraf yaz.'],
-    ['#okuma', '📖 Okuma Parçaları (A1–C1)', '160 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
+    ['#okuma', '📖 Okuma Parçaları (A1–C2)', '231 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
     ['#kartlar', '🗂 Kelime Kartları', 'Unutmak üzere olduğun kelimeleri otomatik hatırlatan akıllı kartlar ve A1–C2 seviye havuzu.'],
     ['#gramer', '📘 Gramer (A1–C2)', '82 konu: sade Türkçe mantık, tablolar, sık yapılan Türkçe hataları ve karışık testler.'],
     ['#tarama', '📋 Başlangıç Kelime Taraması', 'En sık 1.200 İngilizce kelimeden hangilerini zaten bildiğini ölç; bilmediklerini karta çevir.'],

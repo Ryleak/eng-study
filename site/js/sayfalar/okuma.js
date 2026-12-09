@@ -1,4 +1,4 @@
-// Etkileşimli Okuma Parçaları modülü (A1–C1, More to Read soru formatı):
+// Etkileşimli Okuma Parçaları modülü (A1–C2, More to Read soru formatı):
 // Kategori + seviye filtresi, sayfalama, numaralı paragraflar, WPM hız ölçer,
 // anahtar kelimeleri 1 tıkla SRS kartına ekleme ve 4 soru tipi:
 //   - referans (What does 'it/they' refer to?)
@@ -11,6 +11,8 @@ import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
+import { haftaOkumaSeti } from '../lib/okumaHafta.js';
+import { konum } from '../lib/takvim.js';
 
 function kelimeSay(paragraflar) {
   return paragraflar.join(' ').trim().split(/\s+/).filter(Boolean).length;
@@ -140,7 +142,13 @@ export function okumaCiz(kok, baglam, seciliId) {
     }
   }
 
-  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri' };
+  const haftaNo = /^hafta-\d+$/.test(seciliId || '') ? Number(seciliId.slice(6)) : null;
+  if (haftaNo !== null) {
+    haftaSayfasi(kok, baglam, haftaNo);
+    return;
+  }
+
+  const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri', C2: 'Ustalık' };
   if (seciliId !== 'hepsi' && !SEVIYELER[seciliId]) {
     const sayi = (l) => `${l.filter((p) => durum.okuma?.[p.id]).length} / ${l.length} okundu`;
     girisEkrani(kok, {
@@ -151,6 +159,7 @@ export function okumaCiz(kok, baglam, seciliId) {
         { href: '#okuma/hepsi', ikon: '🔎', ad: 'Tümünde ara', alt: 'Bütün seviyeler, konu araması, dinle-yaz', rozet: sayi(parcalar) },
       ],
     });
+    haftaKarti(kok, baglam);
     ekKaynaklar(kok);
     return;
   }
@@ -175,11 +184,11 @@ export function okumaCiz(kok, baglam, seciliId) {
   kok.appendChild(sayfaKap);
 
   function ciz() {
-    const seviyeler = ['hepsi', 'A1', 'A2', 'B1', 'B2', 'C1'];
+    const seviyeler = ['hepsi', ...Object.keys(SEVIYELER)];
     filtreKart.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <h1 class="sayfa-baslik">Okuma parçaları · ${seviye === 'hepsi' ? 'A1–C1' : seviye}</h1>
+          <h1 class="sayfa-baslik">Okuma parçaları · ${seviye === 'hepsi' ? 'A1–C2' : seviye}</h1>
           <p class="alt-yazi">Özgün vaka, bilim ve kültür metinleri — referans, metinden kelime bulma, True/False/Not Given, çıkarım soruları ve <strong>Dictogloss (Dinle-Yaz)</strong> egzersiziyle.</p>
         </div>
         ${ttsDestekli() && parcalar.length ? '<button type="button" class="btn ince birincil" id="rastgele-dictogloss">🎧 Rastgele Dictogloss</button>' : ''}
@@ -255,28 +264,7 @@ export function okumaCiz(kok, baglam, seciliId) {
     }
 
     for (const p of goster) {
-      const k = kayitlar[p.id];
-      const ks = kelimeSay(p.metin);
-      const turler = new Set(p.sorular.map((s) => s.tur || 'coktan'));
-      const derinMi = turler.has('referans') || turler.has('kelime_bul');
-
-      const a = document.createElement('a');
-      a.href = `#okuma/${p.id}`;
-      a.className = `yol-kart${k ? ' simdi' : ''}`;
-      a.innerHTML = `
-        <div class="yol-ust">
-          <span class="yol-no">${kacir(p.seviye)}</span>
-          <span class="kucuk-yazi">${kacir(p.konu)} · ${ks} kelime</span>
-        </div>
-        <div class="yol-baslik">${k ? '✅ ' : ''}${kacir(p.baslik)}</div>
-        <div class="yol-alt">${kacir(p.metin[0].slice(0, 115))}…</div>
-        <div class="gorev-meta">
-          <span class="hap">${p.sorular.length} soru</span>
-          ${derinMi ? '<span class="hap mavi">Tam format</span>' : ''}
-          ${k ? `<span class="hap ok">${k.dogru}/${k.toplam} doğru${k.wpm ? ` · ${k.wpm} k/dk` : ''}</span>` : ''}
-        </div>
-      `;
-      iz.appendChild(a);
+      iz.appendChild(parcaKarti(p, kayitlar[p.id]));
     }
 
     sayfaKap.innerHTML = '';
@@ -295,6 +283,62 @@ export function okumaCiz(kok, baglam, seciliId) {
   }
 
   ciz();
+}
+
+/** Liste ve hafta ekranlarında ortak parça kartı. */
+function parcaKarti(p, k) {
+  const ks = kelimeSay(p.metin);
+  const turler = new Set(p.sorular.map((s) => s.tur || 'coktan'));
+  const derinMi = turler.has('referans') || turler.has('kelime_bul');
+  const a = document.createElement('a');
+  a.href = `#okuma/${p.id}`;
+  a.className = `yol-kart${k ? ' simdi' : ''}`;
+  a.innerHTML = `
+    <div class="yol-ust">
+      <span class="yol-no">${kacir(p.seviye)}</span>
+      <span class="kucuk-yazi">${kacir(p.konu)} · ${ks} kelime</span>
+    </div>
+    <div class="yol-baslik">${k ? '✅ ' : ''}${kacir(p.baslik)}</div>
+    <div class="yol-alt">${kacir(p.metin[0].slice(0, 115))}…</div>
+    <div class="gorev-meta">
+      <span class="hap">${p.sorular.length} soru</span>
+      ${derinMi ? '<span class="hap mavi">Tam format</span>' : ''}
+      ${k ? `<span class="hap ok">${k.dogru}/${k.toplam} doğru${k.wpm ? ` · ${k.wpm} k/dk` : ''}</span>` : ''}
+    </div>
+  `;
+  return a;
+}
+
+/** Haftanın parçalarını (başlık + kartlar) köke ekler. */
+function haftaBolumu(kok, baglam, no, etiket) {
+  const { okumaVeri, harita, haftalarVeri, haftaRehberi, durum } = baglam;
+  const set = haftaOkumaSeti(okumaVeri, harita, haftalarVeri, haftaRehberi, no);
+  if (!set.parcalar.length) return;
+  const okunan = set.parcalar.filter((p) => durum.okuma?.[p.id]).length;
+  const bolum = document.createElement('section');
+  bolum.className = 'kart';
+  bolum.innerHTML = `
+    <${etiket} class="sayfa-baslik">Hafta ${no}: bu haftanın parçaları</${etiket}>
+    <p class="alt-yazi"><strong>${kacir(set.seviye)}</strong> seviyesinden ${set.parcalar.length} parça seçildi; ${okunan} tanesini okudun. Her birini oku, sorularını çöz, işine yarayan kelimeleri kartlarına ekle.</p>
+  `;
+  const iz = document.createElement('div');
+  iz.className = 'yol-izgara';
+  for (const p of set.parcalar) iz.appendChild(parcaKarti(p, durum.okuma?.[p.id]));
+  bolum.appendChild(iz);
+  kok.appendChild(bolum);
+}
+
+/** Giriş ekranı kartı: içinde bulunulan hafta (hazırlık haftasında 1., program bitince son hafta). */
+function haftaKarti(kok, baglam) {
+  const k = konum(baglam.plan, baglam.bugunTarih(), baglam.durum.ayar);
+  const no = k.durum === 'bitti' ? baglam.plan.pilot.sonHafta : Math.max(1, k.planHaftasi);
+  haftaBolumu(kok, baglam, no, 'h2');
+}
+
+/** #okuma/hafta-N ekranı. */
+function haftaSayfasi(kok, baglam, no) {
+  geriSerit(kok, '#okuma', 'Okuma parçaları');
+  haftaBolumu(kok, baglam, no, 'h1');
 }
 
 // Ek açık kaynak okuma bağlantıları
