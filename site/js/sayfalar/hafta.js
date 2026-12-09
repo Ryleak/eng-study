@@ -146,6 +146,7 @@ export function haftaCiz(kok, baglam, param) {
           <div class="ho-alt">${harita.cocukModu ? 'Haftanın yeni kelimelerini ve kalıbını kendi cümlelerinde kullan.' : 'Haftanın gramer yapısını ve bağlaçlarını kullanarak yazar, öz-kontrol listesiyle düzeltirsin.'}</div>
           <div class="satir-btn" style="margin-top:8px">
             <a class="btn ince" href="#yazma">✍️ Yazma Stüdyosu</a>
+            ${haftaBilgi.no > 0 && !harita.cocukModu ? `<a class="btn ince" href="#yazma/hafta-${haftaBilgi.no}">📝 Haftanın ek yazıları</a>` : ''}
             ${harita.id === 'is-b1-c1' ? '<a class="btn ince" href="#is">💼 İş Mailleri</a>' : ''}
           </div>
         </div>

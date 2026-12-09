@@ -11,6 +11,7 @@
 
 - 2026-12-09: Gramer modülü 48 → 59 konu (A1 +3, A2 +2, B2 +2, C1 +4; önbellek v67). Yeni konular yol haritalarının haftalarına dağıtıldı (a2-b1 hariç, haftalarında gramer bağlantısı yok; önbellek v68).
 
+- 2026-12-09 (Faz 2): Yazma ek konuları 21 → 63 (A1–C2), cümle geliştirme 16 → 44, cümle birleştirme 24 → 52, bağlaç bankası 7 → 16 kategori; her haftaya ek yazı seti (`#yazma/hafta-N`). `sw.js` `eng-study-v75`.
 - 2026-12-09 (Faz 2): Okuma 160 → 231 parça (A1 +12, A2 +12, B1/B2/C1 +9'ar, C2 +20; C2 ilk kez); her haftaya seviyesinden 3 parça (`#okuma/hafta-N`). `sw.js` `eng-study-v74`.
 - 2026-12-09 (Faz 2): Gramer 59 → 82 konu (A1 +2, A2 +3, B1 +3, B2 +4, C1 +3, C2 +8; C2 ilk kez), 433 soru; yol haritalarının haftalarına dağıtıldı. `sw.js` `eng-study-v73`.
 - 2026-12-09 (Faz 2): Günlük konuşma 31 → 67 senaryo (A1 +6, A2 +4, A2+ +3, B1 +7, B2 +7, C1 +5, C2 +4); yeni kategoriler: Alışveriş & Para, Banka & Resmî İşler, Teknoloji & Destek, Sağlık & Acil, Ev & Komşuluk. Filtreler veriden çıkar, A1 seviye kartı otomatik göründü; haftalara dağıtım yok (modül serbest çalışma). `dogrula.mjs` 74/74, `sw.js` `eng-study-v72`.
