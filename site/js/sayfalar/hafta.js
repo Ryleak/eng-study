@@ -179,7 +179,7 @@ export function haftaCiz(kok, baglam, param) {
             Kart: <strong>${haftaBilgi.yeniKart} yeni/gün</strong>
           </div>
           <div class="satir-btn" style="margin-top:8px">
-            <a class="btn ince" href="#okuma">📖 Okuma (${kacir(rehber?.okumaSeviye || 'B1')})</a>
+            <a class="btn ince" href="#okuma/hafta-${haftaBilgi.no}">📖 Haftanın okumaları (${kacir(rehber?.okumaSeviye || 'B1')})</a>
             <a class="btn ince" href="#kartlar">🃏 Kartlar</a>
             <a class="btn ince" href="#phrasal/hafta-${haftaBilgi.no}">⚡ Haftanın kalıpları</a>
           </div>
