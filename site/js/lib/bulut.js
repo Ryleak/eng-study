@@ -4,6 +4,8 @@
 import { gocEt } from './depo.js';
 
 export const BULUT_ANAHTAR = 'eng-study-bulut-v1';
+// Son başarılı eşitlemedeki ortak durum (üç yönlü birleştirmenin tabanı). Token'dan ayrı anahtar.
+export const BULUT_TABAN_ANAHTAR = 'eng-study-bulut-taban-v1';
 const DOSYA_ADI = 'eng-study-sync.json';
 const API = 'https://api.github.com/gists';
 
@@ -49,6 +51,33 @@ export function bulutAyarKaydet({ token, gistId }, storage = globalThis.localSto
 export function bulutAyarSil(storage = globalThis.localStorage) {
   if (!storage) return;
   storage.removeItem(BULUT_ANAHTAR);
+  storage.removeItem(BULUT_TABAN_ANAHTAR);
+}
+
+export function bulutTabanYukle(storage = globalThis.localStorage) {
+  try {
+    const ham = storage?.getItem(BULUT_TABAN_ANAHTAR);
+    return ham ? JSON.parse(ham) : null;
+  } catch {
+    return null;
+  }
+}
+
+export function bulutTabanSil(storage = globalThis.localStorage) {
+  try {
+    storage?.removeItem(BULUT_TABAN_ANAHTAR);
+  } catch {}
+}
+
+export function bulutTabanKaydet(durum, storage = globalThis.localStorage) {
+  try {
+    storage?.setItem(BULUT_TABAN_ANAHTAR, JSON.stringify(durum));
+  } catch {
+    // Kota dolarsa taban tutulmaz; sonraki eşitleme iki taraflı birleşime düşer, veri kaybolmaz.
+    try {
+      storage?.removeItem(BULUT_TABAN_ANAHTAR);
+    } catch {}
+  }
 }
 
 function basliklar(token) {
@@ -82,6 +111,7 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
   const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}`, {
     method: 'GET',
     headers: basliklar(token),
+    cache: 'no-store', // API yanıtı 60 sn önbelleklenebilir; bayat veriyle birleştirme başka cihazın işini siler
   });
   if (!r.ok) throw new Error(`Gist okunamadı (HTTP ${r.status}).`);
   const data = await r.json();
@@ -91,7 +121,7 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
   if (dosya.truncated) {
     // Büyük dosya: API kırptı, tamamını ham adresten al. Ek başlık yok (CORS ön isteği tetiklenmesin).
     if (!dosya.raw_url) throw new Error('Gist dosyası kırpılmış ve ham adresi yok.');
-    const ham = await fetchFn(dosya.raw_url, { method: 'GET' });
+    const ham = await fetchFn(dosya.raw_url, { method: 'GET', cache: 'no-store' });
     if (!ham.ok) throw new Error(`Gist dosyasının tamamı okunamadı (HTTP ${ham.status}).`);
     icerik = await ham.text();
   }
