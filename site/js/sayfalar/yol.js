@@ -153,7 +153,17 @@ export function yolCiz(kok, baglam) {
             `).join('')}
           </div>
         `
-        : `
+        : harita.ozelMod === 'ielts' && s.bilgi?.ieltsDetay
+          ? `
+            <div class="yol-detay-liste">
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">L &amp; R</span><span>${kacir(s.bilgi.ieltsDetay.lr)}</span></div>
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Writing</span><span>${kacir(s.bilgi.ieltsDetay.w)}</span></div>
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Speaking</span><span>${kacir(s.bilgi.ieltsDetay.s)}</span></div>
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Gramer</span><span>${kacir(s.bilgi.yapi)}</span></div>
+              <div class="yol-detay-satir"><span class="yol-dt-etiket">Kelime</span><span>${kacir(s.bilgi.ieltsDetay.gk || '')}</span></div>
+            </div>
+          `
+          : `
           <div class="yol-detay-liste">
             <div class="yol-detay-satir"><span class="yol-dt-etiket">Dil bilgisi</span><span>${kacir(s.bilgi.yapi)}</span></div>
             ${s.bilgi.baglama && s.bilgi.baglama !== '—' ? `<div class="yol-detay-satir"><span class="yol-dt-etiket">Bağlaçlar</span><span>${kacir(s.bilgi.baglama)}</span></div>` : ''}

@@ -1,0 +1,1044 @@
+{
+  "_not": "IELTS Academic 8 aylık (35 hafta) program içerik verisi. Kaynak: docs/ielts/*.md. ADR-0015 (site içi çalışma), ADR-0016 (IELTS yol haritası) ve Değişmez 8 (gizlilik) uyumludur.",
+  "surum": 2,
+  "ozet": {
+    "baslik": "IELTS Academic — 8 Aylık Program (35 Hafta)",
+    "altBaslik": "Gramer ve kelime temeli dahil; dört beceri birlikte, her hafta Writing ve Speaking üretimi, 4 insan kontrolü ve kademeli hedef.",
+    "acilTakvim": [
+      "İnsan kontrolleri (Writing + Speaking): H13 (8–14 Mart), H18 (12–18 Nisan), H26 (7–13 Haziran), H29 (28 Haziran – 4 Temmuz).",
+      "Kapı 1 — H22 (10–16 Mayıs): kademe kararı. GO ise sınavı H31’e kaydet; British Council kaydıyla IELTS Ready Premium deneme seti açılır.",
+      "Sınav — H31 (12–18 Temmuz 2027). H32–H35: sonuç, gerekirse hedefli onarım ve ikinci deneme.",
+      "Başvurular sınav sonucunu beklemez: şartlı kabul alınabilir. ATAS gereken programlarda en az 30 iş günü (yazın daha uzun) hesapla."
+    ],
+    "metrikler": [
+      {
+        "etiket": "Hedef",
+        "deger": "7.5 (her beceri ≥ 7.0)",
+        "not": "Kademeler: taban 6.5/6.0 · hedef 7.0/6.5 · zirve 7.5/7.0"
+      },
+      {
+        "etiket": "Süre",
+        "deger": "35 hafta · ~330 saat",
+        "not": "Hafta içi 70–85 dk · Cumartesi 2.5 sa · Pazar kapanış"
+      },
+      {
+        "etiket": "Haftalık dağılım",
+        "deger": "W30 · S21 · G/K19 · R15 · L15",
+        "not": "Gramer ve kelime her hafta; Writing ve Speaking ağırlıklı"
+      },
+      {
+        "etiket": "Bütçe",
+        "deger": "0 TL + 4 kontrol",
+        "not": "Günlük çalışma ücretsiz; 4 insan kontrolü ve sınav ücreti ayrı"
+      }
+    ],
+    "cdFormat": [
+      {
+        "bolum": "1. Listening",
+        "sure": "~30 dk + 2 dk kontrol · 40 soru",
+        "kural": "4 bölüm; her kayıt bir kez çalınır. Cevabı dinlerken ekrana yazarsın, sonda yalnız 2 dk kontrol."
+      },
+      {
+        "bolum": "2. Reading",
+        "sure": "60 dk · 40 soru",
+        "kural": "3 akademik metin. Vurgulama ve not alma var; Ctrl+F yok. Yazımı kendin kontrol et."
+      },
+      {
+        "bolum": "3. Writing",
+        "sure": "60 dk · 2 görev",
+        "kural": "Task 1 (≥150 kelime) + Task 2 (≥250 kelime, puanın 2/3’ü). Kelime sayacı var, yazım denetimi yok."
+      },
+      {
+        "bolum": "4. Speaking",
+        "sure": "11–14 dk · 3 bölüm",
+        "kural": "Sınav görevlisiyle (yüz yüze; bazı merkezlerde video görüşme). Part 1 günlük · Part 2 (1 dk hazırlık + 2 dk) · Part 3 tartışma."
+      }
+    ],
+    "dagilim": [
+      {
+        "ad": "Writing",
+        "pay": 30,
+        "saat": "~100 saat",
+        "renk": "#4f46e5",
+        "not": "Her hafta 2 Task 2 + 2 Task 1 + yeniden yazım"
+      },
+      {
+        "ad": "Speaking",
+        "pay": 21,
+        "saat": "~70 saat",
+        "renk": "#15803d",
+        "not": "Kayıt, shadowing, Part 3 ve canlı pratik"
+      },
+      {
+        "ad": "Gramer & kelime",
+        "pay": 19,
+        "saat": "~60 saat",
+        "renk": "#be123c",
+        "not": "A2 → C1 gramer konuları ve kolokasyon"
+      },
+      {
+        "ad": "Reading",
+        "pay": 15,
+        "saat": "~50 saat",
+        "renk": "#6d28d9",
+        "not": "Güçlü yan; hız ve soru tipi doğruluğu"
+      },
+      {
+        "ad": "Listening",
+        "pay": 15,
+        "saat": "~50 saat",
+        "renk": "#b45309",
+        "not": "Tek dinleme denemeler + gün içi dinleme"
+      }
+    ],
+    "yasalar": [
+      {
+        "kod": "İ1",
+        "yasa": "Hedef kademeli: taban 6.5/6.0, hedef 7.0/6.5, zirve 7.5/7.0",
+        "kanit": "Kanıt: IELTS hazırlık sınıflarında 3 ayda ortalama artış 0.3 band (Kang vd. 2021); ielts.org: 3 ayda ortalama en fazla yarım band; Green (2005): 200 saatte Writing 6→7 çoğunlukla gerçekleşmez. Kademe, kontrol noktalarında gerçek veriye göre karar vermeyi sağlar."
+      },
+      {
+        "kod": "İ2",
+        "yasa": "Gramer her hafta: önce doğruluk, sonra çeşitlilik",
+        "kanit": "Kanıt: Green (2005) Phase 2’de akademik gramer/kelime puanı Writing artışının yordayıcısı (η²=.093). Sıra (A2 → C1) tasarım önerisidir."
+      },
+      {
+        "kod": "İ3",
+        "yasa": "Dört beceri birlikte yürür",
+        "kanit": "Kanıt: Green (2005) Phase 1’de diğer IELTS becerileri Writing’in en güçlü yordayıcısı (η²=.13). Proje ilkesi: ADR-0002."
+      },
+      {
+        "kod": "İ4",
+        "yasa": "Her yazı yeniden yazılır; geri bildirim tek kritere odaklanır",
+        "kanit": "Tasarım önerisi (ADR-0011 üretim döngüsü). Dayanak: üretim + geri bildirim + yeniden üretim döngüsü."
+      },
+      {
+        "kod": "İ5",
+        "yasa": "Pasif tekrar yok: aralıklı, kapalı defter geri çağırma",
+        "kanit": "Kanıt: Adesope vd. (2017) meta-analizi — pratik test tekrar okumaya karşı g=0.51; 1–6 gün aralık g=0.82."
+      },
+      {
+        "kod": "İ6",
+        "yasa": "Kelime çalışması derinlik ağırlıklı (kolokasyon, eşanlam, çok anlamlılık)",
+        "kanit": "Kanıt: Qian (2002) — kelime derinliği, genişliğe ek okuma varyansının %13’ünü açıklar. Oran tasarım önerisidir."
+      },
+      {
+        "kod": "İ7",
+        "yasa": "Okuyarak bilinen kelimeyi kulağa taşı",
+        "kanit": "Kanıt: Stæhr (2009) — yazılı kelime tanıma işitsel tanımayı garanti etmez; ileri dinlemede kelime bilgisi varyansın yaklaşık yarısını açıklar."
+      },
+      {
+        "kod": "İ8",
+        "yasa": "Shadowing: önce anla, sonra gölgele, kaydet ve karşılaştır",
+        "kanit": "Kanıt: Hamada (2019) derlemesi — post-shadowing ve kayıtla öz-izleme. Haftalık doz tasarım önerisidir."
+      },
+      {
+        "kod": "İ9",
+        "yasa": "Kaygı yüksek seviyede de sürer: ilerlemeyi duyguyla değil kayıtla izle",
+        "kanit": "Kanıt: Teimouri vd. (2019) ve Zhang (2019) meta-analizleri — kaygı-başarı ilişkisi en güçlü Listening’de."
+      },
+      {
+        "kod": "İ10",
+        "yasa": "Otomatik puana güvenme; band kararını insan kontrolü verir",
+        "kanit": "Kanıt: Kim (2025) ve Bui & Barrot (2025) — otomatik puanlamanın insanla uyumu orta veya zayıf, zaman içinde tutarsız."
+      }
+    ],
+    "goNoGo": "Kapı 1 (H22) ve Kapı 2 (H29): ardışık 2 tam denemede hedef kademe (Overall ≥ 7.0 ve her beceri ≥ 6.5; Writing ve Speaking insan puanıyla) → GO. Zirve (7.5/7.0) hedeflenir ama GO şartı değildir. Ölçme hatası nedeniyle tek iyi deneme yetmez."
+  },
+  "rutin": [
+    {
+      "gun": "Pazartesi",
+      "sure": "~80 dk",
+      "blok1": "Writing Task 2 (50 dk): 5 dk plan + 35 dk yazı (yazım denetimi kapalı) + 10 dk rubrik öz-kontrolü.",
+      "blok2": "Gramer (30 dk): haftanın konusu Gramer modülünde + kendi 5 cümlen.",
+      "yolda": "Podcast veya BBC 6 Minute English",
+      "buddy": ""
+    },
+    {
+      "gun": "Salı",
+      "sure": "~80 dk",
+      "blok1": "Listening (35 dk): tek dinleme bölüm/test + yanlışların kodu.",
+      "blok2": "Shadowing (20 dk) + Speaking Part 1–2 kaydı (25 dk).",
+      "yolda": "BBC Global News / podcast",
+      "buddy": "Partnerle 20 dk karşılıklı mini mock (10 dk + 10 dk) veya ayın 2./4. Salısı Toastmasters."
+    },
+    {
+      "gun": "Çarşamba",
+      "sure": "~75 dk",
+      "blok1": "Speaking Part 3 + canlı pratik (40 dk): partner/kulüp/öğretmen; yoksa 4/3/2.",
+      "blok2": "Reading (35 dk): 1–2 pasaj, 20 dk/pasaj, Ctrl+F yok.",
+      "yolda": "BBC In Our Time",
+      "buddy": ""
+    },
+    {
+      "gun": "Perşembe",
+      "sure": "~85 dk",
+      "blok1": "Writing Task 1 (20 dk) + Pazartesi Task 2’sinin baştan yeniden yazımı (35 dk).",
+      "blok2": "Kelime (30 dk): haftanın kolokasyonları + 2–6 gün önceki kartlar.",
+      "yolda": "Podcast",
+      "buddy": "Partnerle 20 dk Part 3 tartışması (biri savunur, diğeri karşı çıkar)."
+    },
+    {
+      "gun": "Cuma",
+      "sure": "~65 dk",
+      "blok1": "Gramer uygulama (20 dk): cümle birleştirme + kendi hatalarını düzelt.",
+      "blok2": "Serbest konuşma (25 dk) + hata defteri kapalı test (20 dk).",
+      "yolda": "The Conversation’dan bir yazı",
+      "buddy": ""
+    },
+    {
+      "gun": "Cumartesi",
+      "sure": "~2.5 saat",
+      "blok1": "Tam L+R denemesi (90 dk) + Writing T2+T1 (60 dk). Faz 3’ten itibaren kesintisiz L+R+W.",
+      "blok2": "Serbest.",
+      "yolda": "İsteğe bağlı İngilizce dizi/belgesel",
+      "buddy": ""
+    },
+    {
+      "gun": "Pazar",
+      "sure": "30–45 dk",
+      "blok1": "Kapanış: haftanın puanları, en zayıf kriter, gelecek haftanın odak hatası.",
+      "blok2": "Dinlenme.",
+      "yolda": "İsteğe bağlı",
+      "buddy": "Partnerle 15 dk: haftanın yazısını karşılıklı oku (görüş net mi, örnek yeterli mi?)."
+    }
+  ],
+  "smirnovaTablo": [
+    {
+      "boyut": "Hedging & Duruş",
+      "kes": "possible (2.6x), it is possible to+V (uzmanda 694k'da yalnız 2 kez!), bileşik hedge (4x: could be perhaps, may be possible = 0), always/never/all (+%60.3)",
+      "ekle": "may, might (2.8x), would (2.5x), suggest that/+NP, indicate that, rather than (uzman rather'ın %74'ü). Çift gerekirse yalnız may seem / would seem.",
+      "kural": "Her Task 2'de 3–4 farklı sınıftan tekli hedge kullan; bileşik hedge'i sıfırla."
+    },
+    {
+      "boyut": "Boş Tutum Kalıpları",
+      "kes": "It is important/necessary/possible to... (+505% ile +679%!), This is why / That is what (+469% ile +1.052%!)",
+      "ekle": "Doğrudan yoğunlaştırılmış soyut özne + tutum zarfı: 'Crucially, expanding public transit reduces...'",
+      "kural": "Essay başına en fazla 1 'It is + Adj + to/that' cümlesi!"
+    },
+    {
+      "boyut": "Zarf Yan Cümleleri",
+      "kes": "Kesik basit cümleler veya tek tip because (L2'de toplam −43% ile −66% eksik!)",
+      "ekle": "Task 2: Ödünleme (although/even though −61.5%), Karşıtlık (whereas/while −56.5%). Task 1: where (2.7x), if/unless (1.9x), so that (3.8x), ön-niteleyici ad öbekleri.",
+      "kural": "Her Task 2 gövde paragrafında en az 1 ödünleme veya karşıtlık cümlesi zorunlu."
+    },
+    {
+      "boyut": "C2 Yoğunlaştırma & L1",
+      "kes": "Tek cümlede 2–3 which/that zinciri + L1: suggest to+V, assume+will, comma splice, ART/EDAT",
+      "ekle": "CEFR C2 bağlaçlı çekimsiz ortaçlar: 'When facing...', 'If designed properly...', 'Although initially costly...' + reduced relatives.",
+      "kural": "2+ which/that görürsen birini kısalt; essay başına 1–2 bağlaçlı non-finite hedefle."
+    }
+  ],
+  "rubrikOlcutleri": [
+    {
+      "kod": "TR/TA",
+      "ad": "Task Response / Achievement",
+      "band7": "Tüm soru parçalarına net ve tutarlı yanıt; Task 1'de sayısız açık Overview; Task 2'de girişten sonuca net pozisyon ve geliştirilmiş argümanlar."
+    },
+    {
+      "kod": "CC",
+      "ad": "Coherence & Cohesion",
+      "band7": "Her paragrafta tek net merkez fikir; mekanik Firstly/Moreover yığmadan doğal referencing (this trend, such measures) ve mantıklı akış."
+    },
+    {
+      "kod": "LR",
+      "ad": "Lexical Resource",
+      "band7": "Nadir kelime şovu değil doğal akademik kolokasyon, doğru parafraz ve bağlama uygun kesin sözcük seçimi."
+    },
+    {
+      "kod": "GRA",
+      "ad": "Grammatical Range & Accuracy",
+      "band7": "Ödünleme, karşıtlık, ortaç ve karmaşık yapı çeşitliliği; sık hatasız cümleler (error-free sentences are frequent) ve doğru noktalama."
+    }
+  ],
+  "hikayeler": [
+    {
+      "no": 1,
+      "hikaye": "Zor bir iş veya okul projesi, yetiştirilmesi gereken bir teslim",
+      "kartlar": "Difficult task · Teamwork · Problem solved · Proud moment"
+    },
+    {
+      "no": 2,
+      "hikaye": "İz bırakan bir öğretmen veya yol gösterici",
+      "kartlar": "Inspiring person · Good teacher · Good advice · Intelligent person"
+    },
+    {
+      "no": 3,
+      "hikaye": "Planı aksayan bir yolculuk",
+      "kartlar": "Memorable journey · Delayed trip · Unexpected event · Outdoor activity"
+    },
+    {
+      "no": 4,
+      "hikaye": "Sevdiğin sessiz bir mekân (kütüphane, kafe, park)",
+      "kartlar": "Quiet place · Place to relax · Building you like · Place to recommend"
+    },
+    {
+      "no": 5,
+      "hikaye": "Yeni bir beceri öğrenme süreci",
+      "kartlar": "Skill learned · Difficult goal · Daily routine · Something hard you achieved"
+    },
+    {
+      "no": 6,
+      "hikaye": "Vazgeçemediğin bir uygulama, cihaz veya kitap",
+      "kartlar": "Useful app/website · Important tech · Book that influenced you"
+    },
+    {
+      "no": 7,
+      "hikaye": "Aile veya arkadaşla bir kutlama, beklenmedik bir hediye",
+      "kartlar": "Memorable gift · Special meal · Close friend · Happy moment"
+    },
+    {
+      "no": 8,
+      "hikaye": "Şehrinde gözlemlediğin olumlu bir değişim veya kural",
+      "kartlar": "Environmental problem · Positive change · Good law · Good news"
+    }
+  ],
+  "shadowingFazlar": [
+    {
+      "faz": "Faz A: Dinleme ve ses algısı",
+      "hafta": "H1 – H12",
+      "dozaj": "3 × 20 dk / hf",
+      "amac": "Okuyarak bildiğin kelimeleri kulakla tanımak. Anlaşılır hızda kayıtlar (BBC 6 Minute English, IELTS Part 1–2).",
+      "adimlar": "1) Önce scriptle dinle, anlamı çöz. 2) Bir tur scriptle eşzamanlı oku. 3) Script kapalı 3 tekrar gölgele, sonuncusunu kaydet. 4) Kaydı scriptle karşılaştır."
+    },
+    {
+      "faz": "Faz B: Akıcılık ve anlaşılırlık",
+      "hafta": "H13 – H31",
+      "dozaj": "≥ 4 × 10–15 dk / hf",
+      "amac": "Doğal hızda konuşmaya aktarım (TED, BBC, IELTS Part 3–4).",
+      "adimlar": "1) 60–90 sn kesiti çöz. 2) Vurgu ve ritim odaklı 2–3 kayıtlı tekrar. 3) Orijinalle karşılaştır. 4) Haftada 1 kez yalnız vurgulu kelimeleri gölgele. 5) Sonda aynı kalıplarla 1–2 dk serbest konuş."
+    }
+  ],
+  "okumaTaktikleri": [
+    {
+      "durum": "EVET — Sıralı",
+      "rozet": "ok",
+      "tipler": "TFNG · YNNG · MCQ · Sentence/Summary/Note/Table Completion · Short Answer · Matching Sentence Endings",
+      "taktik": "Kutu içine alma: Q2 ve Q4 arasındaysan Q3 kesin oradadır. YNNG'ye TRUE/FALSE yazma! Niteleyicileri (only, always, mainly, more than) Highlight et."
+    },
+    {
+      "durum": "HAYIR — Sırasız",
+      "rozet": "warn",
+      "tipler": "Matching Headings",
+      "taktik": "Pasajda varsa İLK çöz. Paragrafın ilk 1–2 + son cümlesinden listeye bakmadan 4–5 kelimelik mini başlık üret, sonra eşle."
+    },
+    {
+      "durum": "HAYIR — Sırasız",
+      "rozet": "warn",
+      "tipler": "Matching Information (Which paragraph...)",
+      "taktik": "Mikro detay arar; o pasajdaki diğer sorulardan EN SON çöz."
+    },
+    {
+      "durum": "HAYIR — Sırasız",
+      "rozet": "warn",
+      "tipler": "Matching Features & Diagram Labelling",
+      "taktik": "Metindeki tüm özel isim/tarihleri tek geçişte Highlight et, en az geçen isimden başla."
+    }
+  ],
+  "makaleler": [
+    {
+      "cat": "writing",
+      "tag": "Puan Artışı",
+      "title": "Kang, Ahn, Yaw & Chung (2021) — IELTS Research Reports Online Series 2021/1",
+      "meta": "N=52, IELTS hazırlık sınıfı, 3 ay, resmî ön/son sınav",
+      "stat": "3 ayda ortalama artış 0.3 band; katılımcıların ~%60’ı 0.5 veya 1 band kazandı. En çok artış Writing’de, en az Speaking’de. Çalışma saati ve başlangıç seviyesi en güçlü yordayıcılar (arka plan değişkenleri varyansın %34’ü).",
+      "rule": "Speaking en yavaş ilerler: her hafta canlı pratik ve kayıt. Hedef kademeli; kontrol noktalarında gerçek puana göre karar."
+    },
+    {
+      "cat": "writing",
+      "tag": "Writing Artışı",
+      "title": "Green (2005) — Assessing Writing 10(1), 44–60",
+      "meta": "N=15.380 (Phase 1) & N=476 (Phase 2, 15 BK kurumu)",
+      "stat": "Conclusion (s. 58): Writing için \"200 saatte 1 band\" formülü desteklenmiyor. 2 aylık (200 sa) kursa Band 6 ile giren biri çıkışta büyük olasılıkla yine 6 alıyor; alt bandlarda (≤5) artış daha hızlı. IELTS hazırlık kursu genel EAP kursuna göre ek avantaj vermedi (p=.656). Yordayıcılar: diğer IELTS becerileri (η²=.13), akademik gramer/kelime (η²=.093).",
+      "rule": "Hedef kademeli; Writing 1. haftadan son haftaya kesintisiz; gramer ve kelime her hafta; karar kontrol noktalarındaki gerçek puana göre."
+    },
+    {
+      "cat": "writing",
+      "tag": "Doktora Tezi (208 s.)",
+      "title": "Smirnova (2023) — Corpus Analysis of Academic Discourse Features",
+      "meta": "3 hakemli makale · 130k–242k L2 vs 694k–1.597M Scopus Q1 derlem",
+      "stat": "L2 aşırı kullanım: It is important/possible to (+505%–679%), This is why (+469%–1052%), possible (2.6x), bileşik hedge (4x: could be perhaps=0), always/never (+60.3%), which zincirleri. Eksik: may/might/would/suggest/indicate/rather than, zarf cümleleri (−43% ile −66%) ve C2 bağlaçlı ortaçlar.",
+      "rule": "Canlı Lab’daki söylem tarayıcısı yardımcı araçtır; asıl ölçüt Task Response ve Coherence. Kalıp saymak tek başına band yükseltmez."
+    },
+    {
+      "cat": "vocab",
+      "tag": "Kelime Derinliği",
+      "title": "Qian (2002) — Language Learning 52(3), 513–536",
+      "meta": "N=217 (Univ. of Toronto) · VS, DVK, TOEFL-VIM, TOEFL-RBC",
+      "stat": "Kelime derinliği (DVK: eşanlam, çok anlamlılık, kolokasyon) okumayla r=.77 (R²=.59). Genişlik kontrol edildiğinde DVK okumaya +%13, tek-cümle eşanlam üzerine +%14 benzersiz varyans ekler.",
+      "rule": "Kelime çalışması derinlik ağırlıklı (kolokasyon, eşanlam). Kesin oran tasarım önerisidir."
+    },
+    {
+      "cat": "vocab",
+      "tag": "İleri Dinleme",
+      "title": "Stæhr (2009) — SSLA 31, 577–607",
+      "meta": "N=115 ileri EFL · Cambridge CPE (C2) Listening",
+      "stat": "VS (r=.70) + DVK (r=.65) dinlemenin %51'ini açıklar. 5.000 sözcük ailesi = %98.12 kapsam (%72.9 anlama), 10.000 aile = %99.27 (%80). Yazılı tanıma işitseli garantilemez.",
+      "rule": "5.000+ yazılı sözlüğü fonolojik belleğe taşımak için kısmi dikte + post-shadowing + 5k→10k sesli akademik kelime seçkisi uygulanır."
+    },
+    {
+      "cat": "vocab",
+      "tag": "Shadowing Protokolü",
+      "title": "Hamada (2019) — RELC Journal 50(3), 386–393",
+      "meta": "9 ampirik çalışma sentezi (Hamada 2014–2016; Foote & McDonough 2017)",
+      "stat": "Yalnızca metni öğrendikten sonra yapılan post-shadowing dinlemeyi geliştirir. Ses kaydı + scriptle öz-izleme (3 tekrar) en yüksek verimi verir. Konuşmaya transfer için ≥8 hafta, haftada ≥4×10 dk otantik materyal gerekir.",
+      "rule": "Faz 1 (H1–10): 3×20 dk dinleme post-shadowing + kayıt. Faz 2 (H11–26): ≥4×10–15 dk otantik konuşma + Selective Shadowing + 2 dk doğaçlama."
+    },
+    {
+      "cat": "memory",
+      "tag": "Practice Testing",
+      "title": "Adesope, Trevisan & Sundararajan (2017) — Rev. Educ. Res. 87(3), 659–701",
+      "meta": "118 makale · k=272 etki · N=15.427",
+      "stat": "Pratik test genel g=0.61; tekrar okumaya karşı g=0.51; transfere taşınır (g=0.53). Zirve moderatörler: karma format g=0.80, 1–6 gün aralık g=0.82 (7–42 gün 0.69), metin g=0.71. Tek test (0.70) > yığılmış 2+ test (0.51).",
+      "rule": "Pasif tekrar yasak! 2–4 gün (altın pencere) + 14/30 gün kapalı defter geri çağırma; karma IELTS formatı; aynı güne test yığma yok."
+    },
+    {
+      "cat": "memory",
+      "tag": "Uyku & Bellek",
+      "title": "Diekelmann & Born (2010) — Nature Reviews Neuroscience 11(2), 114–126",
+      "meta": "İnsan/hayvan EEG/fMRI & davranışsal uyku nörobilimi derlemesi",
+      "stat": "Erken gece SWS bildirimsel belleği (düşük kortizol), geç gece REM işlemsel/motor belleği ve sinaptik sabitlemeyi destekler. Öğrenmeden ≤3 saat sonra uyku >10 saatten üstün; yüksek kortizol SWS'yi bloke eder.",
+      "rule": "Düzenli uyku öğrenmeyi pekiştirir; sınavdan önceki 10 günde uyku saatini sabitle. Saat bazlı kurallar tasarım önerisidir."
+    },
+    {
+      "cat": "anxiety",
+      "tag": "L2 Kaygı Meta-Analizi",
+      "title": "Teimouri, Goetze & Plonsky (2019) — SSLA 41, 363–387",
+      "meta": "97 rapor · K=96 · N=17.403",
+      "stat": "Kaygı–başarı genel r=−.36. En ağır hasar: Listening (r=−.46), Writing (−.41), Speaking (−.39), Reading (−.38). Öz-algı en fazla bozulur (r=−.47).",
+      "rule": "'Bugün berbat konuştum' hissine değil, yalnız objektif haftalık metriklere (net, MCPF/REP, rubrik) göre karar ver."
+    },
+    {
+      "cat": "anxiety",
+      "tag": "Objektif Kaygı Meta-Analizi",
+      "title": "Zhang (2019) — Modern Language Journal 103(4), 763–781",
+      "meta": "46 çalışma · k=55 · N=10.228 (yalnız objektif test/not)",
+      "stat": "Genel r=−.34. Listening #1 (r=−.53**, cascading interference), Reading en düşük (−.23). İleri düzeyde kaygı AZALMIYOR (r=−.35, p=.83), Türkçe→İngilizce DF–AA grubu r=−.43 ile en yüksek riskte.",
+      "rule": "İleri seviye bağışıklık vermez! 2. aydan itibaren tüm Listening pratikleri tek dinleme + 2 sn drop-and-lock kaygı aşılamasıyla yapılır."
+    },
+    {
+      "cat": "anxiety",
+      "tag": "Speaking Karmaşıklık",
+      "title": "Mora, Mora-Plaza & Bermejo Miranda (2023/2024) — Int. J. Appl. Ling. 34, 292–315",
+      "meta": "N=42 B2 EFL · Basit vs Karmaşık monolog + Kalp Hızı (HR)",
+      "stat": "Karmaşık görevde (Part 3 benzeri) kaygı pikleri (HRsd, p=.009), tekrar/düzeltme (REP, p=.003) ve aksan (p=.007) kötüleşir. Kaygı cümle içi duraksamaların (MCPF) %15.8'ini bağımsız açıklar.",
+      "rule": "Haftada 2× ardışık Part 1→2→3 (S→C) provası; otomatik framing chunks; her 3 oturumda 1 telaffuz odağı; sınav öncesi 15 dk sesli warm-up."
+    },
+    {
+      "cat": "ai",
+      "tag": "Otomatik Puanlama",
+      "title": "Kim (2025) — TESOL Quarterly 59(S1), S318–S329",
+      "meta": "N=300 L2 essay · 8 değerlendirme koşulu",
+      "stat": "Detaylı rubrik + gerekçeli adım + insan çapa örnekleri olmadan otomatik puanlayıcı aşırı sertleşip insan uyumunu r=.33'e çökertir; çapa örnekleri ve 2 tur ortalamayla r=.64, adjacent %94'e çıkar.",
+      "rule": "Otomatik puan band kararı için kullanılmaz; kontrol noktalarında insan değerlendirici."
+    },
+    {
+      "cat": "ai",
+      "tag": "Otomatik Puan Sapmaları",
+      "title": "Bui & Barrot (2025) — Educ. Inf. Technol. 30, 2041–2058",
+      "meta": "N=200 essay (A2–B2) · 4 hafta arayla 2 tur",
+      "stat": "Örneksiz otomatik puanlayıcı–insan korelasyonu zayıf (r=.359/.382); 4 haftalık tutarlılık düşük (ICC=.447 vs insan .973). Özellikle B2+ yazarlar insandan −5.46 / −7.60 puan DÜŞÜK puanlandı.",
+      "rule": "Otomatik puan zaman içinde tutarsız; ilerlemeyi insan kontrolü ve kendi kayıtlarınla izle."
+    }
+  ],
+  "kaynaklar": {
+    "cekirdek": [
+      {
+        "rol": "1. Resmî sınav ve denemeler",
+        "linkler": [
+          {
+            "ad": "BC ücretsiz denemeler & IELTS Ready",
+            "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests"
+          },
+          {
+            "ad": "IDP resmî hazırlık",
+            "url": "https://ielts.idp.com/prepare"
+          },
+          {
+            "ad": "Engnovate (bilgisayar ekranı)",
+            "url": "https://engnovate.com/"
+          },
+          {
+            "ad": "Resmî format (ielts.org)",
+            "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+          }
+        ],
+        "not": "Ana deneme kaynağı Cambridge IELTS Academic 15–20 kitapları (basılı; kütüphane veya satın alma). Ekran pratiği Engnovate ve IELTS Ready; H22’de kayıt olunca IELTS Ready Premium (~40 deneme). ieltsonlinetests gibi resmî olmayan setler puan ölçümünde kullanılmaz."
+      },
+      {
+        "rol": "2. Gramer",
+        "linkler": [
+          {
+            "ad": "Cambridge Dictionary: Grammar",
+            "url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+          }
+        ],
+        "not": "Ana kaynak sitedeki Gramer modülü (her hafta bağlantısı görevde). Kitap önerisi (basılı): Grammar for IELTS (Cambridge) ve Advanced Grammar in Use."
+      },
+      {
+        "rol": "3. Writing",
+        "linkler": [
+          {
+            "ad": "IELTS Liz: Task 2",
+            "url": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+          },
+          {
+            "ad": "IELTS Liz: Task 1",
+            "url": "https://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/"
+          },
+          {
+            "ad": "ielts-simon.com",
+            "url": "https://ielts-simon.com/"
+          },
+          {
+            "ad": "Pauline Cullen (YouTube)",
+            "url": "https://www.youtube.com/@PaulineCullen_keytoielts"
+          }
+        ],
+        "not": "Kitap önerisi: The Key to IELTS Writing Task 1 & 2 (Pauline Cullen). Cambridge kitaplarının sonundaki görevli yorumlu örnek yazılar en güvenilir band örnekleridir."
+      },
+      {
+        "rol": "4. Speaking",
+        "linkler": [
+          {
+            "ad": "Keith (YouTube)",
+            "url": "https://www.youtube.com/@EnglishSpeakingSuccess"
+          },
+          {
+            "ad": "IELTS Advantage (YouTube)",
+            "url": "https://www.youtube.com/@Ieltsadvantage"
+          },
+          {
+            "ad": "YouGlish (telaffuz)",
+            "url": "https://youglish.com/"
+          }
+        ],
+        "not": "Speaking en yavaş ilerleyen beceri: haftada en az bir canlı konuşma (partner, kulüp veya öğretmen). Telaffuzda emin olmadığın kelimeyi YouGlish’te dinle."
+      },
+      {
+        "rol": "5. Kelime",
+        "linkler": [
+          {
+            "ad": "Ozdic (kolokasyon sözlüğü)",
+            "url": "https://ozdic.com/"
+          },
+          {
+            "ad": "Cambridge Dictionary",
+            "url": "https://dictionary.cambridge.org/"
+          }
+        ],
+        "not": "Sitedeki kelime kartları ve NGSL taraması açık. Kitap önerisi: English Collocations in Use (Intermediate → Advanced)."
+      },
+      {
+        "rol": "6. Dinleme ve okuma (gün içi)",
+        "linkler": [
+          {
+            "ad": "BBC 6 Minute English",
+            "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"
+          },
+          {
+            "ad": "BBC In Our Time",
+            "url": "https://www.bbc.co.uk/programmes/b006qykl"
+          },
+          {
+            "ad": "The Conversation",
+            "url": "https://theconversation.com/"
+          },
+          {
+            "ad": "TED Talks",
+            "url": "https://www.ted.com/talks"
+          }
+        ],
+        "not": "Faz 1’de 6 Minute English (anlaşılır hız), Faz 2’den itibaren In Our Time, TED ve The Conversation."
+      },
+      {
+        "rol": "7. İnsan kontrolü (H13 · H18 · H26 · H29)",
+        "linkler": [
+          {
+            "ad": "Ross IELTS",
+            "url": "https://rossielts.com"
+          },
+          {
+            "ad": "IELTS Answers",
+            "url": "https://www.ieltsanswers.com"
+          },
+          {
+            "ad": "italki",
+            "url": "https://www.italki.com"
+          },
+          {
+            "ad": "Preply",
+            "url": "https://preply.com"
+          }
+        ],
+        "not": "Her kontrolde 2 yazı (T1 + T2) ve 1 Speaking mock. Fiyatlar değişir; kayıt öncesi güncel fiyatı kontrol et."
+      }
+    ],
+    "butce": [
+      {
+        "ad": "Seçenek 0 — Ücretsiz",
+        "rozet": "",
+        "tutar": "0 TL",
+        "icerik": "Site modülleri + Engnovate + IELTS Ready (ücretsiz) + YouTube + kütüphane kitapları + kulüp/partner. Risk: Writing ve Speaking puanını dışarıdan doğrulayan kimse yok."
+      },
+      {
+        "ad": "Seçenek 1 — 4 kontrol noktası",
+        "rozet": "ÖNERİLEN",
+        "tutar": "Sağlayıcıya göre değişir",
+        "icerik": "Günlük çalışma ücretsiz; H13, H18, H26 ve H29’da 2 yazı düzeltmesi + 1 Speaking mock. İkinci sınav ücretinden çok daha ucuz."
+      },
+      {
+        "ad": "Seçenek 2 — Haftalık 1:1 konuşma",
+        "rozet": "",
+        "tutar": "Ders başı ücret",
+        "icerik": "Seçenek 1 + haftada bir 1:1 konuşma dersi. Speaking en zayıf beceri olarak kalırsa en etkili ek."
+      },
+      {
+        "ad": "Sınav ücreti (tek sefer)",
+        "rozet": "",
+        "tutar": "IDP 12.210 TL · UKVI 13.500 TL",
+        "icerik": "IDP Türkiye 2026 fiyatı. British Council fiyatını kayıt sayfasında kontrol et (doğrulanmadı). BC kaydı IELTS Ready Premium’u açar."
+      }
+    ],
+    "kulupler": [
+      {
+        "ad": "Ankara Toastmasters (Kulüp No: 00006579 · %100 İngilizce)",
+        "roi": "En Yüksek ROI (9/10)",
+        "konum": "2. & 4. Salı, 19:00 · TAA Cinnah Cad. No:20, Kavaklıdere",
+        "maliyet": "İlk 1–2 ziyaret 0 TL; üyelik 6 ay $72 + $25 ilk kayıt",
+        "not": "Table Topics (1–2 dk) = birebir IELTS Part 2! Ah-Counter + Grammarian + sunum provası.",
+        "linkler": [
+          {
+            "ad": "Toastmasters Türkiye",
+            "url": "https://www.toastmastersturkiye.org/"
+          },
+          {
+            "ad": "Find a Club (Resmî)",
+            "url": "https://www.toastmasters.org/Find-a-Club"
+          }
+        ]
+      },
+      {
+        "ad": "Ankara Business Toastmasters",
+        "roi": "Yüksek (8/10)",
+        "konum": "4. Perşembe, 19:30 (İngilizce Online/Hibrit)",
+        "maliyet": "İlk 1–2 ziyaret 0 TL",
+        "not": "Profesyonel profil; evden katılımla sıfır trafik kaybı.",
+        "linkler": [
+          {
+            "ad": "Toastmasters Türkiye",
+            "url": "https://www.toastmastersturkiye.org/"
+          }
+        ]
+      },
+      {
+        "ad": "Ankara Global Connect & InterNations",
+        "roi": "Orta–Yüksek (7/10)",
+        "konum": "Kızılay / Tunalı / Gayret Mah. · Çankaya (aylık)",
+        "maliyet": "Ücretsiz + 1 içecek / etkinlik girişi",
+        "not": "Expat, teknokent & C1/native kulak maruziyeti.",
+        "linkler": [
+          {
+            "ad": "Meetup Ankara",
+            "url": "https://www.meetup.com/find/?location=tr--Ankara"
+          },
+          {
+            "ad": "InterNations Ankara",
+            "url": "https://www.internations.org/ankara-expats"
+          }
+        ]
+      },
+      {
+        "ad": "Kafe Kulüpleri (Small Talks · Common Room)",
+        "roi": "Orta–Düşük (4.5/10)",
+        "konum": "Bahçelievler / Kızılay / Tunalı kafeleri",
+        "maliyet": "Small Talks ilk deneme 0 TL · Common Room 2.499 TL/ay",
+        "not": "Yalnız B2+ masa tutturabilirsen haftada max 1 kez ve Gizli IELTS Modu (3 hedef kolokasyon + Part 3 cevap) ile!",
+        "linkler": [
+          {
+            "ad": "Small Talks",
+            "url": "https://www.smalltalksonline.com/"
+          },
+          {
+            "ad": "Common Room",
+            "url": "https://commonroomankara.com/"
+          }
+        ]
+      }
+    ],
+    "buddyKurallar": [
+      "1. Sıfır Türkçe Kronometresi: 20 dk boyunca tek Türkçe cümle = kumbaraya 50 TL veya ek 2 dk Part 2 kaydı.",
+      "2. Öğretmen Değil Ayna Ol: Partner emin olmadığı gramer/telaffuzu asla düzeltmez; yalnız dolgu/duraksama sayar ve Şüphe Listesi tutar.",
+      "3. Otomatik Solo Fallback: 2 saat önce iptal gelirse 20 dk slot anında solo ses kaydına döner; 2 hafta üst üste 2+ dokunuş aksatan olursa eşli mod dondurulur.",
+      "4. Katı 50/50 Kronometre: Eşit konuşma süresi; daha akıcı olan kendi turunda C1+ yapıları zorlar."
+    ]
+  },
+  "universiteler": [
+    {
+      "name": "Imperial College London — doktora (standart)",
+      "loc": "london",
+      "osr": "Doğrulanmadı",
+      "hard": false,
+      "score": "6.5 (her beceri 6.0) · higher 7.0/6.5",
+      "online": "Doğrulanmadı",
+      "note": "Bölüme göre standart veya higher seviye."
+    },
+    {
+      "name": "UCL — Level 1 programlar",
+      "loc": "london",
+      "osr": "Hayır",
+      "hard": false,
+      "score": "6.5 (her beceri 6.0)",
+      "online": "Doğrulanmadı",
+      "note": "UCL One Skill Retake kabul etmiyor (doğrulandı)."
+    },
+    {
+      "name": "UCL — Level 3 programlar",
+      "loc": "london",
+      "osr": "Hayır",
+      "hard": true,
+      "score": "7.0 (alt barajlar programa göre)",
+      "online": "Doğrulanmadı",
+      "note": "Programın seviyesini UCL sayfasından kontrol et."
+    },
+    {
+      "name": "King’s College London — Band D",
+      "loc": "london",
+      "osr": "Doğrulanmadı",
+      "hard": false,
+      "score": "6.5 (her beceri 6.0)",
+      "online": "Doğrulanmadı",
+      "note": "Programın bandını (A–E) kontrol et."
+    },
+    {
+      "name": "Royal Holloway — araştırma programları",
+      "loc": "london",
+      "osr": "Doğrulanmadı",
+      "hard": true,
+      "score": "6.5 · bazı programlarda Writing 7.0",
+      "online": "Doğrulanmadı",
+      "note": "Writing alt barajını programa göre kontrol et."
+    },
+    {
+      "name": "LSE — araştırma programları",
+      "loc": "london",
+      "osr": "Doğrulanmadı",
+      "hard": true,
+      "score": "7.0 (R/W 7.0)",
+      "online": "Doğrulanmadı",
+      "note": "Doğrulanmadı."
+    },
+    {
+      "name": "Queen Mary (QMUL) — araştırma",
+      "loc": "london",
+      "osr": "Evet",
+      "hard": false,
+      "score": "6.5 (her beceri 6.0)",
+      "online": "Doğrulanmadı",
+      "note": "QMUL One Skill Retake’i şartları karşılıyorsa kabul ediyor."
+    },
+    {
+      "name": "Oxford — standart seviye",
+      "loc": "diger",
+      "osr": "Doğrulanmadı",
+      "hard": true,
+      "score": "7.0 (her beceri 6.5)",
+      "online": "Doğrulanmadı",
+      "note": "Doğrulanmadı (sayfa erişime kapalıydı)."
+    },
+    {
+      "name": "Oxford — higher seviye",
+      "loc": "diger",
+      "osr": "Doğrulanmadı",
+      "hard": true,
+      "score": "7.5 (her beceri 7.0)",
+      "online": "Doğrulanmadı",
+      "note": "Doğrulanmadı."
+    },
+    {
+      "name": "Cambridge — 7.5 isteyen programlar",
+      "loc": "diger",
+      "osr": "Evet",
+      "hard": true,
+      "score": "7.5 (her beceri 7.0)",
+      "online": "Evet",
+      "note": "Doğrulandı (postgraduate.study.cam.ac.uk, örnek bir doktora programı). Sonuç kursa başlamadan en çok 2 yıl önce; sertifikalar birleştirilmez."
+    },
+    {
+      "name": "Edinburgh / Manchester — standart",
+      "loc": "diger",
+      "osr": "Doğrulanmadı",
+      "hard": false,
+      "score": "6.5 (her beceri 6.0)",
+      "online": "Doğrulanmadı",
+      "note": "Programa göre değişir."
+    }
+  ],
+  "sinavKontrol": [
+    {
+      "id": "c1",
+      "grup": "Son 2 Hafta",
+      "metin": "Yeni kaynak, yeni şablon veya yapay zor 3. parti site (IOT) kesinlikle açma — yalnızca güncel Cambridge / resmî British Council & IDP pratikleri."
+    },
+    {
+      "id": "c2",
+      "grup": "Son 2 Hafta",
+      "metin": "Son 3 haftada en az 2 kez Cumartesi sabahı kesintisiz L + R + W tam bilgisayar simülasyonu yap (yazım denetimi kapalı)."
+    },
+    {
+      "id": "c3",
+      "grup": "Son 2 Hafta",
+      "metin": "Son 10 günde uyku saatini sınav sabahına göre sabitle; son gece yeni konu çalışma."
+    },
+    {
+      "id": "c4",
+      "grup": "Son 2 Hafta",
+      "metin": "Ankara kayıt onayındaki kesin salon adresini ve Speaking formatını (yüz yüze mi, VCS mi?) doğrula; VCS ise kulaklık+kamerayla son provayı yap."
+    },
+    {
+      "id": "c5",
+      "grup": "Sınav Sabahı",
+      "metin": "Kayıtta kullanılan geçerli PASAPORT (veya yeni çipli T.C. Kimlik Kartı) aslını çantaya koy (ehliyet/eski kimlik geçersiz!)."
+    },
+    {
+      "id": "c6",
+      "grup": "Sınav Sabahı",
+      "metin": "Klimalı salonlara karşı kat kat (çıkarılabilir hırkalı) giyin; etiketsiz şeffaf su şişesi al; sınav öncesi aşırı su/kahve içme."
+    },
+    {
+      "id": "c7",
+      "grup": "Sınav Sabahı",
+      "metin": "Evden çıkmadan 10 dakika dışavurumcu yazma yap (kaygılarını kâğıda döküp bırak — Ramirez & Beilock 2011)."
+    },
+    {
+      "id": "c8",
+      "grup": "Sınav Sabahı",
+      "metin": "Speaking'den 30–45 dk önce 15 dakika sesli İngilizce warm-up yap — ilk nabız zirvesini (HRm, Mora 2023) sınav odasından önce atlat!"
+    },
+    {
+      "id": "c9",
+      "grup": "Sınav Anı",
+      "metin": "Salon donanımını (kulaklık sesi, klavye tuşları, VCS mikrofon/gecikme) test başlamadan kontrol et; sorun varsa anında gözetmene bildir."
+    },
+    {
+      "id": "c10",
+      "grup": "Sınav Anı",
+      "metin": "Listening: Read ahead (30 sn'nin 25 sn'si sonraki bölüm) + Drop-and-lock (kaçanı 2 sn'de bırak) + son 2 dk yalnız boşluk/kelime limiti/-s/yazım."
+    },
+    {
+      "id": "c11",
+      "grup": "Sınav Anı",
+      "metin": "Reading: 15–20–25 dk zaman kutulama + Ctrl+C/V ile 0 yazım hatası + tek soruda max 90 sn + Not Given'da sıfır varsayım."
+    },
+    {
+      "id": "c12",
+      "grup": "Sınav Anı",
+      "metin": "Writing: önce Task 2 (40 dk: 5 plan + 30 yazım + 5 kontrol) → Task 1 (20 dk). Yazım denetimi yok; son dakikalarda tanımlık, edat, bağlaç ve yazımı tara."
+    },
+    {
+      "id": "c13",
+      "grup": "Sınav Anı",
+      "metin": "Speaking: Sakin orta tempo · Examiner keserse gülümse ve geç · Part 3'te küçük sürçme için geri sarma (REP tuzağına düşme), akışı koru."
+    }
+  ],
+  "siteRehberleri": [
+    {
+      "id": "engnovate",
+      "ad": "Engnovate (CBT Deneme Ekranı)",
+      "eslesme": [
+        "engnovate.com"
+      ],
+      "url": "https://engnovate.com/",
+      "adimlar": [
+        "Üst menüden \"IELTS Practice Tests\" → \"Listening\" veya \"Reading\" sekmesine tıkla.",
+        "Filtreden mutlaka \"Academic\" (General değil!) ve mümkünse \"Cambridge 15–21\" veya \"Recent Actual Tests\" serisini seç.",
+        "Testi açıp \"Start Test\" de: Listening’i KESİNLİKLE duraklatmadan tek seferde, Reading’i Ctrl+F açmadan 60 dk’da çöz.",
+        "Bitince yalnız ham doğrunu (/40) al ve buradaki İlerleme sayfasına kaydet — sitenin kendi otomatik Writing puanına bakma (B2+ yazarlara düşük verebiliyor)."
+      ]
+    },
+    {
+      "id": "bc-ready",
+      "ad": "British Council — Ücretsiz Ekran & IELTS Ready",
+      "eslesme": [
+        "takeielts.britishcouncil.org",
+        "britishcouncil.org.tr"
+      ],
+      "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests",
+      "adimlar": [
+        "İlk kurulumda sayfada biraz aşağı inip \"Try a free IELTS on computer familiarisation test\" → \"Academic\" butonuna tıkla (10 dk gerçek sınav arayüzünü tanı).",
+        "Tam resmî deneme için aynı sayfadaki \"IELTS Ready Member\" bölümünden ücretsiz hesap aç → sol menüden \"Practice Tests → Academic → Full Mock\" seç.",
+        "Sınav merkezi/ücret kontrolü için britishcouncil.org.tr sayfasında \"IELTS on Computer → Ankara\" tarih ve ücretlerini gör."
+      ]
+    },
+    {
+      "id": "mini-ielts",
+      "ad": "Mini-IELTS (Tek Soru Tipi Hız Sprinti)",
+      "eslesme": [
+        "mini-ielts.com"
+      ],
+      "url": "https://mini-ielts.com/reading",
+      "adimlar": [
+        "Üst menüden \"Reading\" veya \"Listening\" seç.",
+        "Sağdaki / üstteki \"Question Type\" filtresinden o haftanın soru tipini işaretle (örn. True/False/Not Given, Matching Headings, Multiple Choice).",
+        "Tek bir pasaj (10–14 soru) aç, 15 dk kronometre tutup çöz → \"Submit\" → yalnız yanlış yaptığın sorularda \"Show Explanation\" açıp R-NGF / R-PARA notu al."
+      ]
+    },
+    {
+      "id": "ieltsliz",
+      "ad": "IELTS Liz (Taktik & Model Cevaplar)",
+      "eslesme": [
+        "ieltsliz.com"
+      ],
+      "url": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/",
+      "adimlar": [
+        "Üst menüden o haftanın alanına gir: \"Writing Task 2\" (Essay türleri & Band 8–9 modeller) veya \"Writing Task 1\" (Line/Bar/Process/Map + Overview örnekleri).",
+        "İlgili essay türünün sayfasında 1 model cevabı oku: kalıp ezberleme; yalnız 4 paragraf yapısını, girişteki net pozisyonu ve sayısız Overview’ı incele.",
+        "Hemen ardından bu sitedeki \"Canlı Lab\"a dönüp kendi yazını spell-check kapalı yaz!"
+      ]
+    },
+    {
+      "id": "ielts-org",
+      "ad": "ielts.org (Resmî Format & Puan Rubrikleri)",
+      "eslesme": [
+        "ielts.org"
+      ],
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+      "adimlar": [
+        "Test format sayfasında 4 bölümün (Listening 30+2 dk, Reading 60 dk, Writing 60 dk, Speaking 11–14 dk) resmî yapısını 5 dk oku.",
+        "Scoring in detail sayfasında aşağı inip \"IELTS Writing Band Descriptors (PDF)\" bağlantısını aç; Band 6, Band 7 ve Band 8 satırları arasındaki farkı gör."
+      ]
+    },
+    {
+      "id": "idp",
+      "ad": "IDP Resmî Prepare Hub",
+      "eslesme": [
+        "ielts.idp.com"
+      ],
+      "url": "https://ielts.idp.com/prepare",
+      "adimlar": [
+        "Sayfada \"IELTS Academic\" filtresini seç.",
+        "\"Practice tests\" bölümünden ücretsiz Academic örnek soruları veya \"Sample answers & examiner comments\" bölümünden Band 7–8 yorumlu örnekleri aç."
+      ]
+    },
+    {
+      "id": "youtube",
+      "ad": "2x YouTube Dersleri (Advantage / Keith / Pauline Cullen / E2 / IDP)",
+      "eslesme": [
+        "youtube.com"
+      ],
+      "url": "https://www.youtube.com/@Ieltsadvantage",
+      "adimlar": [
+        "Açılan arama sonucundan o konudaki en güncel 10–25 dk’lık TEK videoyu seç (arka arkaya 3 video izleme tuzağına düşme!).",
+        "Video ayarından (⚙️) Oynatma Hızını \"2x\" (veya 1.75x) yap ve İngilizce Altyazıyı (CC) aç.",
+        "İzlerken yalnız 3 maddelik somut kural çıkarıp videoyu kapat; hemen buradaki \"Canlı Lab\"da pratiğe geç."
+      ]
+    },
+    {
+      "id": "youglish",
+      "ad": "YouGlish (Gerçek Konuşmacıdan Telaffuz & Vurgu)",
+      "eslesme": [
+        "youglish.com"
+      ],
+      "url": "https://youglish.com/",
+      "adimlar": [
+        "Arama kutusuna takıldığın İngilizce kelimeyi veya kolokasyonu yaz (örn. \"mitigate\", \"entrepreneur\", \"although\").",
+        "Kutunun sağından \"UK\" (veya \"US\") aksanını seçip \"Say it!\" butonuna bas.",
+        "Alttaki okla 3 farklı gerçek konuşmacıyı dinle ve her birini hemen yüksek sesle 3 kez taklit et."
+      ]
+    },
+    {
+      "id": "bbc",
+      "ad": "BBC Radio 4 — In Our Time (Part 3–4 Akademik Dinleme)",
+      "eslesme": [
+        "bbc.co.uk"
+      ],
+      "url": "https://www.bbc.co.uk/programmes/b006qykl",
+      "adimlar": [
+        "Sayfada \"Episodes\" (Bölümler) sekmesine tıkla.",
+        "Bilim, teknoloji, tarih veya felsefe konulu bir bölüm seçip \"Listen now\" ile aç.",
+        "Yolda 20–30 dk pasif dinle; Hafta 16+ olduğunda 15 dk dinleyip durdur ve 3 cümleyle İngilizce sözlü özetini çıkar."
+      ]
+    },
+    {
+      "id": "conversation",
+      "ad": "The Conversation (Akademik Okuma & Mini Başlık)",
+      "eslesme": [
+        "theconversation.com"
+      ],
+      "url": "https://theconversation.com/",
+      "adimlar": [
+        "Üst menüden \"Science + Tech\", \"Environment\" veya \"Education\" kategorisine tıkla.",
+        "600–900 kelimelik 1 makale aç (akademisyenlerin yazdığı metinler birebir IELTS Passage 2–3 tonundadır).",
+        "Her paragrafı hızlıca okuyup aklından 4–5 kelimelik \"mini başlık\" koy (Matching Headings antrenmanı) ve 3 kolokasyonu Kartlar’a ekle."
+      ]
+    },
+    {
+      "id": "ross",
+      "ad": "Ross IELTS / IELTS Answers (kontrol haftalarında Writing)",
+      "eslesme": [
+        "rossielts.com",
+        "ieltsanswers.com"
+      ],
+      "url": "https://rossielts.com",
+      "adimlar": [
+        "Yalnız kontrol haftalarında (H13, H18, H26, H29) \"IELTS Writing Correction\" sayfasını aç.",
+        "Süreli yazdığın Task 1 + Task 2 metnini ve soru görselini yükle; güncel fiyatı kontrol et.",
+        "Gelen raporda en düşük tek kriteri (TR, CC, LR, GRA) Hata Defterine ve İlerleme sayfasına işle."
+      ]
+    },
+    {
+      "id": "italki",
+      "ad": "italki / Preply (kontrol haftalarında Speaking mock)",
+      "eslesme": [
+        "italki.com",
+        "preply.com"
+      ],
+      "url": "https://www.italki.com",
+      "adimlar": [
+        "\"Find a Teacher → English\" aç ve arama kutusuna tırnaksız şu ifadeyi yaz: former IELTS examiner",
+        "Fiyat filtresini bütçene göre ayarla (fiyatlar değişir) ve yüksek puanlı eski bir değerlendiriciden 1 adet 30 dk ders seç.",
+        "Randevu mesajına şunu yaz: \"Please run a strict 14-min full Part 1-2-3 IELTS Speaking Mock and give me 4-criterion Band scores + top 3 fixes in the remaining 16 mins.\""
+      ]
+    },
+    {
+      "id": "toastmasters",
+      "ad": "Ankara Toastmasters (Ücretsiz Misafir & Table Topics)",
+      "eslesme": [
+        "toastmastersturkiye.org",
+        "toastmasters.org"
+      ],
+      "url": "https://www.toastmastersturkiye.org/",
+      "adimlar": [
+        "Menüden \"Kulüpler\" listesinde \"Ankara Toastmasters (No: 00006579)\" kaydını açıp güncel 2. veya 4. Salı 19:00 TAA Cinnah toplantısını teyit et.",
+        "İlk 1–2 toplantıya \"Misafir (Guest)\" olarak ücretsiz katıl.",
+        "Toplantıdaki \"Table Topics\" (1–2 dk doğaçlama konuşma) bölümünde mutlaka el kaldır — birebir IELTS Speaking Part 2 provasıdır!"
+      ]
+    },
+    {
+      "id": "simon",
+      "ad": "ielts-simon.com (günlük dersler)",
+      "eslesme": [
+        "ielts-simon.com"
+      ],
+      "url": "https://ielts-simon.com/",
+      "adimlar": [
+        "Sağdaki kategori listesinden \"IELTS Writing Task 2\" veya \"IELTS Writing Task 1\" etiketini seç.",
+        "Haftanın görev tipine (ör. opinion, process) ait bir dersi oku; örnek cevaptaki paragraf düzenini not et.",
+        "Örnek cümleleri ezberleme; yapıyı kendi yazında uygula."
+      ]
+    },
+    {
+      "id": "ozdic",
+      "ad": "Ozdic (kolokasyon sözlüğü)",
+      "eslesme": [
+        "ozdic.com"
+      ],
+      "url": "https://ozdic.com/",
+      "adimlar": [
+        "Arama kutusuna kelimeyi yaz (ör. \"impact\").",
+        "ADJ., VERB + IMPACT gibi başlıklardaki doğal eşdizimleri oku.",
+        "Yazında kullanacağın 2 eşdizimi karta ekle."
+      ]
+    }
+  ]
+}

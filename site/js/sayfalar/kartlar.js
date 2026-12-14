@@ -8,6 +8,7 @@ import {
   clozeCoz,
   clozeHedef,
   ornekKartlar,
+  ieltsOrnekKartlar,
   HATA_KATALOGU,
   hataDefteriCoz,
   hataKartiOlustur,
@@ -23,13 +24,14 @@ function vurguluClozeHtml(metin) {
 }
 
 export function kartlarCiz(kok, baglam, param = null) {
-  const { durum, taramaVeri, havuzVeri, durumDegistir, bildir, panoyaKopyala } = baglam;
+  const { durum, taramaVeri, havuzVeri, durumDegistir, bildir, panoyaKopyala, harita } = baglam;
+  const ieltsMod = harita?.ozelMod === 'ielts';
   const bugunTarih = baglam.bugunTarih();
 
   let altSekme = ['calis', 'havuz', 'hatalar', 'ekle', 'deste'].includes(param) ? param : 'calis';
   let hataKaynak = 'yazi';
   let hataOtoKart = true;
-  let seciliSeviye = 'A1';
+  let seciliSeviye = ieltsMod ? 'C1' : 'A1';
   let havuzAra = '';
   let havuzFiltre = 'hepsi'; // 'hepsi' | 'yok' | 'destede' | 'calisildi'
   let havuzSayfa = 1;
@@ -62,10 +64,15 @@ export function kartlarCiz(kok, baglam, param = null) {
   const ustBaslik = document.createElement('section');
   ustBaslik.className = 'kart';
   ustBaslik.style.padding = '16px 20px';
-  ustBaslik.innerHTML = `
-    <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları</h1>
-    <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
-  `;
+  ustBaslik.innerHTML = ieltsMod
+    ? `
+      <h1 class="sayfa-baslik" style="margin:0">Kolokasyon &amp; Hata Kartları (IELTS Academic)</h1>
+      <p class="kucuk-yazi" style="margin:4px 0 0">Akademik kolokasyonların (Qian derinlik kuralı) ve kişisel hata defterin (ART, EDAT, L-PHON, R-NGF, MCPF, REP, SMIR) burada 1–6 gün aralıklı tekrarlanır.</p>
+    `
+    : `
+      <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları</h1>
+      <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
+    `;
   const kpi = document.createElement('section');
   kpi.className = 'kpi-izgara';
   const sekmeBar = document.createElement('div');
@@ -382,19 +389,29 @@ export function kartlarCiz(kok, baglam, param = null) {
     if (kv.liste.length === 0) {
       const bos = document.createElement('section');
       bos.className = 'kart hero';
-      bos.innerHTML = `
-        <h2 class="sayfa-baslik">Kelime kartların henüz boş</h2>
-        <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını aralıklı tekrarla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da kendi kartını ekleyebilirsin.</p>
-        <div class="satir-btn" style="margin-top:14px">
-          <button type="button" class="btn birincil" id="ornek-yukle">Örnek 5 kartı yükle ve dene</button>
-          <button type="button" class="btn" id="ekle-git">Kart ekle</button>
-        </div>
-      `;
+      bos.innerHTML = ieltsMod
+        ? `
+          <h2 class="sayfa-baslik">IELTS Kolokasyon kartların henüz boş</h2>
+          <p class="alt-yazi">Akademik kolokasyonları, söylem kalıplarını ve kendi hatalarını 1–6 gün aralıklı kapalı defter tekrarıyla buradan çalışabilirsin. Başlamak için 12 kartlık IELTS Akademik Başlangıç Setini tek tıkla yükleyebilir ya da kendi kartını ekleyebilirsin.</p>
+          <div class="satir-btn" style="margin-top:14px">
+            <button type="button" class="btn birincil" id="ornek-yukle">IELTS Başlangıç Setini Yükle (12 Kart)</button>
+            <button type="button" class="btn" id="ekle-git">Kendi Kartını Ekle</button>
+          </div>
+        `
+        : `
+          <h2 class="sayfa-baslik">Kelime kartların henüz boş</h2>
+          <p class="alt-yazi">Tüm kelime, kalıp ve hata kartlarını aralıklı tekrarla doğrudan buradan çalışabilirsin. Başlamak için örnek 5 kartı yükleyebilir, NGSL taramasında bilemediklerini aktarabilir ya da kendi kartını ekleyebilirsin.</p>
+          <div class="satir-btn" style="margin-top:14px">
+            <button type="button" class="btn birincil" id="ornek-yukle">Örnek 5 kartı yükle ve dene</button>
+            <button type="button" class="btn" id="ekle-git">Kart ekle</button>
+          </div>
+        `;
       bos.querySelector('#ornek-yukle').addEventListener('click', () => {
+        const set = ieltsMod ? ieltsOrnekKartlar() : ornekKartlar();
         durumDegistir((d) => {
-          d.kartlar.liste.push(...ornekKartlar());
+          d.kartlar.liste.push(...set);
         }, false);
-        bildir('5 örnek kart eklendi');
+        bildir(ieltsMod ? '12 IELTS akademik kolokasyon kartı eklendi' : '5 örnek kart eklendi');
         ciz();
       });
       bos.querySelector('#ekle-git').addEventListener('click', () => {
@@ -724,7 +741,29 @@ export function kartlarCiz(kok, baglam, param = null) {
   }
 
   function ekleSekmesi(kv) {
-    // 1. NGSL taramasından otomatik aktar
+    if (ieltsMod) {
+      const ieltsSetKart = document.createElement('section');
+      ieltsSetKart.className = 'kart';
+      const mevcutlar = new Set(kv.liste.map((k) => k.ifade.toLowerCase()));
+      const kalan = ieltsOrnekKartlar().filter((k) => !mevcutlar.has(k.ifade.toLowerCase()));
+      ieltsSetKart.innerHTML = `
+        <div class="kart-baslik">
+          <div>
+            <h2>IELTS Akademik Kolokasyon Başlangıç Seti</h2>
+            <p class="alt-yazi">Akademik yazı ve konuşma için seçilmiş 12 kolokasyon ve söylem kalıbı.</p>
+          </div>
+          <button type="button" class="btn birincil" id="ielts-set-ekle"${kalan.length === 0 ? ' disabled' : ''}>${kalan.length === 0 ? '✓ Tümü Destede' : `${kalan.length} IELTS Kartını Ekle`}</button>
+        </div>
+      `;
+      ieltsSetKart.querySelector('#ielts-set-ekle').addEventListener('click', () => {
+        if (!kalan.length) return;
+        durumDegistir((d) => { d.kartlar.liste.push(...kalan); }, false);
+        bildir(`${kalan.length} IELTS akademik kart desteye eklendi`);
+        ciz();
+      });
+      govde.appendChild(ieltsSetKart);
+    }
+    // 1. NGSL taramasından otomatik aktar (IELTS modunda da açık)
     const bilm = durum.tarama?.bilmediklerim || {};
     const hNolar = Object.keys(bilm).filter((k) => bilm[k]).map(Number);
     const ngslKart = document.createElement('section');

@@ -11,6 +11,7 @@ import { kapanisRaporuUret } from '../lib/rapor.js';
 import { kacir } from '../lib/md.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { son7GunIstatistik, odakHataHesapla } from '../lib/srs.js';
+import { siteRehberiBul } from '../lib/ieltsAnaliz.js';
 import { candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
@@ -109,6 +110,64 @@ export function haftaCiz(kok, baglam, param) {
           <span class="kucuk-yazi" style="display:inline-block;margin-top:4px"><strong>İpucu:</strong> ${kacir(rehber.ipucu)}</span>
         </div>
       ` : ''}
+    `;
+  } else if (harita.ozelMod === 'ielts' && haftaBilgi.ieltsDetay) {
+    const d = haftaBilgi.ieltsDetay;
+    const links = Array.isArray(haftaBilgi.links) ? haftaBilgi.links : [];
+    const rehberler = [];
+    const gorulen = new Set();
+    for (const lk of links) {
+      const r = siteRehberiBul(lk.u, baglam.ieltsVeri?.siteRehberleri);
+      if (r && !gorulen.has(r.id)) { gorulen.add(r.id); rehberler.push(r); }
+    }
+    rehberKart.innerHTML = `
+      <div class="kart-baslik" style="margin-bottom:10px">
+        <div>
+          <h2>Bu Haftanın IELTS Academic Aksiyon Planı (${tarihGoster(gunler[0])} – ${tarihGoster(gunler[6])})</h2>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Bu haftanın 4 beceri hedefleri, bağlantıları ve site kullanım adımları.</p>
+        </div>
+      </div>
+      <div class="satir-btn" style="margin:0 0 12px">
+        <a href="#ielts/lab" class="btn birincil ince">Canlı Lab →</a>
+        <a href="#yol" class="btn ince">35 Hafta Haritası</a>
+      </div>
+      <div class="hafta-ozet-izgara">
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Listening &amp; Reading</div>
+          <div class="ho-deger">${kacir(d.lr)}</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Writing (yaz + yeniden yaz)</div>
+          <div class="ho-deger">${kacir(d.w)}</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Speaking &amp; Shadowing</div>
+          <div class="ho-deger">${kacir(d.s)}</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Kelime &amp; Haftanın Hedefi</div>
+          <div class="ho-deger">${kacir(d.gk || '')}</div>
+        </div>
+        <div class="hafta-ozet-kutu">
+          <div class="ho-etiket">Gramer</div>
+          <div class="ho-deger">${(haftaBilgi.gramerIds || []).length
+            ? (haftaBilgi.gramerIds || []).map((g) => `<a href="#gramer/${kacir(g.id)}">${kacir(g.ad)}</a>`).join(' · ')
+            : kacir(haftaBilgi.yapi || '')}</div>
+        </div>
+      </div>
+      ${links.length ? `<div class="satir-btn" style="margin-top:12px">${links.map((lk) => `<a class="btn ince" href="${kacir(lk.u)}" target="_blank" rel="noopener noreferrer">${kacir(lk.l)} ↗</a>`).join('')}</div>` : ''}
+      ${rehberler.length ? `
+        <details class="ielts-rehber-kutu" style="margin-top:12px">
+          <summary>Gittiğin sitelerde neyi açacaksın? (${rehberler.map((r) => kacir(r.ad.split(' (')[0])).join(' · ')})</summary>
+          ${rehberler.map((r) => `
+            <div class="ielts-rehber-bolum">
+              <strong>${kacir(r.ad)}</strong>
+              <ol class="gorev-adimlar" style="margin-top:4px">${r.adimlar.map((a) => `<li>${kacir(a)}</li>`).join('')}</ol>
+            </div>
+          `).join('')}
+        </details>
+      ` : ''}
+      ${haftaBilgi.olcum ? `<div class="uyari sari" style="margin-top:12px"><strong>📏 ${kacir(haftaBilgi.olcum.tur)}:</strong> ${kacir(haftaBilgi.olcum.ayrinti)}</div>` : ''}
     `;
   } else {
     const gramerLinkler = (rehber?.gramerIds || [])

@@ -19,6 +19,7 @@ import { kapanisKartiOlustur } from './hafta.js';
 import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { dikteBagla, kelimeSay } from '../lib/mikrofon.js';
+import { siteRehberiBul } from '../lib/ieltsAnaliz.js';
 
 const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -30,7 +31,7 @@ export function tarihGoster(tarih) {
 /** Görev için tıklanabilir dış bağlantı / kısayol üretir (sıfır arama kuralı). */
 export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
   const baglar = gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi, harita);
-  if (!haftaBilgi?.no) return baglar;
+  if (!haftaBilgi?.no || harita?.ozelMod === 'ielts') return baglar;
   const hafta = { ad: '⚡ Bu haftanın kalıpları', url: `#phrasal/hafta-${haftaBilgi.no}`, dis: false };
   const i = baglar.findIndex((b) => b.url === '#phrasal');
   if (i >= 0) baglar.splice(i, 0, hafta);
@@ -42,11 +43,55 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
   const baglar = [];
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
-  if (g.arac === 'kartlar') baglar.push({ ad: 'Kelime kartlarını aç', url: '#kartlar', dis: false });
+  if (g.arac === 'kartlar') baglar.push({ ad: harita?.ozelMod === 'ielts' ? 'Kolokasyon & Hata Defteri' : 'Kelime kartlarını aç', url: '#kartlar', dis: false });
+  if (harita?.ozelMod === 'ielts' && !haftaBilgi) {
+    if (g.id === 'h0-lab-tanima') baglar.push({ ad: 'Canlı Lab’ı Aç', url: '#ielts/lab', dis: false });
+    if (g.id === 'h0-format') {
+      baglar.push({ ad: 'BC ücretsiz bilgisayar ekranı', url: 'https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests', dis: true });
+      baglar.push({ ad: 'Özet & Format', url: '#ielts/ozet', dis: false });
+    }
+    return baglar;
+  }
   if (!haftaBilgi) return baglar;
 
   const rehber = haftaRehberi[haftaBilgi.no];
   const sablon = harita?.sablon || 'yetiskin-12';
+
+  if (sablon === 'ielts-14') {
+    const wLinks = Array.isArray(haftaBilgi.links) ? haftaBilgi.links : [];
+    const gramerler = rehber?.gramerIds?.length ? rehber.gramerIds : (haftaBilgi.gramerIds || []);
+    const dis = (tipler, adet = 2) => {
+      for (const lk of wLinks.filter((x) => tipler.includes(x.t)).slice(0, adet)) baglar.push({ ad: lk.l, url: lk.u, dis: true });
+    };
+    if (g.id === 1 || g.id === 10) {
+      for (const gr of gramerler) baglar.push({ ad: `Gramer: ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
+      if (!gramerler.length) baglar.push({ ad: 'Hata defterindeki gramer konuları', url: '#kartlar/hatalar', dis: false });
+      if (g.id === 10) baglar.push({ ad: 'Cümle birleştirme alıştırmaları', url: '#yazma/birlestirme', dis: false });
+    }
+    if (g.id === 2 || g.id === 8 || g.id === 14) {
+      baglar.push({ ad: 'Canlı Lab: Writing', url: '#ielts/lab', dis: false });
+      baglar.push({ ad: 'Writing taktikleri', url: '#ielts/beceriler', dis: false });
+      if (g.id !== 14) dis(['read'], 1);
+    }
+    if (g.id === 4) {
+      baglar.push({ ad: 'Shadowing stüdyosu', url: '#konusma/shadowing', dis: false });
+      baglar.push({ ad: 'BBC 6 Minute English', url: 'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english', dis: true });
+    }
+    if (g.id === 5 || g.id === 6) {
+      baglar.push({ ad: 'Canlı Lab: Speaking 1–2–3', url: '#ielts/lab', dis: false });
+      baglar.push({ ad: '8 hikâye & Part 3', url: '#ielts/beceriler', dis: false });
+      dis(['vid'], 1);
+    }
+    if (g.id === 11) {
+      baglar.push({ ad: 'Rastgele konu', url: '#konu', dis: false });
+      baglar.push({ ad: 'Günlük konuşma senaryoları', url: '#gunluk', dis: false });
+    }
+    if (g.id === 12) baglar.push({ ad: 'Hata Defteri', url: '#kartlar/hatalar', dis: false });
+    if (g.id === 3 || g.id === 7 || g.id === 13) dis(['test', 'read']);
+    if (g.id === 13) baglar.push({ ad: 'Band takibi & kapılar', url: '#ilerleme', dis: false });
+    if (!baglar.length && wLinks.length) baglar.push({ ad: wLinks[0].l, url: wLinks[0].u, dis: true });
+    return baglar;
+  }
 
   if (sablon === 'ilkokul-6') {
     if (g.id === 1) baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
@@ -226,6 +271,18 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
 /** Görev kartının içine o haftaya özel konu/odak satırı üretir. */
 function gorevHaftaBaglami(g, haftaBilgi, durum) {
   if (!haftaBilgi || typeof g.id !== 'number') return '';
+  if (haftaBilgi.ieltsDetay) {
+    const d = haftaBilgi.ieltsDetay;
+    if (g.id === 1 || g.id === 10) {
+      const dikkat = haftaBilgi.aktarim && haftaBilgi.aktarim !== '—' ? ` · <strong>Dikkat:</strong> ${kacir(haftaBilgi.aktarim)}` : '';
+      return `<strong>Bu haftanın grameri:</strong> ${kacir(haftaBilgi.yapi)}${dikkat}`;
+    }
+    if (g.id === 2 || g.id === 8 || g.id === 14) return `<strong>Bu haftanın Writing odağı:</strong> ${kacir(d.w)}`;
+    if (g.id === 3 || g.id === 7 || g.id === 13) return `<strong>Bu haftanın Listening &amp; Reading odağı:</strong> ${kacir(d.lr)}`;
+    if (g.id === 4 || g.id === 5 || g.id === 6 || g.id === 11) return `<strong>Bu haftanın Speaking odağı:</strong> ${kacir(d.s)}`;
+    if (g.id === 9 || g.id === 12) return `<strong>Bu haftanın kelime odağı:</strong> ${kacir(d.gk || '')}`;
+    return '';
+  }
   if (g.id === 1) {
     return `<strong>Bu haftanın yapısı:</strong> ${kacir(haftaBilgi.yapi)}${haftaBilgi.baglama && haftaBilgi.baglama !== '—' ? ` · <strong>Bağlaçlar:</strong> ${kacir(haftaBilgi.baglama)}` : ''} · <strong>Dikkat:</strong> ${kacir(haftaBilgi.aktarim)}`;
   }
@@ -256,6 +313,32 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum);
   // Satırdaki "Başla": görevin ilk site içi bağlantısı, yoksa dış bağlantısı
   const hedef = baglar.find((b) => !b.dis) || baglar.find((b) => b.dis) || null;
+  // IELTS modunda dış bağlantılar için "Gittiğin sitede neyi açacaksın?" adım adım rehberini otomatik eşle
+  const disRehberler = [];
+  if (harita?.ozelMod === 'ielts' && baglam.ieltsVeri?.siteRehberleri) {
+    const gorulen = new Set();
+    for (const b of baglar) {
+      if (!b.dis) continue;
+      const r = siteRehberiBul(b.url, baglam.ieltsVeri.siteRehberleri);
+      if (r && !gorulen.has(r.id)) {
+        gorulen.add(r.id);
+        disRehberler.push(r);
+      }
+    }
+  }
+  const disRehberHtml = disRehberler.length
+    ? `<details class="ielts-rehber-kutu" open>
+        <summary>Gittiğin sitede neyi açacaksın? (${disRehberler.map((r) => kacir(r.ad.split(' (')[0])).join(' · ')})</summary>
+        ${disRehberler.map((r) => `
+          <div class="ielts-rehber-bolum">
+            <strong>${kacir(r.ad)}</strong>
+            <ol class="gorev-adimlar" style="margin-top:4px">
+              ${r.adimlar.map((a) => `<li>${kacir(a)}</li>`).join('')}
+            </ol>
+          </div>
+        `).join('')}
+      </details>`
+    : '';
 
   const kart = document.createElement('article');
   kart.className = `gorev-kart${bitti ? ' bitti' : ''}`;
@@ -285,6 +368,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       <p class="alt-yazi" style="margin:0">${kacir(olcumOzel || g.kisa)}</p>
       ${g.adimlar?.length ? `<ol class="gorev-adimlar">${g.adimlar.map((a) => `<li>${kacir(a)}</li>`).join('')}</ol>` : ''}
       ${baglar.length ? `<div class="satir-btn">${baglar.map((b) => `<a class="btn ince" href="${kacir(b.url)}"${b.dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>${kacir(b.ad)}${b.dis ? ' ↗' : ''}</a>`).join('')}</div>` : ''}
+      ${disRehberHtml}
       <div class="gorev-paket md-icerik" hidden></div>
       <div class="kayit-alanlari"></div>
     </div>
@@ -309,7 +393,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   });
 
   // Haftalık paketin bu göreve ait bölümü (okuma metni, alıştırma) görevin içinde gösterilir.
-  if (planHaftasi >= 1) {
+  if (planHaftasi >= 1 && harita?.ozelMod !== 'ielts') {
     baglam.paketGetir(planHaftasi).then((md) => {
       const bolum = gorevBolumu(md, g.id);
       if (!bolum) return;
@@ -812,10 +896,19 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     const gorevler = ids.map((id) => gorevBul(plan, p, id)).filter(Boolean);
     const dk = gorevler.filter((g) => !hd.yapilan[g.id]).reduce((t, g) => t + (Number(g.dk) || 0), 0);
     const kalanSay = gorevler.filter((g) => !hd.yapilan[g.id]).length;
-    bugunBaslik.innerHTML = `<h1 class="sayfa-baslik">${plan.gunAdlari[gNo]}</h1><span class="kucuk-yazi">${tarihGoster(secili)} · <strong>${gNo === 0 ? 'Pazar kapanışı' : kalanSay ? `${kalanSay} görev · ~${dk} dk` : 'Bu günün görevleri bitti'}</strong></span><button type="button" class="btn ince" id="bugune-don">Bugüne dön</button>`;
+    bugunBaslik.innerHTML = `<h1 class="sayfa-baslik">${plan.gunAdlari[gNo]}</h1><span class="kucuk-yazi">${tarihGoster(secili)} · <strong>${gNo === 0 ? 'Pazar kapanışı' : !gorevler.length ? 'Planlı görev yok' : kalanSay ? `${kalanSay} görev · ~${dk} dk` : 'Bu günün görevleri bitti'}</strong></span><button type="button" class="btn ince" id="bugune-don">Bugüne dön</button>`;
     bugunBaslik.querySelector('#bugune-don').addEventListener('click', () => { secili = tarih; listeCiz(); });
     if (gNo === 0) {
       listeKap.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
+      return;
+    }
+    if (!gorevler.length) {
+      const bos = document.createElement('div');
+      bos.className = 'uyari';
+      bos.innerHTML = harita?.ozelMod === 'ielts'
+        ? 'Bu gün için planlı görev yok — dinlenme veya serbest tekrar yapabilirsin. İstersen <a href="#ielts/lab">Canlı Lab</a> veya <a href="#kartlar">Kolokasyon Kartları</a>na göz at.'
+        : 'Bu gün için planlı görev yok.';
+      listeKap.appendChild(bos);
       return;
     }
     const sirali = [...gorevler.filter((g) => !hd.yapilan[g.id]), ...gorevler.filter((g) => hd.yapilan[g.id])];
@@ -829,7 +922,9 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     if (gunKaydi.kotuGun) {
       const uy = document.createElement('div');
       uy.className = 'uyari yesil';
-      uy.innerHTML = '<strong>Kötü gün modu açık.</strong> Bugün yalnız aşağıdaki günlük taban yeterli. Yapılmayan görevler silinmez; sonraki günlere ya da Cumartesiye kalır.';
+      uy.innerHTML = harita?.ozelMod === 'ielts'
+        ? '<strong>Kötü gün modu açık (20 dk minimum oturum).</strong> Bugün yalnız 10 dk kolokasyon/hata kartı + 10 dk shadowing (veya 2 dk ses kaydı) günü kurtarır. Kalan görev sıkıştırılmaz.'
+        : '<strong>Kötü gün modu açık.</strong> Bugün yalnız aşağıdaki günlük taban yeterli. Yapılmayan görevler silinmez; sonraki günlere ya da Cumartesiye kalır.';
       listeKap.appendChild(uy);
     } else {
       const ilkGelis = !Object.keys(hd.yapilan).length && !Object.keys(hd.gun || {}).length;
@@ -864,7 +959,9 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       } else if (oneri.liste.length === 0) {
         const tamam = document.createElement('div');
         tamam.className = 'uyari yesil';
-        tamam.innerHTML = '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
+        tamam.innerHTML = harita?.ozelMod === 'ielts'
+          ? '<strong>Bugünün IELTS görevleri tamamlandı!</strong> Fazla enerjin varsa <a href="#ielts/lab">Canlı Lab</a>’da pratik yapabilir veya <a href="#kartlar">Kolokasyon &amp; Hata Kartları</a>nı tekrarlayabilirsin.'
+          : '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
         listeKap.appendChild(tamam);
       } else {
         let ilk = true;

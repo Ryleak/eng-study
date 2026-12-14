@@ -62,7 +62,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 
 ## Faz 5 — Sınav ve alan modülleri araştırması
 
-- [ ] YDS, YÖKDİL, TOEFL iBT (2026 formatı) ve IELTS: format, CEFR eşlemesi, strateji
+- [ ] YDS, YÖKDİL, TOEFL iBT (2026 formatı) ve IELTS: format, CEFR eşlemesi, strateji (IELTS Academic 8 aylık program öne alındı: ADR-0016, docs/ielts/)
 - [ ] Alana göre akademik kelime (açık lisanslı listeler)
 
 ## Faz 6 — Ürün (iOS ve Android)

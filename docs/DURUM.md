@@ -2,10 +2,19 @@
 
 > Her oturum sonunda güncellenir. Yeni sohbette `/kaldigim-yerden` ile başla.
 
-**Son güncelleme:** 2026-12-09
+**Son güncelleme:** 2026-12-15
 **Aktif faz:** Faz 2 — Seviye tespiti ve başlangıç
 
 ## Son yapılanlar
+
+- 2026-12-15 (Faz 2, IELTS Academic 8 aylık program — ADR-0016):
+  - 26 haftalık Plan B incelendi; kaynaksız puan projeksiyonları, Green (2005) yanlış okuması, tek ve katı hedef, kişisel/kariyer bilgisi ve dış yapay zekâ istem şablonu bulundu.
+  - Program 35 haftaya yeniden kuruldu (H1 = 14 Ara 2026, sınav H31 = 12–18 Tem 2027, H32–H35 tampon). H0 yalnız hazırlık (ölçüm yok). Her öğretim haftasında 2–3 gramer konusu (A2 → C1), yeni 14 görevlik `ielts-14` şablonu (D %19), kademeli hedef (6.5/6.0 · 7.0/6.5 · 7.5/7.0), H13/H18/H26/H29 insan kontrolü, H22/H29 karar kapısı.
+  - IELTS modunda gramer, yazma, konuşma, okuma, phrasal, rehber ve NGSL kartları açıldı; Bugün sayfasında gramer görevleri doğrudan konu sayfasına bağlanır.
+  - `ieltsAnaliz.js` kademeli GO (`IELTS_KADEMELER`, `denemeKademesi`); simülatör sayfası ve kişisel bilgi içeren HTML kopyalar silindi; `ielts.json` temizlendi (sertifika/laboratuvar bölümleri kaldırıldı, üniversite tablosu genel örnek, Kang 2021 eklendi, Wilcox çıkarıldı).
+  - `docs/ielts/` yeniden yazıldı (01 format ve kanıt, 02 taktikler ve müfredat kaynakları, 03 program, 04 konuşma pratiği). `sw.js` `eng-study-v79`.
+  - Git geçmişi temizlendi: kişisel bilgi içeren ara commit’ler tek commit’te birleştirildi, dallar yeniden yazılıp pushlandı. Ankara sınav ve kulüp bilgisi örnek olarak kaldı.
+- 2026-12-14 (Faz 2): IELTS Academic için ilk 26 haftalık yol haritası, Canlı Lab (yazma alanı, söylem tarayıcı, Speaking zamanlayıcı), sınav günü kontrol listesi ve dış site tıklama rehberleri eklendi. 2026-12-15’te 35 haftalık programla değiştirildi (ADR-0016).
 
 - 2026-12-09: Bulut eşitlemesi sağlamlaştırıldı: 1 MB üstünde GitHub'ın kırptığı Gist dosyası `raw_url`'den tam okunuyor, bozuk JSON anlaşılır hata veriyor (yerel veri korunur), 10 MB üstü hiç yazılmıyor, 800 KB üstünde rozet ve bildirimle yedek uyarısı çıkıyor. Gist'e sıkıştırılmış JSON yazılıyor (girintisiz, ~%30 küçük); önbellek v69. Sırada: alan bazında birleştirme (iki cihazda çevrimdışı değişiklik birbirini silmesin), sonra Gist geçmişinden geri yükleme.
 

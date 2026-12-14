@@ -399,13 +399,13 @@ test('is.json: iş İngilizcesi senaryo, e-posta, diplomatik ton ve terimler ge�
   }
 });
 
-// ---- Çoklu Yol Haritası Kataloğu (9 Program) ----
-test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrulaması ve tam gramer kapsamı (B1->C1 A1–C1, B2->C2 C2)', () => {
+// ---- Çoklu Yol Haritası Kataloğu (11 Program) ----
+test('haritalar.json: 11 yol haritası (IELTS Academic dahil), modül bütünlüğü, gramer ID doğrulaması ve tam gramer kapsamı', () => {
   const hv = JSON.parse(oku('site/veri/haritalar.json'));
   const gramerIdler = new Set(gramer.konular.map((k) => k.id));
-  assert.equal(hv.haritalar.length, 10);
+  assert.equal(hv.haritalar.length, 11);
 
-  const beklenenIdler = ['b1-c1', 'b1-c1-12ay', 'a1-b2', 'b2-c2', 'a2-b1', 'is-b1-c1', 'konusma-8h', 'ilkokul-6ay', 'ortaokul-6ay', 'lise-6ay'];
+  const beklenenIdler = ['b1-c1', 'b1-c1-12ay', 'a1-b2', 'b2-c2', 'a2-b1', 'is-b1-c1', 'konusma-8h', 'ilkokul-6ay', 'ortaokul-6ay', 'lise-6ay', 'ielts-academic'];
   for (const id of beklenenIdler) {
     assert.ok(hv.haritalar.some((h) => h.id === id), `eksik harita: ${id}`);
   }
@@ -440,6 +440,18 @@ test('haritalar.json: 10 yol haritası, modül bütünlüğü, gramer ID doğrul
   for (const k of gramer.konular) {
     const kume = k.seviye === 'C2' ? b2c2 : b1c1;
     assert.ok(kume.has(k.id), `${k.seviye} konusu yol haritasında yok: ${k.id}`);
+  }
+
+  // IELTS Academic: 35 hafta, her öğretim haftasında (H1–H26) gramer konusu, kişisel/kariyer ifadesi yok
+  const ia = hv.haritalar.find((h) => h.id === 'ielts-academic');
+  assert.equal(ia.haftaSayisi, 35);
+  for (const hf of ia.haftalar.filter((x) => x.no <= 26)) {
+    assert.ok(hf.gramerIds.length >= 1, `ielts-academic H${hf.no} gramer konusu yok`);
+  }
+  assert.ok(ia.haftalar.find((x) => x.no === 31).olcum?.tur === 'Resmî sınav', 'sınav H31');
+  const iaMetin = JSON.stringify({ ia, s: hv.sablonlar['ielts-14'] });
+  for (const yasak of ['YDS', 'PhD', 'tezine', 'Tez notu', 'arXiv', 'GitHub', 'GPA']) {
+    assert.ok(!iaMetin.includes(yasak), `ielts-academic kişisel/kariyer ifadesi içeriyor: ${yasak}`);
   }
 
   // İ1 Dört Kol dengesi: tüm özel görev şablonlarında D kolu payı %30 tavanını aşmamalı
@@ -501,6 +513,27 @@ test('kurulum sihirbazı: her cevap var olan bir yol haritasına bağlanır', ()
   const ids = new Set(JSON.parse(oku('site/veri/haritalar.json')).haritalar.map((h) => h.id));
   for (const o of KIM_SECENEKLERI) if (o.harita) assert.ok(ids.has(o.harita), `${o.id} -> ${o.harita}`);
   for (const o of HEDEF_SECENEKLERI) assert.ok(ids.has(o.harita), `${o.id} -> ${o.harita}`);
+  assert.ok(HEDEF_SECENEKLERI.some((o) => o.harita === 'ielts-academic'), 'sihirbazda IELTS Academic seçeneği olmalı');
   // yetişkin dışındaki her seçenek doğrudan haritaya gider, yetişkin 2. adıma geçer
   assert.equal(KIM_SECENEKLERI.filter((o) => !o.harita).map((o) => o.id).join(), 'yetiskin');
+});
+
+test('ielts.json: 13 makale, 11 örnek giriş şartı, 13 sınav kontrol maddesi, 15 site rehberi, kişisel/kariyer verisi yok ve tüm bağlantılar https', () => {
+  const ielts = JSON.parse(oku('site/veri/ielts.json'));
+  assert.equal(ielts.makaleler.length, 13);
+  assert.equal(ielts.universiteler.length, 11);
+  assert.equal(ielts.sinavKontrol.length, 13);
+  assert.equal(ielts.siteRehberleri.length, 15);
+  assert.equal(ielts.sertifikalar, undefined, 'sertifika bölümü kaldırıldı');
+  assert.equal(ielts.lablar, undefined, 'laboratuvar bölümü kaldırıldı');
+  const metin = JSON.stringify(ielts);
+  for (const yasak of ['YDS', 'PhD/Tez', 'tezine', 'Tez notu', 'arXiv', 'Plan B', 'GPA', 'sertifika ROI']) {
+    assert.ok(!metin.includes(yasak), `ielts.json kişisel/kariyer ifadesi içeriyor: ${yasak}`);
+  }
+  assert.equal(ielts.hikayeler.length, 8);
+  assert.equal(ielts.rutin.length, 7);
+  assert.equal(ielts.ozet.yasalar.length, 10);
+  const urller = JSON.stringify(ielts).match(/"url":\s*"([^"]+)"/g) || [];
+  assert.ok(urller.length >= 25);
+  for (const u of urller) assert.match(u, /"url":\s*"https:\/\//, u);
 });

@@ -15,12 +15,13 @@ function buHaftaPazartesi(bugunStr) {
 
 // Sihirbaz soruları. Her cevap bir haritaya bağlanır; eşleme veri olarak burada durur.
 export const KIM_SECENEKLERI = [
-  { id: 'yetiskin', ad: 'Kendim için (yetişkin)', alt: 'Genel İngilizce, iş İngilizcesi ya da konuşma akıcılığı' },
+  { id: 'yetiskin', ad: 'Kendim için (yetişkin)', alt: 'IELTS Academic, genel İngilizce, iş İngilizcesi ya da konuşma akıcılığı' },
   { id: 'lise', ad: 'Lise öğrencisi (15–18 yaş)', alt: 'Okul + üniversite hazırlık temeli, konuşma ve essay', harita: 'lise-6ay' },
   { id: 'ortaokul', ad: 'Ortaokul öğrencisi (11–14 yaş)', alt: 'Okul konuları + gerçek hayat diyalogları', harita: 'ortaokul-6ay' },
   { id: 'ilkokul', ad: 'İlkokul öğrencisi (7–10 yaş)', alt: 'Şarkı, oyun ve resimli kartlarla, gramer terimi olmadan', harita: 'ilkokul-6ay' },
 ];
 export const HEDEF_SECENEKLERI = [
+  { id: 'ielts', ad: 'IELTS Academic hazırlanıyorum (hedef 7.5)', alt: '8 ay · 35 hafta · Gramer ve kelime dahil, IELTS odaklı program', harita: 'ielts-academic' },
   { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1–A2 · 6 ayda bağımsız B2', harita: 'a1-b2' },
   { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
   { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
@@ -87,7 +88,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
           <h1 class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</h1>
           <p class="alt-yazi">${adim === 3
             ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Bugün</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
-            : 'Birkaç soruyla sana uygun programı önerelim. Sonunda istersen 10 programın hepsine de bakabilirsin.'}</p>
+            : `Birkaç soruyla sana uygun programı önerelim. Sonunda istersen ${tumHaritalar.length} programın hepsine de bakabilirsin.`}</p>
         </div>
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
       </div>

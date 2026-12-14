@@ -9,15 +9,68 @@ import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, bulutTabanKaydet, bulutT
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
 import { kacir } from '../lib/md.js';
 import { tumDiziler, aktifDiziBul, haftaDiziBilgisi } from '../lib/dizi.js';
+import { ieltsOverallHesapla, hamPuandanBand, goNoGoKontrol } from '../lib/ieltsAnaliz.js';
 
-export function dahaCiz(kok) {
+export function dahaCiz(kok, baglam) {
+  const ieltsMod = baglam?.harita?.ozelMod === 'ielts';
   const bas = document.createElement('section');
   bas.className = 'kart';
-  bas.innerHTML = `
-    <h1 class="sayfa-baslik">Tüm Modüller ve Araçlar</h1>
-    <p class="alt-yazi">Çalışma alanlarına ve yardımcı araçlara buradan tek tıkla ulaşabilirsin.</p>
-  `;
+  bas.innerHTML = ieltsMod
+    ? `
+      <h1 class="sayfa-baslik">IELTS Academic Bölümleri</h1>
+      <p class="alt-yazi">IELTS Academic çalışma alanları ile gramer, yazma, konuşma ve okuma modüllerine tek tıkla geç.</p>
+    `
+    : `
+      <h1 class="sayfa-baslik">Tüm Modüller ve Araçlar</h1>
+      <p class="alt-yazi">Çalışma alanlarına ve yardımcı araçlara buradan tek tıkla ulaşabilirsin.</p>
+    `;
   kok.appendChild(bas);
+
+  if (ieltsMod) {
+    const ieltsBolumler = [
+      ['#ielts/ozet', 'Özet & Haftalık Düzen', 'Bilgisayarlı IELTS formatı, 35 haftalık takvim, haftalık düzen ve programın 10 ilkesi.'],
+      ['#ielts/lab', 'Canlı Lab (Writing & Speaking)', 'Yazım denetimi kapalı yazma alanı, söylem tarayıcı ve Speaking 1–2–3 zamanlayıcı.'],
+      ['#ielts/beceriler', '4 Beceri Taktikleri', 'Task 1/Task 2 yapıları, 8 çok amaçlı Speaking hikâyesi, iki fazlı shadowing ve Reading taktikleri.'],
+      ['#ielts/kaynaklar', 'Müfredat Kaynakları & Bütçe', 'Her rol için seçilmiş kaynaklar (Cambridge 15–20, IELTS Ready, Liz, Simon, Cullen, Keith), bütçe seçenekleri ve konuşma kulüpleri.'],
+      ['#ielts/bilim', 'Kademeli Hedef & Kanıt', 'Taban / hedef / zirve kademeleri, karar kapıları ve programın dayandığı makaleler.'],
+      ['#ielts/sinav', 'Sınav Günü & Giriş Şartları', 'Etkileşimli sınav günü kontrol listesi ve örnek UK lisansüstü IELTS şartları.'],
+      ['#kartlar', 'Kolokasyon & Hata Defteri', '1–6 gün aralıklı derinlik kartları ve kişisel hata defteri.'],
+    ];
+    const ieltsAraclar = [
+      ['#ilerleme', 'Band Takibi & Karar Kapıları', 'L / R / W / S deneme kayıtları, resmî Overall yuvarlama ve kademeli GO durumu (H22 · H29).'],
+      ['#secim', 'Yol Haritası Değiştir', 'İstersen başka bir programa geç; IELTS ilerlemen ayrı korunur.'],
+      ['#ayarlar', 'Ayarlar ve Yedek', 'Başlangıç tarihi, açık/koyu tema, JSON yedek ve GitHub Gist eşitleme.'],
+    ];
+    const ekle = (baslik, ogeler) => {
+      const h = document.createElement('div');
+      h.className = 'bolum-baslik';
+      h.textContent = baslik;
+      kok.appendChild(h);
+      const iz = document.createElement('div');
+      iz.className = 'menu-izgara';
+      for (const [href, ad, aciklama] of ogeler) {
+        const a = document.createElement('a');
+        a.className = 'menu-kart';
+        a.href = href;
+        a.innerHTML = `<strong>${kacir(ad)}</strong><span>${kacir(aciklama)}</span>`;
+        iz.appendChild(a);
+      }
+      kok.appendChild(iz);
+    };
+    const ieltsGenel = [
+      ['#gramer', 'Gramer (A1–C2)', 'Haftanın gramer konusu buradan çalışılır; 82 konu, tablolar ve testler.'],
+      ['#yazma', 'Yazma Stüdyosu', 'Cümle birleştirme alıştırmaları, paragraf iskeleti ve yeniden yazma.'],
+      ['#konusma', 'Konuşma Stüdyosu', 'Shadowing, telaffuz grupları ve 4/3/2 akıcılık.'],
+      ['#konu', 'Rastgele Konu & Doğaçlama', 'Hazırlıksız konuşma ve hızlı paragraf için rastgele konu.'],
+      ['#okuma', 'Okuma Parçaları (A1–C2)', 'Seviyeli metinler ve hız ölçer; akademik okuma ısınması.'],
+      ['#phrasal', 'Phrasal Verbs & Kalıplar', 'Speaking için doğal kalıplar ve eşdizimler.'],
+      ['#rehber', 'Nasıl Çalışılır? & Sözlük', 'Terimlerin sade Türkçe açıklamaları.'],
+    ];
+    ekle('IELTS Academic Çalışma Alanları', ieltsBolumler);
+    ekle('Gramer, Yazma, Konuşma ve Okuma Modülleri', ieltsGenel);
+    ekle('Takip ve Ayarlar', ieltsAraclar);
+    return;
+  }
 
   const calisma = [
     ['#konusma', '🎙️ Konuşma Stüdyosu (4 Modül)', 'Gölgeleme (Shadowing) (4 adım & A/B ses kıyası), Refleks & Sözlü Çeviri sprinti, Türkçeye özel 10 Telaffuz grubu ve 4/3/2 Akıcılık analizi.'],
@@ -796,6 +849,10 @@ export function rehberCiz(kok, baglam) {
 
 // ---- 5. İlerleme ve Ölçümler ----
 export function ilerlemeCiz(kok, baglam) {
+  if (baglam?.harita?.ozelMod === 'ielts') {
+    ieltsIlerlemeCiz(kok, baglam);
+    return;
+  }
   const { plan, haftalarVeri, durum, durumDegistir, harita } = baglam;
   const olcumHaftalari = Array.isArray(harita?.olcumHaftalari) && harita.olcumHaftalari.length === 3
     ? harita.olcumHaftalari
@@ -945,6 +1002,183 @@ export function ilerlemeCiz(kok, baglam) {
   `;
   kok.appendChild(ozetKart);
   katla(kok, [cdKart, ozetKart]);
+}
+
+function ieltsIlerlemeCiz(kok, baglam) {
+  const { plan, durum, durumDegistir, bildir, ieltsVeri } = baglam;
+  const bugunStr = baglam.bugunTarih();
+
+  let bitenGorev = 0;
+  let toplamGorev = 0;
+  for (let p = 0; p <= plan.pilot.sonHafta; p++) {
+    const tk = planHaftasininTakvimi(plan, p);
+    const b = bitmeDurumu(plan, p, haftaDurumuAl(durum, tk).yapilan);
+    bitenGorev += b.biten;
+    toplamGorev += b.toplam;
+  }
+
+  const denemeler = durum.ielts?.denemeler || [];
+  const son = denemeler[0] || null;
+  const go = goNoGoKontrol(denemeler);
+  const chkBiten = Object.values(durum.ielts?.sinavKontrol || {}).filter(Boolean).length;
+  const chkToplam = ieltsVeri?.sinavKontrol?.length || 13;
+
+  const ust = document.createElement('section');
+  ust.className = 'kart hero';
+  ust.innerHTML = `
+    <div class="kart-baslik">
+      <div>
+        <span class="hap mavi">IELTS Academic · Band Takibi</span>
+        <h1 class="sayfa-baslik" style="margin-top:6px">Band İlerlemesi &amp; Karar Kapıları (H22 · H29)</h1>
+        <p class="alt-yazi">Deneme ve insan kontrol sonuçlarını kaydet; resmî IELTS yuvarlaması (.25→.5, .75→+1.0) ve kademe/GO durumu otomatik hesaplanır.</p>
+      </div>
+      <a href="#ielts/sinav" class="btn ince">Sınav Kontrol (${chkBiten}/${chkToplam}) →</a>
+    </div>
+    <div class="ielts-stat-izgara" style="margin-top:12px">
+      <div class="ielts-stat"><div class="kucuk-yazi">Son Overall Band</div><div class="ielts-stat-val" style="color:var(--accent-2)">${son?.overall != null ? Number(son.overall).toFixed(1) : '—'}</div><div class="kucuk-yazi">${son ? `L ${son.l} · R ${son.r} · W ${son.w} · S ${son.s}` : 'Henüz deneme girilmedi'}</div></div>
+      <div class="ielts-stat"><div class="kucuk-yazi">Program Görevleri</div><div class="ielts-stat-val">${bitenGorev} / ${toplamGorev}</div><div class="kucuk-yazi">%${toplamGorev ? Math.round((bitenGorev / toplamGorev) * 100) : 0} tamamlandı</div></div>
+      <div class="ielts-stat"><div class="kucuk-yazi">Kaydedilen Taslaklar</div><div class="ielts-stat-val">${(durum.ielts?.taslaklar || []).length}</div><div class="kucuk-yazi">IELTS Canlı Lab yazıları</div></div>
+      <div class="ielts-stat"><div class="kucuk-yazi">Sınav Günü Hazırlığı</div><div class="ielts-stat-val">${chkBiten} / ${chkToplam}</div><div class="kucuk-yazi">Sınav günü listesi</div></div>
+    </div>
+    <div class="uyari ${go.hazir ? 'yesil' : go.durum === 'devam' ? 'sari' : 'mavi'}" style="margin-top:14px">
+      <strong>Kapı Durumu:</strong> ${kacir(go.mesaj)}
+    </div>
+  `;
+  kok.appendChild(ust);
+
+  // Yeni Deneme / Kontrol Noktası Ekleme + Ham Doğru Dönüştürücü
+  const formKart = document.createElement('section');
+  formKart.className = 'kart';
+  const bandSec = (id, ad) => `
+    <div class="alan">
+      <label for="${id}">${ad}</label>
+      <select id="${id}">
+        <option value="">Seç…</option>
+        ${[4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0].map((v) => `<option value="${v}">${v.toFixed(1)}</option>`).join('')}
+      </select>
+    </div>
+  `;
+  formKart.innerHTML = `
+    <h2>Yeni Deneme / Kontrol Noktası Ekle</h2>
+    <p class="kucuk-yazi" style="margin:3px 0 10px">Ham doğrunu (/40) biliyorsan yan kutudan Band’e anında çevirip kaydedebilirsin.</p>
+    <div class="kayit-izgara">
+      <div class="alan">
+        <label for="id-tur">Ölçüm Türü</label>
+        <select id="id-tur">
+          <option value="Haftalık Deneme">Haftalık deneme (Cumartesi)</option>
+          <option value="H13 1. Kontrol">H13 · 1. insan kontrolü</option>
+          <option value="H18 2. Kontrol">H18 · 2. insan kontrolü</option>
+          <option value="H22 Kapı 1">H22 · Kapı 1</option>
+          <option value="H26 3. Kontrol">H26 · 3. insan kontrolü</option>
+          <option value="H29 Kapı 2 (4. Kontrol)">H29 · Kapı 2 (4. insan kontrolü)</option>
+          <option value="Resmî IELTS Academic">Resmî IELTS Academic</option>
+        </select>
+      </div>
+      <div class="alan">
+        <label for="id-tarih">Tarih</label>
+        <input id="id-tarih" type="date" value="${kacir(bugunStr)}">
+      </div>
+      ${bandSec('id-l', 'Listening Band')}
+      ${bandSec('id-r', 'Reading Band')}
+      ${bandSec('id-w', 'Writing Band')}
+      ${bandSec('id-s', 'Speaking Band')}
+      <div class="alan">
+        <label for="id-ham-l">Hızlı Çevir: Listening Ham (/40)</label>
+        <input id="id-ham-l" type="number" min="0" max="40" placeholder="Örn: 36 → 8.0">
+      </div>
+      <div class="alan">
+        <label for="id-ham-r">Hızlı Çevir: Reading Ham (/40)</label>
+        <input id="id-ham-r" type="number" min="0" max="40" placeholder="Örn: 37 → 8.5">
+      </div>
+      <div class="alan tam">
+        <label for="id-not">Kısa Not / Zayıf Kriter</label>
+        <input id="id-not" type="text" placeholder="Örn: BC IELTS Ready Test 1 · Task 2 GRA 7.0, TR 6.5">
+      </div>
+    </div>
+    <div class="satir-btn" style="margin-top:14px;align-items:center">
+      <button type="button" class="btn birincil" id="id-ekle">Denemeyi Kaydet</button>
+      <span class="hap mavi" id="id-onizle">Overall: —</span>
+    </div>
+  `;
+  kok.appendChild(formKart);
+
+  const lEl = formKart.querySelector('#id-l');
+  const rEl = formKart.querySelector('#id-r');
+  const wEl = formKart.querySelector('#id-w');
+  const sEl = formKart.querySelector('#id-s');
+  const onizleEl = formKart.querySelector('#id-onizle');
+  const onizleGuncelle = () => {
+    const ov = ieltsOverallHesapla(lEl.value, rEl.value, wEl.value, sEl.value);
+    onizleEl.textContent = ov !== null ? `Resmî Overall: ${ov.toFixed(1)}` : 'Overall: —';
+  };
+  [lEl, rEl, wEl, sEl].forEach((el) => el.addEventListener('change', onizleGuncelle));
+
+  formKart.querySelector('#id-ham-l').addEventListener('input', (e) => {
+    const b = hamPuandanBand(e.target.value, 'listening');
+    if (b !== null) { lEl.value = String(b); onizleGuncelle(); }
+  });
+  formKart.querySelector('#id-ham-r').addEventListener('input', (e) => {
+    const b = hamPuandanBand(e.target.value, 'reading');
+    if (b !== null) { rEl.value = String(b); onizleGuncelle(); }
+  });
+
+  formKart.querySelector('#id-ekle').addEventListener('click', () => {
+    const ov = ieltsOverallHesapla(lEl.value, rEl.value, wEl.value, sEl.value);
+    if (ov === null) { bildir('Lütfen 4 becerinin de band puanını seç.'); return; }
+    durumDegistir((d) => {
+      if (!d.ielts) d.ielts = { buddy: false, sinavKontrol: {}, denemeler: [], taslaklar: [] };
+      d.ielts.denemeler.unshift({
+        id: `dn-${Date.now().toString(36)}`,
+        tarih: formKart.querySelector('#id-tarih').value || bugunStr,
+        tur: formKart.querySelector('#id-tur').value,
+        l: Number(lEl.value),
+        r: Number(rEl.value),
+        w: Number(wEl.value),
+        s: Number(sEl.value),
+        overall: ov,
+        not: formKart.querySelector('#id-not').value.trim(),
+      });
+    }, true);
+    bildir(`Deneme kaydedildi (Overall ${ov.toFixed(1)})!`);
+  });
+
+  // Geçmiş Denemeler Tablosu
+  const gecmisKart = document.createElement('section');
+  gecmisKart.className = 'kart';
+  gecmisKart.innerHTML = `
+    <h2>Kayıtlı Denemeler &amp; Kontrol Noktaları (${denemeler.length})</h2>
+    ${!denemeler.length
+      ? '<p class="kucuk-yazi" style="margin:8px 0 0">Henüz kayıt yok. Yukarıdan Hafta 0 teşhisini veya ilk denemeni ekle.</p>'
+      : `<div class="tablo-sar" style="margin-top:10px">
+          <table>
+            <thead><tr><th>Tarih</th><th>Tür</th><th>L</th><th>R</th><th>W</th><th>S</th><th>Overall</th><th>Not</th><th></th></tr></thead>
+            <tbody>
+              ${denemeler.map((d) => `
+                <tr>
+                  <td>${kacir(d.tarih)}</td>
+                  <td><strong>${kacir(d.tur)}</strong></td>
+                  <td>${Number(d.l).toFixed(1)}</td>
+                  <td>${Number(d.r).toFixed(1)}</td>
+                  <td><strong>${Number(d.w).toFixed(1)}</strong></td>
+                  <td><strong>${Number(d.s).toFixed(1)}</strong></td>
+                  <td><span class="hap ${d.overall >= 7.5 && Math.min(d.l, d.r, d.w, d.s) >= 7.0 ? 'ok' : 'mavi'}">${Number(d.overall).toFixed(1)}</span></td>
+                  <td class="kucuk-yazi">${kacir(d.not || '—')}</td>
+                  <td><button type="button" class="btn ince tehlike" data-dsil="${kacir(d.id)}">Sil</button></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>`}
+  `;
+  gecmisKart.querySelectorAll('[data-dsil]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const id = b.dataset.dsil;
+      durumDegistir((d) => {
+        if (d.ielts?.denemeler) d.ielts.denemeler = d.ielts.denemeler.filter((x) => x.id !== id);
+      }, true);
+    });
+  });
+  kok.appendChild(gecmisKart);
 }
 
 // ---- 6. Ayarlar ve Yedek (Temel ayarlar üstte, teknik bulut eşitleme katlanır alanda) ----

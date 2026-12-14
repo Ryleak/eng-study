@@ -31,6 +31,8 @@ import {
   yedekIceAktar,
 } from '../site/js/lib/depo.js';
 import { aktifHaritaCoz, haritaSecimiGerekliMi, etkinHaritaId } from '../site/js/lib/haritalar.js';
+import { ieltsOverallHesapla, hamPuandanBand, smirnovaAnaliz, goNoGoKontrol, siteRehberiBul } from '../site/js/lib/ieltsAnaliz.js';
+import { ieltsOrnekKartlar } from '../site/js/lib/srs.js';
 import { kapanisRaporuUret } from '../site/js/lib/rapor.js';
 import { mdToHtml, kacir } from '../site/js/lib/md.js';
 import { hangisiYeni, bulutAyarKaydet, bulutAyarYukle, bulutAyarSil, gistGonder, gistCek, BOYUT_SINIR_BAYT } from '../site/js/lib/bulut.js';
@@ -345,6 +347,10 @@ test('bulut (GitHub Gist): tüm modüller (konusma, hataDefteri, haritaIlerleme,
   d.konusma.shadowing['sh-a2-sabah-kahvesi'] = { tamam: true, enIyiSkor: 95, tarih: '2026-12-21' };
   d.konusma.akicilik.push({ id: 'f1', tarih: '2026-12-21', konu: 'Test', seviye: 'B1', turlar: [], sonWpm: 108, dolguSayi: 1 });
   d.hataDefteri.push({ id: 'hd-1', kod: 'EDAT', yanlis: 'depends to', dogru: 'depends on', kaynak: 'konusma', tarih: '2026-12-21' });
+  d.ielts.buddy = true;
+  d.ielts.sinavKontrol.c1 = true;
+  d.ielts.denemeler.push({ id: 'dn-1', tarih: '2026-12-21', tur: 'H6', l: 7.5, r: 8.0, w: 6.5, s: 6.5, overall: 7.0, not: 'ok' });
+  d.ielts.taslaklar.push({ id: 'iw-1', tarih: '2026-12-21', tur: 'task2', baslik: 'Test', metin: 'Sample', kelime: 1 });
 
   await gistGonder('tok', 'g1', d, sahteFetch);
   const cekilen = await gistCek('tok', 'g1', sahteFetch);
@@ -581,4 +587,62 @@ test('paket: görev bölümü yalnız kendi başlığının altını alır', () 
   assert.equal(gorevBolumu(md, 12), 'üç');
   assert.equal(gorevBolumu(md, 2), '');
   assert.equal(gorevBolumu(null, 1), '');
+});
+
+// ---- IELTS Academic Analiz & İzole Yol Haritası ----
+test('ieltsAnaliz: resmî yuvarlama, ham puan dönüşümü, Smirnova tarayıcı ve Go/No-Go', () => {
+  assert.equal(ieltsOverallHesapla(8.5, 8.5, 7.0, 7.0), 8.0); // 7.75 -> 8.0
+  assert.equal(ieltsOverallHesapla(8.0, 8.5, 7.0, 7.0), 7.5); // 7.625 -> 7.5
+  assert.equal(ieltsOverallHesapla(7.5, 7.5, 7.0, 7.0), 7.5); // 7.25 -> 7.5
+  assert.equal(ieltsOverallHesapla(7.5, 7.0, 7.0, 7.0), 7.0); // 7.125 -> 7.0
+
+  assert.equal(hamPuandanBand(37, 'listening'), 8.5);
+  assert.equal(hamPuandanBand(35, 'reading'), 8.0);
+  assert.equal(hamPuandanBand(30, 'reading'), 7.0);
+
+  const zayif = smirnovaAnaliz('It is possible to say this is why it may possibly be true. It is important to note I suggest to study more.', 'task2');
+  const uKodlar = zayif.uyarilar.map((u) => u.kod);
+  assert.ok(uKodlar.includes('SMIRNOVA-POSSIBLE'));
+  assert.ok(uKodlar.includes('SMIRNOVA-TUTUM'));
+  assert.ok(uKodlar.includes('SMIRNOVA-WHY'));
+  assert.ok(uKodlar.includes('SMIRNOVA-HEDGE'));
+  assert.ok(uKodlar.includes('L1-KALIP'));
+
+  const guclu = smirnovaAnaliz(
+    'Although expanding urban rail may initially seem costly, evidence suggests that it might reduce congestion rather than increase pollution. When facing rapid population growth, cities would benefit from sustained transit investment, whereas car-centric policies rarely resolve bottlenecks.',
+    'task2'
+  );
+  assert.ok(guclu.tekliHedgeSay >= 3);
+  assert.ok(guclu.odunlemeSay >= 2);
+  assert.ok(guclu.ortacSay >= 1);
+
+  // Kademeli kapı: hedef = Overall ≥ 7.0 ve her beceri ≥ 6.5; dizide ardışık 2 deneme gerekir.
+  assert.equal(goNoGoKontrol([{ l: 7.5, r: 8.0, w: 6.5, s: 6.5 }]).hazir, false);
+  assert.equal(goNoGoKontrol([{ l: 7.5, r: 8.0, w: 6.5, s: 6.5 }, { l: 7.5, r: 7.5, w: 6.5, s: 6.5 }]).hazir, true);
+  assert.equal(goNoGoKontrol([{ l: 7.5, r: 8.0, w: 6.5, s: 6.5 }, { l: 8.0, r: 8.5, w: 6.0, s: 6.5 }]).hazir, false);
+  assert.equal(goNoGoKontrol({ l: 8.5, r: 8.5, w: 7.0, s: 7.0 }).kademe, 'zirve');
+  assert.equal(goNoGoKontrol({ l: 7.5, r: 8.0, w: 6.5, s: 6.5 }).kademe, 'hedef');
+  assert.equal(goNoGoKontrol({ l: 7.0, r: 7.0, w: 6.0, s: 6.0 }).kademe, 'taban');
+  assert.equal(goNoGoKontrol({ l: 7.0, r: 7.0, w: 6.0, s: 6.0 }).hazir, false);
+  assert.equal(goNoGoKontrol({ l: 8.5, r: 8.5, w: 5.5, s: 7.0 }).kademe, null);
+
+  const ieltsVeri = JSON.parse(readFileSync(join(KOK, 'site/veri/ielts.json'), 'utf8'));
+  assert.equal(siteRehberiBul('https://engnovate.com/', ieltsVeri.siteRehberleri)?.id, 'engnovate');
+  assert.equal(siteRehberiBul('https://mini-ielts.com/reading', ieltsVeri.siteRehberleri)?.id, 'mini-ielts');
+  assert.equal(ieltsOrnekKartlar().length, 12);
+});
+
+test('haritalar: ielts-academic 35 hafta, 14 görev ve ozelMod=ielts olarak çözümlenir', () => {
+  const haritalarVeri = JSON.parse(readFileSync(join(KOK, 'site/veri/haritalar.json'), 'utf8'));
+  const res = aktifHaritaCoz({
+    basePlan: plan,
+    baseHaftalarVeri: haftalarVeri,
+    haritalarVeri,
+    ayar: { yolHaritasiId: 'ielts-academic' },
+  });
+  assert.equal(res.meta.ozelMod, 'ielts');
+  assert.equal(res.plan.pilot.sonHafta, 35);
+  assert.equal(res.plan.gorevler.length, 14);
+  assert.equal(res.haftalarVeri.haftalar.length, 35);
+  assert.ok(res.haftaRehberi[1].gramerIds.some((g) => g.id === 'articles'), 'H1 gramer rehberi');
 });

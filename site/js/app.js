@@ -26,6 +26,7 @@ import { konuCiz } from './sayfalar/konu.js';
 import { gunlukCiz } from './sayfalar/gunluk.js';
 import { phrasalCiz } from './sayfalar/phrasal.js';
 import { isCiz } from './sayfalar/is.js';
+import { ieltsCiz } from './sayfalar/ielts.js';
 import {
   dahaCiz,
   taramaCiz,
@@ -101,7 +102,7 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [basePlan, baseHaftalarVeri, taramaVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri] = await Promise.all([
+  const [basePlan, baseHaftalarVeri, taramaVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri, ieltsVeri] = await Promise.all([
     fetch('./veri/plan.json').then((r) => r.json()),
     fetch('./veri/haftalar.json').then((r) => r.json()),
     fetch('./veri/tarama.json').then((r) => r.json()),
@@ -115,6 +116,7 @@ async function baslat() {
     fetch('./veri/phrasal.json').then((r) => r.json()),
     fetch('./veri/is.json').then((r) => r.json()),
     fetch('./veri/haritalar.json').then((r) => r.json()),
+    fetch('./veri/ielts.json').then((r) => r.json()),
   ]);
 
   let durum = durumYukle();
@@ -287,6 +289,7 @@ async function baslat() {
     gunlukVeri,
     phrasalVeri,
     isVeri,
+    ieltsVeri,
     get plan() {
       return aktifCoz().plan;
     },
@@ -377,28 +380,34 @@ async function baslat() {
     bugun: 'Bugün',
     hafta: 'Haftalar',
     yol: 'Yol haritası',
-    secim: 'Yol haritası seçimi',
+    secim: 'Program seç',
+    ielts: 'IELTS',
     daha: 'Daha',
     tarama: 'Kelime taraması',
-    kartlar: 'Kelime kartları',
-    okuma: 'Okuma parçaları',
-    yazma: 'Yazma stüdyosu',
-    konusma: 'Konuşma stüdyosu',
+    kartlar: 'Kartlar',
+    okuma: 'Okuma',
+    yazma: 'Yazma',
+    konusma: 'Konuşma',
     konu: 'Rastgele konu',
     gunluk: 'Günlük konuşma',
     is: 'İş İngilizcesi',
-    phrasal: 'Phrasal verbs & kalıplar',
+    phrasal: 'Phrasal verbs',
     gramer: 'Gramer',
-    kaynaklar: 'Dizi ve video kaynakları',
+    kaynaklar: 'Kaynaklar',
     rehber: 'Nasıl çalışılır?',
-    ilerleme: 'İlerleme ve ölçümler',
-    ayarlar: 'Ayarlar ve yedek',
+    ilerleme: 'İlerleme',
+    ayarlar: 'Ayarlar',
   };
 
-  const DAHA_ALT = new Set(['tarama', 'kartlar', 'okuma', 'yazma', 'konusma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
+  const DAHA_ALT = new Set(['ielts', 'tarama', 'kartlar', 'okuma', 'yazma', 'konusma', 'konu', 'gunluk', 'is', 'phrasal', 'gramer', 'kaynaklar', 'rehber', 'ilerleme', 'ayarlar']);
 
-  function ustBilgiGuncelle(sayfa) {
+  function ustBilgiGuncelle(sayfa, altParam = '') {
     const aktif = aktifCoz();
+    const ieltsMod = aktif.meta?.ozelMod === 'ielts';
+    kabukEl.dataset.mod = ieltsMod ? 'ielts' : 'genel';
+    document.querySelectorAll('[data-mod="ielts"]').forEach((el) => { el.hidden = !ieltsMod; });
+    document.querySelectorAll('[data-mod="genel"]').forEach((el) => { el.hidden = ieltsMod; });
+
     const k = konum(aktif.plan, baglam.bugunTarih(), durum.ayar);
     const hapMetin = haritaSecimiGerekliMi(durum)
       ? 'Harita seç'
@@ -414,9 +423,13 @@ async function baslat() {
       : `${aktif.meta.kisaAd || aktif.meta.ad} · ${k.durum === 'aktif' ? `H${String(k.planHaftasi).padStart(2, '0')}` : hapMetin}`;
     ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'Ulter';
 
+    const etkinIeltsAlt = altParam || 'ozet';
     document.querySelectorAll('[data-sekme]').forEach((el) => {
       const s = el.dataset.sekme;
-      const aktifSekme = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
+      let aktifSekme = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
+      if (s === 'ielts' && el.dataset.ieltsAlt) {
+        aktifSekme = sayfa === 'ielts' && el.dataset.ieltsAlt === etkinIeltsAlt;
+      }
       el.classList.toggle('aktif', aktifSekme);
       if (aktifSekme) el.setAttribute('aria-current', 'page');
       else el.removeAttribute('aria-current');
@@ -456,8 +469,9 @@ async function baslat() {
     const [sayfaRaw, param, altParam] = ham.split('/');
     const ilkKurulum = haritaSecimiGerekliMi(durum);
     const kurulumYonlendir = ilkKurulum && (!sayfaRaw || sayfaRaw === 'bugun' || sayfaRaw === 'hafta' || sayfaRaw === 'yol');
-    const sayfa = kurulumYonlendir ? 'secim' : (SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun');
-    ustBilgiGuncelle(sayfa);
+    let sayfa = kurulumYonlendir ? 'secim' : (SAYFA_BASLIK[sayfaRaw] ? sayfaRaw : 'bugun');
+    // IELTS modunda da gramer, yazma, konuşma ve okuma modülleri açıktır (ADR-0016).
+    ustBilgiGuncelle(sayfa, sayfa === 'ielts' ? param : '');
 
     icerikEl.innerHTML = '';
     icerikEl.dataset.sayfa = sayfa;
@@ -465,6 +479,7 @@ async function baslat() {
     else if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
     else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);
     else if (sayfa === 'yol') yolCiz(icerikEl, baglam);
+    else if (sayfa === 'ielts') ieltsCiz(icerikEl, baglam, param);
     else if (sayfa === 'daha') dahaCiz(icerikEl, baglam);
     else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam, param);
     else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam, param);

@@ -211,7 +211,98 @@ export function ornekKartlar() {
   ];
 }
 
-// ==================== İ10 KİŞİSEL HATA DEFTERİ & ODAK HATA (04-uretim.md §5) ====================
+/** IELTS Academic başlangıç seti: Band 7.5–8.0 akademik kolokasyon & Smirnova yapıları (12 kart). */
+export function ieltsOrnekKartlar() {
+  return [
+    kartOlustur({
+      id: 'ielts-col-1', ifade: 'mitigate the impact', tur: 'kalıp', seviye: 'C1',
+      tr: 'etkisini azaltmak / hafifletmek',
+      cumleler: [
+        { en: 'Targeted subsidies may {{c1::mitigate the impact}} of rising energy prices on low-income households.', tr: 'Hedefli sübvansiyonlar artan enerji fiyatlarının dar gelirli haneler üzerindeki etkisini azaltabilir.' },
+        { en: 'Urban green spaces help {{c1::mitigate the impact}} of extreme summer heat.', tr: 'Kentsel yeşil alanlar aşırı yaz sıcağının etkisini hafifletmeye yardımcı olur.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-2', ifade: 'pose a significant threat', tur: 'kalıp', seviye: 'C1',
+      tr: 'ciddi bir tehdit oluşturmak',
+      cumleler: [
+        { en: 'Unregulated data collection could {{c1::pose a significant threat}} to individual privacy.', tr: 'Denetimsiz veri toplama bireysel mahremiyet için ciddi bir tehdit oluşturabilir.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-3', ifade: 'rather than', tur: 'kalıp', seviye: 'C1',
+      tr: '-den ziyade (Smirnova Band 8 duruş kalıbı)',
+      cumleler: [
+        { en: 'Governments should invest in preventive healthcare {{c1::rather than}} focusing solely on hospital expansion.', tr: 'Hükümetler yalnız hastane büyütmeye odaklanmaktan ziyade koruyucu sağlığa yatırım yapmalıdır.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-4', ifade: 'evidence suggests that', tur: 'kalıp', seviye: 'C1',
+      tr: 'kanıtlar şunu göstermektedir (tekli akademik hedge)',
+      cumleler: [
+        { en: 'Recent {{c1::evidence suggests that}} remote work improves retention when managed transparently.', tr: 'Güncel kanıtlar uzaktan çalışmanın şeffaf yönetildiğinde elde tutmayı artırdığını göstermektedir.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-5', ifade: 'strike a balance', tur: 'kalıp', seviye: 'C1',
+      tr: 'denge kurmak',
+      cumleler: [
+        { en: 'Policymakers must {{c1::strike a balance}} between rapid innovation and public safety.', tr: 'Karar alıcılar hızlı yenilik ile kamu güvenliği arasında bir denge kurmalıdır.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-6', ifade: 'address the root cause', tur: 'kalıp', seviye: 'C1',
+      tr: 'kök nedeni ele almak / çözmek',
+      cumleler: [
+        { en: 'Short-term fines rarely {{c1::address the root cause}} of chronic urban congestion.', tr: 'Kısa vadeli cezalar kronik kent trafiğinin kök nedenini nadiren çözer.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-7', ifade: 'foster innovation', tur: 'kalıp', seviye: 'C1',
+      tr: 'yeniliği teşvik etmek / beslemek',
+      cumleler: [
+        { en: 'Open research grants tend to {{c1::foster innovation}} across emerging industries.', tr: 'Açık araştırma hibeleri yükselen sektörlerde yeniliği teşvik etme eğilimindedir.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-8', ifade: 'bridge the gap', tur: 'kalıp', seviye: 'C1',
+      tr: 'aradaki açığı kapatmak',
+      cumleler: [
+        { en: 'Vocational training programmes can {{c1::bridge the gap}} between academic theory and industry needs.', tr: 'Mesleki eğitim programları akademik teori ile sektör ihtiyaçları arasındaki açığı kapatabilir.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-9', ifade: 'curb emissions', tur: 'kalıp', seviye: 'C1',
+      tr: 'emisyonları dizginlemek / sınırlamak',
+      cumleler: [
+        { en: 'Expanding electrified rail networks would {{c1::curb emissions}} more effectively than road taxes alone.', tr: 'Elektrikli demiryolu ağlarını genişletmek tek başına yol vergilerinden daha etkili biçimde emisyonları sınırlayacaktır.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-10', ifade: 'widen the disparity', tur: 'kalıp', seviye: 'C2',
+      tr: 'eşitsizliği / uçurumu derinleştirmek',
+      cumleler: [
+        { en: 'Unequal access to digital infrastructure might {{c1::widen the disparity}} between rural and metropolitan schools.', tr: 'Dijital altyapıya eşitsiz erişim kırsal ve metropol okulları arasındaki uçurumu derinleştirebilir.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-11', ifade: 'although initially costly', tur: 'kalıp', seviye: 'C2',
+      tr: 'başlangıçta maliyetli olsa da (CEFR C2 bağlaçlı kısaltma)',
+      cumleler: [
+        { en: '{{c1::Although initially costly}}, upgrading water infrastructure yields substantial long-term savings.', tr: 'Başlangıçta maliyetli olsa da su altyapısını yenilemek uzun vadede ciddi tasarruf sağlar.' },
+      ],
+    }),
+    kartOlustur({
+      id: 'ielts-col-12', ifade: 'render obsolete', tur: 'kalıp', seviye: 'C2',
+      tr: 'işlevsiz / geçersiz kılmak',
+      cumleler: [
+        { en: 'Rapid automation may {{c1::render obsolete}} several routine administrative roles.', tr: 'Hızlı otomasyon birçok rutin idari rolü geçersiz kılabilir.' },
+      ],
+    }),
+  ];
+}
+
+// ==================== KİŞİSEL HATA DEFTERİ & ODAK HATA ====================
 
 export const HATA_KATALOGU = {
   ART: 'Artikel (a / an / the, artikelsizlik)',
@@ -226,6 +317,13 @@ export const HATA_KATALOGU = {
   COGUL: 'Tekil-çoğul ve sayılabilirlik',
   BAG: 'Bağlaç ve cümle bağlama',
   KELIME: 'Kelime seçimi ve eşdizim (collocation)',
+  'L-PHON': 'Listening: ses / telaffuz / yutulan ek (-s) kaçırma',
+  'L-DIST': 'Listening: çeldirici (self-correction) tuzağı',
+  'R-NGF': 'Reading: Not Given ↔ False / No karışıklığı',
+  'R-PARA': 'Reading: cümle düzeyi parafraz kaçırma',
+  MCPF: 'Speaking: cümle içi duraksama (Part 3 donma)',
+  REP: 'Speaking: küçük hata için geri sarma / tekrar',
+  SMIR: 'Writing: Smirnova aşırı kalıp / bileşik hedge',
   DIGER: 'Katalog dışı diğer hatalar',
 };
 
@@ -247,7 +345,7 @@ export function hataDefteriCoz(metin, kaynak = 'yazi', tarih = '') {
       hatalar.push(`Satır ${idx + 1}: "kod | yanlış | doğru" biçiminde 3 sütun olmalı.`);
       return;
     }
-    const hamKod = parcalar[0].toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const hamKod = parcalar[0].toUpperCase().replace(/[^A-Z0-9-]/g, '');
     // Başlık satırını ("kod | yanlış | doğru") atla
     if (hamKod === 'KOD' || /^YANLI/i.test(parcalar[1])) return;
 

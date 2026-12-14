@@ -81,6 +81,13 @@ export function bosDurum() {
       haftalikSecim: {},
       izlenenler: [],
     },
+    // IELTS Academic Plan B özel çalışma durumu (Gist bulut eşitlemesine ve JSON yedeğine dahildir)
+    ielts: {
+      buddy: false,
+      sinavKontrol: {},
+      denemeler: [],
+      taslaklar: [],
+    },
   };
 }
 
@@ -307,6 +314,18 @@ export function gocEt(ham) {
     }
     if (Array.isArray(ham.diziler.izlenenler)) {
       temel.diziler.izlenenler = ham.diziler.izlenenler.map((x) => ({ ...x }));
+    }
+  }
+  if (ham.ielts && typeof ham.ielts === 'object') {
+    if (typeof ham.ielts.buddy === 'boolean') temel.ielts.buddy = ham.ielts.buddy;
+    if (ham.ielts.sinavKontrol && typeof ham.ielts.sinavKontrol === 'object') {
+      temel.ielts.sinavKontrol = { ...ham.ielts.sinavKontrol };
+    }
+    if (Array.isArray(ham.ielts.denemeler)) {
+      temel.ielts.denemeler = ham.ielts.denemeler.map((x) => ({ ...x }));
+    }
+    if (Array.isArray(ham.ielts.taslaklar)) {
+      temel.ielts.taslaklar = ham.ielts.taslaklar.map((x) => ({ ...x }));
     }
   }
   return temel;

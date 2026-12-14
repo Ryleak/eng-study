@@ -3009,3 +3009,177 @@ details.yol-modul > .yol-izgara { margin-top: 12px; }
 .giris-alt { font-size: 13.5px; color: var(--ink-2); line-height: 1.55; }
 .giris-ok { font-size: 24px; color: var(--ink-3); }
 .geri-serit { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+
+/* ==================== IELTS Academic Plan B Özel Stilleri ==================== */
+[data-mod][hidden] { display: none !important; }
+
+/* 1280x800 masaüstünde yan menünün alt öğeleri (Ayarlar/Tema) kesilmeden sığsın */
+@media (min-width: 900px) {
+  .kabuk[data-mod="ielts"] .yan-menu { gap: 10px; padding: 14px 12px; }
+  .kabuk[data-mod="ielts"] .nav-oge { min-height: 36px; padding: 6px 11px; font-size: 14px; }
+  .kabuk[data-mod="ielts"] .yan-link { min-height: 34px; padding: 6px 11px; font-size: 13.5px; }
+  .kabuk[data-mod="ielts"] .yan-nav + .yan-nav,
+  .kabuk[data-mod="ielts"] .yan-nav + .yan-kisayol { margin-top: 4px; }
+}
+
+.ielts-sekme-bar {
+  position: sticky;
+  top: 63px;
+  z-index: 12;
+  background: var(--bg);
+  padding: 6px 0 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.ielts-sekme-bar::-webkit-scrollbar { display: none; }
+.ielts-sekme-bar .sekme-btn { flex-shrink: 0; white-space: nowrap; }
+
+.ielts-lab-toggle {
+  display: flex;
+  flex-wrap: wrap !important;
+  overflow: visible !important;
+  gap: 8px;
+}
+
+.ielts-hikaye-btn {
+  appearance: none;
+  text-align: left;
+  background: var(--surface-alt);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color .15s, background .15s;
+}
+.ielts-hikaye-btn:hover { border-color: var(--accent); background: var(--surface-hover); }
+.ielts-hikaye-btn.aktif { border-color: var(--accent); background: var(--accent-soft); }
+
+.ielts-rehber-kutu {
+  margin-top: 10px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+.ielts-rehber-kutu > summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--accent-2);
+  user-select: none;
+}
+.ielts-rehber-bolum {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  font-size: 13.5px;
+}
+.ielts-rehber-bolum:first-of-type { border-top: none; padding-top: 2px; }
+
+.ielts-stat-izgara {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ielts-stat {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.ielts-stat-val {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  color: var(--ink);
+  margin: 3px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.ielts-iki-sutun {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+}
+
+.ielts-dagilim-bar {
+  display: flex;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  gap: 2px;
+  background: var(--border);
+  margin: 14px 0 10px;
+}
+
+.ielts-nokta {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.ielts-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ielts-satir {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.ielts-kontrol-satir {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 14.5px;
+  transition: background .15s, border-color .15s;
+}
+.ielts-kontrol-satir:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent);
+}
+.ielts-kontrol-satir input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: var(--ok);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.ielts-kontrol-satir.bitti {
+  opacity: .72;
+  text-decoration: line-through;
+  border-color: color-mix(in srgb, var(--ok) 40%, transparent);
+}
+
+.uyari.err {
+  background: var(--err-soft);
+  border-color: color-mix(in srgb, var(--err) 35%, transparent);
+}
