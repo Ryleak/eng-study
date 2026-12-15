@@ -7,6 +7,11 @@
 
 ## Son yapılanlar
 
+- 2026-12-15 (Faz 2, ilk kullanım turu ve yayın): Canlı site yeni kullanıcı gözüyle telefonda ve bilgisayarda gezildi; 11 programın bütün günleri ve 361 iç bağlantı tarandı. Hiçbir içerik çıkarılmadı, yoğun listeler ilgili sayfaya taşındı.
+  - İlk açılışta kısa karşılama ve 3 adım; hedefler "Seviyene göre" / "Özel bir amacın varsa" diye ayrıldı; program kartında toplam saat ve Cambridge'in seviye başına ~200 saat ölçüsü yazıyor. Daha sayfası beceriye göre gruplandı; Konuşma, Okuma, Yazma ve Rastgele konu girişinde haftanın seti tek kart.
+  - Düzeltilen hatalar: IELTS hazırlık haftasının Pazar sayfası çöküyordu; Pazar özeti görev adı yerine iç kod gösteriyordu; yetişkin görevleri sitede olmayan "paket"e gönderiyordu; bir ölü dış bağlantı; içerik sayıları güncel değildi.
+  - Önce yalnız program verisi iner, modül içerikleri arkada yüklenir. Bağlantı paylaşım görseli (`paylasim.png`) ve PNG simgeler eklendi. Kalıcı test: `test/ilk-kullanim.test.mjs`. `sw.js` `eng-study-v82`.
+  - Açık: 3 aylık B1 → C1 programı yaklaşık 90, 6 aylık A1 → B2 programı yaklaşık 160 saat; ikisi de seviye başına ~200 saat ölçüsünün çok altında. Programlar değiştirilmedi, adları ve vaadi kullanıcı kararı.
 - 2026-12-15 (Faz 2, IELTS sayfaları sadeleştirildi): IELTS diğer modüller gibi giriş → bölüm → çalışma kalıbına çekildi. `#ielts` yalnız 7 bölüm kartı (önce "Bugünün görevleri"); Writing ve Speaking pratiği ayrı sayfa ve 4 adımlı şerit; taktikler beceri başına ayrı sayfa (`#ielts/taktik/<beceri>`); hedef + kanıt `#ielts/plan`’da birleşti; uzun bölümler katlanır. Eski adresler (`ozet`, `lab`, `beceriler`, `bilim`) yeni sayfalara yönlenir. Yan menüde IELTS 3 öğeye indi. Tarama uyarıları terimsiz Türkçeye çevrildi; Bugün’deki dış site rehberi kapalı gelir. Canlıda yeni kullanıcı gibi denendi: kurulum bitince artık Bugün açılır, görev metinlerindeki eski "Canlı Lab" adı kalktı, “Sınav formatı” doğrudan tabloyu açar. `sw.js` `eng-study-v81`.
 - 2026-12-15 (Faz 2, IELTS Academic 8 aylık program — ADR-0016):
   - 26 haftalık Plan B incelendi; kaynaksız puan projeksiyonları, Green (2005) yanlış okuması, tek ve katı hedef, kişisel/kariyer bilgisi ve dış yapay zekâ istem şablonu bulundu.

@@ -578,7 +578,7 @@ export function isCiz(kok, baglam, seciliId) {
             <h1 class="sayfa-baslik">Diplomatik Dil Dönüştürücü</h1>
             <p class="alt-yazi">Türkçeden doğrudan çevirince sert veya kaba duyulabilen cümleleri, küresel iş ortamında güven veren diplomatik İngilizceye çevir.</p>
           </div>
-          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+          <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">
@@ -743,7 +743,7 @@ export function isCiz(kok, baglam, seciliId) {
             <h1 class="sayfa-baslik">İş Terimleri, Deyimler &amp; Kısaltmalar</h1>
             <p class="alt-yazi">Uluslararası toplantılarda, Slack kanallarında ve kurumsal e-postalarda her gün karşına çıkacak 36 temel ifade.</p>
           </div>
-          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+          <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">
@@ -1248,7 +1248,7 @@ function isSenaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
           <h2>İş Yerinde Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
           <p class="kucuk-yazi" style="margin:3px 0 0">Tek tıkla dinle veya <strong>Kelime Kartları</strong> destene ekle/çıkar.</p>
         </div>
-        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+        <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
       </div>
       <div class="gunluk-kalip-liste">
         ${senaryo.kaliplar

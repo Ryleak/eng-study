@@ -164,15 +164,11 @@ export function yazmaCiz(kok, baglam, seciliId) {
   const govde = document.createElement('div');
   govde.className = 'sutun-yigin';
 
-  const haftaKart = document.createElement('section');
-  haftaKart.className = 'kart';
-
   if (altSekme) {
     geriSerit(kok, '#yazma', 'Yazma stüdyosu');
     kok.appendChild(govde);
   } else {
     kok.appendChild(oneriKart);
-    kok.appendChild(haftaKart);
   }
 
   function ciz() {
@@ -183,9 +179,9 @@ export function yazmaCiz(kok, baglam, seciliId) {
         <div class="kart-baslik">
           <div>
             <div class="gorev-meta" style="margin:0 0 8px">
-              <span class="hap mavi">✨ Sistemin Bugünkü Önerisi</span>
+              <span class="hap mavi">Bugün için öneri</span>
               <span class="hap">${kacir(onerilen.seviye)}</span>
-              <span class="hap">${onerilen.hafta ? `Hafta ${String(onerilen.hafta).padStart(2, '0')} Görevi` : kacir(onerilen.tur)}</span>
+              <span class="hap">${onerilen.hafta ? `Hafta ${onerilen.hafta} Görevi` : kacir(onerilen.tur)}</span>
               <span class="hap">${onerilen.kelimeMin}–${onerilen.kelimeMax} kelime</span>
             </div>
             <h1 class="sayfa-baslik">${kacir(onerilen.trBaslik)}</h1>
@@ -205,24 +201,11 @@ export function yazmaCiz(kok, baglam, seciliId) {
 
     if (!altSekme) {
       const set = haftaninSeti(aktifHaftaNo);
-      haftaKart.hidden = !set.konular.length;
-      haftaKart.innerHTML = `
-        <div class="kart-baslik">
-          <div>
-            <h2 style="margin:0">Bu haftanın ek yazıları</h2>
-            <p class="alt-yazi" style="margin:4px 0 0">Hafta ${aktifHaftaNo} · <strong>${kacir(set.seviye)}</strong> seviyesi. İsteğe bağlı: haftalık görevin bittiyse birini seç.</p>
-          </div>
-        </div>
-        <div class="yol-izgara" style="margin-top:12px"></div>
-        <div class="satir-btn" style="margin-top:12px">
-          <a class="btn ince" href="#yazma/hafta-${aktifHaftaNo}">Haftanın cümle alıştırmaları (${set.birlestirme.length + set.gelistirme.length}) →</a>
-        </div>
-      `;
-      for (const konu of set.konular) haftaKart.querySelector('.yol-izgara').appendChild(konuKarti(konu, y));
       kok.querySelector('.giris')?.remove();
       girisEkrani(kok, {
         baslik: 'Ne yapmak istiyorsun?',
         kartlar: [
+          ...(set.konular.length ? [{ href: `#yazma/hafta-${aktifHaftaNo}`, ikon: '🗓️', ad: 'Bu haftanın ek yazıları', alt: `İsteğe bağlı: ${set.konular.length} konu ve ${set.birlestirme.length + set.gelistirme.length} cümle alıştırması`, rozet: `Hafta ${aktifHaftaNo} · ${set.seviye}`, oneri: true }] : []),
           { href: '#yazma/konular', ikon: '✍️', ad: 'Konu seç ve yaz', alt: 'Haftalık ve ek konular', rozet: `${kayitlar.length} / ${tumKonular.length} yazıldı` },
           { href: '#yazma/atolye', ikon: '🔗', ad: 'Cümle birleştirme', alt: 'Bağlaçlar ve cümle yükseltme' },
           { href: '#yazma/rehber', ikon: '📚', ad: 'Yazma rehberi', alt: 'Paragraf ve essay yapısı' },
@@ -255,7 +238,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
     a.className = `yol-kart${ikiTur ? ' simdi' : ''}`;
     a.innerHTML = `
       <div class="yol-ust">
-        <span class="yol-no">${konu.hafta ? `Hafta ${String(konu.hafta).padStart(2, '0')}` : kacir(konu.seviye)}</span>
+        <span class="yol-no">${konu.hafta ? `Hafta ${konu.hafta}` : kacir(konu.seviye)}</span>
         <span class="kucuk-yazi">${kacir(konu.seviye)} · ${kacir(konu.tur)}</span>
       </div>
       <div class="yol-baslik">${ikiTur ? '✅ ' : ks > 0 ? '📝 ' : ''}${kacir(konu.trBaslik)}</div>
@@ -496,7 +479,7 @@ export function yazmaCiz(kok, baglam, seciliId) {
         kutu.innerHTML = `
           <div class="satir-btn" style="justify-content:space-between;margin-bottom:8px">
             <div class="satir-btn" style="gap:6px">
-              <span class="hap">${item.hafta ? `Hafta ${String(item.hafta).padStart(2, '0')}` : kacir(item.seviye)}</span>
+              <span class="hap">${item.hafta ? `Hafta ${item.hafta}` : kacir(item.seviye)}</span>
               <span class="hap mavi">Hedef: ${kacir(item.hedef)}</span>
               ${hedefVar && !ciftHata ? '<span class="hap ok">✓ Hedef bağlaç kullanıldı</span>' : ''}
               ${ciftHata ? '<span class="hap err">⚠️ Although + but birlikte olmaz!</span>' : ''}
@@ -954,7 +937,7 @@ function editorCiz(kok, baglam, konu) {
   ust.innerHTML = `
     <a href="#yazma/konular" class="btn ince">← Konu listesi</a>
     <div class="satir-btn">
-      ${konu.hafta ? `<a href="#hafta/${konu.hafta}" class="btn ince">Hafta ${String(konu.hafta).padStart(2, '0')}’ye git</a>` : ''}
+      ${konu.hafta ? `<a href="#hafta/${konu.hafta}" class="btn ince">Hafta ${konu.hafta}’ye git</a>` : ''}
     </div>
   `;
   kok.appendChild(ust);
@@ -994,7 +977,7 @@ function editorCiz(kok, baglam, konu) {
           <div>
             <div class="gorev-meta" style="margin:0 0 8px">
               <span class="hap mavi">${kacir(konu.seviye)}</span>
-              <span class="hap">${konu.hafta ? `Hafta ${String(konu.hafta).padStart(2, '0')}` : kacir(konu.tur)}</span>
+              <span class="hap">${konu.hafta ? `Hafta ${konu.hafta}` : kacir(konu.tur)}</span>
               <span class="hap">Hedef: ${konu.kelimeMin}–${konu.kelimeMax} kelime</span>
             </div>
             <h1 class="sayfa-baslik">${kacir(konu.trBaslik)}</h1>

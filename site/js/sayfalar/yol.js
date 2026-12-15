@@ -180,7 +180,7 @@ export function yolCiz(kok, baglam) {
       a.innerHTML = `
         <div class="yol-ust">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-            <span class="yol-no">Hafta ${String(p).padStart(2, '0')}</span>
+            <span class="yol-no">Hafta ${Number(p)}</span>
             ${durumRozet}
           </div>
           <span class="kucuk-yazi">${tarihGoster(s.gunler[0])} – ${tarihGoster(s.gunler[6])}</span>

@@ -21,16 +21,23 @@ export const KIM_SECENEKLERI = [
   { id: 'ilkokul', ad: 'İlkokul öğrencisi (7–10 yaş)', alt: 'Şarkı, oyun ve resimli kartlarla, gramer terimi olmadan', harita: 'ilkokul-6ay' },
 ];
 export const HEDEF_SECENEKLERI = [
-  { id: 'ielts', ad: 'IELTS Academic hazırlanıyorum (hedef 7.5)', alt: '8 ay · 35 hafta · Gramer ve kelime dahil, IELTS odaklı program', harita: 'ielts-academic' },
-  { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1–A2 · 6 ayda bağımsız B2', harita: 'a1-b2' },
+  { id: 'ielts', grup: 'amac', ad: 'IELTS Academic hazırlanıyorum (hedef 7.5)', alt: '8 ay · 35 hafta · Gramer ve kelime dahil, IELTS odaklı program', harita: 'ielts-academic' },
+  { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1’den başlar · 6 ay, hedef B2', harita: 'a1-b2' },
   { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
   { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
   { id: 'b1-yil', ad: 'Orta seviyedeyim, bir yılda C1 hedefliyorum', alt: 'B1 · 48 hafta, haftada 1–2 gramer konusu', harita: 'b1-c1-12ay' },
   { id: 'b2', ad: 'İleri seviyedeyim, ustalaşmak istiyorum', alt: 'B2+ · retorik, üslup, C1–C2', harita: 'b2-c2' },
-  { id: 'is', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
-  { id: 'konusma', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
+  { id: 'is', grup: 'amac', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
+  { id: 'konusma', grup: 'amac', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
   { id: 'bilmiyorum', ad: 'Seviyemi bilmiyorum', alt: 'Rahat tempolu programla başla; Hafta 0’daki EF SET sonucuna göre istersen değiştir', harita: 'a2-b1' },
 ];
+
+/** Programın yaklaşık toplam çalışma saati: günlük tempo ortası × haftada 6 gün. */
+export function programSaati(h) {
+  const m = /(\d+)\s*[–-]\s*(\d+)\s*dk/.exec(h?.gunlukTempo || '');
+  if (!m || !h.haftaSayisi) return 0;
+  return Math.round(((Number(m[1]) + Number(m[2])) / 2) * 6 * h.haftaSayisi / 60 / 5) * 5;
+}
 
 export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
   const { haritalarVeri, basePlan, durum, durumDegistir, bildir } = baglam;
@@ -49,6 +56,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
   let kim = null;
   let hedef = null;
   let tumuAcik = false;
+  let ayarAcik = false;
 
   function haritaSec(id) {
     const h = haritaBul(haritalarVeri, id);
@@ -70,6 +78,18 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
     </div>`;
   }
 
+  const tarihYaz = (t) => {
+    const [y, a, g] = t.split('-').map(Number);
+    return new Date(y, a - 1, g).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' });
+  };
+
+  // Dürüst beklenti: program saatini Cambridge'in seviye başına ~200 saat ölçüsüyle yan yana koyar.
+  function sureNotu(h) {
+    const saat = h.kategori === 'ogrenci' || h.cocukModu || h.ozelMod ? 0 : programSaati(h);
+    if (!saat) return '';
+    return `<p class="kucuk-yazi" style="margin:4px 0 0">Toplam yaklaşık <strong>${saat} saat</strong> çalışma. Cambridge’in kaba ölçüsüne göre bir seviye çoğu kişide ~200 saat sürer; hedef seviyeye varman başlangıcına ve ne kadar çalıştığına bağlı.</p>`;
+  }
+
   function ciz() {
     const seciliMeta = haritaBul(haritalarVeri, seciliId) || tumHaritalar[0];
     const filtreli = aktifKategori === 'tumu'
@@ -84,26 +104,45 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
     hero.innerHTML = `
       <div class="kart-baslik">
         <div>
-          <span class="hap mavi">${ilkAcilis ? 'Hoş geldin · İlk Kurulum' : 'Yol Haritası Değiştir'} · Adım ${adim}/3</span>
-          <h1 class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</h1>
-          <p class="alt-yazi">${adim === 3
-            ? 'Seçtiğin harita ayarlarına kaydedilir; <strong>Bugün</strong>, <strong>Haftalar</strong>, <strong>Yol Haritası</strong>, gramer dersleri ve ölçümler bu haritaya göre şekillenir. İstediğin zaman değiştirebilirsin; eski haritandaki ilerlemen silinmez.'
-            : `Birkaç soruyla sana uygun programı önerelim. Sonunda istersen ${tumHaritalar.length} programın hepsine de bakabilirsin.`}</p>
+          <span class="hap mavi">${ilkAcilis ? 'Kurulum' : 'Program değiştir'} · Adım ${adim}/3</span>
+          <${ilkAcilis && adim === 1 ? 'h2' : 'h1'} class="sayfa-baslik" style="margin-top:8px">${adim === 1 ? 'Kimin için çalışacaksın?' : adim === 2 ? 'Hedefin ve seviyen ne?' : (kim || hedef ? 'Sana önerilen program' : 'Programını seç')}</${ilkAcilis && adim === 1 ? 'h2' : 'h1'}>
+          ${adim === 3
+            ? '<p class="alt-yazi">Günlük görevler, haftalar, gramer konuları ve ölçümler bu programa göre gelir. İstediğin zaman değiştirebilirsin; eski programındaki ilerlemen silinmez.</p>'
+            : ''}
         </div>
         ${!ilkAcilis ? '<a href="#yol" class="btn ince">← Vazgeç</a>' : ''}
       </div>
       <div class="cubuk-sar" style="margin-top:14px"><div class="cubuk-ic" style="width:${Math.round((adim / 3) * 100)}%"></div></div>
     `;
+    if (ilkAcilis && adim === 1) {
+      const tanitim = document.createElement('section');
+      tanitim.className = 'karsilama';
+      tanitim.innerHTML = `
+        <h1 class="sayfa-baslik">Her gün ne çalışacağını bil</h1>
+        <p class="alt-yazi">Ulter, İngilizceyi bir programla çalıştırır: okuma, dinleme, yazma, konuşma, gramer ve kelime tek yerde.</p>
+        <ol class="karsilama-adim">
+          <li><strong>Programını seç</strong><span>2 soru, 1 dakika</span></li>
+          <li><strong>Bugün sayfasını aç</strong><span>Sıradaki görev hazır</span></li>
+          <li><strong>Yap ve işaretle</strong><span>Kaçan günü site toparlar</span></li>
+        </ol>
+        <p class="kucuk-yazi" style="margin:0">Ücretsiz, üyelik yok. Kayıtların yalnız bu tarayıcıda durur.</p>
+      `;
+      kok.appendChild(tanitim);
+    }
     kok.appendChild(hero);
 
     if (adim === 1 || adim === 2) {
       const soru = document.createElement('section');
       soru.className = 'kart';
       soru.innerHTML = `
-        ${adim === 1 ? secenekHtml(KIM_SECENEKLERI, kim, 'kim') : secenekHtml(HEDEF_SECENEKLERI, hedef, 'hedef')}
+        ${adim === 1 ? secenekHtml(KIM_SECENEKLERI, kim, 'kim') : `
+          <div class="bolum-baslik" style="margin-top:0">Seviyene göre</div>
+          ${secenekHtml(HEDEF_SECENEKLERI.filter((o) => !o.grup), hedef, 'hedef')}
+          <div class="bolum-baslik" style="margin-top:18px">Özel bir amacın varsa</div>
+          ${secenekHtml(HEDEF_SECENEKLERI.filter((o) => o.grup), hedef, 'hedef')}`}
         <div class="satir-btn" style="margin-top:16px;justify-content:space-between">
           ${adim === 2 ? '<button type="button" class="btn ince" id="sihirbaz-geri">← Geri</button>' : '<span></span>'}
-          <button type="button" class="btn ince" id="sihirbaz-atla">Soruları atla, tüm programları göster</button>
+          <button type="button" class="btn ince" id="sihirbaz-atla">Soruları atla, ${tumHaritalar.length} programın hepsini göster</button>
         </div>
       `;
       soru.querySelectorAll('[data-kim]').forEach((b) => b.addEventListener('click', () => {
@@ -199,13 +238,16 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         <div>
           <span class="hap ok">${adim === 3 && (kim || hedef) ? 'Cevaplarına göre öneri' : 'Seçili Program'}</span>
           <h2 style="margin-top:6px">${kacir(seciliMeta.ad)} (${kacir(seciliMeta.seviyeAraligi)} · ${kacir(seciliMeta.sureEtiket)})</h2>
-          <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(seciliMeta.hedefKitle || seciliMeta.ozet)}${sablonBilgi ? ` · <strong>${kacir(sablonBilgi.ad)}</strong>` : ''}</p>
+          <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(seciliMeta.hedefKitle || seciliMeta.ozet)}${sablonBilgi ? ` · <strong>Haftada ${(sablonBilgi.gorevler || basePlan.gorevler).length} görev</strong>` : ''}</p>
           <p class="kucuk-yazi" style="margin:4px 0 0">⏱ ${kacir(seciliMeta.gunlukTempo)}</p>
+          ${sureNotu(seciliMeta)}
           ${seciliMeta.oneCikanlar?.length ? `<ul class="harita-kart-liste" style="margin-top:8px">${seciliMeta.oneCikanlar.map((m) => `<li>${kacir(m)}</li>`).join('')}</ul>` : ''}
         </div>
         <button type="button" class="btn ince" id="sihirbaz-bastan">↺ Soruları baştan cevapla</button>
       </div>
 
+      <details class="gramer-detay kurulum-ayar"${ayarAcik ? ' open' : ''}>
+        <summary>Başlangıç: ${kacir(tarihYaz(basTarih))}${seciliMeta.gramerSifirdanDestek ? ` · Gramer: ${gramerSifirdan ? 'A1’den' : 'seviyenden'}` : ''} <span class="kucuk-yazi">(değiştir)</span></summary>
       <div class="kayit-izgara">
         ${seciliMeta.gramerSifirdanDestek ? `
           <div class="alan">
@@ -237,20 +279,18 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         `}
 
         <div class="alan">
-          <label for="kurulum-tarih">Hafta 0 başlangıç tarihi (Pazartesi önerilir)</label>
+          <label for="kurulum-tarih">Başlangıç tarihi (Pazartesi önerilir)</label>
           <input id="kurulum-tarih" type="date" value="${kacir(basTarih)}">
           <div class="kucuk-yazi" id="kurulum-tarih-not">
             ${haftaGunu(basTarih) === 1 ? 'Harika, seçilen gün bir Pazartesi.' : `Not: Seçtiğin tarih Pazartesi değil (${basePlan.gunAdlari[haftaGunu(basTarih)]}). Yine de kaydedebilirsin.`}
           </div>
         </div>
       </div>
+      </details>
 
-      <div class="satir-btn" style="margin-top:18px;justify-content:space-between;flex-wrap:wrap;gap:10px">
-        <div class="kucuk-yazi">
-          Seçimin tarayıcına kaydedilir; <strong>Ayarlar</strong>’dan dilediğin zaman değiştirebilirsin.
-        </div>
+      <div class="satir-btn" style="margin-top:18px;justify-content:flex-end;flex-wrap:wrap;gap:10px">
         <button type="button" class="btn birincil" id="kurulum-kaydet" style="padding:12px 22px;font-size:15px">
-          ${ilkAcilis ? 'Yol Haritasını Kaydet ve Başla →' : 'Bu Yol Haritasına Geç →'}
+          ${ilkAcilis ? 'Bu programla başla →' : 'Bu programa geç →'}
         </button>
       </div>
     `;
@@ -258,6 +298,8 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
     kok.appendChild(tumu);
 
     // Olay dinleyicileri
+    const ayarKutu = altKart.querySelector('.kurulum-ayar');
+    ayarKutu.addEventListener('toggle', () => { ayarAcik = ayarKutu.open; });
     altKart.querySelector('#sihirbaz-bastan').addEventListener('click', () => {
       adim = 1;
       kim = null;

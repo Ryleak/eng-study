@@ -3202,3 +3202,32 @@ details.yol-modul > .yol-izgara { margin-top: 12px; }
   border-radius: 50%; background: var(--accent); color: #fff;
   font-size: 12px; font-weight: 700;
 }
+
+/* ==================== Sadeleştirme: ilk kullanım ve giriş ekranları ==================== */
+[hidden] { display: none !important; }
+a.giris-kart:hover, a.yol-kart:hover, a.modul-hub-kart:hover, a.btn:hover, a.hap:hover, a.hafta-hap:hover, a.nav-oge:hover { text-decoration: none; }
+.giris-kart.oneri { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); background: var(--accent-soft); }
+.giris-kart.oneri:hover { border-color: var(--accent); background: var(--accent-soft); }
+@media (min-width: 720px) { .giris-kart.oneri { grid-column: 1 / -1; } }
+@media (max-width: 719px) {
+  .giris-izgara { gap: 8px; }
+  .giris-kart { padding: 13px 14px; min-height: 72px; }
+  .giris-kart .giris-metin { gap: 3px; }
+}
+
+/* İlk kurulum: seçim bitene kadar alt menü ve hafta rozeti dikkat dağıtmaz */
+.ilk-kurulum .alt-bar, .ilk-kurulum #ust-hafta-hap { display: none; }
+.karsilama { display: flex; flex-direction: column; gap: 14px; padding: 6px 4px 4px; }
+.karsilama .sayfa-baslik { font-size: clamp(26px, 5vw, 34px); }
+.karsilama .alt-yazi { margin: 0; font-size: 16px; }
+.karsilama-adim { list-style: none; counter-reset: adim; margin: 0; padding: 0; display: grid; gap: 10px; }
+.karsilama-adim li { counter-increment: adim; display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; align-items: center; }
+.karsilama-adim li::before { content: counter(adim); grid-row: span 2; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--accent-soft); color: var(--accent-2); font-weight: 800; }
+.karsilama-adim span { color: var(--ink-2); font-size: 14px; line-height: 1.5; }
+@media (min-width: 720px) { .karsilama-adim { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.kurulum-ayar > summary { color: var(--ink); }
+.bugun-serit .gk-nokta { text-align: center; line-height: 1.35; }
+@media (max-width: 719px) { .menu-izgara { gap: 8px; } .menu-kart { padding: 13px 14px; min-height: 0; } }
+@media (max-width: 480px) {
+  .bugun-serit .gun-kutu .gk-nokta { font-size: 10.5px; letter-spacing: -0.02em; }
+}

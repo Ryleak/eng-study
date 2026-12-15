@@ -371,7 +371,7 @@ export function phrasalCiz(kok, baglam, param) {
             <h1 class="sayfa-baslik">Phrasal Verbs & Günlük Kalıplar</h1>
             <p class="alt-yazi">Ana dili İngilizce olanların günlük konuşmada en sık kullandığı fiil kalıpları. <strong>+ Kart</strong> ile eklediklerin <strong>Kelime Kartları</strong> destene gider; istediğini aynı düğmeden tekrar kaldırabilirsin.</p>
           </div>
-          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+          <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
         </div>
 
         <div class="alan" style="margin-bottom:10px">
@@ -587,7 +587,7 @@ export function phrasalCiz(kok, baglam, param) {
             <h1 class="sayfa-baslik">Eşdizimler & Günlük Deyimler</h1>
             <p class="alt-yazi">Türkçeden birebir çevirince hata yapılan <strong>make / do / take / catch</strong> eşdizimleri ve doğal konuşma deyimleri.</p>
           </div>
-          <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+          <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
         </div>
         <div class="kayit-izgara" style="margin-bottom:12px">
           <div class="alan">

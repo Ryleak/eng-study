@@ -6,13 +6,12 @@
 //   - dy (True / False / Not Given)
 //   - coktan (Ana fikir & çıkarım)
 
-import { girisEkrani, geriSerit } from '../lib/ekran.js';
+import { girisEkrani, geriSerit, buHaftaNo } from '../lib/ekran.js';
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { haftaOkumaSeti } from '../lib/okumaHafta.js';
-import { konum } from '../lib/takvim.js';
 
 function kelimeSay(paragraflar) {
   return paragraflar.join(' ').trim().split(/\s+/).filter(Boolean).length;
@@ -153,13 +152,13 @@ export function okumaCiz(kok, baglam, seciliId) {
     const sayi = (l) => `${l.filter((p) => durum.okuma?.[p.id]).length} / ${l.length} okundu`;
     girisEkrani(kok, {
       baslik: 'Okuma parçaları',
-      aciklama: 'Seviyeni seç.',
+      aciklama: 'Bu haftanın parçalarından başla ya da seviyeni seç.',
       kartlar: [
+        { href: `#okuma/hafta-${buHaftaNo(baglam)}`, ikon: '🗓️', ad: 'Bu haftanın parçaları', alt: 'Programının seviyesine göre seçilmiş 3 parça', rozet: `Hafta ${buHaftaNo(baglam)}`, oneri: true },
         ...Object.entries(SEVIYELER).map(([s, alt]) => ({ href: `#okuma/${s}`, ikon: '📖', ad: s, alt, rozet: sayi(parcalar.filter((p) => p.seviye === s)) })),
         { href: '#okuma/hepsi', ikon: '🔎', ad: 'Tümünde ara', alt: 'Bütün seviyeler, konu araması, dinle-yaz', rozet: sayi(parcalar) },
       ],
     });
-    haftaKarti(kok, baglam);
     ekKaynaklar(kok);
     return;
   }
@@ -330,12 +329,6 @@ function haftaBolumu(kok, baglam, no, etiket) {
 }
 
 /** Giriş ekranı kartı: içinde bulunulan hafta (hazırlık haftasında 1., program bitince son hafta). */
-function haftaKarti(kok, baglam) {
-  const k = konum(baglam.plan, baglam.bugunTarih(), baglam.durum.ayar);
-  const no = k.durum === 'bitti' ? baglam.plan.pilot.sonHafta : Math.max(1, k.planHaftasi);
-  haftaBolumu(kok, baglam, no, 'h2');
-}
-
 /** #okuma/hafta-N ekranı. */
 function haftaSayfasi(kok, baglam, no) {
   geriSerit(kok, '#okuma', 'Okuma parçaları');
@@ -592,7 +585,7 @@ function okuyucuCiz(kok, baglam, parca) {
           <h2>Metnin anahtar kelimeleri</h2>
           <p class="kucuk-yazi" style="margin:3px 0 0">Bilmediğin kelimeyi tek tıkla <strong>Kelime Kartları</strong> destene ekleyebilir veya çıkarabilirsin.</p>
         </div>
-        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+        <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
       </div>
       <div class="okuma-kelime-izgara">
         ${parca.kelimeler.map((w) => {

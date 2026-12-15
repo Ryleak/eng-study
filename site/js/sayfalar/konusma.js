@@ -8,7 +8,7 @@
 
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
-import { girisEkrani, geriSerit } from '../lib/ekran.js';
+import { girisEkrani, geriSerit, buHaftaNo } from '../lib/ekran.js';
 import { kartOlustur } from '../lib/srs.js';
 import { sayfalamaOlustur, srsKartKaldir } from '../lib/sayfalama.js';
 import { konum } from '../lib/takvim.js';
@@ -527,6 +527,15 @@ export function konusmaHaftaKarti(kok, baglam, haftaNo = null, etiket = 'h2') {
   kok.appendChild(bolum);
 }
 
+/** Haftalık sete giden giriş kartı (Konuşma stüdyosu ve Rastgele konu). */
+export function haftaKonusmaGirisi(baglam) {
+  return {
+    href: `#konusma/hafta-${buHaftaNo(baglam)}`, ikon: '🗓️', ad: 'Bu haftanın seti', oneri: true,
+    alt: 'Programına göre seçildi: dinle-tekrar et, telaffuz, doğaçlama ve 4/3/2',
+    rozet: `Hafta ${buHaftaNo(baglam)}`,
+  };
+}
+
 export function konusmaCiz(kok, baglam, param, altParam = null) {
   tumArkaPlaniDurdur(false);
   if (/^hafta-\d+$/.test(param || '')) {
@@ -547,13 +556,12 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
     };
     girisEkrani(kok, {
       baslik: 'Konuşma stüdyosu',
-      aciklama: 'Bir bölüm seç. Nereden başlayacağını bilmiyorsan ilkinden başla.',
-      kartlar: SEKMELER.map((s) => {
+      aciklama: 'Nereden başlayacağını bilmiyorsan bu haftanın setini aç.',
+      kartlar: [haftaKonusmaGirisi(baglam), ...SEKMELER.map((s) => {
         const [ikon, ...ad] = s.ad.split(' ');
         return { href: `#konusma/${s.id}`, ikon, ad: ad.join(' '), alt: s.kisa, rozet: rozetler[s.id] };
-      }),
+      })],
     });
-    konusmaHaftaKarti(kok, baglam);
     return;
   }
   const aktifSekme = param;
@@ -1163,7 +1171,7 @@ export function konusmaCiz(kok, baglam, param, altParam = null) {
             <h3>Bu Parçadan Hemen Kullanacağın Kalıplar</h3>
             <p class="kucuk-yazi" style="margin:3px 0 0">Konuşmada otomatikleşmesini istediğin kalıpları tek tıkla <strong>Kelime Kartları (#kartlar)</strong> destene at.</p>
           </div>
-          <a href="#kartlar" class="btn ince">🗂 Kartlarıma Git →</a>
+          <a href="#kartlar" class="btn ince">🗂️ Kartlarıma Git →</a>
         </div>
         <div class="gunluk-kalip-liste">
           ${kaliplar

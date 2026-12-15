@@ -70,7 +70,7 @@ export function kartlarCiz(kok, baglam, param = null) {
       <p class="kucuk-yazi" style="margin:4px 0 0">Akademik kolokasyonların (Qian derinlik kuralı) ve kişisel hata defterin (ART, EDAT, L-PHON, R-NGF, MCPF, REP, SMIR) burada 1–6 gün aralıklı tekrarlanır.</p>
     `
     : `
-      <h1 class="sayfa-baslik" style="margin:0">🗂 Kelime Kartları</h1>
+      <h1 class="sayfa-baslik" style="margin:0">🗂️ Kelime Kartları</h1>
       <p class="kucuk-yazi" style="margin:4px 0 0">Okuma, Phrasal Verbs, Günlük Konuşma ve İş İngilizcesi sayfalarından <strong>+ Kart</strong> ile eklediğin tüm kartlar burada toplanır ve unutmak üzereyken karşına çıkar.</p>
     `;
   const kpi = document.createElement('section');

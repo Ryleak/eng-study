@@ -21,8 +21,8 @@ export function dahaCiz(kok, baglam) {
       <p class="alt-yazi">IELTS Academic çalışma alanları ile gramer, yazma, konuşma ve okuma modüllerine tek tıkla geç.</p>
     `
     : `
-      <h1 class="sayfa-baslik">Tüm Modüller ve Araçlar</h1>
-      <p class="alt-yazi">Çalışma alanlarına ve yardımcı araçlara buradan tek tıkla ulaşabilirsin.</p>
+      <h1 class="sayfa-baslik">Tüm bölümler</h1>
+      <p class="alt-yazi">Programındaki görevler Bugün sayfasında. Canın başka bir şey çalışmak isterse buradan seç.</p>
     `;
   kok.appendChild(bas);
 
@@ -72,24 +72,32 @@ export function dahaCiz(kok, baglam) {
     return;
   }
 
-  const calisma = [
-    ['#konusma', '🎙️ Konuşma Stüdyosu (4 Modül)', 'Gölgeleme (Shadowing) (4 adım & A/B ses kıyası), Refleks & Sözlü Çeviri sprinti, Türkçeye özel 10 Telaffuz grubu ve 4/3/2 Akıcılık analizi.'],
-    ['#gunluk', '💬 Günlük Konuşma & Gerçek Hayat', '67 senaryo, A1–C2: alışveriş, sağlık, banka ve resmî işler, teknik destek, ev ve komşuluk, iş yeri, seyahat ve sosyal durumlar — anlık kalıp arama ve sesli rol yapma.'],
-    ['#is', '💼 İş İngilizcesi (Business English)', 'Toplantı yönetimi, sunum, mülakat (STAR), pazarlık, 12 canlı e-posta/Slack şablonu, diplomatik dil dönüştürücü ve 36 iş terimi.'],
-    ['#phrasal', '⚡ Phrasal Verbs & Günlük Kalıplar', 'A1–C2 arası seviyeli phrasal verb, eşdizim ve deyimler; Türkçe tuzak uyarıları, tek tık SRS kart ve pratik quizi.'],
-    ['#yazma', '✍️ Yazma Stüdyosu', 'Haftalık yazılar, sistemin konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma turu.'],
-    ['#konu', '🎲 Rastgele Konu & Doğaçlama', 'Rastgele konu çek, 30 sn düşün; ister 1-2-2 / 4-3-2 zamanlayıcıyla konuş ister 5 dk hızlı paragraf yaz.'],
-    ['#okuma', '📖 Okuma Parçaları (A1–C2)', '231 özgün seviyelendirilmiş metin, sesli dinleme (TTS), hız ölçer (WPM) ve 4 tip anlama sorusu.'],
-    ['#kartlar', '🗂 Kelime Kartları', 'Unutmak üzere olduğun kelimeleri otomatik hatırlatan akıllı kartlar ve A1–C2 seviye havuzu.'],
-    ['#gramer', '📘 Gramer (A1–C2)', '82 konu: sade Türkçe mantık, tablolar, sık yapılan Türkçe hataları ve karışık testler.'],
-    ['#tarama', '📋 Başlangıç Kelime Taraması', 'En sık 1.200 İngilizce kelimeden hangilerini zaten bildiğini ölç; bilmediklerini karta çevir.'],
-  ];
-
-  const araclar = [
-    ['#kaynaklar', '🎬 Dizi ve Video Kaynakları', 'Hangi hafta hangi The Good Place bölümü ve hangi ücretsiz VOA konuşma dersi izlenecek.'],
-    ['#rehber', '🧭 Nasıl Çalışılır? & Sözlük', 'Günlük düzen, bir gün kaçırırsan ne yapacağın ve terimlerin sade Türkçe açıklamaları.'],
-    ['#ilerleme', '📈 İlerleme ve Ölçümler', 'Tüm modüllerdeki canlı istatistiklerin ve 0 / 6 / 12. hafta seviye kıyaslama tablon.'],
-    ['#ayarlar', '⚙️ Ayarlar ve Yedek', 'Başlangıç tarihi, açık/koyu tema, yedek indir/yükle ve isteğe bağlı bulut eşitleme.'],
+  const bolumler = [
+    ['Konuş', [
+      ['#konusma', '🎙️ Konuşma stüdyosu', 'Gölgeleme (Shadowing, 4 adım ve ses kıyası), refleks ve sözlü çeviri, Türkçe konuşanlara özel telaffuz, 4/3/2 akıcılık ve konuşma analizi.'],
+      ['#gunluk', '💬 Günlük konuşma', '67 senaryo, A1–C2: alışveriş, sağlık, banka ve resmî işler, teknik destek, komşuluk, iş yeri, seyahat. Kalıp ara, sesli rol yap.'],
+      ['#is', '💼 İş İngilizcesi', 'Toplantı, sunum, mülakat (STAR), pazarlık; 12 e-posta/mesaj şablonu, diplomatik dil ve 36 iş terimi.'],
+      ['#konu', '🎲 Rastgele konu', 'Konu çek, 30 sn düşün; zamanlayıcıyla konuş (1-2-2 / 4-3-2) ya da 5 dk hızlı paragraf yaz.'],
+    ]],
+    ['Yaz', [
+      ['#yazma', '✍️ Yazma stüdyosu', 'Haftalık yazılar, konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma.'],
+    ]],
+    ['Oku ve dinle', [
+      ['#okuma', '📖 Okuma parçaları', '231 özgün metin, A1–C2; sesli dinleme, okuma hızı ölçümü ve 4 tip anlama sorusu.'],
+      ['#kaynaklar', '🎬 Dizi ve video kaynakları', 'Hangi hafta hangi dizi bölümü ve hangi ücretsiz VOA konuşma dersi izlenecek.'],
+    ]],
+    ['Kelime ve gramer', [
+      ['#kartlar', '🗂️ Kelime kartları', 'Unutmak üzere olduğun kelimeleri hatırlatan kartlar, A1–C2 kelime havuzu ve hata defterin.'],
+      ['#phrasal', '⚡ Phrasal verbs ve kalıplar', 'A1–C2 phrasal verb, eşdizim ve deyimler; Türkçe tuzak uyarıları, tek dokunuşla kart ve kısa test.'],
+      ['#gramer', '📘 Gramer', '82 konu, A1–C2: sade Türkçe mantık, tablolar, sık yapılan hatalar ve testler.'],
+      ['#tarama', '📋 Kelime taraması', 'En sık 1.200 İngilizce kelimeden hangilerini bildiğini ölç; bilmediklerini karta çevir.'],
+    ]],
+    ['Takip ve yardım', [
+      ['#rehber', '🧭 Nasıl çalışılır?', 'Günlük düzen, bir gün kaçırırsan ne yapacağın ve terimlerin sade Türkçe açıklaması.'],
+      ['#ilerleme', '📈 İlerleme ve ölçümler', 'Bütün bölümlerdeki çalışman ve program başı, ortası, sonu seviye karşılaştırması.'],
+      ['#secim', '🔁 Programı değiştir', 'Başka bir programa geç; bu programdaki ilerlemen silinmez.'],
+      ['#ayarlar', '⚙️ Ayarlar ve yedek', 'Başlangıç tarihi, açık/koyu tema, yedek indir/yükle ve isteğe bağlı bulut eşitleme.'],
+    ]],
   ];
 
   const bolumEkle = (baslik, ogeler) => {
@@ -110,8 +118,7 @@ export function dahaCiz(kok, baglam) {
     kok.appendChild(iz);
   };
 
-  bolumEkle('Çalışma Modülleri', calisma);
-  bolumEkle('Yardımcı Araçlar', araclar);
+  for (const [baslik, ogeler] of bolumler) bolumEkle(baslik, ogeler);
 }
 
 // ---- 1. Etkileşimli NGSL Kelime Taraması (yazarak cevaplama + hızlı Enter akışı) ----
@@ -629,7 +636,7 @@ export function kaynaklarCiz(kok, baglam, param) {
             [alan]: inp.value.trim(),
           };
         }, false);
-        bildir(`Hafta ${String(no).padStart(2, '0')} dizi planı güncellendi`);
+        bildir(`Hafta ${no} dizi planı güncellendi`);
         tabloCiz();
       });
     });
@@ -773,8 +780,18 @@ export function rehberCiz(kok, baglam) {
   const nasil = document.createElement('section');
   nasil.className = 'kart';
   nasil.innerHTML = `
-    <h1 class="sayfa-baslik">🧭 Nasıl Çalışılır?</h1>
-    <p class="alt-yazi">Ulter, sadece kelime ezberletmek yerine <strong>okuma, dinleme, yazma ve konuşmayı</strong> birlikte geliştirir. Sistemin tüm mantığı aşağıdaki 4 basit kurala dayanır:</p>
+    <h1 class="sayfa-baslik">Nasıl çalışılır?</h1>
+    <p class="alt-yazi">Ulter, sadece kelime ezberletmek yerine <strong>okuma, dinleme, yazma ve konuşmayı</strong> birlikte geliştirir. Ücretsizdir, üyelik istemez; kayıtların kendi tarayıcında durur.</p>
+
+    <h2 style="margin-top:18px">İlk günün: 3 adım</h2>
+    <ol class="gorev-adimlar">
+      <li><strong>Bugün</strong> sayfasını aç. En üstteki görev sıradaki işindir.</li>
+      <li><strong>Başla</strong>’ya bas, çalışmayı yap, sonra görevin solundaki kutuya dokun.</li>
+      <li>Hepsi bu. Yarın yine <strong>Bugün</strong>’ü aç; ne yapacağını site söyler.</li>
+    </ol>
+    <p style="margin:12px 0 0"><a href="#bugun" class="btn birincil">Bugün sayfasına git →</a></p>
+
+    <h2 style="margin-top:22px">Dört basit kural</h2>
 
     <div class="hafta-ozet-izgara" style="margin-top:14px">
       <div class="hafta-ozet-kutu">
@@ -784,7 +801,7 @@ export function rehberCiz(kok, baglam) {
       </div>
       <div class="hafta-ozet-kutu">
         <div class="ho-etiket">2. Kötü / Yoğun Gün</div>
-        <div class="ho-deger">Sadece Taban Yeterli (~15 dk)</div>
+        <div class="ho-deger">Yalnız küçük iş yeter (~15 dk)</div>
         <div class="ho-alt">Çok yorgunsan <strong>Kötü gün</strong> düğmesine bas: yalnız Kelime Kartları + 10 dk İngilizce dinleme/okuma yap, gün kurtulur.</div>
       </div>
       <div class="hafta-ozet-kutu">
@@ -799,7 +816,13 @@ export function rehberCiz(kok, baglam) {
       </div>
     </div>
 
-    <h2 style="margin-top:20px">Bir Aksama Olursa Ne Yapılır?</h2>
+  `;
+  kok.appendChild(nasil);
+
+  const aksama = document.createElement('section');
+  aksama.className = 'kart';
+  aksama.innerHTML = `
+    <h2>Bir aksama olursa ne yapılır?</h2>
     <div class="tablo-sar" style="margin-top:8px">
       <table>
         <thead><tr><th>Durum</th><th>Sistemin Kuralı</th></tr></thead>
@@ -807,18 +830,18 @@ export function rehberCiz(kok, baglam) {
           <tr><td><strong>Yoğun / kötü gün</strong></td><td>Sadece Kelime Kartları + 10 dk İngilizce temas yap. Gün tamam sayılır.</td></tr>
           <tr><td><strong>1 gün kaçırdın</strong></td><td>Kaçan gün ertesi günün önüne eklenir (bir günde en fazla 2 günlük iş).</td></tr>
           <tr><td><strong>2+ gün kaçırdın</strong></td><td>Sadece en eski 1 gün bugüne eklenir; kalanlar Cumartesi yetişme gününe bırakılır.</td></tr>
-          <tr><td><strong>Hafta yarım kaldı (&lt; 6/12 görev)</strong></td><td>Sıkıştırma yapılmaz; plan 1 hafta kayar ve aynı haftayı rahatça tamamlarsın.</td></tr>
-          <tr><td><strong>Ölçüm günü kaçtı</strong></td><td>Seviye ölçümleri (0., 6., 12. hafta) atlanmaz; sonraki 2 gün içinde tamamlanır.</td></tr>
+          <tr><td><strong>Hafta yarım kaldı (görevlerin yarısı bitmedi)</strong></td><td>Sıkıştırma yapılmaz. <a href="#ayarlar">Ayarlar</a>’dan başlangıç tarihini 1 hafta ileri al, aynı haftayı rahatça tamamla.</td></tr>
+          <tr><td><strong>Ölçüm günü kaçtı</strong></td><td>Seviye ölçümleri (program başı, ortası, sonu) atlanmaz; sonraki 2 gün içinde tamamlanır.</td></tr>
         </tbody>
       </table>
     </div>
   `;
-  kok.appendChild(nasil);
+  kok.appendChild(aksama);
 
   const sozlukKart = document.createElement('section');
   sozlukKart.className = 'kart';
   sozlukKart.innerHTML = `
-    <h2>Sade Terim Sözlüğü</h2>
+    <h2>Terim sözlüğü</h2>
     <p class="kucuk-yazi" style="margin:3px 0 10px">Sitede gördüğün yabancı veya teknik bir kavramı merak edersen buraya yaz:</p>
     <div class="alan">
       <input id="sozluk-ara" type="text" placeholder="Örn: shadowing, 4/3/2, NGSL, can-do, SRS…">
@@ -844,7 +867,7 @@ export function rehberCiz(kok, baglam) {
   araEl.addEventListener('input', filtrele);
   filtrele();
   kok.appendChild(sozlukKart);
-  katla(kok, [nasil, sozlukKart], 0);
+  katla(kok, [aksama, sozlukKart]);
 }
 
 // ---- 5. İlerleme ve Ölçümler ----
@@ -888,10 +911,10 @@ export function ilerlemeCiz(kok, baglam) {
   const canliKpi = document.createElement('section');
   canliKpi.className = 'kpi-izgara';
   canliKpi.innerHTML = `
-    <div class="kpi-kart"><div class="kpi-etiket">Yazma &amp; Birleştirme</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay} · ${birlestirmeSay}</div><div class="kpi-alt">Yazı/serbest · Cümle birleştirme</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Yazma &amp; Birleştirme</div><div class="kpi-deger" style="color:var(--accent-2)">${yaziSay + birlestirmeSay}</div><div class="kpi-alt">${yaziSay} yazı · ${birlestirmeSay} cümle birleştirme</div></div>
     <div class="kpi-kart"><div class="kpi-etiket">Konuşma &amp; Senaryolar</div><div class="kpi-deger" style="color:var(--ok)">${konusmaStSay + gunlukSay + isSay + konuSay}</div><div class="kpi-alt">Stüdyo ${konusmaStSay} · Günlük ${gunlukSay} · İş ${isSay} · Konu ${konuSay}</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Okuma · Gramer · Dizi</div><div class="kpi-deger">${okumaSay} · ${gramerSay} · ${izlenenDiziSay}</div><div class="kpi-alt">Parça · Konu · İzlenen bölüm</div></div>
-    <div class="kpi-kart"><div class="kpi-etiket">Kelime &amp; Kalıplar</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">SRS kartı · ${pvSay} öğrenilen kalıp/terim</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Okuma · Gramer · Dizi</div><div class="kpi-deger">${okumaSay + gramerSay + izlenenDiziSay}</div><div class="kpi-alt">${okumaSay} parça · ${gramerSay} gramer konusu · ${izlenenDiziSay} dizi bölümü</div></div>
+    <div class="kpi-kart"><div class="kpi-etiket">Kelime &amp; Kalıplar</div><div class="kpi-deger">${kartSay}</div><div class="kpi-alt">kelime kartı · ${pvSay} öğrenilen kalıp</div></div>
   `;
   kok.appendChild(canliKpi);
 
@@ -902,7 +925,7 @@ export function ilerlemeCiz(kok, baglam) {
   hataProfilKart.innerHTML = `
     <div class="kart-baslik" style="margin-bottom:8px">
       <div>
-        <h2>📓 Kişisel Hata Profili &amp; Odak Hata (İ10)</h2>
+        <h2>📓 Kişisel Hata Profili &amp; Odak Hata</h2>
         <p class="kucuk-yazi" style="margin:3px 0 0">Yazma ve Konuşma düzeltmelerinden biriken hataların dağılımı ve bu haftaki öncelikli odak hatan.</p>
       </div>
       <a class="btn ince" href="#kartlar/hatalar">📓 Hata Defterini Aç →</a>
@@ -994,7 +1017,7 @@ export function ilerlemeCiz(kok, baglam) {
             const tk = planHaftasininTakvimi(plan, p);
             const b = bitmeDurumu(plan, p, haftaDurumuAl(durum, tk).yapilan);
             const durumEtiket = b.biten === 0 ? 'Başlanmadı' : b.karar === 'ilerler' ? '✓ Eşikte (İlerler)' : 'Devam ediyor';
-            return `<tr><td><a href="#hafta/${p}"><strong>Hafta ${String(p).padStart(2, '0')}</strong></a></td><td>${b.biten} / ${b.toplam}</td><td>${durumEtiket}</td></tr>`;
+            return `<tr><td><a href="#hafta/${p}"><strong>Hafta ${p}</strong></a></td><td>${b.biten} / ${b.toplam}</td><td>${durumEtiket}</td></tr>`;
           }).join('')}
         </tbody>
       </table>

@@ -102,22 +102,24 @@ function temaUygula(tema) {
 }
 
 async function baslat() {
-  const [basePlan, baseHaftalarVeri, taramaVeri, havuzVeri, okumaVeri, gramerVeri, yazmaVeri, konusmaVeri, konularVeri, gunlukVeri, phrasalVeri, isVeri, haritalarVeri, ieltsVeri] = await Promise.all([
-    fetch('./veri/plan.json').then((r) => r.json()),
-    fetch('./veri/haftalar.json').then((r) => r.json()),
-    fetch('./veri/tarama.json').then((r) => r.json()),
-    fetch('./veri/havuz.json').then((r) => r.json()),
-    fetch('./veri/okuma.json').then((r) => r.json()),
-    fetch('./veri/gramer.json').then((r) => r.json()),
-    fetch('./veri/yazma.json').then((r) => r.json()),
-    fetch('./veri/konusma.json').then((r) => r.json()),
-    fetch('./veri/konular.json').then((r) => r.json()),
-    fetch('./veri/gunluk.json').then((r) => r.json()),
-    fetch('./veri/phrasal.json').then((r) => r.json()),
-    fetch('./veri/is.json').then((r) => r.json()),
-    fetch('./veri/haritalar.json').then((r) => r.json()),
-    fetch('./veri/ielts.json').then((r) => r.json()),
-  ]);
+  const veriAl = (ad) => fetch(`./veri/${ad}.json`).then((r) => {
+    if (!r.ok) throw new Error(`${ad} verisi yüklenemedi`);
+    return r.json();
+  });
+  // Önce yalnız program verisi iner (ilk ekran hızlı açılsın); modül içerikleri arkada gelir.
+  const [basePlan, baseHaftalarVeri, haritalarVeri, ieltsVeri] = await Promise.all(
+    ['plan', 'haftalar', 'haritalar', 'ielts'].map(veriAl)
+  );
+  const MODUL_VERI = ['tarama', 'havuz', 'okuma', 'gramer', 'yazma', 'konusma', 'konular', 'gunluk', 'phrasal', 'is'];
+  const modulVeri = {};
+  let modulHazir = false;
+  let modulYukleniyor = null;
+  function modulVerisiYukle() {
+    modulYukleniyor ||= Promise.all(MODUL_VERI.map(async (ad) => { modulVeri[ad] = await veriAl(ad); }))
+      .then(() => { modulHazir = true; })
+      .catch((err) => { modulYukleniyor = null; throw err; });
+    return modulYukleniyor;
+  }
 
   let durum = durumYukle();
   temaUygula(durum.ayar.tema);
@@ -279,17 +281,17 @@ async function baslat() {
   const baglam = {
     basePlan,
     haritalarVeri,
-    taramaVeri,
-    havuzVeri,
-    okumaVeri,
-    gramerVeri,
-    yazmaVeri,
-    konusmaVeri,
-    konularVeri,
-    gunlukVeri,
-    phrasalVeri,
-    isVeri,
     ieltsVeri,
+    get taramaVeri() { return modulVeri.tarama; },
+    get havuzVeri() { return modulVeri.havuz; },
+    get okumaVeri() { return modulVeri.okuma; },
+    get gramerVeri() { return modulVeri.gramer; },
+    get yazmaVeri() { return modulVeri.yazma; },
+    get konusmaVeri() { return modulVeri.konusma; },
+    get konularVeri() { return modulVeri.konular; },
+    get gunlukVeri() { return modulVeri.gunluk; },
+    get phrasalVeri() { return modulVeri.phrasal; },
+    get isVeri() { return modulVeri.is; },
     get plan() {
       return aktifCoz().plan;
     },
@@ -410,17 +412,17 @@ async function baslat() {
 
     const k = konum(aktif.plan, baglam.bugunTarih(), durum.ayar);
     const hapMetin = haritaSecimiGerekliMi(durum)
-      ? 'Harita seç'
+      ? 'Program seç'
       : k.durum === 'once'
         ? `${k.kalanGun} gün kaldı`
         : k.durum === 'bitti'
           ? 'Program bitti'
-          : `Hafta ${String(k.planHaftasi).padStart(2, '0')}`;
+          : `Hafta ${k.planHaftasi}`;
     ustHaftaEl.textContent = hapMetin;
     ustHaftaEl.href = haritaSecimiGerekliMi(durum) ? '#secim' : '#hafta';
     yanDurumEl.textContent = haritaSecimiGerekliMi(durum)
-      ? 'Yol haritası seçilmedi'
-      : `${aktif.meta.kisaAd || aktif.meta.ad} · ${k.durum === 'aktif' ? `H${String(k.planHaftasi).padStart(2, '0')}` : hapMetin}`;
+      ? 'Program seçilmedi'
+      : `${aktif.meta.kisaAd || aktif.meta.ad} · ${k.durum === 'aktif' ? `Hafta ${k.planHaftasi}` : hapMetin}`;
     ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'Ulter';
 
     const etkinIeltsAlt = ({ writing: 'writing', lab: 'writing', speaking: 'speaking' })[altParam] || 'merkez';
@@ -464,6 +466,9 @@ async function baslat() {
     });
   }).observe(icerikEl, { childList: true, subtree: true });
 
+  // Modül içeriği inmeden de açılabilen sayfalar
+  const VERISIZ_SAYFA = new Set(['secim', 'bugun', 'hafta', 'yol', 'daha', 'rehber', 'ayarlar']);
+
   function rotaCiz() {
     const ham = (location.hash || '#bugun').replace(/^#/, '');
     const [sayfaRaw, param, altParam] = ham.split('/');
@@ -475,6 +480,16 @@ async function baslat() {
 
     icerikEl.innerHTML = '';
     icerikEl.dataset.sayfa = sayfa;
+    kabukEl.classList.toggle('ilk-kurulum', ilkKurulum && sayfa === 'secim');
+    if (!modulHazir && !VERISIZ_SAYFA.has(sayfa)) {
+      icerikEl.innerHTML = '<div class="yukleniyor">İçerik hazırlanıyor…</div>';
+      modulVerisiYukle().then(rotaCiz, () => {
+        if (icerikEl.dataset.sayfa !== sayfa) return;
+        icerikEl.innerHTML = '<div class="kart"><h2>İçerik yüklenemedi</h2><p class="alt-yazi">İnternet bağlantını kontrol edip tekrar dene.</p><button type="button" class="btn birincil" id="veri-tekrar">Tekrar dene</button></div>';
+        document.getElementById('veri-tekrar').addEventListener('click', rotaCiz);
+      });
+      return;
+    }
     if (sayfa === 'secim') kurulumCiz(icerikEl, baglam, { ilkAcilis: ilkKurulum });
     else if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
     else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);
@@ -502,6 +517,10 @@ async function baslat() {
     window.scrollTo(0, 0);
   });
   rotaCiz();
+  // Program bittiyse Bugün sayfası modül istatistiklerini gösterir; veri inince tazelenir.
+  modulVerisiYukle().then(() => {
+    if (icerikEl.dataset.sayfa === 'bugun' && konum(aktifCoz().plan, bugun(), durum.ayar).durum === 'bitti') rotaCiz();
+  }, () => {});
 
   // Bulut senkronizasyonu ayarlıysa açılışta sessizce eşitle
   bulutEsitle(true);

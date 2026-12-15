@@ -4941,7 +4941,7 @@
       "ozet": "En baştan (A1) başlayıp CEFR’e uygun gerçekçi 6 aylık (24 hafta) planla dört beceride bağımsız B2 düzeyine çıkmak isteyen yetişkinler için tam müfredat.",
       "hedefKitle": "Sıfırdan veya çok temel seviyeden başlayıp sağlam temelle B2’ye yürümek isteyenler.",
       "oneCikanlar": [
-        "A1’den B2’ye 42 gramer konusu adım adım",
+        "A1’den B2’ye 62 gramer konusu adım adım",
         "6. ve 18. hafta hafif kontrol, 12. ve 24. hafta tam ölçüm",
         "Kanıta dayalı, sıkıştırmasız 6 aylık ilerleyiş"
       ],
@@ -6946,17 +6946,17 @@
     },
     {
       "id": "a2-b1",
-      "ad": "Klasik Dengeli Pilot",
-      "kisaAd": "A2+ → B1 Pilot",
+      "ad": "Dengeli Başlangıç",
+      "kisaAd": "A2+ → B1",
       "kategori": "yetiskin",
       "kategoriAd": "Yetişkin Seviye",
       "onerilen": false,
-      "rozet": "Rahat Tempo · Klasik",
+      "rozet": "Rahat Tempo",
       "seviyeAraligi": "A2+ → B1",
       "hedefSeviye": "B1",
       "sureEtiket": "3 Ay · 12 Hafta",
       "haftaSayisi": 12,
-      "gunlukTempo": "35–45 dk/gün (Dengeli)",
+      "gunlukTempo": "45–60 dk/gün (Dengeli)",
       "sablon": "yetiskin-12",
       "bazKullan": true,
       "gramerSifirdanDestek": false,
@@ -6966,11 +6966,11 @@
         6,
         12
       ],
-      "ozet": "Anlaması B1’e yakın ama konuşma/yazması A2’de kalan öğrenciler için hazırlanmış, düşük stresli, VOA model dersli klasik 12 haftalık pilot programı.",
-      "hedefKitle": "Günde 35–45 dk ayırıp stressiz, adım adım B1 üretim tabanını oturtmak isteyenler.",
+      "ozet": "Anlaması B1’e yakın ama konuşma/yazması A2’de kalan öğrenciler için hazırlanmış, düşük stresli, VOA model dersli 12 haftalık program.",
+      "hedefKitle": "Günde 45–60 dk ayırıp stressiz, adım adım B1 üretim tabanını oturtmak isteyenler.",
       "oneCikanlar": [
         "Hazır VOA model ders ve shadowing linkleri",
-        "Düşük stresli, kanıta dayalı klasik pilot",
+        "Düşük stresli, kanıta dayalı program",
         "4 B1 Can-do hedefi (anlatı, görüş, e-posta, plan)"
       ]
     },
@@ -7858,7 +7858,7 @@
       "ozet": "\"Okuduğumu anlıyorum ama konuşurken donup kalıyorum\" diyenler için Shadowing, 4/3/2, Rastgele Konu, Günlük Senaryolar ve Phrasal Verbs ağırlıklı 8 haftalık yoğun akıcılık sprinti.",
       "hedefKitle": "Pasif bilgisi olup konuşma kilidini 2 ayda kırmak isteyen B1/B2 öğrenciler.",
       "oneCikanlar": [
-        "Konuşma Stüdyosu (54 sahneli Shadowing Lab, 80 Refleks kartı, 12 Telaffuz grubu, 4/3/2)",
+        "Konuşma Stüdyosu (149 sahneli Shadowing, 162 Refleks kartı, 29 Telaffuz çifti, 4/3/2)",
         "Günlük Konuşma, İş Senaryoları, Rastgele Konu ve Phrasal Verbs ile tam entegre",
         "0., 4. ve 8. hafta sesli akıcılık (kelime/dk) kıyası"
       ],
@@ -11890,7 +11890,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "test",
@@ -12140,7 +12140,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "test",
@@ -12275,7 +12275,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "vid",
@@ -12515,7 +12515,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "test",
@@ -12698,7 +12698,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "test",
@@ -12951,7 +12951,7 @@
             {
               "t": "read",
               "l": "IELTS Liz: Task 2 dersleri",
-              "u": "https://ieltsliz.com/ielts-writing-task-2-lessons-and-model-essays/"
+              "u": "https://ieltsliz.com/ielts-writing-task-2/"
             },
             {
               "t": "vid",

@@ -8,7 +8,7 @@
 import { kacir } from '../lib/md.js';
 import { filtreKutusu } from '../lib/filtreKutu.js';
 import { girisEkrani, geriSerit } from '../lib/ekran.js';
-import { konusmaHaftaKarti } from './konusma.js';
+import { haftaKonusmaGirisi } from './konusma.js';
 
 function kelimeSay(metin) {
   const s = String(metin || '').trim();
@@ -81,9 +81,9 @@ export function konuCiz(kok, baglam, param) {
       kartlar: [
         { href: '#konu/konus', ikon: '🎙️', ad: 'Doğaçlama konuş', alt: 'Sesli ya da yazılı, 1-2-2 / 4-3-2 zamanlayıcı', rozet: `${konular.length} konu` },
         { href: '#konu/yaz', ikon: '✍️', ad: 'Hızlı paragraf yaz', alt: 'Kısa süreli yazı, sonra kendi kendini kontrol et' },
+        haftaKonusmaGirisi(baglam),
       ],
     });
-    konusmaHaftaKarti(kok, baglam);
     return;
   }
 

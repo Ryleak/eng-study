@@ -1,11 +1,18 @@
 // Modüllerin ortak ekran düzeni: giriş (bölüm kartları) → bölüm → çalışma.
 
 import { kacir } from './md.js';
+import { konum } from './takvim.js';
+
+/** İçinde bulunulan program haftası (hazırlık haftasında 1, program bittiyse son hafta). */
+export function buHaftaNo(baglam) {
+  const k = konum(baglam.plan, baglam.bugunTarih(), baglam.durum.ayar);
+  return k.durum === 'bitti' ? baglam.plan.pilot.sonHafta : Math.max(1, k.planHaftasi || 1);
+}
 
 /**
  * Modül giriş ekranı: yalnız başlık ve tıklanınca kendi ekranı açılan bölüm kartları.
  * @param {HTMLElement} kok
- * @param {{baslik:string, aciklama?:string, kartlar:{href:string, ikon:string, ad:string, alt:string, rozet?:string}[]}} secenek
+ * @param {{baslik:string, aciklama?:string, kartlar:{href:string, ikon:string, ad:string, alt:string, rozet?:string, oneri?:boolean}[]}} secenek
  */
 export function girisEkrani(kok, { baslik, aciklama = '', kartlar }) {
   const bolum = document.createElement('section');
@@ -17,7 +24,7 @@ export function girisEkrani(kok, { baslik, aciklama = '', kartlar }) {
       ${kartlar
         .map(
           (k) => `
-        <a class="giris-kart" href="${kacir(k.href)}">
+        <a class="giris-kart${k.oneri ? ' oneri' : ''}" href="${kacir(k.href)}">
           <span class="giris-ikon" aria-hidden="true">${k.ikon}</span>
           <span class="giris-metin">
             <span class="giris-ad">${kacir(k.ad)}</span>

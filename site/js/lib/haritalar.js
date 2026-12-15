@@ -55,17 +55,17 @@ export function aktifHaritaCoz({ basePlan, baseHaftalarVeri, haritalarVeri, ayar
     return {
       meta: meta || {
         id: KLASIK_PILOT_ID,
-        ad: 'Klasik Dengeli Pilot',
-        kisaAd: 'A2+ → B1 Pilot',
+        ad: 'Dengeli Başlangıç',
+        kisaAd: 'A2+ → B1',
         seviyeAraligi: 'A2+ → B1',
         hedefSeviye: 'B1',
         sureEtiket: '3 Ay · 12 Hafta',
         haftaSayisi: basePlan.pilot.sonHafta,
-        gunlukTempo: '35–45 dk/gün',
+        gunlukTempo: '45–60 dk/gün',
         sablon: 'yetiskin-12',
         olcumHaftalari: [0, 6, 12],
         gramerSifirdanDestek: false,
-        ozet: 'A2+ → B1 klasik 12 haftalık pilot.',
+        ozet: 'A2+ → B1 dengeli 12 haftalık program.',
       },
       plan: basePlan,
       haftalarVeri: baseHaftalarVeri,
@@ -108,7 +108,12 @@ export function aktifHaritaCoz({ basePlan, baseHaftalarVeri, haritalarVeri, ayar
           gunPlani: sablon.gunPlani || basePlan.gunPlani,
           kayitlar: sablon.kayitlar || basePlan.kayitlar,
           kapanisFormu: sablon.kapanisFormu || basePlan.kapanisFormu,
-          hafta0: sablon.hafta0 || basePlan.hafta0,
+          // Şablonda eksik kalan alanlar (kapanış formu, ölçüm konuları) temel plandan tamamlanır.
+          hafta0: {
+            kapanisFormu: basePlan.hafta0.kapanisFormu,
+            olcumKonulari: basePlan.hafta0.olcumKonulari,
+            ...(sablon.hafta0 || basePlan.hafta0),
+          },
         }),
     olcumGorevleri,
   };

@@ -39,7 +39,7 @@ export const MODUL_REHBERI = [
     ad: 'Final — 12. hafta ölçümü',
     etiket: 'Hafta 12',
     haftalar: [12],
-    ozet: 'Pilotun büyük kapanışı. Hafta 7–11 yapıları ve tüm bağlaç dizisi son kez harmanlanır; 4 B1 can-do hedefinin tamamı (CD1–CD4) ölçülür ve 0. haftadaki ilk kayıtlarınla yan yana karşılaştırılır.',
+    ozet: 'Programın büyük kapanışı. Hafta 7–11 yapıları ve tüm bağlaç dizisi son kez harmanlanır; 4 B1 can-do hedefinin tamamı (CD1–CD4) ölçülür ve 0. haftadaki ilk kayıtlarınla yan yana karşılaştırılır.',
     hedef: '12 haftalık ilerlemeyi somut verilerle görmek ve B1’in tamamını kapsayan 13–24. hafta planına karar vermek.',
   },
 ];
@@ -58,7 +58,7 @@ export const HAFTA_REHBERI = {
     kazanim: 'Gerçek seviyeni, bilmediğin en sık kelimeleri ve ilk konuşma/yazı örneğini kaydetmiş olarak 1. haftaya hazır başlarsın.',
     ipucu: 'Ölçümlerde sözlük, çeviri veya yapay zekâ kullanma. Eksik çıkması sorun değil; tam tersine planın sana tam oturmasını sağlar.',
     gramerIds: [],
-    okumaSeviye: 'A1',
+    okumaSeviye: 'A2',
   },
   1: {
     kisaBaslik: 'Günlük rutin, soru sorma ve temel bağlama',
@@ -69,7 +69,7 @@ export const HAFTA_REHBERI = {
       { id: 'present-simple', ad: 'Present Simple (Geniş Zaman)' },
       { id: 'to-be-zamirler', ad: 'To Be & Zamirler' },
     ],
-    okumaSeviye: 'A1',
+    okumaSeviye: 'A2',
   },
   2: {
     kisaBaslik: 'Geçmişi sırayla anlatma (Past Simple)',
@@ -186,8 +186,8 @@ export const HAFTA_REHBERI = {
     okumaSeviye: 'B1',
   },
   12: {
-    kisaBaslik: 'Pilot finali: tüm beceriler ve B1 ölçümü',
-    amac: '12 haftalık pilotun finali! Hafta 7–11 yapıları, hedefler (want to / hope to / plan to) ve tüm bağlaç dizisi son kez pekiştirilir. Dört B1 can-do hedefinin tamamı ölçülüp 0. haftadaki ilk kayıtlarınla karşılaştırılır.',
+    kisaBaslik: 'Program finali: tüm beceriler ve B1 ölçümü',
+    amac: '12 haftalık programın finali! Hafta 7–11 yapıları, hedefler (want to / hope to / plan to) ve tüm bağlaç dizisi son kez pekiştirilir. Dört B1 can-do hedefinin tamamı ölçülüp 0. haftadaki ilk kayıtlarınla karşılaştırılır.',
     kazanim: 'CD1 (anlatı), CD2 (görüş tartışması), CD3 (yarı resmî e-posta) ve CD4 (hedefler) görevlerini tamamlayıp 12 haftalık gerçek ilerlemeni belgeleyeceksin.',
     ipucu: 'Bu hafta kusursuzluk değil gerçek gelişim ölçülür. 0. haftadaki ilk yazını ve ses kaydını bugünkü üretiminle kıyasladığında farkı net göreceksin.',
     gramerIds: [

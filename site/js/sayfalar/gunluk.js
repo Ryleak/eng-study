@@ -748,7 +748,7 @@ function senaryoDetayCiz(kok, baglam, senaryo, tumSenaryolar) {
           <h2>Hemen Kullanacağın Kalıplar (${senaryo.kaliplar.length})</h2>
           <p class="kucuk-yazi" style="margin:3px 0 0">Aklında kalmasını istediğin kalıbı tek tıkla <strong>Kelime Kartları</strong> destene ekle veya çıkar.</p>
         </div>
-        <a href="#kartlar" class="btn ince">🗂 Kelime Kartlarım →</a>
+        <a href="#kartlar" class="btn ince">🗂️ Kelime Kartlarım →</a>
       </div>
       <div class="gunluk-kalip-liste">
         ${senaryo.kaliplar

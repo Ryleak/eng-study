@@ -1,7 +1,7 @@
 {
   "name": "Ulter — Kanıta Dayalı İngilizce",
   "short_name": "Ulter",
-  "description": "Ulter: 12 haftalık kanıta dayalı İngilizce öğrenme platformu — görevler, okuma parçaları, SRS kelime kartları ve bulut senkronizasyonu.",
+  "description": "Ulter: A1’den C2’ye İngilizce programları — günlük görevler, okuma parçaları, kelime kartları ve bulut eşitleme.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -14,6 +14,12 @@
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
+    },
+    {
+      "src": "./simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

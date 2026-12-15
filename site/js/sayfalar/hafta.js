@@ -15,7 +15,7 @@ import { siteRehberiBul } from '../lib/ieltsAnaliz.js';
 import { candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
-  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
+  const { plan, haftalarVeri, durum, harita, modulRehberi, haftaRehberi, gramerSifirdanAktif } = baglam;
   const simdi = baglam.bugunTarih();
   const k = konum(plan, simdi, durum.ayar);
   const varsayilanP = k.durum === 'aktif' ? k.planHaftasi : 0;
@@ -46,10 +46,12 @@ export function haftaCiz(kok, baglam, param) {
     const a = document.createElement('a');
     a.href = `#hafta/${i}`;
     a.className = `hafta-hap${i === p ? ' aktif' : ''}${olcumMu ? ' olcum' : ''}${tamam && i !== p ? ' tamam' : ''}`;
-    a.textContent = `H${String(i).padStart(2, '0')}`;
-    a.title = `Hafta ${String(i).padStart(2, '0')} — ${iRehber ? iRehber.kisaBaslik : ''} (${iBitme.biten}/${iBitme.toplam})`;
+    a.textContent = String(i);
+    a.setAttribute('aria-label', `Hafta ${i}`);
+    a.title = `Hafta ${i} — ${iRehber ? iRehber.kisaBaslik : ''} (${iBitme.biten}/${iBitme.toplam})`;
     secici.appendChild(a);
   }
+  kok.insertAdjacentHTML('beforeend', '<div class="bolum-baslik" style="margin-top:0">Hafta seç</div>');
   kok.appendChild(secici);
 
   // 1. Üst hafta başlığı ve amaç özeti
@@ -66,18 +68,18 @@ export function haftaCiz(kok, baglam, param) {
           ${haftaBilgi?.olcum ? `<span class="hap warn">📏 ${kacir(haftaBilgi.olcum.tur)}</span>` : ''}
           ${p === 0 ? '<span class="hap warn">📏 Başlangıç ölçümü</span>' : ''}
         </div>
-        <h1 class="sayfa-baslik">Hafta ${String(p).padStart(2, '0')} — ${kacir(rehber ? rehber.kisaBaslik : (p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi))}</h1>
+        <h1 class="sayfa-baslik">Hafta ${p} — ${kacir(rehber ? rehber.kisaBaslik : (p === 0 ? plan.hafta0.baslik : haftaBilgi.yapi))}</h1>
         ${rehber ? `<p class="alt-yazi">${kacir(rehber.amac)}</p>` : ''}
       </div>
       <div class="satir-btn">
-        ${p > 0 ? `<a class="btn ince" href="#hafta/${p - 1}">← H${String(p - 1).padStart(2, '0')}</a>` : ''}
-        ${p < plan.pilot.sonHafta ? `<a class="btn ince" href="#hafta/${p + 1}">H${String(p + 1).padStart(2, '0')} →</a>` : ''}
+        ${p > 0 ? `<a class="btn ince" href="#hafta/${p - 1}">← Hafta ${p - 1}</a>` : ''}
+        ${p < plan.pilot.sonHafta ? `<a class="btn ince" href="#hafta/${p + 1}">Hafta ${p + 1} →</a>` : ''}
       </div>
     </div>
     <div class="cubuk-sar"><div class="cubuk-ic" style="width:${yuzde}%"></div></div>
     <div class="kucuk-yazi" style="margin-top:8px">
       Biten görev: <strong>${bitme.biten}/${bitme.toplam}</strong> (%${yuzde}) ·
-      Hafta sonu kararı: <strong>${bitme.karar}</strong> (eşik ${bitme.esik}/${bitme.toplam})
+      ${bitme.biten >= bitme.esik ? '<strong>Hedef tamam, sonraki haftaya hazırsın</strong>' : `Bu haftanın hedefi en az <strong>${bitme.esik} görev</strong>. Yetişmezse <a href="#ayarlar">Ayarlar</a>’dan başlangıç tarihini bir hafta ileri alıp haftayı tekrar edebilirsin`}
       ${haftaBilgi ? ` · Hedef: <strong>${kacir(haftaBilgi.candoMetin)}</strong> · Günlük yeni kart: <strong>${haftaBilgi.yeniKart}</strong>` : ''}
     </div>
   `;
@@ -278,7 +280,7 @@ export function haftaCiz(kok, baglam, param) {
 
 /** Pazar kapanış formu (Bugün ve Haftalar sayfalarında ortak). */
 export function kapanisKartiOlustur({ baglam, p, tk }) {
-  const { plan, haftalarVeri, taramaVeri, durum, haftaYaz, harita, gramerSifirdanAktif } = baglam;
+  const { plan, haftalarVeri, durum, haftaYaz, harita, gramerSifirdanAktif } = baglam;
   const simdi = baglam.bugunTarih();
   const hd = haftaDurumuAl(durum, tk);
   const bitme = bitmeDurumu(plan, p, hd.yapilan);
@@ -330,7 +332,7 @@ export function kapanisKartiOlustur({ baglam, p, tk }) {
   const raporUret = () => kapanisRaporuUret({
     plan,
     haftalarVeri,
-    taramaVeri,
+    taramaVeri: baglam.taramaVeri,
     durum: baglam.durum,
     takvimHaftasi: tk,
     planHaftasi: p,

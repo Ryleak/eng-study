@@ -26,7 +26,7 @@
     {
       "id": "temas",
       "ad": "İngilizce temas",
-      "aciklama": "Bugün bir görev yaptıysan tamam. Yapmadıysan ~10 dk girdi: dizinin bir parçası, paketteki ses ya da metin.",
+      "aciklama": "Bugün bir görev yaptıysan tamam. Yapmadıysan ~10 dk girdi: dizinin bir parçası, kısa bir ses ya da okuma parçası.",
       "ilkHafta": 0
     }
   ],
@@ -35,8 +35,8 @@
       "id": 1, "ad": "Haftanın yapısı", "kol": "D", "dk": 15, "gun": 1,
       "kisa": "Kısa Türkçe açıklama, alıştırmalar, cümle birleştirme, 3 kendi cümlen; cümleleri sesli de söyle.",
       "adimlar": [
-        "Paketteki 2–3 dk'lık Türkçe karşılaştırmalı açıklamayı oku.",
-        "Kontrollü alıştırmaları yap, cevap anahtarıyla kontrol et.",
+        "Aşağıdaki gramer bağlantısını aç, Türkçe açıklamayı ve örnekleri oku.",
+        "Sayfanın altındaki testi çöz; site cevaplarını kontrol eder.",
         "Cümle birleştirme maddelerini yap (haftanın bağlaçlarıyla).",
         "Yapıyla kendi 3 cümleni yaz ve sesli söyle."
       ],
@@ -44,8 +44,8 @@
     },
     {
       "id": 2, "ad": "Okuma", "kol": "G", "dk": 25, "gun": 1,
-      "kisa": "Paketteki metni oku, soruları cevapla.",
-      "adimlar": ["Metni bir kez baştan sona oku.", "Soruları cevapla, cevap anahtarıyla kontrol et.", "Bilmediğin 3–5 kelimenin altını çiz."]
+      "kisa": "Haftanın okuma parçasını oku, soruları cevapla.",
+      "adimlar": ["Aşağıdaki bağlantıdan haftanın okumalarını aç, bir parça seç ve baştan sona oku.", "Soruları cevapla; site doğruları gösterir.", "Bilmediğin 3–5 kelimeyi + Kart düğmesiyle kartlarına ekle."]
     },
     {
       "id": 3, "ad": "Yazı görevi", "kol": "Ç", "dk": 30, "gun": 2,
@@ -71,13 +71,13 @@
     {
       "id": 5, "ad": "Dizi bölümü 1 + özet", "kol": "G", "dk": 35, "gun": 3,
       "kisa": "İngilizce ses ve altyazı; 3–5 cümle özet yaz, 3–5 kalıp seç.",
-      "adimlar": ["İzlemeden önce paketteki anahtar kelimelere bak.", "Bölümü İngilizce ses + İngilizce altyazıyla izle.", "3–5 cümle İngilizce özet yaz, 3–5 kalıp seç."]
+      "adimlar": ["İzlemeden önce bölümün kısa özetine bak; ne izleyeceğini bil.", "Bölümü İngilizce ses + İngilizce altyazıyla izle.", "3–5 cümle İngilizce özet yaz, 3–5 kalıp seç."]
     },
     {
       "id": 6, "ad": "4/3/2", "kol": "A", "dk": 15, "gun": 5,
       "kisa": "Görev 11'in özetini sesli 4, 3, 2 dakikada anlat.",
       "adimlar": [
-        "Paketteki 3 maddelik plan çerçevesine bak.",
+        "Anlatacağını 3 maddeyle not al (başlangıç, gelişme, sonuç).",
         "Aynı içeriği 4 dk, sonra 3 dk, sonra 2 dk anlat (turlar arası en çok 1 dk).",
         "2 dk'lık son turu Konuşma → 4/3/2 sayfasında mikrofonla yap; site kelime sayısını sayar, sayıyı aşağıya yaz."
       ],
@@ -108,18 +108,18 @@
     },
     {
       "id": 10, "ad": "Shadowing", "kol": "A", "dk": 10, "gun": 2,
-      "kisa": "Paketteki 30–90 sn'lik parça: dinle, metinle dinle, birlikte oku, arkasından tekrar et.",
+      "kisa": "Sitedeki kısa bir sahne (30–90 sn): dinle, metinle dinle, birlikte oku, arkasından tekrar et.",
       "adimlar": ["Metne bakmadan dinle (1 dk).", "Metne bakarak dinle, bilmediğini işaretle (1–2 dk).", "Metne bakarak sesle aynı anda oku (2–3 dk).", "Metne bakmadan sesin hemen arkasından tekrar et, 2–3 tur (4–5 dk)."]
     },
     {
       "id": 11, "ad": "Dizi bölümü 2 + özet", "kol": "G", "dk": 40, "gun": 5,
       "kisa": "İkinci bölüm; özet yazılı ya da sesli.",
-      "adimlar": ["Anahtar kelimelere bak.", "Bölümü İngilizce ses + altyazıyla izle.", "Özetini aşağıdaki kutuya yaz ya da Konuşma sayfasında sesli anlat."]
+      "adimlar": ["Önceki bölümün özetini bir kez oku.", "Bölümü İngilizce ses + altyazıyla izle.", "Özetini aşağıdaki kutuya yaz ya da Konuşma sayfasında sesli anlat."]
     },
     {
       "id": 12, "ad": "Serbest yazma", "kol": "A", "dk": 10, "gun": 1,
-      "kisa": "Paketteki 2 konu, her biri 5 dk, durmadan; düzeltme yok.",
-      "adimlar": ["1. konu: 5 dk durmadan yaz. Silme, sözlük yok.", "Kelime sayısını yaz.", "2. konu için aynısı."]
+      "kisa": "İki konu, her biri 5 dk, durmadan; düzeltme yok.",
+      "adimlar": ["Aşağıdaki bağlantıdan serbest yazmayı aç. 1. konu: 5 dk durmadan yaz. Silme, sözlük yok.", "Kelime sayısını yaz.", "2. konu için aynısı."]
     }
   ],
   "gunPlani": {

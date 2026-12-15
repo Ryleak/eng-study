@@ -41,6 +41,9 @@ export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harit
 
 function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
   const baglar = [];
+  const haftaOkuma = haftaBilgi?.no ? `#okuma/hafta-${haftaBilgi.no}` : '#okuma';
+  if (g.id === 'h0-baslangic') baglar.push({ ad: 'Nasıl çalışılır?', url: '#rehber', dis: false });
+  if (g.id === 'h0-anlati' && harita?.sablon === 'konusma-8') baglar.push({ ad: 'Rastgele konu çek', url: '#konu/konus', dis: false });
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
   if (g.arac === 'kartlar') baglar.push({ ad: harita?.ozelMod === 'ielts' ? 'Kartlar ve hata defteri' : 'Kelime kartlarını aç', url: '#kartlar', dis: false });
@@ -95,7 +98,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
 
   if (sablon === 'ilkokul-6') {
     if (g.id === 1) baglar.push({ ad: '🃏 Kelime Kartları', url: '#kartlar', dis: false });
-    if (g.id === 3) baglar.push({ ad: '📖 A1 Hikâye Okuma', url: '#okuma', dis: false });
+    if (g.id === 3) baglar.push({ ad: '📖 A1 Hikâye Okuma', url: haftaOkuma, dis: false });
     if (g.id === 4 && rehber?.gramerIds?.length) {
       for (const gr of rehber.gramerIds) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
     }
@@ -111,7 +114,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
     if (g.id === 1 && rehber?.gramerIds?.length) {
       for (const gr of rehber.gramerIds) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
     }
-    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: haftaOkuma, dis: false });
     if (g.id === 3) baglar.push({ ad: '🎬 Dizi / Video Seç', url: '#kaynaklar', dis: false });
     if (g.id === 4) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     if (g.id === 5) {
@@ -134,7 +137,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
       for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
       baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
     }
-    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: haftaOkuma, dis: false });
     if (g.id === 3) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     if (g.id === 4) baglar.push({ ad: '✍️ Öz-kontrol ve 2. tur', url: '#yazma', dis: false }, { ad: '📓 Hata defteri', url: '#kartlar/hatalar', dis: false });
     if (g.id === 5) baglar.push({ ad: '🎬 Dizi / Belgesel', url: '#kaynaklar', dis: false });
@@ -171,7 +174,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
       baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
     }
     if (g.id === 4) baglar.push({ ad: '✍️ Öz-kontrol ve 2. tur', url: '#yazma', dis: false }, { ad: '📓 Hata defteri', url: '#kartlar/hatalar', dis: false });
-    if (g.id === 5) baglar.push({ ad: '📖 Okuma Parçaları', url: '#okuma', dis: false });
+    if (g.id === 5) baglar.push({ ad: '📖 Okuma Parçaları', url: haftaOkuma, dis: false });
     if (g.id === 6) {
       baglar.push({ ad: '⏱️ 4/3/2 Sunum Lab', url: '#konusma/akicilik', dis: false });
       baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
@@ -225,7 +228,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
     baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
   }
   if (g.id === 2) {
-    baglar.push({ ad: `📖 Okuma parçaları (${rehber?.okumaSeviye || 'B1'})`, url: '#okuma', dis: false });
+    baglar.push({ ad: `📖 Okuma parçaları (${rehber?.okumaSeviye || 'B1'})`, url: haftaOkuma, dis: false });
   }
   if (g.id === 3) {
     baglar.push({ ad: '✍️ Yazma Stüdyosunda Yaz', url: '#yazma', dis: false });
@@ -234,8 +237,9 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
     baglar.push({ ad: '⏱️ 4/3/2 Akıcılık Lab', url: '#konusma/akicilik', dis: false });
     baglar.push({ ad: '🎲 Rastgele Konu', url: '#konu', dis: false });
   }
+  if (g.id === 9) baglar.push({ ad: '📖 Haftanın okuma metni', url: haftaOkuma, dis: false });
   if (g.id === 12) {
-    baglar.push({ ad: '⚡ 5 dk Serbest Yazma Stüdyosu', url: '#yazma', dis: false });
+    baglar.push({ ad: '⚡ 5 dk serbest yazma', url: '#yazma/serbest', dis: false });
   }
   if ((g.id === 5 || g.id === 11) && haftaBilgi.dizi) {
     const db = haftaDiziBilgisi(durum, haftaBilgi);
@@ -255,7 +259,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
     baglar.push({ ad: '🔬 Konuşma Analizi & Tekrar', url: '#konusma/akicilik', dis: false });
   }
   if (g.id === 10) {
-    baglar.push({ ad: '🎧 Gölgeleme (Shadowing) (54 Sahne)', url: '#konusma/shadowing', dis: false });
+    baglar.push({ ad: '🎧 Gölgeleme (Shadowing) sahneleri', url: '#konusma/shadowing', dis: false });
     baglar.push({ ad: '🗣️ Telaffuz Atölyesi', url: '#konusma/telaffuz', dis: false });
     if (haftaBilgi.shadowing) {
       baglar.push({ ad: `VOA · ${haftaBilgi.shadowing.kod} ${haftaBilgi.shadowing.baslik}`, url: haftaBilgi.shadowing.url, dis: true });
@@ -344,7 +348,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   kart.className = `gorev-kart${bitti ? ' bitti' : ''}`;
 
   const kolRozet = g.kol && g.kol !== '-'
-    ? `<span class="hap kol-${kacir(g.kol)}" title="${kacir(plan.kollar[g.kol] || '')}">${kacir(g.kol)} · ${kacir(plan.kollar[g.kol] || '')}</span>`
+    ? `<span class="hap kol-${kacir(g.kol)}" title="Görevin geliştirdiği alan">${kacir(plan.kollar[g.kol] || '')}</span>`
     : '';
   const kaynakRozet = kaynakEtiketi ? `<span class="hap warn">${kacir(kaynakEtiketi)}</span>` : '';
 
@@ -354,7 +358,6 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       <div class="gorev-bilgi">
         <div class="gorev-ad">${typeof g.id === 'number' ? `${g.id}. ` : ''}${kacir(g.ad)}</div>
         <div class="gorev-meta">
-          ${kolRozet}
           <span class="hap">~${g.dk} dk</span>
           ${kaynakRozet}
           ${bitti ? `<span class="hap ok">Bitti · ${tarihGoster(hd.yapilan[g.id])}</span>` : ''}
@@ -369,6 +372,8 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
       ${g.adimlar?.length ? `<ol class="gorev-adimlar">${g.adimlar.map((a) => `<li>${kacir(a)}</li>`).join('')}</ol>` : ''}
       ${baglar.length ? `<div class="satir-btn">${baglar.map((b) => `<a class="btn ince" href="${kacir(b.url)}"${b.dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>${kacir(b.ad)}${b.dis ? ' ↗' : ''}</a>`).join('')}</div>` : ''}
       ${disRehberHtml}
+      ${kolRozet ? `<div class="gorev-meta" style="margin:0">${kolRozet}</div>` : ''}
+      ${acik && !bitti && !Object.keys(hd.yapilan).length ? '<p class="kucuk-yazi" style="margin:0">Bitirince başlığın solundaki kutuya dokun; görev işaretlenir, sıradaki açılır.</p>' : ''}
       <div class="gorev-paket md-icerik" hidden></div>
       <div class="kayit-alanlari"></div>
     </div>
@@ -632,7 +637,7 @@ function modulHubOlustur(ist) {
           <strong>🎙️ Konuşma Stüdyosu</strong>
           <span class="hap ${ist.bitenKonusmaShadow + ist.konusmaRefleksSay > 0 ? 'ok' : 'mavi'}">${ist.konusmaSonWpm ? `${ist.konusmaSonWpm} k/dk` : `${ist.bitenKonusmaShadow}/${ist.toplamKonusmaSahne} sahne`}</span>
         </div>
-        <div class="mh-alt">4 uzman modül: ${ist.toplamKonusmaSahne} sahneli Gölgeleme (Shadowing), 80 Refleks &amp; Sözlü Çeviri kartı, 12 Türkçe Telaffuz grubu ve 4/3/2 WPM analizi.</div>
+        <div class="mh-alt">4 uzman modül: ${ist.toplamKonusmaSahne} sahneli Gölgeleme (Shadowing), Refleks &amp; Sözlü Çeviri kartları, Türkçe konuşanlara özel Telaffuz grupları ve 4/3/2 WPM analizi.</div>
         <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${konusmaYuzde}%"></div></div>
       </a>
       <a class="modul-hub-kart" href="#gunluk">
@@ -677,7 +682,7 @@ function modulHubOlustur(ist) {
       </a>
       <a class="modul-hub-kart" href="#kartlar">
         <div class="mh-ust">
-          <strong>🗂 Kelime kartları</strong>
+          <strong>🗂️ Kelime kartları</strong>
           <span class="hap ${ist.srsBekleyen > 0 ? 'mavi' : 'ok'}">${ist.srsBekleyen > 0 ? `${ist.srsBekleyen} bekliyor` : 'Temiz'}</span>
         </div>
         <div class="mh-alt">${ist.toplamKart > 0 ? `Toplam ${ist.toplamKart} kart · Son 7 gün: ${ist.srs7.toplamTekrar} tekrar` : 'Henüz kart eklenmedi; örnek kartlarla veya NGSL havuzundan başla.'}</div>
@@ -688,7 +693,7 @@ function modulHubOlustur(ist) {
           <strong>📖 Okuma parçaları</strong>
           <span class="hap">${ist.bitenOkuma} / ${ist.toplamOkuma}</span>
         </div>
-        <div class="mh-alt">${ist.ortWpm ? `Ortalama hız: ${ist.ortWpm} kelime/dk` : 'A1–C1 seviyeli metinler, sesli dinleme, anlama soruları ve kelime ekleme.'}</div>
+        <div class="mh-alt">${ist.ortWpm ? `Ortalama hız: ${ist.ortWpm} kelime/dk` : 'A1–C2 seviyeli metinler, sesli dinleme, anlama soruları ve kelime ekleme.'}</div>
         <div class="cubuk-sar" style="height:6px"><div class="cubuk-ic" style="width:${okumaYuzde}%"></div></div>
       </a>
       <a class="modul-hub-kart" href="#gramer">
@@ -727,7 +732,8 @@ function gunSeridiOlustur({ plan, p, gunler, hd, secili, bugun, h0 = false, onSe
     btn.type = 'button';
     btn.className = `gun-kutu${t === secili ? ' secili' : ''}${t === bugun ? ' bugun' : ''}${tamam ? ' tamam' : ''}`;
     btn.setAttribute('aria-pressed', String(t === secili));
-    const nokta = gNo === 0 ? 'Kapanış' : !ids.length ? '—' : tamam ? '✓ Bitti' : `${biten}/${ids.length} · ~${dk}dk`;
+    const nokta = gNo === 0 ? 'Kapanış' : !ids.length ? '—' : tamam ? '✓ Bitti' : `${biten}/${ids.length}<br>${dk} dk`;
+    btn.setAttribute('aria-label', `${plan.gunAdlari[gNo]}: ${gNo === 0 ? 'hafta kapanışı' : `${ids.length} görevden ${biten} tanesi bitti, ${dk} dakika`}`);
     // Program başlamadan Hafta 0 tarihleri ileridedir; orada tarih yerine "Bugün" yazılır.
     const no = h0 ? (t === bugun ? 'Bugün' : '&nbsp;') : String(Number(t.slice(8)));
     btn.innerHTML = `<span class="gk-ad">${plan.gunKisa[gNo]}</span><span class="gk-no">${no}</span><span class="gk-nokta">${nokta}</span>`;
@@ -868,7 +874,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     : oneri.liste.map((o) => gorevBul(plan, p, o.id)).filter(Boolean);
   const bugunDk = bugunGorevleri.reduce((t, g) => t + (Number(g.dk) || 0), 0);
   const bugunOzet = gunKaydi.kotuGun
-    ? 'Kötü gün modu: yalnız taban'
+    ? 'Kötü gün modu: yalnız küçük iş'
     : oneri.kapanis
       ? 'Pazar kapanışı'
       : bugunGorevleri.length
@@ -924,16 +930,16 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       uy.className = 'uyari yesil';
       uy.innerHTML = harita?.ozelMod === 'ielts'
         ? '<strong>Kötü gün modu açık (20 dk minimum oturum).</strong> Bugün yalnız 10 dk kolokasyon/hata kartı + 10 dk shadowing (veya 2 dk ses kaydı) günü kurtarır. Kalan görev sıkıştırılmaz.'
-        : '<strong>Kötü gün modu açık.</strong> Bugün yalnız aşağıdaki günlük taban yeterli. Yapılmayan görevler silinmez; sonraki günlere ya da Cumartesiye kalır.';
+        : '<strong>Kötü gün modu açık.</strong> Bugün yalnız aşağıdaki küçük iş yeterli. Yapılmayan görevler silinmez; sonraki günlere ya da Cumartesiye kalır.';
       listeKap.appendChild(uy);
     } else {
       const ilkGelis = !Object.keys(hd.yapilan).length && !Object.keys(hd.gun || {}).length;
       if (ilkGelis && oneri.gerideGunler.length && !oneri.kapanis) {
         const uy = document.createElement('div');
         uy.className = 'uyari mavi';
-        uy.innerHTML = '<strong>Hoş geldin.</strong> Geç kalmış sayılmazsın. Haftanın ilk işini bugünün listesine ekledik; sıradaki görevden başla.';
+        uy.innerHTML = '<strong>Hoş geldin.</strong> Yapman gereken tek şey sıradaki görevden başlamak. Üstteki günlere dokunursan haftanın kalanını görürsün.';
         listeKap.appendChild(uy);
-      } else if (oneri.askida) {
+      } else if (oneri.askida && !oneri.kapanis) {
         const uy = document.createElement('div');
         uy.className = 'uyari sari';
         uy.innerHTML = '<strong>İki gündür ara verdin.</strong> Sorun değil: bugün yalnız bugünün görevlerini yap, kalanlar Cumartesiye gider.';
@@ -947,12 +953,13 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       }
 
       if (oneri.kapanis) {
+        const adlar = (ids) => ids.map((id) => kacir(gorevBul(plan, p, id)?.ad || String(id))).join(', ');
         const paz = document.createElement('section');
         paz.className = 'kart';
         paz.innerHTML = `
           <h2>Hafta özeti</h2>
-          <p class="alt-yazi">Hafta sonu özeti: <strong>${bitme.biten}/${bitme.toplam}</strong> görev bitti (iskelet: <strong>${bitme.karar}</strong>).</p>
-          ${oneri.telafi.length ? `<p class="alt-yazi">Önerilen telafi (≤ 60 dk): görev ${oneri.telafi.join(', ')}. ${oneri.affedilen.length ? `Affedilen: ${oneri.affedilen.join(', ')}.` : ''}</p>` : '<p class="alt-yazi">Telafi edilecek görev yok.</p>'}
+          <p class="alt-yazi">Hafta sonu özeti: <strong>${bitme.biten}/${bitme.toplam}</strong> görev bitti (hedef en az ${bitme.esik}).</p>
+          ${oneri.telafi.length ? `<p class="alt-yazi"><strong>Bugün yetiştirebileceklerin (en çok 60 dk):</strong> ${adlar(oneri.telafi)}</p>${oneri.affedilen.length ? `<p class="alt-yazi"><strong>Bu hafta bırakabileceklerin:</strong> ${adlar(oneri.affedilen)}</p>` : ''}` : '<p class="alt-yazi">Telafi edilecek görev yok.</p>'}
         `;
         listeKap.appendChild(paz);
         listeKap.appendChild(kapanisKartiOlustur({ baglam, p, tk }));
@@ -968,7 +975,9 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         for (const oge of oneri.liste) {
           const g = gorevBul(plan, p, oge.id);
           if (!g) continue;
-          const etiket = oge.kaynak === 'geride'
+          const etiket = oge.kaynak === 'geride' && ilkGelis
+            ? 'Haftanın ilk işi'
+            : oge.kaynak === 'geride'
             ? `${plan.gunKisa[haftaGunu(oge.gun)]}’den kaldı`
             : oge.kaynak === 'yetisme'
               ? 'Yetişme'
@@ -1026,8 +1035,8 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
   tabanKart.innerHTML = `
     <div class="kart-baslik">
       <div>
-        <h2>Her gün taban</h2>
-        <p class="kucuk-yazi" style="margin:3px 0 0">Kötü günde bile yalnız bu kadarı yapılır.</p>
+        <h2>Her günün küçük işi</h2>
+        <p class="kucuk-yazi" style="margin:3px 0 0">Vaktin yoksa “Kötü gün”e bas: bugün yalnız bu kadarı yeter.</p>
       </div>
       <button type="button" class="btn ince${gunKaydi.kotuGun ? ' aktif-secim' : ''}" id="kotu-gun-btn">${gunKaydi.kotuGun ? 'Kötü gün açık' : 'Kötü gün'}</button>
     </div>
@@ -1040,7 +1049,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       ` : ''}
       <label class="taban-oge${temasTamam ? ' tamam' : ''}">
         <input type="checkbox" id="taban-temas"${temasTamam ? ' checked' : ''}>
-        <span><span class="taban-ad">İngilizce temas</span><span class="taban-alt">${bugunGorevYapildi ? 'Bugünkü görevle sağlandı' : '~10 dk dizi, metin veya ses'}</span></span>
+        <span><span class="taban-ad">İngilizceyle temas</span><span class="taban-alt">${bugunGorevYapildi ? 'Bugünkü görevle tamam' : '~10 dk dizi, metin veya ses'}</span></span>
       </label>
     </div>
   `;
