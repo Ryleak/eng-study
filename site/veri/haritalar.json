@@ -1647,7 +1647,7 @@
           "kisa": "40 dk Task 2 (spell-check kapalı) + 10 dk rubrik öz-kontrolü.",
           "adimlar": [
             "5 dk plan: görüş + 2 ana fikir + her birine somut örnek.",
-            "35 dk yaz (260–290 kelime) — Canlı Lab yazma alanında.",
+            "35 dk yaz (260–290 kelime) — Writing pratiği sayfasında.",
             "10 dk öz-kontrol: rubrik (TR, CC, LR, GRA) + tanımlık/edat/bağlaç taraması."
           ],
           "sira": {
@@ -1688,7 +1688,7 @@
           "gun": 2,
           "kisa": "Part 1 soruları + 1 Part 2 kartı; kaydet ve dinle.",
           "adimlar": [
-            "Canlı Lab Speaking zamanlayıcısıyla 8–10 Part 1 sorusu cevapla.",
+            "Speaking pratiği sayfasında süre tutarak 8–10 Part 1 sorusu cevapla.",
             "1 dk not + 2 dk Part 2 konuş, kaydet.",
             "Kaydı dinle: duraksama ve en sık 2 gramer hatasını Hata Defterine yaz."
           ]
@@ -1958,7 +1958,7 @@
             "gun": 1,
             "kisa": "Dört bölümün süresini, soru tiplerini ve bilgisayar kurallarını öğren; ücretsiz ekranı dene.",
             "adimlar": [
-              "IELTS Özet sayfasındaki format tablosunu oku.",
+              "“Sınav formatı” düğmesine bas ve tabloyu oku.",
               "British Council ücretsiz deneme sayfasında bilgisayar ekranını 10 dk dene (puan için değil, ekranı tanımak için)."
             ],
             "baglanti": {
@@ -1968,14 +1968,14 @@
           },
           {
             "id": "h0-lab-tanima",
-            "ad": "Canlı Lab’ı tanı",
+            "ad": "Writing ve Speaking pratiğini tanı",
             "kol": "-",
             "dk": 30,
             "gun": 3,
             "kisa": "Yazma alanında bir paragraf yaz, Speaking zamanlayıcısını dene.",
             "adimlar": [
-              "Canlı Lab → Writing: herhangi bir konuda 1 paragraf yaz, kelime sayacını gör.",
-              "Canlı Lab → Speaking: 1 dk konuş, dökümü gör."
+              "Writing pratiği: herhangi bir konuda 1 paragraf yaz, kelime sayacını gör.",
+              "Speaking pratiği: 1 dk konuş, dökümü gör."
             ]
           },
           {

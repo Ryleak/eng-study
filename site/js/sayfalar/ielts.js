@@ -69,7 +69,7 @@ export function ieltsCiz(kok, baglam, altParam, alt2) {
   if (bolum === 'writing') writingSayfa(kok, ieltsVeri, durum, durumDegistir, bildir, baglam.bugunTarih());
   else if (bolum === 'speaking') speakingSayfa(kok, ieltsVeri, bildir);
   else if (bolum === 'taktik') taktikCiz(kok, ieltsVeri, alt2);
-  else if (bolum === 'plan') planCiz(kok, ieltsVeri, durum, durumDegistir);
+  else if (bolum === 'plan') planCiz(kok, ieltsVeri, durum, durumDegistir, alt2);
   else if (bolum === 'kaynaklar') kaynaklarCiz(kok, ieltsVeri);
   else if (bolum === 'sinav') sinavCiz(kok, ieltsVeri, durum, durumDegistir);
   else girisCiz(kok, ieltsVeri, durum, harita);
@@ -102,7 +102,7 @@ function girisCiz(kok, veri, durum, harita) {
 }
 
 // ==================== HEDEF VE PROGRAM ====================
-function planCiz(kok, veri, durum, durumDegistir) {
+function planCiz(kok, veri, durum, durumDegistir, acikBolum) {
   const o = veri.ozet;
   sayfaBasi(kok, 'Hedef ve program', 'Hedef 7.5, her beceride en az 7.0. Günlük işler Bugün’de; burası büyük resim.');
 
@@ -233,7 +233,14 @@ function planCiz(kok, veri, durum, durumDegistir) {
   };
   makCiz();
 
-  katla(kok, kartlar, 0);
+  // #ielts/plan/format: sınav formatı bölümü açık gelir ve görünür alana kayar.
+  const formatAc = acikBolum === 'format';
+  katla(kok, kartlar, formatAc ? 2 : 0);
+  if (formatAc) {
+    const kutu = kartlar[2].parentElement;
+    kutu.style.scrollMarginTop = '96px';
+    requestAnimationFrame(() => kutu.scrollIntoView({ block: 'start' }));
+  }
 }
 
 // ==================== WRITING / SPEAKING SAYFALARI ====================

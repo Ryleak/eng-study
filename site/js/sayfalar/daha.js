@@ -1037,7 +1037,7 @@ function ieltsIlerlemeCiz(kok, baglam) {
     <div class="ielts-stat-izgara" style="margin-top:12px">
       <div class="ielts-stat"><div class="kucuk-yazi">Son Overall Band</div><div class="ielts-stat-val" style="color:var(--accent-2)">${son?.overall != null ? Number(son.overall).toFixed(1) : '—'}</div><div class="kucuk-yazi">${son ? `L ${son.l} · R ${son.r} · W ${son.w} · S ${son.s}` : 'Henüz deneme girilmedi'}</div></div>
       <div class="ielts-stat"><div class="kucuk-yazi">Program Görevleri</div><div class="ielts-stat-val">${bitenGorev} / ${toplamGorev}</div><div class="kucuk-yazi">%${toplamGorev ? Math.round((bitenGorev / toplamGorev) * 100) : 0} tamamlandı</div></div>
-      <div class="ielts-stat"><div class="kucuk-yazi">Kaydedilen Taslaklar</div><div class="ielts-stat-val">${(durum.ielts?.taslaklar || []).length}</div><div class="kucuk-yazi">IELTS Canlı Lab yazıları</div></div>
+      <div class="ielts-stat"><div class="kucuk-yazi">Kaydedilen Taslaklar</div><div class="ielts-stat-val">${(durum.ielts?.taslaklar || []).length}</div><div class="kucuk-yazi">Kayıtlı IELTS yazıları</div></div>
       <div class="ielts-stat"><div class="kucuk-yazi">Sınav Günü Hazırlığı</div><div class="ielts-stat-val">${chkBiten} / ${chkToplam}</div><div class="kucuk-yazi">Sınav günü listesi</div></div>
     </div>
     <div class="uyari ${go.hazir ? 'yesil' : go.durum === 'devam' ? 'sari' : 'mavi'}" style="margin-top:14px">

@@ -300,10 +300,10 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         if (basTarih) d.ayar.hafta0Pazartesi = basTarih;
       }, false);
       bildir(`"${seciliMeta.ad}" (${seciliMeta.seviyeAraligi}) kaydedildi!`);
-      if (location.hash === '#yol') {
+      if (location.hash === '#bugun') {
         baglam.yenidenCiz();
       } else {
-        location.hash = '#yol';
+        location.hash = '#bugun';
       }
     });
   }

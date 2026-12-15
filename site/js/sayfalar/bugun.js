@@ -43,12 +43,12 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
   const baglar = [];
   if (g.baglanti) baglar.push({ ad: g.baglanti.ad, url: g.baglanti.url, dis: true });
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
-  if (g.arac === 'kartlar') baglar.push({ ad: harita?.ozelMod === 'ielts' ? 'Kolokasyon & Hata Defteri' : 'Kelime kartlarını aç', url: '#kartlar', dis: false });
+  if (g.arac === 'kartlar') baglar.push({ ad: harita?.ozelMod === 'ielts' ? 'Kartlar ve hata defteri' : 'Kelime kartlarını aç', url: '#kartlar', dis: false });
   if (harita?.ozelMod === 'ielts' && !haftaBilgi) {
     if (g.id === 'h0-lab-tanima') baglar.push({ ad: 'Writing pratiği', url: '#ielts/writing', dis: false }, { ad: 'Speaking pratiği', url: '#ielts/speaking', dis: false });
     if (g.id === 'h0-format') {
       baglar.push({ ad: 'BC ücretsiz bilgisayar ekranı', url: 'https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests', dis: true });
-      baglar.push({ ad: 'Sınav formatı', url: '#ielts/plan', dis: false });
+      baglar.push({ ad: 'Sınav formatı', url: '#ielts/plan/format', dis: false });
     }
     return baglar;
   }
