@@ -128,7 +128,7 @@ export function haftaCiz(kok, baglam, param) {
         </div>
       </div>
       <div class="satir-btn" style="margin:0 0 12px">
-        <a href="#ielts/lab" class="btn birincil ince">Canlı Lab →</a>
+        <a href="#ielts" class="btn birincil ince">IELTS merkezi →</a>
         <a href="#yol" class="btn ince">35 Hafta Haritası</a>
       </div>
       <div class="hafta-ozet-izgara">

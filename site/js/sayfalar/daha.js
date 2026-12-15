@@ -28,12 +28,12 @@ export function dahaCiz(kok, baglam) {
 
   if (ieltsMod) {
     const ieltsBolumler = [
-      ['#ielts/ozet', 'Özet & Haftalık Düzen', 'Bilgisayarlı IELTS formatı, 35 haftalık takvim, haftalık düzen ve programın 10 ilkesi.'],
-      ['#ielts/lab', 'Canlı Lab (Writing & Speaking)', 'Yazım denetimi kapalı yazma alanı, söylem tarayıcı ve Speaking 1–2–3 zamanlayıcı.'],
-      ['#ielts/beceriler', '4 Beceri Taktikleri', 'Task 1/Task 2 yapıları, 8 çok amaçlı Speaking hikâyesi, iki fazlı shadowing ve Reading taktikleri.'],
-      ['#ielts/kaynaklar', 'Müfredat Kaynakları & Bütçe', 'Her rol için seçilmiş kaynaklar (Cambridge 15–20, IELTS Ready, Liz, Simon, Cullen, Keith), bütçe seçenekleri ve konuşma kulüpleri.'],
-      ['#ielts/bilim', 'Kademeli Hedef & Kanıt', 'Taban / hedef / zirve kademeleri, karar kapıları ve programın dayandığı makaleler.'],
-      ['#ielts/sinav', 'Sınav Günü & Giriş Şartları', 'Etkileşimli sınav günü kontrol listesi ve örnek UK lisansüstü IELTS şartları.'],
+      ['#ielts/writing', 'Writing pratiği', 'Süreli yaz, bitince tara, kaydet.'],
+      ['#ielts/speaking', 'Speaking pratiği', 'Part 1–2–3 süresi tut, mikrofonla konuş.'],
+      ['#ielts/taktik', 'Beceri taktikleri', 'Writing, Speaking, Listening ve Reading için puanı getiren kurallar.'],
+      ['#ielts/plan', 'Hedef ve program', 'Puan hedefi, takvim, haftalık düzen ve dayanaklar.'],
+      ['#ielts/kaynaklar', 'Kaynaklar', 'Deneme siteleri, kitaplar, bütçe ve konuşma kulüpleri.'],
+      ['#ielts/sinav', 'Sınav günü', 'Kontrol listesi ve örnek giriş şartları.'],
       ['#kartlar', 'Kolokasyon & Hata Defteri', '1–6 gün aralıklı derinlik kartları ve kişisel hata defteri.'],
     ];
     const ieltsAraclar = [

@@ -7,6 +7,7 @@
 
 ## Son yapılanlar
 
+- 2026-12-15 (Faz 2, IELTS sayfaları sadeleştirildi): IELTS diğer modüller gibi giriş → bölüm → çalışma kalıbına çekildi. `#ielts` yalnız 7 bölüm kartı (önce "Bugünün görevleri"); Writing ve Speaking pratiği ayrı sayfa ve 4 adımlı şerit; taktikler beceri başına ayrı sayfa (`#ielts/taktik/<beceri>`); hedef + kanıt `#ielts/plan`’da birleşti; uzun bölümler katlanır. Eski adresler (`ozet`, `lab`, `beceriler`, `bilim`) yeni sayfalara yönlenir. Yan menüde IELTS 3 öğeye indi. Tarama uyarıları terimsiz Türkçeye çevrildi; Bugün’deki dış site rehberi kapalı gelir. `sw.js` `eng-study-v80`.
 - 2026-12-15 (Faz 2, IELTS Academic 8 aylık program — ADR-0016):
   - 26 haftalık Plan B incelendi; kaynaksız puan projeksiyonları, Green (2005) yanlış okuması, tek ve katı hedef, kişisel/kariyer bilgisi ve dış yapay zekâ istem şablonu bulundu.
   - Program 35 haftaya yeniden kuruldu (H1 = 14 Ara 2026, sınav H31 = 12–18 Tem 2027, H32–H35 tampon). H0 yalnız hazırlık (ölçüm yok). Her öğretim haftasında 2–3 gramer konusu (A2 → C1), yeni 14 görevlik `ielts-14` şablonu (D %19), kademeli hedef (6.5/6.0 · 7.0/6.5 · 7.5/7.0), H13/H18/H26/H29 insan kontrolü, H22/H29 karar kapısı.

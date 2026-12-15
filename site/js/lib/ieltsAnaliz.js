@@ -77,7 +77,7 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
     uyarilar.push({
       kod: 'UZUNLUK',
       baslik: `Kelime sayısı sınırın altında (${kelime} / min ${hedefMin})`,
-      detay: `İdeal aralık: ${hedefIdeal} kelime. Min sınırın altı Task Response/Achievement puanını düşürür.`,
+      detay: `İdeal aralık: ${hedefIdeal} kelime. Sınırın altında kalmak puanı düşürür.`,
       ornekler: [],
     });
   } else {
@@ -96,22 +96,22 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
     uyarilar.push({
       kod: 'SMIRNOVA-POSSIBLE',
       baslik: `"it is possible to" yasak kalıbı (${itIsPossible.length} kez)`,
-      detay: 'Smirnova (2023): 694k kelimelik uzman derleminde yalnız 2 kez geçer. Yerine doğrudan "can / may / enables X to" kullan.',
+      detay: 'Uzman yazılarında neredeyse hiç geçmez. Yerine "can / may / enables X to" kullan.',
       ornekler: itIsPossible.slice(0, 3),
     });
   }
   if (bosDolgu.length > 0) {
     uyarilar.push({
       kod: 'SMIRNOVA-TUTUM',
-      baslik: `Boş giriş kalıbı tespit edildi (${bosDolgu.length} kez)`,
-      detay: 'Smirnova (2023): "It is important to note/mention..." L2 yazılarında +%505–679 aşırı kullanılır. Doğrudan "Crucially, ..." veya soyut özneyle başla.',
+      baslik: `Boş giriş kalıbı (${bosDolgu.length} kez)`,
+      detay: '"It is important to note…" öğrenci yazılarında çok fazla. Doğrudan "Crucially, …" ile ya da asıl konuyla başla.',
       ornekler: bosDolgu.slice(0, 3),
     });
   } else if (bosTutum.length > 1) {
     uyarilar.push({
       kod: 'SMIRNOVA-TUTUM',
       baslik: `Aşırı "It is + Adj + to/that" kalıbı (${bosTutum.length} kez · max 1)`,
-      detay: 'L2 yazılarında +%505–679 aşırı kullanılır. Soyut özne + tutum zarfı ile yoğunlaştır ("Crucially, expanding...").',
+      detay: 'Öğrenci yazılarında çok fazla. Kısalt: "Crucially, expanding …"',
       ornekler: bosTutum.slice(0, 3),
     });
   }
@@ -121,8 +121,8 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
   if (thisIsWhy.length > 0) {
     uyarilar.push({
       kod: 'SMIRNOVA-WHY',
-      baslik: `"This is why / That is what" aşırı L2 kalıbı (${thisIsWhy.length} kez)`,
-      detay: 'Smirnova (2023): +%469–1052 L2 aşırı kullanımı. Yerine "Consequently, ..." veya "This explains..." kullan.',
+      baslik: `"This is why / That is what" fazla (${thisIsWhy.length} kez)`,
+      detay: 'Yerine "Consequently, …" ya da "This explains …" kullan.',
       ornekler: thisIsWhy.slice(0, 3),
     });
   }
@@ -135,8 +135,8 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
   if (bilesikHedge.length > 0) {
     uyarilar.push({
       kod: 'SMIRNOVA-HEDGE',
-      baslik: `Bileşik (çift) hedge tespit edildi (${bilesikHedge.length} kez · hedef 0)`,
-      detay: '"could be perhaps / may be possible" uzmanlarda 0 kez geçer. Tekli hedge (may / might / would / suggest) kullan.',
+      baslik: `Çift yumuşatma (${bilesikHedge.length} kez · hedef 0)`,
+      detay: '"could be perhaps / may be possible" yerine tek sözcük yeter: may / might / would / suggest.',
       ornekler: bilesikHedge.slice(0, 3),
     });
   }
@@ -147,7 +147,7 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
     uyarilar.push({
       kod: 'GENELLEME',
       baslik: `Kesinlik / aşırı genelleme (${genelleme.length} kez)`,
-      detay: 'Smirnova (2023): L2 yazılarında +%60.3 fazla. Yerine "many, often, tend to, rarely" ile akademik duruş kur.',
+      detay: '"always, never, everyone" yerine "many, often, tend to, rarely" kullan.',
       ornekler: [...new Set(genelleme.map((x) => x.toLowerCase()))].slice(0, 4),
     });
   }
@@ -161,7 +161,7 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
   if (l1Hata.length > 0) {
     uyarilar.push({
       kod: 'L1-KALIP',
-      baslik: `L1 kalıp / sayılamayan ad hatası (${l1Hata.length} kez)`,
+      baslik: `Türkçeden geçen kalıp ya da sayılamayan isim hatası (${l1Hata.length} kez)`,
       detay: '"suggest that + clause", "be assumed to be", "information / research / evidence" (tekil) biçimlerini kullan.',
       ornekler: l1Hata.slice(0, 4),
     });
@@ -174,7 +174,7 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
     uyarilar.push({
       kod: 'WHICH-ZINCIR',
       baslik: `Aynı cümlede 2+ "which" zinciri (${zincirli.length} cümle)`,
-      detay: 'Smirnova (2023): Birini kısaltılmış ilgi cümleciğine (reduced relative) veya ad öbeğine sıkıştır.',
+      detay: 'Birini kısalt: "the policy which was introduced" → "the policy introduced".',
       ornekler: zincirli.slice(0, 2).map((c) => c.trim().slice(0, 90) + '…'),
     });
   }
@@ -187,28 +187,28 @@ export function smirnovaAnaliz(hamMetin, tur = 'task2') {
 
   if (tur === 'task2') {
     if (tekliHedge.length >= 3) {
-      gucluler.push({ kod: 'HEDGE', baslik: `Güçlü tekli hedging (${tekliHedge.length} farklı biçim)`, detay: tekliHedge.join(', ') });
+      gucluler.push({ kod: 'HEDGE', baslik: `Yumuşatma sözcükleri iyi (${tekliHedge.length} farklı)`, detay: tekliHedge.join(', ') });
     } else {
-      uyarilar.push({ kod: 'HEDGE-AZ', baslik: `Tekli hedging az (${tekliHedge.length} / hedef ≥3)`, detay: 'may, might, would, suggest that, indicate that, rather than ekle.', ornekler: tekliHedge });
+      uyarilar.push({ kod: 'HEDGE-AZ', baslik: `Yumuşatma sözcüğü az (${tekliHedge.length} / hedef en az 3)`, detay: 'Kesin iddiaları yumuşat: may, might, would, suggest that, indicate that.', ornekler: tekliHedge });
     }
 
     if (odunleme.length >= 2) {
-      gucluler.push({ kod: 'ODUNLEME', baslik: `Ödünleme & karşıtlık güçlü (${odunleme.length} bağlaç)`, detay: odunleme.join(', ') });
+      gucluler.push({ kod: 'ODUNLEME', baslik: `Karşıtlık bağlaçları iyi (${odunleme.length})`, detay: odunleme.join(', ') });
     } else {
-      uyarilar.push({ kod: 'ODUNLEME-AZ', baslik: `Ödünleme/karşıtlık eksik (${odunleme.length} / hedef ≥2)`, detay: 'Smirnova (2023): Her gövde paragrafında en az 1 although/even though veya whereas/while kullan.', ornekler: odunleme });
+      uyarilar.push({ kod: 'ODUNLEME-AZ', baslik: `Karşıtlık bağlacı az (${odunleme.length} / hedef en az 2)`, detay: 'Her gövde paragrafında en az bir although / even though ya da whereas / while kullan.', ornekler: odunleme });
     }
 
     if (ortaclar.length >= 1) {
-      gucluler.push({ kod: 'C2-ORTAC', baslik: `CEFR C2 bağlaçlı ortaç tespit edildi (${ortaclar.length})`, detay: ortaclar.slice(0, 3).join(' · ') });
+      gucluler.push({ kod: 'C2-ORTAC', baslik: `İleri düzey cümle başı var (${ortaclar.length})`, detay: ortaclar.slice(0, 3).join(' · ') });
     } else {
-      uyarilar.push({ kod: 'C2-ORTAC-YOK', baslik: 'CEFR C2 bağlaçlı çekimsiz ortaç henüz yok (hedef 1–2)', detay: 'Örn: "When facing...", "If designed properly...", "Although initially costly..."', ornekler: [] });
+      uyarilar.push({ kod: 'C2-ORTAC-YOK', baslik: 'İleri düzey cümle başı yok (hedef 1–2)', detay: 'Örnek: "When facing …", "If designed properly …", "Although initially costly …"', ornekler: [] });
     }
   } else {
     const overviewVar = /\boverall\b/i.test(metin);
     if (overviewVar) {
       gucluler.push({ kod: 'OVERVIEW', baslik: '"Overall" genel bakış işareti mevcut', detay: 'Overview paragrafında sayı/yüzde vermediğinden emin ol.' });
     } else {
-      uyarilar.push({ kod: 'OVERVIEW-YOK', baslik: '"Overall" genel bakış cümlesi bulunamadı', detay: 'Task 1 Paragraf 2’de sayısız açık bir "Overall, ..." özeti Band 7+ için zorunludur.', ornekler: [] });
+      uyarilar.push({ kod: 'OVERVIEW-YOK', baslik: '"Overall" genel bakış cümlesi bulunamadı', detay: 'Task 1’in 2. paragrafında sayı vermeden "Overall, …" ile genel bir özet yaz; Band 7 için şart.', ornekler: [] });
     }
     if (task1Yapilar.length >= 2) {
       gucluler.push({ kod: 'T1-DIL', baslik: `Task 1 karşılaştırma & süreç dili (${task1Yapilar.length} işaret)`, detay: [...new Set(task1Yapilar.map((x) => x.toLowerCase()))].join(', ') });

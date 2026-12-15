@@ -45,10 +45,10 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
   if (g.arac === 'tarama') baglar.push({ ad: 'Kelime taramasını aç', url: '#tarama', dis: false });
   if (g.arac === 'kartlar') baglar.push({ ad: harita?.ozelMod === 'ielts' ? 'Kolokasyon & Hata Defteri' : 'Kelime kartlarını aç', url: '#kartlar', dis: false });
   if (harita?.ozelMod === 'ielts' && !haftaBilgi) {
-    if (g.id === 'h0-lab-tanima') baglar.push({ ad: 'Canlı Lab’ı Aç', url: '#ielts/lab', dis: false });
+    if (g.id === 'h0-lab-tanima') baglar.push({ ad: 'Writing pratiği', url: '#ielts/writing', dis: false }, { ad: 'Speaking pratiği', url: '#ielts/speaking', dis: false });
     if (g.id === 'h0-format') {
       baglar.push({ ad: 'BC ücretsiz bilgisayar ekranı', url: 'https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests', dis: true });
-      baglar.push({ ad: 'Özet & Format', url: '#ielts/ozet', dis: false });
+      baglar.push({ ad: 'Sınav formatı', url: '#ielts/plan', dis: false });
     }
     return baglar;
   }
@@ -69,8 +69,8 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
       if (g.id === 10) baglar.push({ ad: 'Cümle birleştirme alıştırmaları', url: '#yazma/birlestirme', dis: false });
     }
     if (g.id === 2 || g.id === 8 || g.id === 14) {
-      baglar.push({ ad: 'Canlı Lab: Writing', url: '#ielts/lab', dis: false });
-      baglar.push({ ad: 'Writing taktikleri', url: '#ielts/beceriler', dis: false });
+      baglar.push({ ad: 'Writing pratiği', url: '#ielts/writing', dis: false });
+      baglar.push({ ad: 'Writing taktikleri', url: '#ielts/taktik/writing', dis: false });
       if (g.id !== 14) dis(['read'], 1);
     }
     if (g.id === 4) {
@@ -78,8 +78,8 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
       baglar.push({ ad: 'BBC 6 Minute English', url: 'https://www.bbc.co.uk/learningenglish/english/features/6-minute-english', dis: true });
     }
     if (g.id === 5 || g.id === 6) {
-      baglar.push({ ad: 'Canlı Lab: Speaking 1–2–3', url: '#ielts/lab', dis: false });
-      baglar.push({ ad: '8 hikâye & Part 3', url: '#ielts/beceriler', dis: false });
+      baglar.push({ ad: 'Speaking pratiği', url: '#ielts/speaking', dis: false });
+      baglar.push({ ad: 'Speaking taktikleri', url: '#ielts/taktik/speaking', dis: false });
       dis(['vid'], 1);
     }
     if (g.id === 11) {
@@ -327,7 +327,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
     }
   }
   const disRehberHtml = disRehberler.length
-    ? `<details class="ielts-rehber-kutu" open>
+    ? `<details class="ielts-rehber-kutu">
         <summary>Gittiğin sitede neyi açacaksın? (${disRehberler.map((r) => kacir(r.ad.split(' (')[0])).join(' · ')})</summary>
         ${disRehberler.map((r) => `
           <div class="ielts-rehber-bolum">
@@ -906,7 +906,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
       const bos = document.createElement('div');
       bos.className = 'uyari';
       bos.innerHTML = harita?.ozelMod === 'ielts'
-        ? 'Bu gün için planlı görev yok — dinlenme veya serbest tekrar yapabilirsin. İstersen <a href="#ielts/lab">Canlı Lab</a> veya <a href="#kartlar">Kolokasyon Kartları</a>na göz at.'
+        ? 'Bu gün için planlı görev yok — dinlenme veya serbest tekrar yapabilirsin. İstersen <a href="#ielts/writing">Writing</a> ya da <a href="#ielts/speaking">Speaking</a> pratiği yap veya <a href="#kartlar">kartlarını</a> tekrarla.'
         : 'Bu gün için planlı görev yok.';
       listeKap.appendChild(bos);
       return;
@@ -960,7 +960,7 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
         const tamam = document.createElement('div');
         tamam.className = 'uyari yesil';
         tamam.innerHTML = harita?.ozelMod === 'ielts'
-          ? '<strong>Bugünün IELTS görevleri tamamlandı!</strong> Fazla enerjin varsa <a href="#ielts/lab">Canlı Lab</a>’da pratik yapabilir veya <a href="#kartlar">Kolokasyon &amp; Hata Kartları</a>nı tekrarlayabilirsin.'
+          ? '<strong>Bugünün IELTS görevleri tamamlandı!</strong> Enerjin varsa <a href="#ielts/writing">Writing</a> ya da <a href="#ielts/speaking">Speaking</a> pratiği yap veya <a href="#kartlar">kartlarını</a> tekrarla.'
           : '<strong>Bugünün görevleri tamamlandı!</strong> Fazla enerjin varsa aşağıdan kelime kartı çalışabilir, okuma parçası okuyabilir veya gramer testi çözebilirsin.';
         listeKap.appendChild(tamam);
       } else {

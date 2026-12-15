@@ -423,7 +423,7 @@ async function baslat() {
       : `${aktif.meta.kisaAd || aktif.meta.ad} · ${k.durum === 'aktif' ? `H${String(k.planHaftasi).padStart(2, '0')}` : hapMetin}`;
     ustBaslikEl.textContent = SAYFA_BASLIK[sayfa] || 'Ulter';
 
-    const etkinIeltsAlt = altParam || 'ozet';
+    const etkinIeltsAlt = ({ writing: 'writing', lab: 'writing', speaking: 'speaking' })[altParam] || 'merkez';
     document.querySelectorAll('[data-sekme]').forEach((el) => {
       const s = el.dataset.sekme;
       let aktifSekme = s === sayfa || (s === 'daha' && DAHA_ALT.has(sayfa) && el.classList.contains('alt-oge'));
@@ -479,7 +479,7 @@ async function baslat() {
     else if (sayfa === 'bugun') bugunCiz(icerikEl, baglam, param);
     else if (sayfa === 'hafta') haftaCiz(icerikEl, baglam, param);
     else if (sayfa === 'yol') yolCiz(icerikEl, baglam);
-    else if (sayfa === 'ielts') ieltsCiz(icerikEl, baglam, param);
+    else if (sayfa === 'ielts') ieltsCiz(icerikEl, baglam, param, altParam);
     else if (sayfa === 'daha') dahaCiz(icerikEl, baglam);
     else if (sayfa === 'tarama') taramaCiz(icerikEl, baglam, param);
     else if (sayfa === 'kartlar') kartlarCiz(icerikEl, baglam, param);
