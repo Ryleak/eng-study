@@ -7,18 +7,10 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-concurrency:
-  group: "pages"
-  cancel-in-progress: false
-
+# Testler her iki dalda çalışır; yayın yalnız main dalından yapılır.
 jobs:
-  dogrula-ve-yayimla:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  dogrula:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu çek
@@ -31,6 +23,24 @@ jobs:
 
       - name: Veri güncelliği, birim ve gizlilik testleri
         run: node scripts/dogrula.mjs
+
+  yayimla:
+    needs: dogrula
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: "pages"
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Depoyu çek
+        uses: actions/checkout@v4
 
       - name: Pages yapılandır
         uses: actions/configure-pages@v5
