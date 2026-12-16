@@ -10,7 +10,7 @@
 - 2026-12-16 (Faz 2, 12 aylık 400 saat programları — ADR-0017):
   - B1 → C1 Ana Program (48 hafta) 400 saate çıktı: haftada 18 görev, günde 80–85 dk. Yeni A1 → B2 Ana Program (48 hafta, 400 saat) eklendi; toplam 12 program. 3 aylık program "Boost", 6 aylık A1 programı "A1 → B1’e Giriş" adıyla aynı içerikle duruyor.
   - Her haftaya belirli 2 okuma + 2 dinleme oturumu (`bolGirdi.js`), 36 uzun metin (`#okuma/uzun`, toplam 267 parça), konuşma ve yazıda 2/6/12 hafta sonra geri dönüş (`geriDonus.js`), Bugün ve İlerleme sayfalarında saat sayacı (`sure.js`, `sureKart.js`, `sureGunlugu` bulut eşitlemesinde).
-  - Beş ölçümlü programlarda İlerleme tablosu artık bütün ölçüm haftalarını gösterir. Kalıcı test: `test/ana-program.test.mjs`. `sw.js` `eng-study-v83`.
+  - Beş ölçümlü programlarda İlerleme tablosu artık bütün ölçüm haftalarını gösterir. Kalıcı test: `test/ana-program.test.mjs`. `sw.js` `eng-study-v84` (artık yalnız bu sitenin eski önbelleğini siler; önceden aynı adresteki diğer uygulamalarınkini de siliyordu).
   - Açık: uzun metinler ve yeni program haftaları öğrenciyle denenmedi; seviye uygunluğu pilotta izlenecek.
 - 2026-12-15 (Faz 2, ilk kullanım turu ve yayın): Canlı site yeni kullanıcı gözüyle telefonda ve bilgisayarda gezildi; 11 programın bütün günleri ve 361 iç bağlantı tarandı. Hiçbir içerik çıkarılmadı, yoğun listeler ilgili sayfaya taşındı.
   - İlk açılışta kısa karşılama ve 3 adım; hedefler "Seviyene göre" / "Özel bir amacın varsa" diye ayrıldı; program kartında toplam saat ve Cambridge'in seviye başına ~200 saat ölçüsü yazıyor. Daha sayfası beceriye göre gruplandı; Konuşma, Okuma, Yazma ve Rastgele konu girişinde haftanın seti tek kart.

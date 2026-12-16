@@ -1,7 +1,7 @@
 // Çevrimdışı çalışma için hafif service worker.
 // Kabuk dosyaları önbellekten hızlı gelir, veri/paket dosyaları ağ öncelikli güncellenir.
 
-const ONBELLEK = 'eng-study-v83';
+const ONBELLEK = 'eng-study-v84';
 const KABUK = [
   './',
   './index.html',
@@ -74,10 +74,11 @@ self.addEventListener('install', (e) => {
   );
 });
 
+// Aynı adreste başka uygulamalar da var: yalnız bu sitenin eski önbellekleri silinir.
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((adlar) => Promise.all(adlar.filter((a) => a !== ONBELLEK).map((a) => caches.delete(a))))
+      .then((adlar) => Promise.all(adlar.filter((a) => a.startsWith('eng-study-') && a !== ONBELLEK).map((a) => caches.delete(a))))
       .then(() => self.clients.claim())
   );
 });

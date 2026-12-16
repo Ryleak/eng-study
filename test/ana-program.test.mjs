@@ -140,3 +140,17 @@ test('cümle birleştirme: 12 set uzun programda yıla yayılır', () => {
   assert.equal(birlestirmeSeti(48, 48), 12);
   assert.equal(birlestirmeSeti(13, 48), 4);
 });
+
+test('sw.js: yalnız bu sitenin eski önbellekleri silinir', async () => {
+  const kod = readFileSync(join(VERI, '..', 'sw.js'), 'utf8');
+  const surum = /eng-study-v\d+/.exec(kod)[0];
+  const dinleyici = {};
+  const silinen = [];
+  const caches = { keys: async () => ['eng-study-v1', 'baska-uygulama-v1', surum], delete: async (a) => silinen.push(a) };
+  const self = { addEventListener: (ad, f) => { dinleyici[ad] = f; }, clients: { claim() {} }, location: {} };
+  new Function('self', 'caches', kod)(self, caches);
+  let is;
+  dinleyici.activate({ waitUntil: (p) => { is = p; } });
+  await is;
+  assert.deepEqual(silinen, ['eng-study-v1']);
+});
