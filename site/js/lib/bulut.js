@@ -90,9 +90,35 @@ function basliklar(token) {
   };
 }
 
+// Hatanın nedenini kullanıcının yapabileceği işle birlikte söyler. tur: 'ag' | 'token' | 'kod' | 'sinir' | 'sunucu'
+function hata(tur, mesaj) {
+  return Object.assign(new Error(mesaj), { tur });
+}
+
+function yanitHatasi(is, r) {
+  const kod = `(HTTP ${r.status})`;
+  const kalan = r.headers?.get?.('x-ratelimit-remaining');
+  const bekle = r.headers?.get?.('retry-after');
+  if (r.status === 401) return hata('token', `${is}: token geçersiz ya da süresi dolmuş. Ayarlar’da yeni token gir. ${kod}`);
+  if (r.status === 429 || (r.status === 403 && (kalan === '0' || bekle))) {
+    return hata('sinir', `${is}: GitHub kısa süreliğine istekleri sınırladı, birazdan yeniden denenecek. ${kod}`);
+  }
+  if (r.status === 403) return hata('token', `${is}: token’ın "gist" izni yok. Ayarlar’da yeni token gir. ${kod}`);
+  if (r.status === 404) return hata('kod', `${is}: eşitleme kodu bulunamadı ya da token’ın "gist" izni yok. Ayarlar’dan ikisini de kontrol et. ${kod}`);
+  return hata('sunucu', `${is}: GitHub şu an yanıt veremiyor. ${kod}`);
+}
+
+async function istek(fetchFn, url, secenek) {
+  try {
+    return await fetchFn(url, secenek);
+  } catch {
+    throw hata('ag', 'GitHub’a ulaşılamadı. İnternet bağlantını kontrol et; kayıtların bu cihazda duruyor.');
+  }
+}
+
 /** Yeni gizli (Secret) Gist oluşturur ve gistId döndürür. */
 export async function gistOlustur(token, durum, fetchFn = globalThis.fetch) {
-  const r = await fetchFn(API, {
+  const r = await istek(fetchFn, API, {
     method: 'POST',
     headers: basliklar(token),
     body: JSON.stringify({
@@ -103,19 +129,19 @@ export async function gistOlustur(token, durum, fetchFn = globalThis.fetch) {
       },
     }),
   });
-  if (!r.ok) throw new Error(`Gist oluşturulamadı (HTTP ${r.status}). Token'da "gist" izni olduğundan emin ol.`);
+  if (!r.ok) throw yanitHatasi('Gist oluşturulamadı', r);
   const data = await r.json();
   return data.id;
 }
 
 /** Gist'in kayıt geçmişini yeniden eskiye listeler: [{ surum, tarih }]. Sayfa başına en çok 100 kayıt. */
 export async function gistSurumleri(token, gistId, sayfa = 1, fetchFn = globalThis.fetch) {
-  const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}/commits?per_page=${SURUM_SAYFA}&page=${sayfa}`, {
+  const r = await istek(fetchFn, `${API}/${encodeURIComponent(gistId)}/commits?per_page=${SURUM_SAYFA}&page=${sayfa}`, {
     method: 'GET',
     headers: basliklar(token),
     cache: 'no-store',
   });
-  if (!r.ok) throw new Error(`Geçmiş okunamadı (HTTP ${r.status}).`);
+  if (!r.ok) throw yanitHatasi('Geçmiş okunamadı', r);
   const liste = await r.json();
   return liste.map((x) => ({ surum: x.version, tarih: x.committed_at }));
 }
@@ -134,12 +160,12 @@ export function surumleriSeyrelt(surumler, dakika = 15) {
 /** Mevcut gizli Gist'ten veriyi çeker. surum verilirse geçmişteki o kaydı okur. */
 export async function gistCek(token, gistId, fetchFn = globalThis.fetch, surum = '') {
   const yol = encodeURIComponent(gistId) + (surum ? `/${encodeURIComponent(surum)}` : '');
-  const r = await fetchFn(`${API}/${yol}`, {
+  const r = await istek(fetchFn, `${API}/${yol}`, {
     method: 'GET',
     headers: basliklar(token),
     cache: 'no-store', // API yanıtı 60 sn önbelleklenebilir; bayat veriyle birleştirme başka cihazın işini siler
   });
-  if (!r.ok) throw new Error(`Gist okunamadı (HTTP ${r.status}).`);
+  if (!r.ok) throw yanitHatasi('Gist okunamadı', r);
   const data = await r.json();
   const dosya = data.files?.[DOSYA_ADI];
   if (!dosya) throw new Error(`${DOSYA_ADI} dosyası Gist içinde bulunamadı.`);
@@ -147,7 +173,7 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch, surum =
   if (dosya.truncated) {
     // Büyük dosya: API kırptı, tamamını ham adresten al. Ek başlık yok (CORS ön isteği tetiklenmesin).
     if (!dosya.raw_url) throw new Error('Gist dosyası kırpılmış ve ham adresi yok.');
-    const ham = await fetchFn(dosya.raw_url, { method: 'GET', cache: 'no-store' });
+    const ham = await istek(fetchFn, dosya.raw_url, { method: 'GET', cache: 'no-store' });
     if (!ham.ok) throw new Error(`Gist dosyasının tamamı okunamadı (HTTP ${ham.status}).`);
     icerik = await ham.text();
   }
@@ -179,7 +205,7 @@ export async function gistGonder(token, gistId, durum, fetchFn = globalThis.fetc
     },
   });
   for (let deneme = 0; deneme < 3; deneme++) {
-    const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}`, {
+    const r = await istek(fetchFn, `${API}/${encodeURIComponent(gistId)}`, {
       method: 'PATCH',
       headers: basliklar(token),
       body: govde,
@@ -189,7 +215,7 @@ export async function gistGonder(token, gistId, durum, fetchFn = globalThis.fetc
       await new Promise((res) => setTimeout(res, 900 * (deneme + 1)));
       continue;
     }
-    throw new Error(`Gist güncellenemedi (HTTP ${r.status}).`);
+    throw yanitHatasi('Gist güncellenemedi', r);
   }
   throw new Error('Gist güncellenemedi.');
 }

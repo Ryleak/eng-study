@@ -159,6 +159,32 @@ async function baslat() {
   let bulutZamanlayici = null;
   let bulutMesgul = false;
   let tekrarGonder = false;
+  let sonEsitleme = 0;
+  let bulutHata = null; // son eşitleme hatasının türü; başarıda null
+  let yenidenDene = null;
+  let denemeArasi = 60000;
+
+  const BULUT_HATA_ROZET = {
+    ag: ['☁ Çevrimdışı', 'warn'],
+    sinir: ['☁ Birazdan denenecek', 'warn'],
+    sunucu: ['☁ Birazdan denenecek', 'warn'],
+    token: ['☁ Token’ı yenile', 'err'],
+    kod: ['☁ Kodu kontrol et', 'err'],
+  };
+
+  function bulutHatasi(err, sessiz) {
+    const [metin, sinif] = BULUT_HATA_ROZET[err.tur] || ['☁ Hata', 'err'];
+    bulutRozet(metin, sinif);
+    const elleCozulur = err.tur === 'token' || err.tur === 'kod';
+    // Kullanıcının düzeltmesi gereken hata arka planda da bir kez söylenir.
+    if (!sessiz || (elleCozulur && bulutHata !== err.tur)) bildir(err.message, 8000);
+    bulutHata = err.tur || 'diger';
+    clearTimeout(yenidenDene);
+    if (['ag', 'sinir', 'sunucu'].includes(err.tur)) {
+      yenidenDene = setTimeout(() => esitle(true), denemeArasi);
+      denemeArasi = Math.min(denemeArasi * 2, 15 * 60000);
+    }
+  }
 
   function bulutRozet(metin, sinif = '') {
     if (!bulutDurumEl) return;
@@ -280,13 +306,16 @@ async function baslat() {
         if (!baglantiAyni()) return;
         if (yerelKayitli) bulutTabanKaydet(taban);
         bulutTamam(bayt);
+        sonEsitleme = Date.now();
+        bulutHata = null;
+        denemeArasi = 60000;
+        clearTimeout(yenidenDene);
         if (!sessiz) {
           bildir(yerelDegisti ? 'Diğer cihazdaki değişiklikler birleştirildi' : 'Bulutla eşitlendi');
         }
       });
     } catch (err) {
-      bulutRozet('☁ Hata', 'err');
-      if (!sessiz) bildir(`Eşitleme hatası: ${err.message}`);
+      bulutHatasi(err, sessiz);
     } finally {
       bulutMesgul = false;
       if (tekrarGonder) {
@@ -355,17 +384,32 @@ async function baslat() {
   }
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') bulutHemenGonder();
+    // Uygulamaya dönünce diğer cihazda yapılanlar gelsin (en çok dakikada bir).
+    else if (Date.now() - sonEsitleme > 60000) esitle(true);
   });
+  window.addEventListener('online', () => esitle(true));
   window.addEventListener('pagehide', bulutHemenGonder);
 
+  // Tarayıcı yer açmak için kayıtları kendiliğinden silmesin. Saklanacak bir şey oluşunca bir kez istenir.
+  let kaliciIstendi = false;
+  function kaliciDepolamaIste() {
+    if (kaliciIstendi) return;
+    kaliciIstendi = true;
+    navigator.storage?.persist?.().catch(() => {});
+  }
+
   const kaydet = () => {
+    kaliciDepolamaIste();
     durum.sonGuncelleme = new Date().toISOString();
     depodanTazele();
     yereleYaz();
     bulutPlanla();
   };
 
-  bulutDurumEl?.addEventListener('click', () => bulutEsitle(false));
+  bulutDurumEl?.addEventListener('click', () => {
+    if (bulutHata === 'token' || bulutHata === 'kod') location.hash = 'ayarlar';
+    bulutEsitle(false);
+  });
 
   const durumDegistir = (fn, yenidenCiz = true) => {
     fn(durum);

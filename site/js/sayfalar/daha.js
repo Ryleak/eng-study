@@ -1396,7 +1396,18 @@ export function ayarlarCiz(kok, baglam) {
         <input type="file" id="yedek-yukle" accept="application/json,.json" hidden>
       </label>
     </div>
+    <p class="kucuk-yazi" id="kalici-durum" style="margin:10px 0 0" hidden></p>
   `;
+
+  navigator.storage?.persisted?.().then((kalici) => {
+    const el = kart.querySelector('#kalici-durum');
+    el.innerHTML = kalici
+      ? '<strong>Bu cihazdaki kayıt:</strong> kalıcı. Tarayıcı yer açmak için silmez.'
+      : `<strong>Bu cihazdaki kayıt:</strong> tarayıcı yer açmak gerekirse silebilir. ${bagli
+        ? 'Bulut bağlı: ilerlemen oradan geri gelir, yalnız token’ı ve eşitleme kodunu yeniden girmen gerekebilir.'
+        : 'Aşağıdan bulut eşitlemeyi bağla ya da haftada bir yedek indir. Siteyi ana ekrana eklemek de yardımcı olabilir.'}`;
+    el.hidden = false;
+  }).catch(() => {});
 
   const basEl = kart.querySelector('#bas-tarih');
   const basUyari = kart.querySelector('#bas-uyari');

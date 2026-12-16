@@ -7,11 +7,12 @@
 
 ## Son yapılanlar
 
+- 2026-12-16 (Faz 2, eşitleme iyileştirmeleri): İnternet gelince ve uygulamaya dönünce (en çok dakikada bir) otomatik eşitleme; geçici hatada 1 dakikadan 15 dakikaya uzayan aralıkla yeniden deneme. Rozet ve mesaj nedeni söyler (çevrimdışı, token, eşitleme kodu, GitHub sınırı). İlk kayıtta tarayıcıdan kalıcı depolama istenir, sonucu Ayarlar'da yazar. `sw.js` `eng-study-v87`.
 - 2026-12-16 (Faz 2, önceki sürüme dön): Ayarlar'da bulut bağlıyken Gist geçmişi listelenir, seçilen sürüm bugünkü veriyle karşılaştırılır; "Eksikleri geri getir" (bugünkü veri kalır) ya da "Tamamen bu sürüme dön" (önce bugünkü hâl buluta yazılır). Testler `test/veri-kaybi.test.mjs`. `sw.js` `eng-study-v86`. Gerçek Gist'le henüz denenmedi.
 - 2026-12-16 (Faz 2, veri kaybı koruması): Kayıt ve bulut eşitlemesinde sessiz veri kaybına yol açan beş durum kapatıldı.
   - Bozuk ya da eksik yerel kayıt artık "silinmiş" sayılmaz, veri buluttan geri gelir (bozuk metin `eng-study-bozuk-v1`'de saklanır). Aynı tarayıcıdaki sekmeler birbirinin kaydını birleştirir ve sırayla eşitlenir. Eski site sürümünün tanımadığı alanlar korunur; v85 ve sonrası bilinmeyen alanları aynen taşır. Yerel kayıt başarısızsa sayfanın üstünde kalıcı uyarı çıkar.
   - Ayarlar'da sıfırlama ikiye ayrıldı: "Yalnız bu cihazı sıfırla" (bağlantıyı da keser, bulut durur) ve "Her yerden sil". Kalıcı test: `test/veri-kaybi.test.mjs`. `sw.js` `eng-study-v85`.
-  - Açık: iki cihaz aynı saniyelerde eşitlerse son yazan öbürünün son değişikliğini ezebilir. Sırada (onay bekliyor): internet gelince otomatik eşitleme, anlaşılır token hatası, kalıcı depolama isteği.
+  - Açık: iki cihaz aynı saniyelerde eşitlerse son yazan öbürünün son değişikliğini ezebilir.
 - 2026-12-16 (Faz 2, 12 aylık 400 saat programları — ADR-0017):
   - B1 → C1 Ana Program (48 hafta) 400 saate çıktı: haftada 18 görev, günde 80–85 dk. Yeni A1 → B2 Ana Program (48 hafta, 400 saat) eklendi; toplam 12 program. 3 aylık program "Boost", 6 aylık A1 programı "A1 → B1’e Giriş" adıyla aynı içerikle duruyor.
   - Her haftaya belirli 2 okuma + 2 dinleme oturumu (`bolGirdi.js`), 36 uzun metin (`#okuma/uzun`, toplam 267 parça), konuşma ve yazıda 2/6/12 hafta sonra geri dönüş (`geriDonus.js`), Bugün ve İlerleme sayfalarında saat sayacı (`sure.js`, `sureKart.js`, `sureGunlugu` bulut eşitlemesinde).

@@ -122,3 +122,16 @@ test('durumOzeti: bütün programlardaki biten görevleri ve kayıtları sayar',
   assert.equal(o['Yazı'], 1);
   assert.equal(o['Süre kaydı'], 1);
 });
+
+test('bulut hataları nedenini ve türünü söyler', async () => {
+  const yanit = (status, baslik = {}) => async () => ({ ok: false, status, headers: new Headers(baslik) });
+  const tur = (f) => gistCek('t', 'g', f).then(() => null, (e) => e.tur);
+  assert.equal(await tur(yanit(401)), 'token');
+  assert.equal(await tur(yanit(403)), 'token');
+  assert.equal(await tur(yanit(403, { 'x-ratelimit-remaining': '0' })), 'sinir');
+  assert.equal(await tur(yanit(429)), 'sinir');
+  assert.equal(await tur(yanit(404)), 'kod');
+  assert.equal(await tur(yanit(502)), 'sunucu');
+  assert.equal(await tur(async () => { throw new TypeError('Failed to fetch'); }), 'ag');
+  await assert.rejects(gistCek('t', 'g', yanit(401)), /süresi dolmuş/);
+});
