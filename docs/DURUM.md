@@ -7,6 +7,7 @@
 
 ## Son yapılanlar
 
+- 2026-12-16 (Faz 2, gizlilik): Depo temiz geçmişle yeniden açıldı; öğrenci profili ve Drive arşivi geçmişte de yok, commit’lerde GitHub’ın gizli e-posta adresi kullanılır. Bu depoda `git config user.email` yerel olarak ayarlıdır; yeni bir bilgisayarda yeniden ayarlanmalı.
 - 2026-12-16 (Faz 2, repo temizliği): README ayrıntılı yazıldı (`docs/gorsel/` ekran görüntüleriyle), MIT lisansı eklendi (kelime ve okuma verisi CC BY-SA 4.0). `docs/metot/promptlar/`, `docs/okuma-uretim-plani.md` ve `docs/tasarim-sistemi.md` silindi; metot belgeleri (01, 03–06) ADR-0015’teki site içi akışa uyduruldu.
 - 2026-12-16 (Faz 2, paylaşım hazırlığı): Kök `README.md` eklendi. `ogrenci/profil.md` ve `ogrenci/drive/` repodan çıkarıldı; yalnız yerelde durur (`.gitignore`), eski commit’lerde görünür. Site değişmedi.
 - 2026-12-16 (Faz 2, yayın): `pages.yml` ikiye ayrıldı; testler iki dalda da çalışır, site yalnız `main` dalından yayımlanır.
