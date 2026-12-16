@@ -1,6 +1,6 @@
 # 06 — Takvim ve telafi
 
-> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+> **ADR-0015:** Her görev sitenin içinde biter: öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu. Görevlerin güncel adımları `site/veri/plan.json` dosyasındadır; çelişkide o geçerlidir.
 
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0005 (yığmama, yayma, taze başlangıç), ADR-0008 madde 3 (kayma), ADR-0009 ve eki (gün planı, birleştirme), ADR-0013 (bu dosyanın kararları). İlke: İ11 (`00-ilkeler.md`).
@@ -40,14 +40,14 @@ Taban her gün yapılır, kapanış günü de dahil: Anki ve en az bir İngilizc
 "İki gün üst üste" demek, iki gün art arda ne Anki ne temas yapılmış olması demektir.
 
 1. Üçüncü gün birleştirme kuralı askıya alınır. Yalnız **o günün** satırı ve Anki yapılır (Anki §5'teki tavanla). Geride kalan iş doğrudan Cumartesiye gider.
-2. Öğrenci kapanışta ya da o gün Claude'a iki satır yazar: ne engel oldu, bir dahaki sefere ne yapacak. Biçim "eğer-ise" kuralıdır. Örnek: "Akşam yorgunsam Anki'yi yatmadan 5 dk yaparım, dizi 10 dk."
-3. Claude bu planı bir sonraki paketin başına yazar.
+2. Öğrenci kapanışta ya da o gün iki satır yazar: ne engel oldu, bir dahaki sefere ne yapacak. Biçim "eğer-ise" kuralıdır. Örnek: "Akşam yorgunsam Anki'yi yatmadan 5 dk yaparım, dizi 10 dk."
+3. Bu plan bir sonraki paketin başına konur.
 
 Dayanak: "never miss twice" (Clear 2018, hakemsiz) ve uygulama niyetleri (04 §3.4, §5.5). Kanıt zayıf ve dolaylı.
 
 ## 5. Anki birikmesi (ADR-0013 madde 1)
 
-**Eşik.** Claude her paketin başına "Anki birikme eşiği: N tekrar" yazar. N, son 7 günün ortalama günlük tekrar sayısının 1,5 katıdır. Ortalama, kapanış formunda bildirilen sayıdan alınır (Anki → İstatistik → "Reviews", son 1 hafta).
+**Eşik.** Her paketin başında "Anki birikme eşiği: N tekrar" yazar. N, son 7 günün ortalama günlük tekrar sayısının 1,5 katıdır. Ortalama, kapanış formunda bildirilen sayıdan alınır (Anki → İstatistik → "Reviews", son 1 hafta).
 
 **Birikme günü.** Anki ana ekranında vadesi gelen tekrar sayısı N'yi geçiyorsa:
 1. Yeni kart/gün **0** yapılır (Deste ayarları → Günlük sınırlar → "Bu deste" seçeneğiyle).
@@ -57,7 +57,7 @@ Dayanak: "never miss twice" (Clear 2018, hakemsiz) ve uygulama niyetleri (04 §3
 **Çıkış.**
 - Vadesi gelen sayı **2 gün üst üste** N'nin altına inerse yeni kart, önceki değerin yarısıyla döner (örnek: 8 → 4).
 - 3 gün sonra önceki değere çıkar.
-- Bu sırada geçen haftanın yeni kartları kaybolmaz, destede beklerler. Haftanın yeni kart listesi sonraki haftalara taşınır. Claude paketteki yeni öğe sayısını buna göre azaltır.
+- Bu sırada geçen haftanın yeni kartları kaybolmaz, destede beklerler. Haftanın yeni kart listesi sonraki haftalara taşınır. Paketteki yeni öğe sayısı buna göre azaltılır.
 
 **Değişmeyenler.** Hedef hatırlama hep **0,90**'dır; birikmede düşürülmez. Günlük tekrar sınırı yoktur (9999). Yük, yeni kart ve süre tavanıyla ayarlanır.
 
@@ -74,7 +74,7 @@ Kayma, `ogrenci/takvim.md`'de satır ekleyerek işlenir. Bitiş tarihi uzar, iç
 
 ## 7. Bilinen engel (ADR-0008 madde 3)
 
-Engel kapanış formunda ("gelecek hafta bilinen engel") yazılır. Claude iki biçimden birini önerir:
+Engel kapanış formunda ("gelecek hafta bilinen engel") yazılır. İki biçimden biri seçilir:
 - **Engel 1–2 günse — normal hafta:** O günler kötü gün sayılır, iş §3'e göre yayılır.
 - **Engel 3 gün ya da fazlaysa — hafif hafta:** Her gün yalnız taban yapılır, isteğe bağlı dizi izlenir. Yeni kart değişmez. İskelet bir hafta kayar.
 
@@ -108,7 +108,7 @@ Ara 7 günden kısaysa §3, §4 ve §6 yeterlidir.
 
 Kapanış formuna (`01` §4) bir satır eklenir: **Anki günlük ortalama tekrar sayısı** (İstatistik ekranından).
 
-Claude haftalık kapanış kaydına (`ogrenci/`) şunları yazar:
+Haftalık kapanış kaydına şunlar yazılır:
 - Birikme günü sayısı, yeni kartın 0'da kaldığı gün sayısı
 - Üst üste taban kaçırma sayısı ve kurulan engel planı
 - Kapanışta bitme oranı (x/12), affedilen görevler

@@ -31,7 +31,7 @@ Proje sahibi bu akışların tamamen kaldırılmasına karar verdi.
 ## Sonuçlar
 - Öğrenci siteden çıkmadan günlük işi bitirir; adımlar net ve tek yerde.
 - Yapay zekâ puanlayıcısının sağladığı dış görüş kaybolur; yerine rubrikle öz-puanlama ve EF SET gelir. Ölçümün güvenilirliği 4. ve 8. hafta kontrolünde izlenir.
-- `docs/metot/promptlar/` şablonları sitede kullanılmaz; yalnız arşiv olarak durur.
+- `docs/metot/promptlar/` şablonları sitede kullanılmaz; 2026-12-16'da repodan silindi.
 - Haftalık paketler (`site/icerik/hafta-NN.md`) ve plan kaynakları (`docs/metot/`) bu kurala göre yazılır.
 
 ## Reddedilen seçenekler

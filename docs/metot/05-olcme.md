@@ -1,6 +1,6 @@
 # 05 — Ölçme: rubrik, ölçüm haftaları, haftalık değerlendirme
 
-> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+> **ADR-0015:** Her görev sitenin içinde biter: öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu. Görevlerin güncel adımları `site/veri/plan.json` dosyasındadır; çelişkide o geçerlidir.
 
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0006 (İ13, madde 7), ADR-0010 (gecikmeli üretim testi), ADR-0011 (iskeletsiz ölçüm yazıları), ADR-0012 (bu dosyanın kararları).
@@ -21,7 +21,7 @@ Bu dosya neyin, ne zaman, hangi koşulda ve nasıl puanlanacağını anlatır. A
 Ölçüm haftasının görevleri o haftanın çekirdek görevlerinin yerine geçer: ölçüm yazısı görev 3'ün, ölçüm konuşması görev 7'nin yerini alır. Haftanın kotası artmaz. Kaçırılan ölçüm görevi affedilmez (`06-takvim-telafi.md` §9).
 
 ### 1.1 Çekirdek karşılaştırma görevi
-Üç ölçümde de aynı türde bir görev vardır, böylece ilerleme aynı cetvelle okunur: **anlatı (CD1)**. 120–150 kelimelik yazılı anlatı ve 2 dakikalık sesli anlatı yapılır. Konular farklıdır ama zorlukları eşittir: kişisel, tanıdık, geçmiş zamanda bir olay. Konuyu Claude ölçüm günü verir, öğrenci önceden bilmez.
+Üç ölçümde de aynı türde bir görev vardır, böylece ilerleme aynı cetvelle okunur: **anlatı (CD1)**. 120–150 kelimelik yazılı anlatı ve 2 dakikalık sesli anlatı yapılır. Konular farklıdır ama zorlukları eşittir: kişisel, tanıdık, geçmiş zamanda bir olay. Konu ölçüm günü sitede çekilir, öğrenci önceden bilmez.
 
 ## 2. Ölçüm koşulları
 
@@ -63,19 +63,17 @@ Akıcılık bandı dökümden ve şu sayılardan birlikte verilir: dakikada keli
 ### 3.3 Genel bant
 Bir görevin genel bandı ölçütlerin **ortanca** değeridir; tek bir zayıf ölçüt bütün görevi düşürmez. Genel bant raporlanır ama başarı ölçütü (§8) ölçüt düzeyinde okunur.
 
-## 4. Puanlama süreci (ADR-0012 madde 2)
+## 4. Puanlama süreci (ADR-0012 madde 2, ADR-0015)
 
-1. **Claude** yazıyı ve konuşma dökümünü rubrikle puanlar. Her ölçüt için bant ve metinden bir kanıt cümlesi verir. Gemini'nin puanını görmez.
-2. **Gemini** Prompt 5 ile aynı metni puanlar (`promptlar/gemini.md`). Claude'un puanını görmez; öğrenci iki sohbeti ayrı açar.
-3. **Write & Improve** (yalnız yazı): metin oraya yapıştırılır, verilen CEFR bandı not edilir. Dış puan olarak kayda girer; ölçüt düzeyinde puan vermediği için uzlaşmaya katılmaz, yalnız genel bandı denetler.
-4. **Uzlaşma.** Bir ölçütte Claude ile Gemini aynı bandı ya da komşu bantları verdiyse **alttaki** alınır. Fark 1 bantı aşarsa Claude iki gerekçeyi yan yana koyar, metindeki kanıta bakarak karar verir ve nedenini kayda yazar. Karar puanı rubrikteki tanıma dayanır, ortalama alınmaz.
-5. **Dış denetim.** Uzlaşılmış genel bant Write & Improve'dan 1 banttan fazla ayrılırsa bu kayda "ayrılık" olarak düşülür. İki ölçümde üst üste olursa rubrik ya da puanlama prompt'u gözden geçirilir.
+1. **Öz-puan.** Öğrenci yazıyı ve konuşma dökümünü rubrikle puanlar. Her ölçüt için bant ve metinden bir kanıt cümlesi yazar.
+2. **Kararsızlık.** İki bant arasında kalınırsa **alttaki** alınır. Puan rubrikteki tanıma dayanır, ortalama alınmaz.
+3. **Dış denetim.** Okuma ve dinleme EF SET ile ölçülür. Öz-puanın güvenilirliği 4. ve 8. hafta kontrolünde izlenir.
 
 **Neden alttaki bant:** İyimser puan, metodun işe yaradığı yanılgısını üretir. Pilotun amacı bunu ölçmektir.
 
 ## 5. Nicel ölçüler
 
-Rubrikten bağımsız sayılır. Claude metinden çıkarır, öğrenci denetler.
+Rubrikten bağımsız sayılır. Metinden sayılarak çıkarılır.
 
 | Ölçü | Nasıl sayılır | Nereden |
 |---|---|---|
@@ -89,13 +87,13 @@ Rubrikten bağımsız sayılır. Claude metinden çıkarır, öğrenci denetler.
 
 ### 5.1 Kelime üretim testi (ADR-0010; 03 §7)
 - **Örneklem:** Kart havuzundan rastgele öğeler: 6. ve 12. haftada 50, 4. ve 8. haftada 20. Yalnız en az 7 gün önce eklenmiş kartlardan seçilir (gecikmeli test). Kart türü oranı havuzdaki orana uyar (kelime / kalıp / hata).
-- **Biçim:** Anki dışında yapılır. Claude her öğe için **kartta olmayan** yeni bir Türkçe cümle yazar ve hedef ifadeyi İngilizce boşluk olarak bırakır. Öğrenci boşluğu yazar. Süre öğe başına en çok 30 sn.
+- **Biçim:** Anki dışında yapılır. Her öğe için **kartta olmayan** yeni bir Türkçe cümle verilir, hedef ifade İngilizce boşluk olarak bırakılır. Öğrenci boşluğu yazar. Süre öğe başına en çok 30 sn.
 - **Puan:** 2 = doğru ifade, doğru biçim. 1 = doğru ifade ama biçim hatası (yazım, zaman eki, eksik artikel) ya da kalıbın bir parçası eksik. 0 = yanlış, boş ya da başka ifade. Eş anlamlı bir ifade doğruysa 1 alır; hedef ifade değilse kartın öğrenilmediği sayılır. **Tasarım önerisi.**
 - **Rapor:** Toplam puanın yüzdesi; kart türüne göre ayrı ayrı. 0 alan öğeler Anki'de "sızıntı" etiketi alır (03 §6).
 
 ## 6. Haftalık mini değerlendirme (ADR-0012 madde 4)
 
-Puan verilmez. Pazar kapanışında Claude aşağıdaki tabloyu doldurur ve önceki haftalarla yan yana koyar. Öğrencinin işi yalnız kapanış formuna can-do satırını eklemektir (`01` §4).
+Puan verilmez. Pazar kapanışında aşağıdaki tablo doldurulur ve önceki haftalarla yan yana konur. Öğrencinin işi yalnız kapanış formuna can-do satırını eklemektir (`01` §4).
 
 | Sayaç | Kaynak |
 |---|---|
@@ -107,7 +105,6 @@ Puan verilmez. Pazar kapanışında Claude aşağıdaki tabloyu doldurur ve önc
 | Anki: ortalama günlük süre, Again oranı, sızıntı sayısı | Anki istatistik |
 | Aktarım: haftanın hedef öğelerinin yazı ve konuşmada kullanılma oranı | Görev 3 ve 7 metinleri |
 | Senaryoda hedef yapı kullanımı | Görev 7 metni |
-| Yanlış yapay zekâ düzeltmesi sayısı | Pazar denetimi |
 | Kol dağılımı (G/Ç/D/A yüzdesi) | Kontrol formu |
 | Can-do öz değerlendirmesi | Kapanış formu |
 
@@ -125,7 +122,7 @@ Yalnız o hafta çalışılan CD değil, dördü birden puanlanır; böylece kur
 Pazar kapanışının içinde, ~10 dk:
 1. 20 öğelik kelime üretim testi (§5.1).
 2. Can-do öz değerlendirmesi (zaten haftalık formda).
-3. Claude dört haftanın sayaçlarını tek tabloda özetler ve iki soruya cevap verir: "Aktarım düşüyor mu?" "Bir hata kodu yerleşiyor mu?"
+3. Dört haftanın sayaçları tek tabloda özetlenir ve iki soruya cevap verilir: "Aktarım düşüyor mu?" "Bir hata kodu yerleşiyor mu?"
 
 Sonuç iskeleti değiştirmez. Yalnız ayar düğmeleri (yeni kart sayısı, odak hata) kullanılabilir (ADR-0008).
 
@@ -136,7 +133,7 @@ Pilot hedefi (ADR-0006: üretimde A2+ ve dört B1 can-do'su) şu koşulla **ula�
 - Dört CD görevinin her birinde **görev başarısı ≥ B1**, ve
 - aynı görevlerde diğer bütün ölçütler **≥ A2+**.
 
-Bantlar uzlaşılmış puandır (§4). Bir CD'de koşul tutmazsa o CD "kısmen" sayılır ve Faz 4'te nedeni hata defteri ve sayaçlarla aranır.
+Bantlar §4'teki öz-puandır. Bir CD'de koşul tutmazsa o CD "kısmen" sayılır ve Faz 4'te nedeni hata defteri ve sayaçlarla aranır.
 
 Ölçütün dışında raporlanır ama başarıya şart konmaz: EF SET değişimi, çekirdek anlatıdaki değişim (0 → 6 → 12), kelime üretim yüzdesi, nicel ölçüler.
 
@@ -166,7 +163,7 @@ ogrenci/olcum/
 Her ölçüm dosyasının bölümleri:
 1. Tarih ve koşullar (§2'den sapma varsa yazılır)
 2. Metinler: yazı ve konuşma dökümü, ilk haliyle
-3. Rubrik puanları: Claude, Gemini, uzlaşma ve gerekçesi, Write & Improve
+3. Rubrik öz-puanları ve kanıt cümleleri
 4. Nicel ölçüler (§5)
 5. EF SET sonucu
 6. Kelime üretim testi: öğe öğe puan
@@ -177,8 +174,7 @@ Haftalık mini değerlendirme tablosu ayrı dosya açmaz; o haftanın dosyasınd
 
 ## 10. Doğrulanmamışlar ve açık kalanlar
 
-- ~~Write & Improve'un ücretsiz katmanı~~ **Doğrulandı (2026-11-24, writeandimprove.com):** Öğrenci için ücretsiz, kayıt gerekmiyor (profil yalnız kayıt saklamak için). Gönderilen yazıya CEFR'e bağlı sonuç veriyor. Ücretli olan yalnız IELTS ve B2 First "+Test Zone" aboneliği; bizim kullanımımızın dışında. Sonucun tam biçimi (ara bant var mı) ve kelime sınırı sitede yazmıyor; hafta 0 yazısında görülür.
 - **EF SET 50 dk denetlendi (2026-11-24, efset.org/cefr ve efset.org/ef-set-50):** Yalnız okuma ve dinleme, ücretsiz, uyarlamalı (adaptive). Her bölüm 0–100; toplam iki bölümün ortalaması. Eşleme: A1 1–30, A2 31–40, B1 41–50, B2 51–60, C1 61–70, C2 71–100. 03 raporundaki "A1 21–30" EF'in başka bir sayfasından; efset.org tablosu esas alınır, A1 altı (pre-A1) ayrımı yok sayılır.
 - EF SET aynı testi tekrar verirse 6. ve 12. haftada öğrenme etkisi olur. Test uyarlamalı olduğu için soruların tekrarı azalır, ama tekrar politikası sitede yazmıyor: **doğrulanmadı**. 6. haftada öğrenci tanıdık soru gördüyse hafta 6 ölçüm dosyasına yazar; çoğu tanıdıksa 12. hafta EF SET yerine 15 dk'lık Quick Check yapılır.
-- Bant sınırları, uzlaşma kuralı, uyarı eşikleri, kelime testi puanlaması: **tasarım önerisi**. Faz 4'te puanlayıcı uyumu ve eşiklerin kaç kez tetiklendiğine bakılarak yeniden değerlendirilir.
-- Gemini Prompt 5'in rubriği tutarlı uygulayıp uygulamadığı: başlangıç ölçümünde aynı metin iki kez puanlatılarak denetlenir (kendi içinde tutarlılık).
+- Bant sınırları, uyarı eşikleri, kelime testi puanlaması: **tasarım önerisi**. Faz 4'te öz-puan tutarlılığına ve eşiklerin kaç kez tetiklendiğine bakılarak yeniden değerlendirilir.
+- Öz-puanlamanın tutarlılığı: başlangıç ölçümünde aynı metin iki ayrı günde puanlanarak denetlenir (kendi içinde tutarlılık).

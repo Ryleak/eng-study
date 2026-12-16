@@ -31,7 +31,7 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 - [x] Yazma ve konuşma sistemi: cümle birleştirme, görev tekrarı, 4/3/2 tekniği, shadowing, geri bildirim kuralları (ADR-0011) → `metot/04-uretim.md` (onaylı)
 - [x] Ölçme: CEFR rubrikleri, haftalık mini değerlendirme, 4. ve 8. hafta hafif kontrol (ADR-0012) → `metot/05-olcme.md` (onaylı)
 - [x] Takvim ve telafi kuralları (ADR-0005'in ayrıntısı, ADR-0013) → `metot/06-takvim-telafi.md` (onaylı)
-- [x] Gemini prompt şablonları (kart CSV'si, yazı ve konuşma düzeltmesi, ölçüm; okuma yedek; ADR-0007 ek 2) → `metot/promptlar/`
+- [x] Geri bildirim şablonları (ADR-0015 ile kaldırıldı; geri bildirim artık sitedeki öz-kontrol ve hata defteriyle yapılır)
 - [x] Haftalık paket ve değerlendirmeyi yürüten `/haftalik-paket` skill'i (ADR-0007 ek 2; akış ve denetim listesi, Faz 2'de denenecek)
 - [x] Kullanıcı onayı (2026-11-23)
 
@@ -77,6 +77,6 @@ Hedef: Kendi metodumuzu yazmak (adı, ilkeleri, oturum yapısı) ve A1'den C1'e 
 ## Açık sorular
 
 - ~~Telafi algoritmasının parametreleri~~ Kapandı: ADR-0013, `metot/06-takvim-telafi.md`.
-- ~~Konuşma pratiği hangi kanaldan yapılacak?~~ Kapandı: iOS Claude sesli senaryo + Gemini düzeltme (ADR-0011, `metot/04-uretim.md`).
+- ~~Konuşma pratiği hangi kanaldan yapılacak?~~ Kapandı: sitedeki mikrofon ve döküm (ADR-0015, `metot/04-uretim.md`).
 - ~~Pilotun başlangıç tarihi.~~ Kapandı: 2026-11-30 (`ogrenci/takvim.md`).
 - ~~Metodun adı.~~ Kapandı: **Ulter** (Latince *ulterius*: "öteye, sınırın ötesine"; 2026-12-06).

@@ -1,10 +1,10 @@
 # 04 — Üretim: yazma, konuşma ve geri bildirim
 
-> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+> **ADR-0015:** Her görev sitenin içinde biter: öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu. Görevlerin güncel adımları `site/veri/plan.json` dosyasındadır; çelişkide o geçerlidir.
 
 > Durum: **Onaylı** · 2026-11-23
-> Dayandığı kararlar: ADR-0006 (İ2, İ6, İ7, İ8, İ10, İ12), ADR-0007 (Claude/Gemini iş bölümü), ADR-0008 (odak hata düğmesi), ADR-0011 (bu dosyanın kararları).
-> Görevlerin günü ve süresi: `01-oturum-ve-hafta.md` §3. Haftanın yapısı, bağlacı, yazı türü ve senaryosu: `02-mufredat.md` §3. Prompt'lar: `promptlar/gemini.md`, `promptlar/claude-konusma.md`.
+> Dayandığı kararlar: ADR-0006 (İ2, İ6, İ7, İ8, İ10, İ12), ADR-0015 (site içi çalışma), ADR-0008 (odak hata düğmesi), ADR-0011 (bu dosyanın kararları).
+> Görevlerin günü ve süresi: `01-oturum-ve-hafta.md` §3. Haftanın yapısı, bağlacı, yazı türü ve senaryosu: `02-mufredat.md` §3.
 
 Bu dosya üretim görevlerinin **nasıl** yapılacağını anlatır. Hangi gün ne yapılacağı 01'de, hangi hafta hangi içeriğin geleceği 02'de yazılıdır.
 
@@ -19,8 +19,8 @@ plan → üret → geri bildirim (1–3 tür, önce ipucu) → kendin düzelt �
 | Adım | Yazma | Konuşma |
 |---|---|---|
 | Plan | Görev 3'ün ilk 3 dk'sı | Görev 7: model video ve 3 maddelik plan |
-| Üret | Görev 3 | Görev 7: Claude'la sesli senaryo |
-| Geri bildirim ve düzeltme | Görev 4: Gemini Prompt 1 → yeniden yazma → 1b | Görev 7 sonu: Gemini Prompt 2 → 3 cümleyi düzelt → 2b |
+| Üret | Görev 3 | Görev 7: mikrofonla sesli senaryo |
+| Geri bildirim ve düzeltme | Görev 4: öz-kontrol listesi → yeniden yazma → hata defteri | Görev 7 sonu: dökümü oku → 3 cümleyi düzelt → hata defteri |
 | Aralıklı tekrar | Pazar haftalık düzeltme | Görev 8: en az 1 gün sonra aynı senaryo |
 | Akıcılık | Görev 12 serbest yazma | Görev 6 (4/3/2), 9 (sesli hızlı okuma), 10 (shadowing) |
 
@@ -58,43 +58,40 @@ Kaynak: Graham & Perin 2007; Saddler & Graham 2005 (İ6, kanıt zayıf–orta).
 Faz 2'deki başlangıç yazısı da iskeletsizdir; üç ölçüm aynı koşulda yapılır. Gerekçe: destek, öğrenci işi kendi başına yapabildikçe azaltılır (tasarım önerisi). Pilotta 7. haftada yazı kalitesi belirgin düşerse (05'teki rubrikle) iskelet bir hafta daha tam verilir.
 
 ### 2.4 Geri bildirim ve yeniden yazma (görev 4, D)
-1. Gemini'de yeni sohbet aç, paketteki doldurulmuş **Prompt 1**'i yapıştır, altına metnini ekle.
-2. Gemini en çok 3 hata türü verir. Her biri için **yanlış cümleni ve Türkçe ipucunu** verir, doğrusunu vermez (İ7: önce yönlendirme).
-3. Metni **kendin** baştan yeniden yaz. Yalnız işaretli cümleleri değil, metnin tamamını yaz.
-4. Aynı sohbete **Prompt 1b** ile yeni metni yapıştır. Gemini her tür için "düzeldi" ya da "hâlâ var" der, hâlâ yanlış olanların doğrusunu verir ve HATA DEFTERİ bloğunu yazar.
-5. HATA DEFTERİ bloğunu haftalık dosyana yapıştır.
-
-Gemini metni baştan yazarsa ya da 3'ten fazla tür verirse sohbete "Kurallara uy: en çok 3 tür, metnimi yeniden yazma" yaz.
+1. Yazma Stüdyosu'nda yazını aç, öz-kontrol listesini madde madde uygula.
+2. En fazla 3 hata türü seç ve yanlış cümlelerini işaretle. Öncelik sırası §4'tedir.
+3. Metni 2. tur kutusunda **kendin** baştan yeniden yaz. Yalnız işaretli cümleleri değil, metnin tamamını yaz.
+4. Her hatayı Hata defteri formuna kod, yanlış cümle ve doğru cümle olarak kaydet.
 
 ### 2.5 Serbest yazma (görev 12, A)
 - Paketteki iki konudan her biri için **5 dk**, durmadan yaz. Silme, düzeltme, sözlük yok.
 - Her turun sonunda kelime sayısını yaz. Bu akıcılık ölçüsüdür (5 dk'da kelime).
-- Serbest yazma Gemini'ye verilmez, hata defterine girmez. Amaç hızdır, doğruluk değil (A kolu, `00` kol kuralı).
+- Serbest yazma düzeltilmez, hata defterine girmez. Amaç hızdır, doğruluk değil (A kolu, `00` kol kuralı).
 
 ## 3. Konuşma
 
 ### 3.1 Senaryolu sesli konuşma (görev 7, Ç)
 1. **Model video (~5 dk):** Paketteki YouTube bağlantısı, verilen dakika aralığı.
 2. **Plan (~3 dk):** Pakette verilen 3 maddelik plana kendi notunu ekle ve 5–8 kalıbı bir kez sesli oku (İ8: planlama).
-3. **Sesli senaryo (~15–20 dk):** iOS Claude uygulamasında yeni sohbet aç, paketteki doldurulmuş `claude-konusma` prompt'unu yapıştır, sesli moda geç.
-   - Claude rolünü oynar, akışı bölmez. Hatalı cümleni kendi cevabında doğru haliyle söyler (recast, ADR-0011 madde 1). Bunu fark etmeye çalış.
-   - Takılırsan Türkçe sorma, "How do you say…?" ya da "What's the word for…?" de.
-   - Gerçek adını, adresini ya da başka kişisel bilgini söyleme. Metin repoya girecek (değişmez 8).
-   - Konuşmayı sen "Let's finish" diyerek bitirirsin. Claude en çok 3 maddelik özet verir.
-4. **Düzeltme (~10 dk):** Konuşma metnini kopyala. Gemini'de yeni sohbet aç, **Prompt 2**'yi yapıştır. Gemini en çok 3 tür ve ipucu verir. İşaretli cümlelerden 3'ünün doğrusunu kendin yaz, **Prompt 2b** ile kontrol ettir. HATA DEFTERİ bloğunu ve konuşma metnini haftalık dosyana yapıştır.
+3. **Sesli senaryo (~15–20 dk):** Görevdeki kutuda mikrofona bas, senaryoyu iki rolü de üstlenerek sesli konuş. Söylediklerin kutuya yazılır.
+   - Akışı düzeltme için bölme; hatalara konuşma bitince bakılır.
+   - Bir kelimede takılırsan başka sözcüklerle anlat, Türkçeye dönme.
+   - Gerçek adını, adresini ya da başka kişisel bilgini söyleme (değişmez 8).
+   - İstersen aynı senaryoyu bir sesli asistanla ya da bir arkadaşınla da konuşabilirsin; zorunlu değil.
+4. **Düzeltme (~10 dk):** Dökümü baştan oku, en önemli 3 hatalı cümleyi bul, doğrusunu kendin yaz. Her hatayı Hata defterine kaydet.
 
 ### 3.2 Konuşma tekrarı (görev 8, Ç)
 - Görev 7'den **en az 1 gün sonra** (varsayılan Cumartesi). Aynı gün tekrar yapılmaz (İ8; Suzuki & Hanzawa 2022, Bui vd. 2019).
-- Aynı prompt'u "Tekrar turu" satırıyla birlikte yapıştır (prompt dosyasında hazır). Claude aynı rolü oynar ama bir yeni ayrıntı ekler (örn. otel bu kez başka bir oda öneriyor). Böylece tekrar ezber olmaz (tasarım önerisi).
+- Aynı senaryoyu bir yeni ayrıntı ekleyerek konuş (örn. otel bu kez başka bir oda öneriyor). Böylece tekrar ezber olmaz (tasarım önerisi).
 - Plan kâğıdına bakılmaz.
-- Metin haftalık dosyaya yapıştırılır, Gemini'ye verilmez. Pazar düzeltmesinde Claude, görev 7'de bulunan türlerin görev 8'de tekrar edip etmediğine bakar.
+- Döküm görev kutusunda kalır. Pazar düzeltmesinde görev 7'de bulunan türlerin görev 8'de tekrar edip etmediğine bakılır.
 
 ### 3.3 4/3/2 (görev 6, A)
 - Konu: görev 11'in dizi özeti. Pakette 3 maddelik plan çerçevesi vardır.
 - Aynı içeriği **4 dk**, sonra **3 dk**, sonra **2 dk** içinde anlat. Turlar arasında en çok 1 dk ara. İçerik aynı kalır, hız artar (Nation 1989).
 - Dinleyici yok; telefona doğru konuşulur.
-- **Akıcılık kaydı (ADR-0011 madde 3):** Yalnız **2 dk'lık son tur** iPhone Sesli Notlar'la kaydedilir. Dökümdeki kelime sayısı kapanış formuna yazılır. Dakikada kelime = kelime sayısı ÷ 2. Ses dosyası telefonda kalır, repoya girmez.
-- Döküm özelliği çalışmazsa 2 dk turu Claude uygulamasında sesli dikteyle yapılır, metin kelime sayısı için kullanılır **[doğrulanmadı: pilotun 1. haftasında denenecek]**.
+- **Akıcılık kaydı (ADR-0011 madde 3):** Yalnız **2 dk'lık son tur** sitedeki mikrofonla yapılır; site kelime sayısını sayar. Dakikada kelime = kelime sayısı ÷ 2. Ses kaydı yapılırsa telefonda kalır, repoya girmez.
+- Tarayıcı dökümü desteklemiyorsa kelime sayısı tahmini yazılır.
 
 ### 3.4 Sesli hızlı okuma (görev 9, A)
 - Görev 2'nin metni, en az 1 gün sonra.
@@ -117,16 +114,16 @@ Kaynak: Hamada 2016 (dinlemede yararlı, özellikle orta düzeyde). Adım sıras
 
 1. **En çok 3 hata türü.** Bir oturumda daha fazlası ele alınmaz, kalan hatalar yok sayılır.
 2. **Öncelik sırası:** (a) bu haftanın yapısı, (b) haftanın **odak hatası** (§5.2), (c) anlamı bozan hata, (d) diğer aktarım hataları.
-3. **Önce ipucu, sonra doğrusu.** İlk tur yanlış cümleyi ve Türkçe ipucunu verir. Öğrenci düzeltir. İkinci tur kontrol eder ve doğrusunu yalnız hâlâ yanlış olanlarda verir (ADR-0011 madde 5).
+3. **Önce bul, sonra düzelt.** Öğrenci hatayı öz-kontrol listesiyle kendisi bulur, düzeltir, ikinci turda yeniden kontrol eder.
 4. **Öğrenci yeniden yazar ya da söyler.** Etkiyi belirleyen budur. Yazıda metnin tamamı yeniden yazılır, konuşmada en az 3 cümle düzeltilir.
 5. **Konuşma sırasında yalnız recast.** Açık düzeltme konuşmadan sonradır.
 6. **Ses tanıma hataları, noktalama ve konuşmadaki doğal yarım cümleler** hata sayılmaz.
-7. **Yapay zekâ denetlenir.** Pazar düzeltmesinde Claude, Gemini'nin haftalık hata satırlarını kontrol eder. Yanlış "düzeltme" (doğru cümleyi yanlış sayma) bulunursa satır silinir ve sayısı kapanış notuna yazılır. Ölçüm haftalarında yapay zekâ puanı 05'teki rubrikle karşılaştırılır.
+7. **Emin olunmayan düzeltme deftere girmez.** Öğrenci önce sitedeki gramer konusuna ya da sözlüğe bakar. Ölçüm haftalarında öz-puan 05'teki rubriğe göre verilir.
 
 ## 5. Hata defteri (İ10)
 
 ### 5.1 Hata kataloğu (ADR-0011 madde 2)
-Bütün prompt'lar ve hata defteri yalnız bu kodları kullanır.
+Öz-kontrol listesi ve hata defteri yalnız bu kodları kullanır.
 
 | Kod | Tür | Örnek (yanlış → doğru) | Türkçe aktarım mı? |
 |---|---|---|---|
@@ -147,11 +144,11 @@ Bütün prompt'lar ve hata defteri yalnız bu kodları kullanır.
 `DIGER` iki hafta üst üste aynı türden 3'ten fazla satır alırsa katalog genişletilir (ADR-0011 güncellenir).
 
 ### 5.2 Kayıt ve odak hata
-- **Satır biçimi** (Prompt 1b ve 2b'nin çıktısı): `kod | yanlış | doğru`
-- **Haftalık dosya:** Satırlar hafta içinde haftalık dosyaya (§6) yapıştırılır.
-- **Pazar:** Claude satırları denetler (§4 madde 7), `ogrenci/hata-defteri.md`'ye haftası ve kaynağıyla (yazı/konuşma) taşır, kod başına haftalık sayıyı tabloya yazar.
+- **Satır biçimi** (Hata defteri formu): `kod | yanlış | doğru`
+- **Hafta içi:** Satırlar bulundukları anda sitedeki forma yazılır.
+- **Pazar:** Satırlar gözden geçirilir; site kod başına sayıyı özetler.
 - **Odak hata** (ADR-0008 düğmesi): Son 2 haftada en çok satır alan kod, haftanın yapısından farklıysa, gelecek haftanın odak hatası olur. Pakette şuralara girer:
-  - Prompt 1 ve 2'de `[ODAK HATA]` alanı
+  - Görev 4'ün öz-kontrolünde ilk bakılan tür
   - Görev 1'e 3 ek cümle (odak hataya)
   - O haftanın hata kartlarında önce bu kod
 - **Kapanma:** Bir kod 3 hafta üst üste haftada en çok 1 satır alırsa "izlemede" diye işaretlenir, odak hata seçiminde atlanır. Yeniden 2 satıra çıkarsa geri döner.
@@ -185,12 +182,11 @@ Ses dosyası, gerçek ad, e-posta bu dosyaya girmez (değişmez 8).
 | Konuşma hızı (2 dk turunda kelime/dk) | Görev 6 kaydı | Haftalık |
 | Serbest yazma hızı (5 dk'da kelime) | Görev 12 | Haftalık |
 | Sesli okuma hızı (kelime/dk) | Görev 9 | Haftalık |
-| Yanlış yapay zekâ düzeltmesi sayısı | Pazar denetimi | Haftalık |
 | Bağlı yan cümle oranı, bağlaç çeşitliliği | Ölçüm yazıları | 0, 6, 12. hafta (05) |
-| Senaryoda hedef yapı kullanımı | Görev 7 metni | Haftalık (sayım Claude'da) |
+| Senaryoda hedef yapı kullanımı | Görev 7 metni | Haftalık |
 
 ## 8. Açık kalanlar
 
-- iPhone Sesli Notlar'da İngilizce döküm ve iOS Claude sesli modunun metin dökümü **doğrulanmadı**; pilotun 1. haftasında denenecek.
-- Görev 7'nin süresi (~35 dk) Prompt 2b ile birkaç dakika uzayabilir. Pilotun ilk 2 haftasında ölçülür; aşarsa 2b Cumartesiye (görev 8'in önüne) kayar.
+- Tarayıcı mikrofonunun İngilizce döküm kalitesi pilotta izlenecek.
+- Görev 7'nin süresi (~35 dk) düzeltmeyle birkaç dakika uzayabilir. Pilotun ilk 2 haftasında ölçülür.
 - Rubrik ve ölçüm görevleri `05-olcme.md`'de (ADR-0012).

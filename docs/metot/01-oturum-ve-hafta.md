@@ -1,6 +1,6 @@
 # 01 — Hafta: her gün taban ve haftalık görev listesi
 
-> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+> **ADR-0015:** Her görev sitenin içinde biter: öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu. Görevlerin güncel adımları `site/veri/plan.json` dosyasındadır; çelişkide o geçerlidir.
 
 > Durum: **Onaylı** · 2026-11-23
 > Dayandığı kararlar: ADR-0005 (telafi ilkeleri), ADR-0006 (kol payları), ADR-0007 (haftalık paket), ADR-0008 (karma model), ADR-0009 (her gün dokunuş, görev listesi). İlkeler: İ1, İ2, İ3, İ8, İ9, İ11, İ12.
@@ -35,10 +35,10 @@ Süreler tahminidir; bir görev bir oturumda ya da ikiye bölünerek yapılabili
 | 1 | **Haftanın yapısı**: 2–3 dk Türkçe karşılaştırmalı açıklama, kontrollü alıştırma, cümle birleştirme, yapıyla 3 kendi cümlen, cümleleri sesli de söyle | D | 15 | **İlk iş** |
 | 2 | **Okuma**: paketteki metin ve soruları | G | 25 | — |
 | 3 | **Yazı görevi**: haftanın türü, yapı ve bağlaçla, iskeletten | Ç | 30 | 1'den sonra |
-| 4 | **Gemini geri bildirimi ve yeniden yazma**: sabit prompt, 1–3 hata türü | D | 10 | 3'ün hemen ardından ya da ertesi gün |
+| 4 | **Öz-kontrol ve yeniden yazma**: sitedeki kontrol listesi, 1–3 hata türü | D | 10 | 3'ün hemen ardından ya da ertesi gün |
 | 5 | **Dizi bölümü 1 + özet**: İngilizce ses ve altyazı; 3–5 cümle özet yaz, 3–5 kalıp seç | G + Ç | 25 + 10 | — |
 | 6 | **4/3/2**: görev 11'in özetini sesli 4, 3, 2 dakikada | A | 15 | 11'in ardından |
-| 7 | **Senaryolu sesli konuşma**: paketteki model videoyu izle ve plan 5, iOS Claude'da sesli senaryo 20, metni haftalık dosyaya yapıştır ve hatalarını işaretle 10 | Ç | 35 | 1'den sonra, tercihen 3'ten sonra |
+| 7 | **Senaryolu sesli konuşma**: model dersi izle ve planla 5, sitedeki mikrofonla senaryoyu konuş 20, dökümde hatalarını bul ve düzelt 10 | Ç | 35 | 1'den sonra, tercihen 3'ten sonra |
 | 8 | **Konuşma tekrarı**: aynı senaryo, en az bir gün sonra, planı bakmadan (aralıklı görev tekrarı, İ8) | Ç | 20 | 7'den en az 1 gün sonra |
 | 9 | **Hızlı okuma**: görev 2'nin metnini yüksek sesle, akıcı | A | 15 | 2'den en az 1 gün sonra |
 | 10 | **Shadowing**: paketteki ses | A | 10 | — |
@@ -77,7 +77,7 @@ Bütün telafi kuralları `06-takvim-telafi.md`'dedir; burada özeti var.
 ## 4. Kapanış günü
 
 1. **Telafi** (varsa, en çok 60 dk): önce Ç görevleri (3, 7), sonra G, sonra A. Bitmeyen kısım affedilir, sonraki haftaya devretmez (İ11). Anki birikimi `06` §5'e göre işlenir. Kapanışta çekirdek görevlerin yarısından azı bittiyse iskelet kayar (`06` §6).
-2. **Haftalık kontrol formu** (öğrenci, 3 dk). Claude'a verilir:
+2. **Haftalık kontrol formu** (öğrenci, 3 dk). Sitedeki Pazar sayfasında doldurulur:
    - Gün gün yaklaşık süre ve yapılan görev numaraları
    - Yapılmayan görevler
    - En çok zorlandığın yer
@@ -85,15 +85,15 @@ Bütün telafi kuralları `06-takvim-telafi.md`'dedir; burada özeti var.
    - Cuma 4/3/2'nin 2 dk turunun kelime sayısı (ADR-0011)
    - Anki günlük ortalama tekrar sayısı (İstatistik ekranı, son 1 hafta; `06` §5)
    - Can-do öz değerlendirmesi: CD1–CD4 için birer rakam, 1–4 (ADR-0012, `05-olcme.md` §6)
-3. **Haftalık düzeltme** (Claude ile, ~20 dk, D): yazı ve konuşma metinleri, en çok 1–3 hata türü (İ7). Öğrenci yeniden yazar ya da söyler. Hata defteri güncellenir.
-4. **Yeni paket** (lojistik, kotaya sayılmaz): Claude ana plandan haftanın satırını alır, ayar düğmelerini ve gerekiyorsa kaymayı uygular (ADR-0008) ve paketi §9'a göre hazırlar.
+3. **Haftalık düzeltme** (sitede, ~20 dk, D): yazı ve konuşma metinleri, en çok 1–3 hata türü (İ7). Öğrenci yeniden yazar ya da söyler. Hata defteri güncellenir.
+4. **Yeni paket** (lojistik, kotaya sayılmaz): ana plandan haftanın satırı alınır, ayar düğmeleri ve gerekiyorsa kayma uygulanır (ADR-0008), paket §9'a göre hazırlanır.
 
 ## 5. Serbest menü (şevkli günler)
 
 Ek süre şunlardan birine gider:
 - Aynı diziden bir bölüm daha (İngilizce altyazı) — G
 - Paketin "Ek" bölümündeki hazır bağlantılar: seviyeli okuma, ek video, ek dinleme — G
-- Eski bir senaryoyla Claude'la sesli konuşma ya da eski bir özetle 4/3/2 — A/Ç (aralıklı görev tekrarı)
+- Eski bir senaryoyu yeniden sesli konuşma ya da eski bir özetle 4/3/2 — A/Ç (aralıklı görev tekrarı)
 - Hata defterindeki bir yapıyla 5 cümle — D
 - Bu haftanın bir çekirdek görevini öne almak — serbest
 
@@ -143,12 +143,12 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 | Görev | Pakette ne hazır |
 |---|---|
 | 1 Yapı | Türkçe karşılaştırmalı kısa açıklama, alıştırmalar, cevap anahtarı |
-| 2 Okuma, 9 Hızlı okuma | İki metin de Claude tarafından yazılır, tamamı pakette: görev 2 seviyesinde (%2–5 bilinmeyen kelime, haftanın yeni öğelerinin en az yarısı geçer), görev 9 daha kolay (< %2). Sorular ve cevap anahtarı. Sayım NGSL ve kelime taramasıyla yapılır (ADR-0007 ek 2) |
+| 2 Okuma, 9 Hızlı okuma | İki metin de projenin kendi üretimidir, tamamı sitede: görev 2 seviyesinde (%2–5 bilinmeyen kelime, haftanın yeni öğelerinin en az yarısı geçer), görev 9 daha kolay (< %2). Sorular ve cevap anahtarı. Sayım NGSL ve kelime taramasıyla yapılır (ADR-0007 ek 2) |
 | 3 Yazı, 12 Serbest yazma | Görev metni, iskelet, kullanılacak yapı ve bağlaçlar; serbest yazma için 2 konu |
-| 4 Geri bildirim | Kopyala-yapıştır hazır geri bildirim prompt'u |
+| 4 Geri bildirim | Yazma Stüdyosu'ndaki öz-kontrol listesi ve 2. tur kutusu |
 | 5, 11 Dizi | Dizinin adı, platform, sezon/bölüm numarası, izlemeden önce 5–8 anahtar kelime; özet için soru başlıkları |
 | 6 4/3/2 | Konu ve 3 maddelik plan çerçevesi |
-| 7, 8 Konuşma | Haftanın senaryosuna uygun **model YouTube videosu** (doğrudan bağlantı, gerekirse başlangıç dakikası), kopyala-yapıştır hazır Claude sesli konuşma prompt'u, kullanılacak 5–8 kalıp |
+| 7, 8 Konuşma | Haftanın senaryosuna uygun **model YouTube videosu** (doğrudan bağlantı, gerekirse başlangıç dakikası), senaryo ve mikrofonlu döküm kutusu, kullanılacak 5–8 kalıp |
 | 10 Shadowing | Doğrudan ses ya da video bağlantısı ve hangi dakika aralığı |
 | Anki | İçe aktarılacak hazır dosya ve tek adımlık talimat |
 | Ek (serbest menü) | 2–3 ek okuma/izleme bağlantısı |
@@ -156,7 +156,7 @@ Not: Tabandaki girdi dakikaları (görev yapılmayan günlerde ~10 dk) G'ye ekle
 **Kaynak kuralları:**
 - **Kaynak havuzu:** Dizi bölümleri, model videolar ve shadowing sesleri Faz 2'de bir kez seçilip denetlenir, `ogrenci/kaynaklar.md`'ye 12 hafta için yazılır (ADR-0007 ek 2).
 - **Her bağlantı paket yazılmadan önce yeniden açılır** (o haftanın 4–6 bağlantısı). Çalışmayanın yerine havuzdan yedek konur. Denetlenemeyen bağlantı pakete girmez; uydurma bağlantı yazılmaz (değişmez 1).
-- **Dizi** Claude tarafından seçilir ve pilot boyunca aynı dizi sürer (İ9: tekrar eden kelime ve kalıp). Seçim, öğrencinin erişebildiği platformlar bilindikten sonra bir kez yapılır.
-- **Okuma metinleri** pakete metin olarak konur: Claude'un ürettiği metin (Gemini yedek, Prompt 4) ya da kamu malı (VOA Learning English). Telifli kaynaklar yalnız bağlantı olarak verilir, kopyalanmaz (ADR-0003).
+- **Dizi** bir kez seçilir ve pilot boyunca aynı dizi sürer (İ9: tekrar eden kelime ve kalıp). Seçim, öğrencinin erişebildiği platformlar bilindikten sonra bir kez yapılır.
+- **Okuma metinleri** pakete metin olarak konur: projenin kendi metni ya da kamu malı (VOA Learning English). Telifli kaynaklar yalnız bağlantı olarak verilir, kopyalanmaz (ADR-0003).
 - **YouTube ve ses** yalnız bağlantı olarak verilir. Tercih sırası: öğretim kanalları (ör. BBC Learning English, VOA Learning English), sonra doğal içerik.
-- Bir bağlantı hafta içinde çalışmazsa öğrenci aramaz; görevi atlar, kapanış formuna yazar. Claude yedeğini sonraki pakete koyar.
+- Bir bağlantı hafta içinde çalışmazsa öğrenci aramaz; görevi atlar, kapanış formuna yazar. Yedeği sonraki pakete konur.

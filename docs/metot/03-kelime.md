@@ -1,9 +1,9 @@
 # 03 — Kelime sistemi
 
-> **ADR-0015 (2026-12-08):** Bu belgede geçen Claude/Gemini adımları, prompt turları ve "yapıştır" akışları kaldırıldı; geçmiş tasarım kaydı olarak duruyor. Geçerli akış: her görev sitenin içinde biter (öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu). Çelişkide ADR-0015 ve `site/veri/plan.json` geçerlidir.
+> **ADR-0015:** Her görev sitenin içinde biter: öz-kontrol listesi, rubrikle öz-puan, mikrofon dökümü, Hata defteri formu, sitede verilen ölçüm konusu. Görevlerin güncel adımları `site/veri/plan.json` dosyasındadır; çelişkide o geçerlidir.
 
 > Durum: **Onaylı** · 2026-11-23 (kararlar ADR-0010)
-> Dayandığı kararlar: ADR-0003 (açık lisans), ADR-0006 (FSRS, NGSL), ADR-0007 (Anki, kart biçimi B, Gemini), ADR-0008 (ayar düğmeleri), ADR-0009 (şevkli günde yeni kart yok). İlkeler: İ4, İ5, İ9 (`00-ilkeler.md`). Kaynak: `arastirma/03` §4, `arastirma/04` (SRS bölümleri).
+> Dayandığı kararlar: ADR-0003 (açık lisans), ADR-0006 (FSRS, NGSL), ADR-0007 (Anki, kart biçimi B), ADR-0008 (ayar düğmeleri), ADR-0009 (şevkli günde yeni kart yok). İlkeler: İ4, İ5, İ9 (`00-ilkeler.md`). Kaynak: `arastirma/03` §4, `arastirma/04` (SRS bölümleri).
 
 Bu dosya üç soruyu yanıtlar: hangi öğe karta girer, kart nasıl görünür ve nasıl cevaplanır, Anki nasıl ayarlanır. Haftalık sayı (5 → 8 → 10 kart/gün) `02-mufredat.md` §4'te kalır.
 
@@ -29,7 +29,7 @@ Amaç: Bildiğin kelimeyi karta koymamak. Kart havuzunu "anlıyorum ama söyleye
 2. **NGSL 1.001–2.000, örneklem.** Her 100'lük bloktan rastgele 20 kelime. Bir blokta H oranı %30'u geçerse o blok da tam taranır.
 3. **Sonuç:** H işaretli kelimeler sıralı **kart havuzu** olur. E oranı başlangıç bandını gösterir. Sonuç `ogrenci/kelime-tarama.md` dosyasına yazılır.
 
-Tarama dosyasını Claude hazırlar (NGSL sırası + Türkçe anlam). NGSL'den türediği için CC BY-SA 4.0 atfı taşır (§8). Taramada yanıltan tek şey iyimserliktir: emin değilsen H de. **Tasarım önerisi**; kendi kendini değerlendirmenin güvenilirliği 6. haftada örneklemle denetlenir (§7).
+Tarama dosyası NGSL sırasını ve Türkçe anlamları içerir. NGSL'den türediği için CC BY-SA 4.0 atfı taşır (§8). Taramada yanıltan tek şey iyimserliktir: emin değilsen H de. **Tasarım önerisi**; kendi kendini değerlendirmenin güvenilirliği 6. haftada örneklemle denetlenir (§7).
 
 ## 3. Kart türleri ve haftalık seçim
 
@@ -44,7 +44,7 @@ Hepsi **tek destede ve tek kuyruktadır**; karışık gelir (İ4).
 - Paylar **tasarım önerisidir**. Hata defteri o hafta boşsa payı kelimeye geçer.
 - Kaynağa göre sonuç: kartların ~%60'ı NGSL sırasından, ~%40'ı haftanın içeriğinden gelir.
 - **Haftalık sayı:** `02` §4'teki kart/gün × 7 (örn. 10 kart/gün → 70 kart: ~35 kelime, ~21 kalıp, ~14 hata).
-- **Kart sırası:** Claude listeyi sıralı verir; Anki aynı sırayla açar. Haftanın yapısına bağlı kalıplar hafta başına konur.
+- **Kart sırası:** Liste sıralı verilir, kartlar aynı sırayla açılır. Haftanın yapısına bağlı kalıplar hafta başına konur.
 
 ### 3.1 Eş ve zıt anlam kuralı (oturum 3 kararı)
 
@@ -147,7 +147,7 @@ Betik çalışmazsa ön yüz hep 1. cümleyi gösterir; kart yine kullanılabili
 | Öğrenme adımları | 1m 10m | Anki varsayılanı |
 | Yeniden öğrenme adımı | 10m | Anki varsayılanı |
 | Tekrar sırası (review sort order) | Retrievability ascending | En çok unutulan önce gelir; birikmede önemli (`06` §5) |
-| Yeni kart sırası | Eklenme sırası | Claude'un verdiği sıra korunur |
+| Yeni kart sırası | Eklenme sırası | Listedeki sıra korunur |
 | Yeni/tekrar karışımı | Tekrarlarla karışık | Karışık sunum (İ4) |
 | Sızıntı (leech) eşiği | 6 Again, eylem: etiketle | Bkz. §6 |
 
@@ -157,10 +157,10 @@ Betik çalışmazsa ön yüz hep 1. cümleyi gösterir; kart yine kullanılabili
 
 | Ne zaman | Kim | İş |
 |---|---|---|
-| Kapanış günü (Pazar) | Claude | Gelecek haftanın listesi: tür, öğe, Türkçe anlam, hata kartında yanlış biçim. §3 paylarına ve §3.1 kuralına göre. Pakette yer alır. |
-| Kapanış günü | Öğrenci + Claude | Öğrenci listeyi Gemini'ye Prompt 3 ile verir, çıktıyı Claude'a yapıştırır. Claude denetler, `ogrenci/paket/hafta-NN-anki.txt` olarak pakete koyar. Öğrenci Anki'de `Dosya → İçe aktar` yapar. ~5 dk. |
+| Kapanış günü (Pazar) | Paket hazırlığı | Gelecek haftanın listesi: tür, öğe, Türkçe anlam, hata kartında yanlış biçim. §3 paylarına ve §3.1 kuralına göre. Pakette yer alır. |
+| Kapanış günü | Öğrenci | Yeni kartları sitedeki Kelime kartları sayfasından ekler: taramadan tek tık ya da tek kart formu. Hata kartları Hata defterinden gelir. ~5 dk. |
 | Her gün | Öğrenci | Anki: tekrarlar + yeni kartlar (~10 dk). |
-| Kapanış günü | Claude | Sızıntı etiketli kartlara bakar. Her biri için yeni cümle seti, daha kolay bir eşdizim ya da kartı ikiye bölmeyi önerir. |
+| Kapanış günü | Öğrenci | Sızıntı etiketli kartlara bakar. Her biri için yeni cümle seti ya da daha kolay bir eşdizim yazar, gerekirse kartı ikiye böler. |
 
 Sürekli yük: Anki günlük 10 dk'yı 3 günden fazla aşarsa yeni kart sayısı bir basamak düşer (ADR-0008). Birikme (vadesi gelen tekrar eşiği aşarsa): yeni kart 0, Anki en çok 20 dk, çıkışta yeni kart kademeli döner. Ayrıntı `06-takvim-telafi.md` §5 (ADR-0013).
 
