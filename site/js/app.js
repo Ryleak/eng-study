@@ -1,18 +1,19 @@
 // Ana uygulama kabuğu: veri yükleme, yönlendirme, durum yönetimi, tema ve kopyalama.
 
 import { bugun, konum } from './lib/takvim.js';
-import { durumYukle, durumKaydet, haftaKaydiGaranti, gocEt } from './lib/depo.js';
+import { DEPO_ANAHTARI, BOZUK_ANAHTARI, bosDurum, durumOku, durumKaydet, haftaKaydiGaranti, gocEt } from './lib/depo.js';
 import { aktifHaritaCoz, etkinHaritaId, haritaSecimiGerekliMi } from './lib/haritalar.js';
 import {
   bulutAyarYukle,
   bulutTabanYukle,
   bulutTabanKaydet,
+  bulutTabanSil,
   gistCek,
   gistGonder,
-  hangisiYeni,
+  guvenliBirlestir,
   BOYUT_UYARI_BAYT,
 } from './lib/bulut.js';
-import { durumBirlestir, esitMi } from './lib/birlestir.js';
+import { esitMi } from './lib/birlestir.js';
 import { bugunCiz } from './sayfalar/bugun.js';
 import { haftaCiz } from './sayfalar/hafta.js';
 import { yolCiz } from './sayfalar/yol.js';
@@ -42,19 +43,20 @@ const ustHaftaEl = document.getElementById('ust-hafta-hap');
 const bulutDurumEl = document.getElementById('bulut-durum');
 const yanDurumEl = document.getElementById('yan-durum');
 const bildirimEl = document.getElementById('bildirim');
+const kayitUyariEl = document.getElementById('kayit-uyari');
 
 const TEMA_SIRA = ['sistem', 'acik', 'koyu'];
 const TEMA_AD = { sistem: 'Sistem', acik: 'Açık', koyu: 'Koyu' };
 
 let bildirimZamanlayici = null;
 
-export function bildir(mesaj) {
+export function bildir(mesaj, sure = 2400) {
   bildirimEl.textContent = mesaj;
   bildirimEl.hidden = false;
   clearTimeout(bildirimZamanlayici);
   bildirimZamanlayici = setTimeout(() => {
     bildirimEl.hidden = true;
-  }, 2400);
+  }, sure);
 }
 
 export async function panoyaKopyala(metin, mesaj = 'Kopyalandı') {
@@ -121,7 +123,21 @@ async function baslat() {
     return modulYukleniyor;
   }
 
-  let durum = durumYukle();
+  const okunan = durumOku();
+  let durum = okunan.durum;
+  // Bu sekmenin yerel depoda en son gördüğü kayıt; farklıysa başka bir sekme yazmıştır.
+  let sonHam = okunan.sorun ? null : okunan.ham;
+  let yerelKayitli = true;
+  if (okunan.sorun) {
+    // Boş başlangıç "her şey silindi" sayılmasın: taban kalkınca eşitleme buluttaki veriyi geri getirir.
+    bulutTabanSil();
+    if (okunan.sorun === 'bozuk' && okunan.ham) {
+      try {
+        localStorage.setItem(BOZUK_ANAHTARI, okunan.ham);
+      } catch {}
+      bildir('Bu cihazdaki kayıt okunamadı. Bulut bağlıysa verin oradan geri gelir; değilse yedeğini yükle.', 9000);
+    }
+  }
   temaUygula(durum.ayar.tema);
 
   let _cozulmusAnahtar = '';
@@ -178,6 +194,52 @@ async function baslat() {
     return el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName);
   }
 
+  function durumDoldur(yeni) {
+    for (const k of Object.keys(durum)) delete durum[k];
+    Object.assign(durum, yeni);
+    _cozulmusCache = null;
+  }
+
+  // Yerel kayıt yazılamazsa taban da tutulmaz: yoksa sonraki açılışta eksik kayıt "silinmiş" sanılır.
+  function yereleYaz() {
+    yerelKayitli = durumKaydet(durum);
+    if (!yerelKayitli) {
+      bulutTabanSil(); // taban yer kaplıyor; bırakılınca kayıt sığabilir
+      yerelKayitli = durumKaydet(durum);
+    }
+    if (yerelKayitli) sonHam = localStorage.getItem(DEPO_ANAHTARI);
+    kayitUyariEl.hidden = yerelKayitli;
+  }
+
+  // Başka sekmenin yazdıklarını bu sekmenin durumuna katar. Değişiklik olduysa true döner.
+  function depodanTazele() {
+    let ham;
+    let diger;
+    try {
+      ham = localStorage.getItem(DEPO_ANAHTARI);
+      if (!ham || ham === sonHam) return false;
+      diger = JSON.parse(ham);
+    } catch {
+      return false;
+    }
+    if (!diger || typeof diger.surum !== 'number') return false;
+    const birlesik = guvenliBirlestir(sonHam ? gocEt(JSON.parse(sonHam)) : null, durum, diger);
+    sonHam = ham;
+    if (esitMi(birlesik, durum)) return false;
+    durumDoldur(birlesik);
+    return true;
+  }
+
+  window.addEventListener('storage', (e) => {
+    if (e.key !== DEPO_ANAHTARI || !depodanTazele()) return;
+    temaUygula(durum.ayar.tema);
+    if (!duzenlemeSurerMi()) rotaCiz();
+  });
+
+  // Aynı tarayıcıdaki sekmeler sırayla eşitlensin; biri öbürünün yazdığını bayat veriyle ezmesin.
+  const sirayla = (fn) => (navigator.locks ? navigator.locks.request('eng-study-esitle', fn) : fn());
+  const sureliFetch = (url, secenek) => fetch(url, { ...secenek, signal: AbortSignal.timeout?.(60000) });
+
   // Bulutu çek, son ortak tabana göre üç yönlü birleştir, gerekirse yereli güncelle ve bulutu yaz.
   // Hiçbir yol buluta körlemesine yazmaz: iki cihazdaki değişiklikler birbirini silmez.
   async function esitle(sessiz = true) {
@@ -192,29 +254,36 @@ async function baslat() {
     }
     bulutMesgul = true;
     if (!sessiz) bulutRozet('☁ Eşitleniyor…', 'mavi');
+    const baglantiAyni = () => {
+      const a = bulutAyarYukle();
+      return a.token === token && a.gistId === gistId;
+    };
     try {
-      const bulut = await gistCek(token, gistId);
-      // Bekleme sırasında yapılan yerel değişiklikler kaybolmasın: birleştirme güncel `durum` ile, eşzamanlı yapılır.
-      const yerelYeni = hangisiYeni(durum.sonGuncelleme, bulut.sonGuncelleme) !== 'bulut';
-      const birlesik = gocEt(durumBirlestir(bulutTabanYukle(), durum, bulut.veri, yerelYeni));
-      const yerelDegisti = !esitMi(birlesik, durum);
-      const bulutDegisti = !esitMi(birlesik, bulut.veri);
-      if (yerelDegisti) {
-        for (const k of Object.keys(durum)) delete durum[k];
-        Object.assign(durum, birlesik);
-        _cozulmusCache = null;
-        durumKaydet(durum);
-        temaUygula(durum.ayar.tema);
-        if (!duzenlemeSurerMi()) rotaCiz();
-      }
-      const taban = JSON.parse(JSON.stringify(birlesik));
-      let bayt = bulut.bayt;
-      if (bulutDegisti) ({ bayt } = await gistGonder(token, gistId, taban));
-      bulutTabanKaydet(taban);
-      bulutTamam(bayt);
-      if (!sessiz) {
-        bildir(yerelDegisti ? 'Diğer cihazdaki değişiklikler birleştirildi' : 'Bulutla eşitlendi');
-      }
+      await sirayla(async () => {
+        if (!baglantiAyni()) return;
+        const bulut = await gistCek(token, gistId, sureliFetch);
+        if (!baglantiAyni()) return; // beklerken bağlantı kesildi ya da cihaz sıfırlandı
+        // Bekleme sırasında yapılan yerel değişiklikler kaybolmasın: birleştirme güncel `durum` ile, eşzamanlı yapılır.
+        const sekmeDegisti = depodanTazele();
+        const birlesik = guvenliBirlestir(bulutTabanYukle(), durum, bulut.ham);
+        const yerelDegisti = !esitMi(birlesik, durum);
+        const bulutDegisti = !esitMi(birlesik, bulut.veri);
+        if (yerelDegisti) durumDoldur(birlesik);
+        if (yerelDegisti || !yerelKayitli) yereleYaz();
+        if (yerelDegisti || sekmeDegisti) {
+          temaUygula(durum.ayar.tema);
+          if (!duzenlemeSurerMi()) rotaCiz();
+        }
+        const taban = JSON.parse(JSON.stringify(birlesik));
+        let bayt = bulut.bayt;
+        if (bulutDegisti) ({ bayt } = await gistGonder(token, gistId, taban, sureliFetch));
+        if (!baglantiAyni()) return;
+        if (yerelKayitli) bulutTabanKaydet(taban);
+        bulutTamam(bayt);
+        if (!sessiz) {
+          bildir(yerelDegisti ? 'Diğer cihazdaki değişiklikler birleştirildi' : 'Bulutla eşitlendi');
+        }
+      });
     } catch (err) {
       bulutRozet('☁ Hata', 'err');
       if (!sessiz) bildir(`Eşitleme hatası: ${err.message}`);
@@ -228,6 +297,17 @@ async function baslat() {
   }
 
   const bulutEsitle = (sessiz = false) => esitle(sessiz);
+
+  // Önce bulut boşaltılır; başarısız olursa hiçbir yerde veri silinmez. Diğer cihazlar sonraki eşitlemede boşalır.
+  async function herYeriSifirla() {
+    const { token, gistId } = bulutAyarYukle();
+    await sirayla(async () => {
+      const bos = { ...bosDurum(), sonGuncelleme: new Date().toISOString() };
+      await gistGonder(token, gistId, bos, sureliFetch);
+      bulutTabanKaydet(bos);
+      baglam.durumYenile(structuredClone(bos));
+    });
+  }
 
   let bulutBekleyen = false;
 
@@ -259,7 +339,8 @@ async function baslat() {
 
   const kaydet = () => {
     durum.sonGuncelleme = new Date().toISOString();
-    durumKaydet(durum);
+    depodanTazele();
+    yereleYaz();
     bulutPlanla();
   };
 
@@ -329,6 +410,7 @@ async function baslat() {
     bildir,
     panoyaKopyala,
     bulutEsitle,
+    herYeriSifirla,
     yenidenCiz: () => rotaCiz(),
     bugunTarih: () => bugun(),
   };

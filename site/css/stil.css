@@ -3247,3 +3247,7 @@ a.giris-kart:hover, a.yol-kart:hover, a.modul-hub-kart:hover, a.btn:hover, a.hap
 .geri-donus-eski { white-space: pre-wrap; overflow-wrap: anywhere; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface); line-height: 1.7; }
 .bol-girdi-liste { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
 .bol-girdi-liste li { display: grid; gap: 2px; overflow-wrap: anywhere; line-height: 1.5; }
+
+/* Yerel kayıt başarısız uyarısı (içeriğin üstünde) */
+.kayit-uyari { margin: 16px 16px 0; }
+.kayit-uyari p { margin: 0 0 10px; }

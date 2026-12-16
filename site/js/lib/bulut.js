@@ -1,7 +1,8 @@
 // İsteğe bağlı Özel GitHub Gist senkronizasyonu (sunucusuz, ücretsiz, iki cihaz arası otomatik eşitleme).
 // Token yalnız bu tarayıcının localStorage'ında tutulur; repoya veya JSON yedeğine ASLA girmez.
 
-import { gocEt } from './depo.js';
+import { bosDurum, eksikTamamla, gocEt } from './depo.js';
+import { durumBirlestir } from './birlestir.js';
 
 export const BULUT_ANAHTAR = 'eng-study-bulut-v1';
 // Son başarılı eşitlemedeki ortak durum (üç yönlü birleştirmenin tabanı). Token'dan ayrı anahtar.
@@ -132,7 +133,12 @@ export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
   } catch {
     throw new Error('Gist verisi okunamadı (JSON bozuk ya da eksik). Yerel veri korunuyor.');
   }
+  // Geçerli JSON ama eng-study kaydı değilse boş durum gibi okunup yereli silmesin.
+  if (!parsed || typeof parsed !== 'object' || typeof parsed.surum !== 'number') {
+    throw new Error('Gist içindeki dosya bir eng-study kaydı değil. Yerel veri korunuyor.');
+  }
   return {
+    ham: parsed,
     veri: gocEt(parsed),
     sonGuncelleme: parsed.sonGuncelleme || data.updated_at || null,
     bayt: baytBoyutu(icerik),
@@ -171,4 +177,15 @@ export function hangisiYeni(yerelTarih, bulutTarih) {
   if (bulutTarih > yerelTarih) return 'bulut';
   if (yerelTarih > bulutTarih) return 'yerel';
   return 'ayni';
+}
+
+/**
+ * Yerel durumu uzak kayıtla (buluttaki ya da başka sekmenin yazdığı ham JSON) güvenle birleştirir.
+ * Taban yoksa varsayılan durum taban sayılır: hiçbir kayıt silinmiş görünmez, boş varsayılanlar dolu değeri ezmez.
+ */
+export function guvenliBirlestir(taban, yerel, uzakHam) {
+  const ortak = taban ?? bosDurum();
+  const uzak = eksikTamamla(uzakHam, gocEt(uzakHam), ortak);
+  const yerelYeni = hangisiYeni(yerel.sonGuncelleme, uzak.sonGuncelleme) !== 'bulut';
+  return gocEt(durumBirlestir(ortak, yerel, uzak, yerelYeni));
 }

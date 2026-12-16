@@ -1405,13 +1405,33 @@ export function ayarlarCiz(kok, baglam) {
   sifirKart.className = 'kart';
   sifirKart.innerHTML = `
     <h3>Verileri Sıfırla</h3>
-    <p class="kucuk-yazi" style="margin:4px 0 10px">Önce yukarıdan JSON yedeği alman önerilir. Bu düğme yalnızca bu tarayıcıdaki işaret, yazı ve kartlarını siler.</p>
-    <button type="button" class="btn tehlike ince" id="sifirla-btn">Tüm yerel veriyi sıfırla</button>
+    <p class="kucuk-yazi" style="margin:4px 0 10px">Önce yukarıdan JSON yedeği alman önerilir. ${bagli
+      ? '<strong>Yalnız bu cihaz:</strong> buradaki veriler silinir ve bulut bağlantısı kesilir; buluttaki ve diğer cihazlardaki verilerin durur. <strong>Her yer:</strong> bulut ve bağlı bütün cihazlar da boşalır.'
+      : 'Bu düğme yalnızca bu tarayıcıdaki işaret, yazı ve kartlarını siler.'}</p>
+    <div class="satir-btn">
+      <button type="button" class="btn tehlike ince" id="sifirla-btn">${bagli ? 'Yalnız bu cihazı sıfırla' : 'Tüm yerel veriyi sıfırla'}</button>
+      ${bagli ? '<button type="button" class="btn tehlike ince" id="sifirla-her-yer">Her yerden sil</button>' : ''}
+    </div>
   `;
   sifirKart.querySelector('#sifirla-btn').addEventListener('click', () => {
     if (!confirm('Bu tarayıcıdaki bütün işaretler, yazılar ve tarama kayıtları silinecek. Emin misin?')) return;
+    // Bağlantı önce kesilir: yoksa boş kayıt buluta "silindi" diye gider.
+    bulutAyarSil();
     durumYenile(bosDurum());
-    bildir('Yerel veriler sıfırlandı');
+    bulutEsitle(true); // bağlantı yok: yalnız üstteki bulut rozetini kaldırır
+    bildir('Bu cihazdaki veriler sıfırlandı');
+  });
+  sifirKart.querySelector('#sifirla-her-yer')?.addEventListener('click', async (e) => {
+    if (!confirm('Bu cihazdaki, buluttaki ve bağlı diğer cihazlardaki BÜTÜN ilerlemen silinecek. Emin misin?')) return;
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    try {
+      await baglam.herYeriSifirla();
+      bildir('Bütün veriler sıfırlandı');
+    } catch (err) {
+      btn.disabled = false;
+      bildir(`Silinemedi, verilerin duruyor: ${err.message}`, 6000);
+    }
   });
   kok.appendChild(sifirKart);
 }

@@ -2,7 +2,42 @@
 // Saf veri fonksiyonları Node testlerinde de çalışır.
 
 export const DEPO_ANAHTARI = 'eng-study-v1';
+// Okunamayan (bozuk) kaydın ham metni kurtarma için burada saklanır.
+export const BOZUK_ANAHTARI = 'eng-study-bozuk-v1';
 export const SEMA_SURUMU = 1;
+
+function nesneMi(x) {
+  return x !== null && typeof x === 'object' && !Array.isArray(x);
+}
+
+// Daha yeni bir site sürümünün eklediği alanları korur: şablonda olmayan anahtarlar aynen taşınır.
+// Şablonda boş nesne olan yerler (okuma, gramer...) serbest haritadır; onları gocEt zaten kopyalar.
+function bilinmeyenKoru(ham, hedef, sablon) {
+  for (const k of Object.keys(ham)) {
+    if (k === '__proto__') continue;
+    if (!Object.hasOwn(sablon, k)) hedef[k] = ham[k];
+    else if (nesneMi(sablon[k]) && Object.keys(sablon[k]).length && nesneMi(ham[k])) {
+      bilinmeyenKoru(ham[k], hedef[k], sablon[k]);
+    }
+  }
+  return hedef;
+}
+
+/**
+ * Uzak kayıtta (bulut ya da başka sekme) hiç bulunmayan alanları tabandan tamamlar.
+ * gocEt her kayda bütün alanları yazar; alan yoksa kullanıcı silmemiştir, eski site sürümü tanımamıştır.
+ */
+export function eksikTamamla(ham, veri, taban, sablon = bosDurum()) {
+  if (!nesneMi(ham) || !nesneMi(taban)) return veri;
+  for (const k of Object.keys(taban)) {
+    if (k === 'sonGuncelleme') continue;
+    if (!Object.hasOwn(ham, k)) veri[k] = structuredClone(taban[k]);
+    else if (nesneMi(sablon[k]) && Object.keys(sablon[k]).length && nesneMi(veri[k])) {
+      eksikTamamla(ham[k], veri[k], taban[k], sablon[k]);
+    }
+  }
+  return veri;
+}
 
 export function bosDurum() {
   return {
@@ -157,13 +192,14 @@ export function olcumKaydet(durum, anahtar, deger, yolId = null) {
 }
 
 function haftaObjesiGocEt(v) {
-  return {
+  const temiz = {
     yapilan: v.yapilan && typeof v.yapilan === 'object' ? { ...v.yapilan } : {},
     gun: v.gun && typeof v.gun === 'object' ? { ...v.gun } : {},
     kayit: v.kayit && typeof v.kayit === 'object' ? { ...v.kayit } : {},
     kapanis: v.kapanis && typeof v.kapanis === 'object' ? { ...v.kapanis } : {},
     cando: v.cando && typeof v.cando === 'object' ? { ...v.cando } : {},
   };
+  return bilinmeyenKoru(v, temiz, { yapilan: {}, gun: {}, kayit: {}, kapanis: {}, cando: {} });
 }
 
 /** Ham JSON nesnesini güvenli biçimde mevcut şemaya yükseltir. */
@@ -199,10 +235,10 @@ export function gocEt(ham) {
           temizHaftalar[hk] = haftaObjesiGocEt(hv);
         }
       }
-      temel.haritaIlerleme[yId] = {
+      temel.haritaIlerleme[yId] = bilinmeyenKoru(yVeri, {
         haftalar: temizHaftalar,
         olcumler: yVeri.olcumler && typeof yVeri.olcumler === 'object' ? { ...yVeri.olcumler } : {},
-      };
+      }, { haftalar: {}, olcumler: {} });
     }
   }
   if (ham.tarama && typeof ham.tarama === 'object') {
@@ -335,18 +371,28 @@ export function gocEt(ham) {
       temel.ielts.taslaklar = ham.ielts.taslaklar.map((x) => ({ ...x }));
     }
   }
-  return temel;
+  return bilinmeyenKoru(ham, temel, bosDurum());
+}
+
+/**
+ * Kaydı okur ve sorunu ayırt eder: sorun = null | 'yok' (kayıt yok) | 'bozuk' (okunamadı).
+ * Boş başlamanın "kullanıcı her şeyi sildi" sanılmaması için çağıran taraf bu ayrımı kullanır.
+ */
+export function durumOku(storage = globalThis.localStorage) {
+  let ham = null;
+  try {
+    ham = storage?.getItem(DEPO_ANAHTARI) || null;
+    if (!ham) return { durum: bosDurum(), ham: null, sorun: 'yok' };
+    const veri = JSON.parse(ham);
+    if (!nesneMi(veri)) throw new Error('Kayıt nesne değil');
+    return { durum: gocEt(veri), ham, sorun: null };
+  } catch {
+    return { durum: bosDurum(), ham, sorun: 'bozuk' };
+  }
 }
 
 export function durumYukle(storage = globalThis.localStorage) {
-  if (!storage) return bosDurum();
-  try {
-    const metin = storage.getItem(DEPO_ANAHTARI);
-    if (!metin) return bosDurum();
-    return gocEt(JSON.parse(metin));
-  } catch {
-    return bosDurum();
-  }
+  return durumOku(storage).durum;
 }
 
 export function durumKaydet(durum, storage = globalThis.localStorage) {
