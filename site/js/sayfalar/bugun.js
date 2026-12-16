@@ -20,6 +20,10 @@ import { KOL_ACIKLAMA } from '../lib/haftaRehber.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { dikteBagla, kelimeSay } from '../lib/mikrofon.js';
 import { siteRehberiBul } from '../lib/ieltsAnaliz.js';
+import { birlestirmeSeti } from '../lib/haritalar.js';
+import { haftaBolGirdi } from '../lib/bolGirdi.js';
+import { geriDonusListesi } from '../lib/geriDonus.js';
+import { sureKartiOlustur } from '../lib/sureKart.js';
 
 const AYLAR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 
@@ -32,6 +36,17 @@ export function tarihGoster(tarih) {
 export function gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi = {}, harita = null) {
   const baglar = gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi, harita);
   if (!haftaBilgi?.no || harita?.ozelMod === 'ielts') return baglar;
+  if (g.tekrar) {
+    if (g.tekrar === 'yazma') baglar.push({ ad: 'Hata defteri', url: '#kartlar/hatalar', dis: false });
+    return baglar;
+  }
+  if (g.girdi) {
+    const o = haftaBolGirdi({ harita, haftalarVeri: { haftalar: harita.haftalar }, rehber: haftaRehberi, no: haftaBilgi.no })[g.girdi];
+    baglar.push({ ad: o.ad, url: o.url, dis: o.dis });
+    if (o.ek) baglar.push({ ad: o.ek.ad, url: o.ek.url, dis: true });
+    if (o.dis && g.beceri === 'okuma') baglar.push({ ad: 'Sitedeki uzun metinler', url: '#okuma/uzun', dis: false });
+    return baglar;
+  }
   const hafta = { ad: '⚡ Bu haftanın kalıpları', url: `#phrasal/hafta-${haftaBilgi.no}`, dis: false };
   const i = baglar.findIndex((b) => b.url === '#phrasal');
   if (i >= 0) baglar.splice(i, 0, hafta);
@@ -135,7 +150,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
   if (sablon === 'lise-9') {
     if (g.id === 1) {
       for (const gr of rehber?.gramerIds || []) baglar.push({ ad: `📘 ${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
-      baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
+      baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${birlestirmeSeti(haftaBilgi.no, harita?.haftaSayisi)}`, dis: false });
     }
     if (g.id === 2) baglar.push({ ad: '📖 Okuma Parçaları', url: haftaOkuma, dis: false });
     if (g.id === 3) baglar.push({ ad: '✍️ Yazma Stüdyosu', url: '#yazma', dis: false });
@@ -225,7 +240,7 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
         baglar.push({ ad: `Gramer · ${gr.seviye ? `${gr.seviye} ` : ''}${gr.ad}`, url: `#gramer/${gr.id}`, dis: false });
       }
     }
-    baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${Math.min(12, haftaBilgi.no)}`, dis: false });
+    baglar.push({ ad: `🔗 Cümle Birleştirme`, url: `#yazma/birlestirme-${birlestirmeSeti(haftaBilgi.no, harita?.haftaSayisi)}`, dis: false });
   }
   if (g.id === 2) {
     baglar.push({ ad: `📖 Okuma parçaları (${rehber?.okumaSeviye || 'B1'})`, url: haftaOkuma, dis: false });
@@ -272,9 +287,30 @@ function gorevBaglantilariTemel(g, haftaBilgi, durum, haftaRehberi = {}, harita 
   return baglar;
 }
 
+/** Geri dönüş görevi: 2, 6 ve 12 hafta önceki konular ve o günkü ilk kayıt. */
+function geriDonusHtml(g, haftaBilgi, baglam) {
+  const liste = geriDonusListesi({
+    tur: g.tekrar, haftalar: baglam.haftalarVeri.haftalar, plan: baglam.plan, durum: baglam.durum, p: haftaBilgi.no,
+  });
+  const ad = g.tekrar === 'konusma' ? 'konuşma' : 'yazı';
+  if (!liste.length) {
+    return `<strong>İlk iki hafta:</strong> Geri dönülecek eski konu henüz yok. Bu haftanın konusunu çalış: ${kacir(g.tekrar === 'konusma' ? haftaBilgi.senaryo : haftaBilgi.yazi)}. Buradaki kaydın ileride karşılaştıracağın ilk kayıt olur.`;
+  }
+  return `<strong>Bugün döneceğin ${liste.length > 1 ? `${liste.length} konu` : 'konu'}:</strong>
+    <ul class="geri-donus-liste">${liste.map((x) => `<li><strong>${x.aralik} hafta önce (Hafta ${x.no}):</strong> ${kacir(x.konu)}
+      ${x.eski
+        ? `<details><summary>O günkü ${ad} kaydını göster (önce yenisini yap)</summary><div class="geri-donus-eski">${kacir(x.eski)}</div></details>`
+        : '<span class="kucuk-yazi"> · o haftadan kayıt yok; bugünküyü ilk kayıt say</span>'}</li>`).join('')}</ul>`;
+}
+
 /** Görev kartının içine o haftaya özel konu/odak satırı üretir. */
-function gorevHaftaBaglami(g, haftaBilgi, durum) {
+function gorevHaftaBaglami(g, haftaBilgi, durum, baglam) {
   if (!haftaBilgi || typeof g.id !== 'number') return '';
+  if (g.girdi) {
+    const o = haftaBolGirdi({ harita: baglam.harita, haftalarVeri: baglam.haftalarVeri, rehber: baglam.haftaRehberi, no: haftaBilgi.no })[g.girdi];
+    return `<strong>Bu hafta:</strong> ${kacir(o.ad)}${o.ek ? ` ve ${kacir(o.ek.ad)}` : ''}. ${kacir(o.not)}`;
+  }
+  if (g.tekrar) return geriDonusHtml(g, haftaBilgi, baglam);
   if (haftaBilgi.ieltsDetay) {
     const d = haftaBilgi.ieltsDetay;
     if (g.id === 1 || g.id === 10) {
@@ -314,7 +350,7 @@ export function gorevKartiOlustur({ g, baglam, takvimHaftasi, planHaftasi, tarih
   const olcumOzel = plan.olcumGorevleri[String(planHaftasi)]?.[String(g.id)];
   const kayitAlanlari = (planHaftasi === 0 ? plan.hafta0.kayitlar : plan.kayitlar)[String(g.id)] || [];
   const baglar = gorevBaglantilari(g, haftaBilgi, durum, haftaRehberi, harita);
-  const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum);
+  const ozelBaglam = gorevHaftaBaglami(g, haftaBilgi, durum, baglam);
   // Satırdaki "Başla": görevin ilk site içi bağlantısı, yoksa dış bağlantısı
   const hedef = baglar.find((b) => !b.dis) || baglar.find((b) => b.dis) || null;
   // IELTS modunda dış bağlantılar için "Gittiğin sitede neyi açacaksın?" adım adım rehberini otomatik eşle
@@ -1070,6 +1106,8 @@ export function bugunCiz(kok, baglam, onizlemeTarih) {
     });
   });
   sol.appendChild(tabanKart);
+  const sureKarti = sureKartiOlustur(baglam, { planHaftasi: p });
+  if (sureKarti) sol.appendChild(sureKarti);
   sol.classList.add('bugun-tek');
   kok.appendChild(sol);
 }

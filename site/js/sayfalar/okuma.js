@@ -147,6 +147,11 @@ export function okumaCiz(kok, baglam, seciliId) {
     return;
   }
 
+  if (seciliId === 'uzun') {
+    uzunSayfasi(kok, parcalar.filter((p) => p.uzun), durum.okuma || {});
+    return;
+  }
+
   const SEVIYELER = { A1: 'Başlangıç', A2: 'Temel', B1: 'Orta', B2: 'Orta üstü', C1: 'İleri', C2: 'Ustalık' };
   if (seciliId !== 'hepsi' && !SEVIYELER[seciliId]) {
     const sayi = (l) => `${l.filter((p) => durum.okuma?.[p.id]).length} / ${l.length} okundu`;
@@ -156,6 +161,7 @@ export function okumaCiz(kok, baglam, seciliId) {
       kartlar: [
         { href: `#okuma/hafta-${buHaftaNo(baglam)}`, ikon: '🗓️', ad: 'Bu haftanın parçaları', alt: 'Programının seviyesine göre seçilmiş 3 parça', rozet: `Hafta ${buHaftaNo(baglam)}`, oneri: true },
         ...Object.entries(SEVIYELER).map(([s, alt]) => ({ href: `#okuma/${s}`, ikon: '📖', ad: s, alt, rozet: sayi(parcalar.filter((p) => p.seviye === s)) })),
+        { href: '#okuma/uzun', ikon: '📚', ad: 'Uzun metinler', alt: 'A1–C1, 300–1.000 kelimelik öykü ve makaleler; 30 dakikalık okuma oturumu için', rozet: sayi(parcalar.filter((p) => p.uzun)) },
         { href: '#okuma/hepsi', ikon: '🔎', ad: 'Tümünde ara', alt: 'Bütün seviyeler, konu araması, dinle-yaz', rozet: sayi(parcalar) },
       ],
     });
@@ -301,6 +307,7 @@ function parcaKarti(p, k) {
     <div class="yol-alt">${kacir(p.metin[0].slice(0, 115))}…</div>
     <div class="gorev-meta">
       <span class="hap">${p.sorular.length} soru</span>
+      ${p.uzun ? '<span class="hap warn">Uzun metin</span>' : ''}
       ${derinMi ? '<span class="hap mavi">Tam format</span>' : ''}
       ${k ? `<span class="hap ok">${k.dogru}/${k.toplam} doğru${k.wpm ? ` · ${k.wpm} k/dk` : ''}</span>` : ''}
     </div>
@@ -326,6 +333,28 @@ function haftaBolumu(kok, baglam, no, etiket) {
   for (const p of set.parcalar) iz.appendChild(parcaKarti(p, durum.okuma?.[p.id]));
   bolum.appendChild(iz);
   kok.appendChild(bolum);
+}
+
+/** #okuma/uzun ekranı: uzun metinler, seviyeye göre gruplu. */
+function uzunSayfasi(kok, uzunlar, kayitlar) {
+  geriSerit(kok, '#okuma', 'Okuma parçaları');
+  const ust = document.createElement('section');
+  ust.className = 'kart';
+  ust.innerHTML = `
+    <h1 class="sayfa-baslik">Uzun metinler</h1>
+    <p class="alt-yazi">${uzunlar.length} özgün öykü ve makale. Amaç sözlüğe bakmadan uzun süre okumak: önce bir kez baştan sona oku, soruları çöz, sonra sesli dinleyerek ikinci kez oku.</p>
+  `;
+  kok.appendChild(ust);
+  for (const s of [...new Set(uzunlar.map((p) => p.seviye))]) {
+    const grup = uzunlar.filter((p) => p.seviye === s);
+    const h = document.createElement('h2');
+    h.className = 'bolum-baslik';
+    h.textContent = `${s} · ${grup.filter((p) => kayitlar[p.id]).length} / ${grup.length} okundu`;
+    const iz = document.createElement('div');
+    iz.className = 'yol-izgara';
+    for (const p of grup) iz.appendChild(parcaKarti(p, kayitlar[p.id]));
+    kok.append(h, iz);
+  }
 }
 
 /** Giriş ekranı kartı: içinde bulunulan hafta (hazırlık haftasında 1., program bitince son hafta). */

@@ -12,6 +12,8 @@ import { kacir } from '../lib/md.js';
 import { haftaDiziBilgisi } from '../lib/dizi.js';
 import { son7GunIstatistik, odakHataHesapla } from '../lib/srs.js';
 import { siteRehberiBul } from '../lib/ieltsAnaliz.js';
+import { birlestirmeSeti } from '../lib/haritalar.js';
+import { haftaBolGirdi } from '../lib/bolGirdi.js';
 import { candoSeciciOlustur, tarihGoster } from './bugun.js';
 
 export function haftaCiz(kok, baglam, param) {
@@ -175,12 +177,24 @@ export function haftaCiz(kok, baglam, param) {
     const gramerLinkler = (rehber?.gramerIds || [])
       .map((g) => `<a class="btn ince" href="#gramer/${kacir(g.id)}">📘 ${kacir(g.seviye ? `${g.seviye} · ${g.ad}` : g.ad)}</a>`)
       .join('');
-    const birlestirmeHafta = Math.min(12, p);
+    const birlestirmeHafta = birlestirmeSeti(p, plan.pilot.sonHafta);
+    const bolGirdi = plan.gorevler.some((g) => g.girdi)
+      ? haftaBolGirdi({ harita, haftalarVeri, rehber: haftaRehberi, no: p })
+      : null;
+    const bolGirdiKutu = !bolGirdi ? '' : `
+        <div class="hafta-ozet-kutu hafta-bol-girdi">
+          <div class="ho-etiket">Bol okuma ve dinleme (4 oturum, ~2 saat)</div>
+          <ul class="bol-girdi-liste">${plan.gorevler.filter((g) => g.girdi).map((g) => {
+            const o = bolGirdi[g.girdi];
+            const bag = (x, dis) => `<a href="${kacir(x.url)}"${dis ? ' target="_blank" rel="noopener noreferrer"' : ''}>${kacir(x.ad)}${dis ? ' ↗' : ''}</a>`;
+            return `<li><span class="kucuk-yazi">${plan.gunKisa[g.gun]} · ${kacir(g.ad)}</span>${bag(o, o.dis)}${o.ek ? bag(o.ek, true) : ''}</li>`;
+          }).join('')}</ul>
+        </div>`;
     rehberKart.innerHTML = `
       <div class="kart-baslik" style="margin-bottom:10px">
         <div>
           <h2>Bu Haftanın İçeriği ve Hedefleri</h2>
-          <p class="kucuk-yazi" style="margin:3px 0 0">Aşağıdaki 6 parça bu haftaki ${plan.gorevler.length} görevin tamamını besler.</p>
+          <p class="kucuk-yazi" style="margin:3px 0 0">Aşağıdaki ${bolGirdi ? 7 : 6} parça bu haftaki ${plan.gorevler.length} görevin tamamını besler.</p>
         </div>
         <a href="#yol" class="btn ince">Yol haritası</a>
       </div>
@@ -246,7 +260,7 @@ export function haftaCiz(kok, baglam, param) {
             <a class="btn ince" href="#kartlar">🃏 Kartlar</a>
             <a class="btn ince" href="#phrasal/hafta-${haftaBilgi.no}">⚡ Haftanın kalıpları</a>
           </div>
-        </div>
+        </div>${bolGirdiKutu}
       </div>
       ${haftaBilgi.olcum ? `
         <div class="uyari sari" style="margin-top:12px">

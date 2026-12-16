@@ -43,6 +43,11 @@ test('okuma: şema, soru türleri ve cevap anahtarları geçerli', () => {
 test('okuma: metin uzunluğu seviyeyle uyumlu (A1 kısa, C2 uzun)', () => {
   for (const p of veri.parcalar) {
     const n = kelimeSay(p);
+    if (p.uzun) {
+      const [az, cok] = { A1: [280, 400], A2: [400, 560], B1: [580, 720], B2: [700, 850], C1: [820, 1100] }[p.seviye];
+      assert.ok(n >= az && n <= cok, `${p.id}: ${n}`);
+      continue;
+    }
     if (p.seviye === 'A1') assert.ok(n <= 180, `${p.id}: ${n}`);
     if (p.seviye === 'C2') assert.ok(n >= 450, `${p.id}: ${n}`);
   }
@@ -57,7 +62,7 @@ test('okumaHafta: seviyeye uygun, deterministik, ardışık haftalar çakışmaz
     const set = haftaOkumaSeti(veri, { id: 'x' }, hv, rehber, no);
     assert.equal(set.seviye, sevOf(no));
     assert.equal(set.parcalar.length, HAFTA_OKUMA);
-    assert.ok(set.parcalar.every((p) => p.seviye === set.seviye));
+    assert.ok(set.parcalar.every((p) => p.seviye === set.seviye && !p.uzun));
     assert.deepEqual(set, haftaOkumaSeti(veri, { id: 'x' }, hv, rehber, no));
     if (onceki) assert.ok(!set.parcalar.some((p) => onceki.parcalar.includes(p)), `H${no} önceki haftayla çakışıyor`);
     onceki = set;

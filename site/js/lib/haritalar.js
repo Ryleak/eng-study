@@ -7,6 +7,12 @@ import { MODUL_REHBERI, HAFTA_REHBERI, SONRAKI_DONEM } from './haftaRehber.js';
 export const VARSAYILAN_HARITA_ID = 'b1-c1';
 export const KLASIK_PILOT_ID = 'a2-b1';
 
+/** Haftanın cümle birleştirme seti (12 set var; 12 haftadan uzun programda süreye yayılır). */
+export function birlestirmeSeti(no, sonHafta = 12) {
+  if (sonHafta <= 12) return Math.max(1, Math.min(12, no));
+  return Math.max(1, Math.min(12, Math.ceil((no * 12) / sonHafta)));
+}
+
 /** Katalogdaki tüm haritaları döndürür. */
 export function haritalariListele(haritalarVeri) {
   return Array.isArray(haritalarVeri?.haritalar) ? haritalarVeri.haritalar : [];
@@ -101,7 +107,14 @@ export function aktifHaritaCoz({ basePlan, baseHaftalarVeri, haritalarVeri, ayar
       kaymalar: [],
     },
     ...(kullanBaz
-      ? {}
+      // Temel 12 görev aynen kalır; şablon isterse üstüne görev ekler (ör. yetiskin-400).
+      ? (sablon?.ekGorevler?.length
+        ? {
+            gorevler: [...basePlan.gorevler, ...sablon.ekGorevler],
+            gunPlani: sablon.gunPlani || basePlan.gunPlani,
+            kayitlar: { ...basePlan.kayitlar, ...(sablon.ekKayitlar || {}) },
+          }
+        : {})
       : {
           taban: sablon.taban || basePlan.taban,
           gorevler: sablon.gorevler || basePlan.gorevler,

@@ -6,7 +6,8 @@ import { katla, girisEkrani, geriSerit } from '../lib/ekran.js';
 import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
 import { odakHataHesapla } from '../lib/srs.js';
 import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, bulutTabanKaydet, bulutTabanSil, gistOlustur } from '../lib/bulut.js';
-import { bitmeDurumu, planHaftasininTakvimi, haftaGunu } from '../lib/takvim.js';
+import { bitmeDurumu, planHaftasininTakvimi, haftaGunu, konum } from '../lib/takvim.js';
+import { sureKartiOlustur } from '../lib/sureKart.js';
 import { kacir } from '../lib/md.js';
 import { tumDiziler, aktifDiziBul, haftaDiziBilgisi } from '../lib/dizi.js';
 import { ieltsOverallHesapla, hamPuandanBand, goNoGoKontrol } from '../lib/ieltsAnaliz.js';
@@ -83,7 +84,7 @@ export function dahaCiz(kok, baglam) {
       ['#yazma', '✍️ Yazma stüdyosu', 'Haftalık yazılar, konu önerileri, paragraf iskeleti, 5 dk serbest yazma, öz-kontrol ve yeniden yazma.'],
     ]],
     ['Oku ve dinle', [
-      ['#okuma', '📖 Okuma parçaları', '231 özgün metin, A1–C2; sesli dinleme, okuma hızı ölçümü ve 4 tip anlama sorusu.'],
+      ['#okuma', '📖 Okuma parçaları', '267 özgün metin, A1–C2 (36’sı uzun öykü ve makale); sesli dinleme, okuma hızı ölçümü ve 4 tip anlama sorusu.'],
       ['#kaynaklar', '🎬 Dizi ve video kaynakları', 'Hangi hafta hangi dizi bölümü ve hangi ücretsiz VOA konuşma dersi izlenecek.'],
     ]],
     ['Kelime ve gramer', [
@@ -604,7 +605,7 @@ export function kaynaklarCiz(kok, baglam, param) {
       durumDegistir((d) => {
         garantiDizi(d).haftalikSecim = {};
       }, false);
-      bildir(`Tüm 12 hafta "${aktif.ad}" varsayılan sırasına döndürüldü`);
+      bildir(`Bütün haftalar "${aktif.ad}" varsayılan sırasına döndürüldü`);
       tabloCiz();
     });
 
@@ -877,7 +878,10 @@ export function ilerlemeCiz(kok, baglam) {
     return;
   }
   const { plan, haftalarVeri, durum, durumDegistir, harita } = baglam;
-  const olcumHaftalari = Array.isArray(harita?.olcumHaftalari) && harita.olcumHaftalari.length === 3
+  const konumu = konum(plan, baglam.bugunTarih(), durum.ayar);
+  const sureKarti = sureKartiOlustur(baglam, { planHaftasi: konumu.durum === 'aktif' ? konumu.planHaftasi : 0 });
+  if (sureKarti) kok.appendChild(sureKarti);
+  const olcumHaftalari = Array.isArray(harita?.olcumHaftalari) && harita.olcumHaftalari.length >= 3
     ? harita.olcumHaftalari
     : [0, Math.round(plan.pilot.sonHafta / 2), plan.pilot.sonHafta];
   const olcumVeri = olcumlerAl(durum);
@@ -956,12 +960,12 @@ export function ilerlemeCiz(kok, baglam) {
       <div>
         <span class="hap mavi">${kacir(harita.ad)} · ${kacir(harita.seviyeAraligi)}</span>
         <h1 class="sayfa-baslik" style="margin-top:6px">📈 İlerleme ve Seviye Ölçümleri</h1>
-        <p class="alt-yazi">Başlangıç (Hafta ${olcumHaftalari[0]}), ara kontrol (Hafta ${olcumHaftalari[1]}) ve final (Hafta ${olcumHaftalari[2]}) sonuçlarını burada yan yana görürsün. Testleri yaptıkça kutulara yazman yeterli; tarayıcında otomatik saklanır.</p>
+        <p class="alt-yazi">Başlangıç (Hafta ${olcumHaftalari[0]}), ara kontrol (Hafta ${olcumHaftalari.slice(1, -1).join(', ')}) ve final (Hafta ${olcumHaftalari.at(-1)}) sonuçlarını burada yan yana görürsün. Testleri yaptıkça kutulara yazman yeterli; tarayıcında otomatik saklanır.</p>
       </div>
     </div>
     <div class="tablo-sar" style="margin-top:12px">
       <table>
-        <thead><tr><th>Ölçüm</th><th>Hafta ${olcumHaftalari[0]} (Başlangıç)</th><th>Hafta ${olcumHaftalari[1]} (Ara)</th><th>Hafta ${olcumHaftalari[2]} (Final)</th></tr></thead>
+        <thead><tr><th>Ölçüm</th>${olcumHaftalari.map((h, i) => `<th>Hafta ${h} (${i === 0 ? 'Başlangıç' : i === olcumHaftalari.length - 1 ? 'Final' : 'Ara'})</th>`).join('')}</tr></thead>
         <tbody id="olcum-govde"></tbody>
       </table>
     </div>

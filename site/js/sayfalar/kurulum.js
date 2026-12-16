@@ -1,11 +1,12 @@
 // Yol haritası seçim ve ilk kurulum ekranı (#secim ve ilk açılış).
 // İlk açılışta 3 adımlı sihirbaz: (1) kimin için, (2) hedef ve seviye, (3) önerilen program +
-// gramer modu + başlangıç tarihi. 10 programın tam listesi "Tüm programlar" altında katlanır durur.
+// gramer modu + başlangıç tarihi. programların tam listesi "Tüm programlar" altında katlanır durur.
 // Yol haritası değiştirirken doğrudan 3. adımdan (mevcut harita seçili) açılır.
 
 import { kacir } from '../lib/md.js';
 import { haritalariListele, haritaBul, VARSAYILAN_HARITA_ID } from '../lib/haritalar.js';
 import { haftaGunu, gunEkle } from '../lib/takvim.js';
+import { programSaati } from '../lib/sure.js';
 
 function buHaftaPazartesi(bugunStr) {
   const g = haftaGunu(bugunStr); // 0=Paz, 1=Pzt..6=Cmt
@@ -22,22 +23,18 @@ export const KIM_SECENEKLERI = [
 ];
 export const HEDEF_SECENEKLERI = [
   { id: 'ielts', grup: 'amac', ad: 'IELTS Academic hazırlanıyorum (hedef 7.5)', alt: '8 ay · 35 hafta · Gramer ve kelime dahil, IELTS odaklı program', harita: 'ielts-academic' },
-  { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1’den başlar · 6 ay, hedef B2', harita: 'a1-b2' },
+  { id: 'a1', ad: 'Yeni başlıyorum ya da temelim çok zayıf', alt: 'A1’den başlar · 12 ay, ~400 saat, hedef B2', harita: 'a1-b2-12ay' },
+  { id: 'a1-giris', ad: 'Yeni başlıyorum, önce kısa bir program istiyorum', alt: 'A1’den B1’e giriş · 6 ay, ~160 saat', harita: 'a1-b2' },
   { id: 'a2', ad: 'Anlıyorum ama konuşurken ve yazarken zorlanıyorum', alt: 'A2+ · rahat tempolu 12 hafta, B1 üretim', harita: 'a2-b1' },
-  { id: 'b1', ad: 'Orta seviyedeyim, hızla ilerlemek istiyorum', alt: 'B1 · yoğun 12 hafta, gramer A1’den tam tarama', harita: 'b1-c1' },
-  { id: 'b1-yil', ad: 'Orta seviyedeyim, bir yılda C1 hedefliyorum', alt: 'B1 · 48 hafta, haftada 1–2 gramer konusu', harita: 'b1-c1-12ay' },
+  { id: 'b1-yil', ad: 'Orta seviyedeyim, C1 hedefliyorum', alt: 'B1 · ana program: 12 ay, ~400 saat, bol okuma ve dinleme', harita: 'b1-c1-12ay' },
+  { id: 'b1', ad: 'Orta seviyedeyim, 3 ayda hızlandırılmış istiyorum', alt: 'B1 · Boost: yoğun 12 hafta, ~90 saat, gramer A1’den tam tarama', harita: 'b1-c1' },
   { id: 'b2', ad: 'İleri seviyedeyim, ustalaşmak istiyorum', alt: 'B2+ · retorik, üslup, C1–C2', harita: 'b2-c2' },
   { id: 'is', grup: 'amac', ad: 'İş İngilizcesi: toplantı, mail, sunum', alt: 'B1+ · 12 hafta, iş görevleri', harita: 'is-b1-c1' },
   { id: 'konusma', grup: 'amac', ad: 'Okuyorum ama konuşurken donuyorum', alt: 'B1+ · 8 haftalık konuşma ve akıcılık sprinti', harita: 'konusma-8h' },
   { id: 'bilmiyorum', ad: 'Seviyemi bilmiyorum', alt: 'Rahat tempolu programla başla; Hafta 0’daki EF SET sonucuna göre istersen değiştir', harita: 'a2-b1' },
 ];
 
-/** Programın yaklaşık toplam çalışma saati: günlük tempo ortası × haftada 6 gün. */
-export function programSaati(h) {
-  const m = /(\d+)\s*[–-]\s*(\d+)\s*dk/.exec(h?.gunlukTempo || '');
-  if (!m || !h.haftaSayisi) return 0;
-  return Math.round(((Number(m[1]) + Number(m[2])) / 2) * 6 * h.haftaSayisi / 60 / 5) * 5;
-}
+export { programSaati };
 
 export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
   const { haritalarVeri, basePlan, durum, durumDegistir, bildir } = baglam;
@@ -238,7 +235,7 @@ export function kurulumCiz(kok, baglam, { ilkAcilis = false } = {}) {
         <div>
           <span class="hap ok">${adim === 3 && (kim || hedef) ? 'Cevaplarına göre öneri' : 'Seçili Program'}</span>
           <h2 style="margin-top:6px">${kacir(seciliMeta.ad)} (${kacir(seciliMeta.seviyeAraligi)} · ${kacir(seciliMeta.sureEtiket)})</h2>
-          <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(seciliMeta.hedefKitle || seciliMeta.ozet)}${sablonBilgi ? ` · <strong>Haftada ${(sablonBilgi.gorevler || basePlan.gorevler).length} görev</strong>` : ''}</p>
+          <p class="kucuk-yazi" style="margin:4px 0 0">${kacir(seciliMeta.hedefKitle || seciliMeta.ozet)}${sablonBilgi ? ` · <strong>Haftada ${(sablonBilgi.gorevler || basePlan.gorevler).length + (sablonBilgi.ekGorevler?.length || 0)} görev</strong>` : ''}</p>
           <p class="kucuk-yazi" style="margin:4px 0 0">⏱ ${kacir(seciliMeta.gunlukTempo)}</p>
           ${sureNotu(seciliMeta)}
           ${seciliMeta.oneCikanlar?.length ? `<ul class="harita-kart-liste" style="margin-top:8px">${seciliMeta.oneCikanlar.map((m) => `<li>${kacir(m)}</li>`).join('')}</ul>` : ''}

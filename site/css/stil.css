@@ -3231,3 +3231,19 @@ a.giris-kart:hover, a.yol-kart:hover, a.modul-hub-kart:hover, a.btn:hover, a.hap
 @media (max-width: 480px) {
   .bugun-serit .gun-kutu .gk-nokta { font-size: 10.5px; letter-spacing: -0.02em; }
 }
+
+/* Saat sayacı, geri dönüş ve bol okuma/dinleme (12 aylık programlar) */
+.sure-kirilim { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 0 12px; font-size: 13.5px; color: var(--ink-2); }
+.sure-kirilim strong { color: var(--ink); }
+.sure-form { display: grid; gap: 10px; margin-top: 10px; align-items: end; }
+.sure-form .alan { margin-top: 0; }
+@media (min-width: 640px) {
+  .sure-form { grid-template-columns: minmax(0, 1.2fr) minmax(0, .7fr) minmax(0, 1.6fr) auto; }
+}
+.gramer-detay .sure-liste { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+.sure-liste li { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13.5px; overflow-wrap: anywhere; }
+.geri-donus-liste { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 8px; }
+.geri-donus-liste summary { cursor: pointer; color: var(--accent-2); font-weight: 600; padding: 4px 0; }
+.geri-donus-eski { white-space: pre-wrap; overflow-wrap: anywhere; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface); line-height: 1.7; }
+.bol-girdi-liste { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
+.bol-girdi-liste li { display: grid; gap: 2px; overflow-wrap: anywhere; line-height: 1.5; }

@@ -81,6 +81,8 @@ export function bosDurum() {
       haftalikSecim: {},
       izlenenler: [],
     },
+    // Program dışında okunan/dinlenen süre: [{ id, tarih, yol, tur: 'okuma'|'dinleme', dk, ad }]
+    sureGunlugu: [],
     // IELTS Academic Plan B özel çalışma durumu (Gist bulut eşitlemesine ve JSON yedeğine dahildir)
     ielts: {
       buddy: false,
@@ -315,6 +317,11 @@ export function gocEt(ham) {
     if (Array.isArray(ham.diziler.izlenenler)) {
       temel.diziler.izlenenler = ham.diziler.izlenenler.map((x) => ({ ...x }));
     }
+  }
+  if (Array.isArray(ham.sureGunlugu)) {
+    temel.sureGunlugu = ham.sureGunlugu
+      .filter((x) => x && typeof x === 'object' && x.id && Number(x.dk) > 0)
+      .map((x) => ({ ...x }));
   }
   if (ham.ielts && typeof ham.ielts === 'object') {
     if (typeof ham.ielts.buddy === 'boolean') temel.ielts.buddy = ham.ielts.buddy;

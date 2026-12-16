@@ -20,3 +20,4 @@ Yeni ADR şu durumlarda yazılır: CLAUDE.md'deki bir değişmez eklenir ya da d
 | [0014](0014-pilot-takip-web-sitesi.md) | Pilot takip web sitesi (Drive yerine GitHub Pages) | Kabul |
 | [0015](0015-site-ici-calisma-dis-yonlendirme-yok.md) | Çalışma sitenin içinde; yapay zekâ ve yapıştırma yönlendirmesi yok | Kabul |
 | [0016](0016-ielts-academic-yol-haritasi.md) | IELTS Academic yol haritası (8 ay, 35 hafta, kademeli hedef) | Kabul |
+| [0017](0017-on-iki-aylik-400-saat-programlari.md) | 12 aylık, 400 saatlik ana programlar; bol girdi, geri dönüş, saat sayacı | Kabul |

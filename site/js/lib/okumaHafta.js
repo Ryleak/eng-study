@@ -30,7 +30,7 @@ export function haftaOkumaSeti(okumaVeri, harita, haftalarVeri, rehber, no) {
     .sort((a, b) => a - b)
     .filter((n) => haftaSeviyesi(harita, haftalar, rehber, n) === seviye);
   const sira = Math.max(0, ayniSeviye.indexOf(no));
-  const havuz = konuyaGoreKaristir((okumaVeri?.parcalar || []).filter((p) => p.seviye === seviye));
+  const havuz = konuyaGoreKaristir((okumaVeri?.parcalar || []).filter((p) => p.seviye === seviye && !p.uzun));
   const adet = Math.min(HAFTA_OKUMA, havuz.length);
   const parcalar = Array.from({ length: adet }, (_, j) => havuz[(sira * HAFTA_OKUMA + j) % havuz.length]);
   return { seviye, parcalar };
