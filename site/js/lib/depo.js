@@ -434,3 +434,21 @@ export function yedekIceAktar(metin) {
   }
   return gocEt(icerik);
 }
+
+/** Bir kaydın içinde ne kadar çalışma olduğunu sayar (geri dönüşte iki sürümü karşılaştırmak için). */
+export function durumOzeti(durum) {
+  const say = (x) => (Array.isArray(x) ? x.length : Object.values(x || {}).filter(Boolean).length);
+  const haftalar = [durum.haftalar, ...Object.values(durum.haritaIlerleme || {}).map((y) => y.haftalar)];
+  const k = durum.konusma || {};
+  return [
+    ['Biten program görevi', haftalar.flatMap((h) => Object.values(h || {})).reduce((t, h) => t + say(h.yapilan), 0)],
+    ['Kelime kartı', say(durum.kartlar?.liste)],
+    ['Okuma parçası', say(durum.okuma)],
+    ['Gramer konusu', say(durum.gramer)],
+    ['Yazı', say(durum.yazma?.taslaklar) + say(durum.yazma?.serbest) + say(durum.ielts?.taslaklar)],
+    ['Konuşma çalışması', say(k.shadowing) + say(k.telaffuz) + say(k.akicilik) + say(k.analizler)
+      + say(k.refleks?.tamamlananlar) + say(durum.konular?.gecmis) + say(durum.gunluk)],
+    ['Hata defteri kaydı', say(durum.hataDefteri)],
+    ['Süre kaydı', say(durum.sureGunlugu)],
+  ];
+}

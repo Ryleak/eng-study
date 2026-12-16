@@ -3,9 +3,10 @@
 // Nasıl çalışılır? (Rehber), İlerleme ve ölçümler, Ayarlar ve yedek.
 
 import { katla, girisEkrani, geriSerit } from '../lib/ekran.js';
-import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum } from '../lib/depo.js';
+import { haftaDurumuAl, olcumlerAl, olcumKaydet, yedekDisaAktar, yedekIceAktar, bosDurum, durumOzeti } from '../lib/depo.js';
 import { odakHataHesapla } from '../lib/srs.js';
-import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, bulutTabanKaydet, bulutTabanSil, gistOlustur } from '../lib/bulut.js';
+import { bulutAyarYukle, bulutAyarKaydet, bulutAyarSil, bulutTabanKaydet, bulutTabanSil, gistOlustur, gistCek, gistSurumleri, surumleriSeyrelt, guvenliBirlestir, SURUM_SAYFA } from '../lib/bulut.js';
+import { esitMi } from '../lib/birlestir.js';
 import { bitmeDurumu, planHaftasininTakvimi, haftaGunu, konum } from '../lib/takvim.js';
 import { sureKartiOlustur } from '../lib/sureKart.js';
 import { kacir } from '../lib/md.js';
@@ -1208,6 +1209,116 @@ function ieltsIlerlemeCiz(kok, baglam) {
   kok.appendChild(gecmisKart);
 }
 
+// Bulut geçmişinden geri dönüş: sürüm seç, bugünle karşılaştır, sonra eksikleri ekle ya da tamamen dön.
+function gecmisKartiOlustur(baglam, { token, gistId }) {
+  const { bildir } = baglam;
+  const kart = document.createElement('section');
+  kart.className = 'kart';
+  kart.innerHTML = `
+    <h3>🕘 Önceki sürüme dön</h3>
+    <p class="kucuk-yazi" style="margin:4px 0 10px">Bulut her kaydın eski hâlini saklar. Bir şey yanlışlıkla silindiyse buradan geri alabilirsin. Bir sürüme bakmak hiçbir şeyi değiştirmez.</p>
+    <div class="satir-btn"><button type="button" class="btn ince" data-gecmis-ac>Geçmişi göster</button></div>
+    <div data-onizleme aria-live="polite"></div>
+    <div class="surum-liste" data-liste></div>
+    <div class="satir-btn" data-devam hidden>
+      <button type="button" class="btn ince" data-ayrinti>Aradaki kayıtları da göster</button>
+      <button type="button" class="btn ince" data-eski>Daha eskileri göster</button>
+    </div>
+  `;
+  const acBtn = kart.querySelector('[data-gecmis-ac]');
+  const devamEl = kart.querySelector('[data-devam]');
+  const devamBtn = devamEl.querySelector('[data-eski]');
+  const ayrintiBtn = devamEl.querySelector('[data-ayrinti]');
+  const listeEl = kart.querySelector('[data-liste]');
+  const onizlemeEl = kart.querySelector('[data-onizleme]');
+  const tarihYaz = (t) => new Date(t).toLocaleString('tr-TR', { day: 'numeric', month: 'long', weekday: 'short', hour: '2-digit', minute: '2-digit', ...(ayrintili ? { second: '2-digit' } : {}) });
+  const hepsi = [];
+  let sayfa = 0;
+  let ayrintili = false; // kapalıyken 15 dakikada bir kayıt; az önceki bir hatanın öncesi için açılır
+
+  function listeCiz() {
+    const eskiler = hepsi.slice(1); // ilk kayıt buluttaki bugünkü hâldir
+    const seyrek = surumleriSeyrelt(eskiler);
+    const satirlar = ayrintili ? eskiler : seyrek;
+    listeEl.innerHTML = satirlar.length
+      ? satirlar.map((s) => `<button type="button" class="btn ince" aria-pressed="false" data-surum="${kacir(s.surum)}" data-tarih="${kacir(s.tarih)}">${kacir(tarihYaz(s.tarih))}</button>`).join('')
+      : '<p class="kucuk-yazi">Henüz eski bir sürüm yok.</p>';
+    ayrintiBtn.hidden = ayrintili || seyrek.length === eskiler.length;
+    devamEl.hidden = ayrintiBtn.hidden && devamBtn.hidden;
+  }
+  ayrintiBtn.addEventListener('click', () => {
+    ayrintili = true;
+    listeCiz();
+  });
+
+  async function sayfaYukle(btn) {
+    btn.disabled = true;
+    try {
+      const yeni = await gistSurumleri(token, gistId, sayfa + 1);
+      sayfa += 1;
+      hepsi.push(...yeni);
+      acBtn.parentElement.hidden = true;
+      devamBtn.hidden = yeni.length < SURUM_SAYFA;
+      listeCiz();
+    } catch (err) {
+      bildir(`Hata: ${err.message}`, 6000);
+    } finally {
+      btn.disabled = false;
+    }
+  }
+  acBtn.addEventListener('click', () => sayfaYukle(acBtn));
+  devamBtn.addEventListener('click', () => sayfaYukle(devamBtn));
+
+  let istek = 0;
+  listeEl.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-surum]');
+    if (!btn) return;
+    const buIstek = ++istek;
+    listeEl.querySelectorAll('[data-surum]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    onizlemeEl.innerHTML = '<p class="kucuk-yazi">Sürüm açılıyor…</p>';
+    try {
+      const eski = await gistCek(token, gistId, undefined, btn.dataset.surum);
+      if (buIstek === istek) onizle(eski, tarihYaz(btn.dataset.tarih));
+    } catch (err) {
+      if (buIstek === istek) onizlemeEl.innerHTML = `<div class="uyari err">${kacir(err.message)}</div>`;
+    }
+  });
+
+  function onizle(eski, tarih) {
+    const simdi = durumOzeti(baglam.durum);
+    const eskiOzet = durumOzeti(eski.veri);
+    const eksikVar = !esitMi(guvenliBirlestir(null, baglam.durum, eski.ham), baglam.durum);
+    onizlemeEl.innerHTML = `
+      <div class="tablo-sar"><table>
+        <thead><tr><th>Kayıt</th><th>${kacir(tarih)}</th><th>Şimdi</th></tr></thead>
+        <tbody>${eskiOzet.map(([ad, n], i) => `<tr><td>${kacir(ad)}</td><td>${n > simdi[i][1] ? `<strong>${n}</strong>` : n}</td><td>${simdi[i][1]}</td></tr>`).join('')}</tbody>
+      </table></div>
+      <p class="kucuk-yazi"><strong>Eksikleri geri getir:</strong> ${eksikVar
+        ? 'bugünkü verin kalır, yalnız o sürümde olup şimdi olmayanlar eklenir. O günden sonra bilerek sildiklerin de geri gelir.'
+        : 'bu sürümde şimdi eksik olan bir şey yok.'}<br>
+      <strong>Tamamen bu sürüme dön:</strong> o günden sonra yaptıkların bütün cihazlardan kalkar. Bugünkü hâlin de geçmişte kalır, vazgeçersen geri dönebilirsin.</p>
+      <div class="satir-btn" style="margin:10px 0 16px">
+        <button type="button" class="btn birincil ince" data-mod="eksik"${eksikVar ? '' : ' disabled'}>Eksikleri geri getir</button>
+        <button type="button" class="btn tehlike ince" data-mod="tam">Tamamen bu sürüme dön</button>
+      </div>
+    `;
+    onizlemeEl.querySelectorAll('[data-mod]').forEach((b) => b.addEventListener('click', async () => {
+      const yalnizEksik = b.dataset.mod === 'eksik';
+      if (!yalnizEksik && !confirm(`${tarih} sürümüne dönülecek; sonrasında yaptıkların bütün cihazlardan kalkacak. Emin misin?`)) return;
+      b.disabled = true;
+      try {
+        await baglam.surumeDon(eski.ham, yalnizEksik);
+        bildir(yalnizEksik ? 'Eksik kayıtlar geri geldi' : 'Seçtiğin sürüme dönüldü', 4000);
+      } catch (err) {
+        b.disabled = false;
+        bildir(`Dönülemedi, bu cihazdaki verilerin duruyor: ${err.message}`, 6000);
+      }
+    }));
+    onizlemeEl.scrollIntoView({ block: 'nearest' });
+  }
+  return kart;
+}
+
 // ---- 6. Ayarlar ve Yedek (Temel ayarlar üstte, teknik bulut eşitleme katlanır alanda) ----
 export function ayarlarCiz(kok, baglam) {
   const { plan, durum, durumDegistir, durumYenile, bildir, panoyaKopyala, bulutEsitle, harita, gramerSifirdanAktif } = baglam;
@@ -1400,6 +1511,7 @@ export function ayarlarCiz(kok, baglam) {
     ayarlarCiz(kok, baglam);
   });
   kok.appendChild(bulutKart);
+  if (bagli) kok.appendChild(gecmisKartiOlustur(baglam, bulut));
 
   const sifirKart = document.createElement('section');
   sifirKart.className = 'kart';

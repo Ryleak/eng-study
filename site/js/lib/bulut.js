@@ -9,6 +9,7 @@ export const BULUT_ANAHTAR = 'eng-study-bulut-v1';
 export const BULUT_TABAN_ANAHTAR = 'eng-study-bulut-taban-v1';
 const DOSYA_ADI = 'eng-study-sync.json';
 const API = 'https://api.github.com/gists';
+export const SURUM_SAYFA = 100;
 
 // GitHub API, 1 MB'ı aşan Gist dosyasının içeriğini kırpar (truncated: true); tamamı raw_url'den okunur.
 // raw_url de 10 MB'ta keser; bu yüzden 10 MB üstü hiç yazılmaz, 800 KB üstünde kullanıcı uyarılır.
@@ -107,9 +108,33 @@ export async function gistOlustur(token, durum, fetchFn = globalThis.fetch) {
   return data.id;
 }
 
-/** Mevcut gizli Gist'ten veriyi çeker. */
-export async function gistCek(token, gistId, fetchFn = globalThis.fetch) {
-  const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}`, {
+/** Gist'in kayıt geçmişini yeniden eskiye listeler: [{ surum, tarih }]. Sayfa başına en çok 100 kayıt. */
+export async function gistSurumleri(token, gistId, sayfa = 1, fetchFn = globalThis.fetch) {
+  const r = await fetchFn(`${API}/${encodeURIComponent(gistId)}/commits?per_page=${SURUM_SAYFA}&page=${sayfa}`, {
+    method: 'GET',
+    headers: basliklar(token),
+    cache: 'no-store',
+  });
+  if (!r.ok) throw new Error(`Geçmiş okunamadı (HTTP ${r.status}).`);
+  const liste = await r.json();
+  return liste.map((x) => ({ surum: x.version, tarih: x.committed_at }));
+}
+
+/** Site birkaç saniyede bir kaydeder; liste okunur kalsın diye her 15 dakikanın yalnız son kaydı gösterilir. */
+export function surumleriSeyrelt(surumler, dakika = 15) {
+  const gorulen = new Set();
+  return surumler.filter((s) => {
+    const dilim = Math.floor(Date.parse(s.tarih) / (dakika * 60000));
+    if (gorulen.has(dilim)) return false;
+    gorulen.add(dilim);
+    return true;
+  });
+}
+
+/** Mevcut gizli Gist'ten veriyi çeker. surum verilirse geçmişteki o kaydı okur. */
+export async function gistCek(token, gistId, fetchFn = globalThis.fetch, surum = '') {
+  const yol = encodeURIComponent(gistId) + (surum ? `/${encodeURIComponent(surum)}` : '');
+  const r = await fetchFn(`${API}/${yol}`, {
     method: 'GET',
     headers: basliklar(token),
     cache: 'no-store', // API yanıtı 60 sn önbelleklenebilir; bayat veriyle birleştirme başka cihazın işini siler

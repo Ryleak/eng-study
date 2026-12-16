@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { bosDurum, durumOku, gocEt } from '../site/js/lib/depo.js';
-import { gistCek, guvenliBirlestir } from '../site/js/lib/bulut.js';
+import { bosDurum, durumOku, durumOzeti, gocEt } from '../site/js/lib/depo.js';
+import { gistCek, gistSurumleri, guvenliBirlestir, surumleriSeyrelt } from '../site/js/lib/bulut.js';
 
 const kopya = (x) => structuredClone(x);
 const dolu = () => gocEt({
@@ -81,4 +81,44 @@ test('gocEt: yeni sürümün bilinmeyen alanlarını korur, geçersiz bilinen de
 test('gistCek: eng-study kaydı olmayan geçerli JSON reddedilir', async () => {
   const f = async () => ({ ok: true, json: async () => ({ files: { 'eng-study-sync.json': { content: '{}' } } }) });
   await assert.rejects(gistCek('t', 'g', f), /eng-study kaydı değil/);
+});
+
+test('gistSurumleri ve gistCek: geçmişi listeler, istenen sürümü okur', async () => {
+  const adresler = [];
+  const f = async (u) => {
+    adresler.push(u);
+    return { ok: true, json: async () => (u.includes('/commits')
+      ? [{ version: 'abc', committed_at: '2026-12-16T10:00:00Z' }]
+      : { files: { 'eng-study-sync.json': { content: JSON.stringify(dolu()) } } }) };
+  };
+  assert.deepEqual(await gistSurumleri('t', 'g', 2, f), [{ surum: 'abc', tarih: '2026-12-16T10:00:00Z' }]);
+  assert.match(adresler[0], /gists\/g\/commits\?per_page=100&page=2$/);
+  assert.equal((await gistCek('t', 'g', f, 'abc')).veri.okuma.p1.dogru, 5);
+  assert.match(adresler[1], /gists\/g\/abc$/);
+});
+
+test('surumleriSeyrelt: her 15 dakikanın yalnız son kaydını bırakır', () => {
+  const s = ['10:29', '10:16', '10:14', '10:01', '09:59'].map((t) => ({ surum: t, tarih: `2026-12-16T${t}:00Z` }));
+  assert.deepEqual(surumleriSeyrelt(s).map((x) => x.surum), ['10:29', '10:14', '09:59']);
+});
+
+test('eksikleri geri getirme: silineni ekler, sonradan yapılanı ve bugünkü değeri korur', () => {
+  const eski = dolu();
+  const simdi = kopya(eski);
+  simdi.sonGuncelleme = '2026-12-17T10:00:00Z';
+  simdi.sureGunlugu = [];
+  simdi.okuma = { p1: { dogru: 9 }, p2: { dogru: 1 } };
+  const s = guvenliBirlestir(null, simdi, eski);
+  assert.equal(s.sureGunlugu.length, 1);
+  assert.deepEqual(s.okuma, { p1: { dogru: 9 }, p2: { dogru: 1 } });
+});
+
+test('durumOzeti: bütün programlardaki biten görevleri ve kayıtları sayar', () => {
+  const d = dolu();
+  d.haftalar.h1 = { yapilan: { a: '2026-12-16' } };
+  d.haritaIlerleme['b1-c1'] = { haftalar: { h0: { yapilan: { a: '2026-12-16', b: '2026-12-16' } } } };
+  const o = Object.fromEntries(durumOzeti(d));
+  assert.equal(o['Biten program görevi'], 3);
+  assert.equal(o['Yazı'], 1);
+  assert.equal(o['Süre kaydı'], 1);
 });

@@ -3251,3 +3251,7 @@ a.giris-kart:hover, a.yol-kart:hover, a.modul-hub-kart:hover, a.btn:hover, a.hap
 /* Yerel kayıt başarısız uyarısı (içeriğin üstünde) */
 .kayit-uyari { margin: 16px 16px 0; }
 .kayit-uyari p { margin: 0 0 10px; }
+
+/* Bulut geçmişi: sürüm düğmeleri */
+.surum-liste { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.surum-liste .btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }

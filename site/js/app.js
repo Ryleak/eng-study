@@ -309,6 +309,27 @@ async function baslat() {
     });
   }
 
+  // Geçmişteki bir kayda döner. yalnizEksik: bugünkü veri kalır, yalnız eksik olanlar eklenir.
+  async function surumeDon(eskiHam, yalnizEksik) {
+    if (yalnizEksik) {
+      depodanTazele();
+      baglam.durumYenile(guvenliBirlestir(null, durum, eskiHam));
+      return;
+    }
+    const { token, gistId } = bulutAyarYukle();
+    await sirayla(async () => {
+      // Önce bugünkü hâl buluta yazılır: dönüşten vazgeçilirse o da geçmişte bulunur.
+      const bulut = await gistCek(token, gistId, sureliFetch);
+      depodanTazele();
+      const simdiki = guvenliBirlestir(bulutTabanYukle(), durum, bulut.ham);
+      if (!esitMi(simdiki, bulut.veri)) await gistGonder(token, gistId, simdiki, sureliFetch);
+      const yeni = { ...gocEt(eskiHam), sonGuncelleme: new Date().toISOString() };
+      await gistGonder(token, gistId, yeni, sureliFetch);
+      bulutTabanKaydet(yeni);
+      baglam.durumYenile(structuredClone(yeni));
+    });
+  }
+
   let bulutBekleyen = false;
 
   function bulutPlanla() {
@@ -411,6 +432,7 @@ async function baslat() {
     panoyaKopyala,
     bulutEsitle,
     herYeriSifirla,
+    surumeDon,
     yenidenCiz: () => rotaCiz(),
     bugunTarih: () => bugun(),
   };
