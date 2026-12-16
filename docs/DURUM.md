@@ -7,6 +7,7 @@
 
 ## Son yapılanlar
 
+- 2026-12-16 (Faz 2, paylaşım hazırlığı): Kök `README.md` eklendi. `ogrenci/profil.md` ve `ogrenci/drive/` repodan çıkarıldı; yalnız yerelde durur (`.gitignore`), eski commit’lerde görünür. Site değişmedi.
 - 2026-12-16 (Faz 2, yayın): `pages.yml` ikiye ayrıldı; testler iki dalda da çalışır, site yalnız `main` dalından yayımlanır.
 - 2026-12-16 (Faz 2, eşitleme iyileştirmeleri): İnternet gelince ve uygulamaya dönünce (en çok dakikada bir) otomatik eşitleme; geçici hatada 1 dakikadan 15 dakikaya uzayan aralıkla yeniden deneme. Rozet ve mesaj nedeni söyler (çevrimdışı, token, eşitleme kodu, GitHub sınırı). İlk kayıtta tarayıcıdan kalıcı depolama istenir, sonucu Ayarlar'da yazar. `sw.js` `eng-study-v87`.
 - 2026-12-16 (Faz 2, önceki sürüme dön): Ayarlar'da bulut bağlıyken Gist geçmişi listelenir, seçilen sürüm bugünkü veriyle karşılaştırılır; "Eksikleri geri getir" (bugünkü veri kalır) ya da "Tamamen bu sürüme dön" (önce bugünkü hâl buluta yazılır). Testler `test/veri-kaybi.test.mjs`. `sw.js` `eng-study-v86`. Gerçek Gist'le henüz denenmedi.

@@ -11,3 +11,7 @@ ogrenci/ses/
 
 # Kişisel / telifli PDF kaynakları repoya girmez (ADR-0003)
 *.pdf
+
+# Öğrenci profili ve eski Drive arşivi yalnız yerelde durur
+ogrenci/profil.md
+ogrenci/drive/
